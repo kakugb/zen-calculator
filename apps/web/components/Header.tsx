@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { searchCalculators } from "@zen-calculator/calculators";
-import { SUPPORTED_LOCALES, changeLanguage } from "@/lib/i18n";
+import { SUPPORTED_LOCALES, changeLanguage, flagSrc } from "@/lib/i18n";
 
 export default function Header() {
   const { t, i18n } = useTranslation();
@@ -14,7 +14,9 @@ export default function Header() {
   const boxRef = useRef<HTMLDivElement>(null);
   const langRef = useRef<HTMLDivElement>(null);
 
-  const results = query.trim() ? searchCalculators(query.trim()).slice(0, 8) : [];
+  const results = query.trim()
+    ? searchCalculators(query.trim(), i18n.language).slice(0, 8)
+    : [];
   const currentLocale =
     SUPPORTED_LOCALES.find((l) => l.code === i18n.language) ?? SUPPORTED_LOCALES[0];
 
@@ -138,9 +140,12 @@ export default function Header() {
               langOpen ? "border-sage-400 shadow-glow" : "border-sage-200"
             }`}
           >
-            <span className="text-base leading-none" aria-hidden="true">
-              {currentLocale.flag}
-            </span>
+            <img
+              src={flagSrc(currentLocale)}
+              alt=""
+              aria-hidden="true"
+              className="h-3.5 w-5 shrink-0 rounded-[3px] object-cover ring-1 ring-black/10"
+            />
             <span className="hidden sm:inline">{currentLocale.label}</span>
             <svg
               className={`h-3.5 w-3.5 text-ink/50 transition-transform ${
@@ -162,7 +167,7 @@ export default function Header() {
             <div
               role="listbox"
               aria-label="Languages"
-              className="absolute right-0 top-full z-50 mt-2 w-64 overflow-hidden rounded-2xl border border-sage-200/80 bg-white shadow-lift"
+              className="absolute end-0 top-full z-50 mt-2 w-64 overflow-hidden rounded-2xl border border-sage-200/80 bg-white shadow-lift"
             >
               <p className="border-b border-sage-100 px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-sage-600">
                 {t("misc.language")}
@@ -182,9 +187,12 @@ export default function Header() {
                           active ? "bg-sage-100/70 font-bold text-sage-800" : "text-ink"
                         }`}
                       >
-                        <span className="text-lg leading-none" aria-hidden="true">
-                          {l.flag}
-                        </span>
+                        <img
+                          src={flagSrc(l)}
+                          alt=""
+                          aria-hidden="true"
+                          className="h-4 w-6 shrink-0 rounded-[3px] object-cover ring-1 ring-black/10"
+                        />
                         <span className="flex-1">{l.label}</span>
                         {active && (
                           <svg

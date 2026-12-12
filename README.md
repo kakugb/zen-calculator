@@ -79,11 +79,37 @@ API when deploying. The API defaults to port 3001 with CORS enabled.
 | Method | Path | Description |
 | --- | --- | --- |
 | GET | `/api/health` | Status + calculator count |
-| GET | `/api/calculators` | All definitions (`?category=` filters) |
-| GET | `/api/calculators/:slug` | One definition (404 if unknown) |
+| GET | `/api/calculators` | All definitions (`?category=` filters, `?lang=ur` for Urdu content) |
+| GET | `/api/calculators/:slug` | One definition (404 if unknown; `?lang=ur` for Urdu content) |
 | GET | `/api/categories` | Categories with counts |
-| GET | `/api/search?q=...` | Search by title/description/keywords |
+| GET | `/api/search?q=...` | Search by title/description/keywords (`?lang=ur` searches Urdu content) |
 | POST | `/api/calculate` | `{slug, inputs}` → `{slug, values}` |
+
+## Translating calculator content
+
+English definitions are the source of truth. Per-locale overlays live in
+`packages/calculators/src/locales/<lng>/<slug>.json` and are merged onto the
+English definition by `localizeDefinition()` (see
+`packages/calculators/src/locales/SCHEMA.md` for the exact shape and rules).
+Any field missing from an overlay falls back to English, so locales can be
+translated incrementally. The web app renders the active language's content
+everywhere — calculator pages, cards, search results and the API (`?lang=`).
+
+- Urdu (`ur`): **complete** — all 90 calculators fully translated (titles,
+  descriptions, input/output labels, formula text, how-it-works, full
+  article). Numbers, units and formula symbols stay Latin.
+- Other locales: English fallback for calculator content (UI chrome is
+  translated — see `apps/web/LOCALES.md`).
+
+```bash
+# After adding or changing overlays:
+node scripts/build-ur-registry.mjs   # regenerate src/locales/ur.ts
+node scripts/check-translations.mjs  # verify all 90 Urdu overlays
+```
+
+Flags in the language switcher are real local SVG images in
+`apps/web/public/flags/` (downloaded from flagcdn.com), rendered with
+`<img>` — no emoji flags, no runtime CDN dependency.
 
 ## How to add a new calculator
 

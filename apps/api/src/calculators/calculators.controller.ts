@@ -27,8 +27,11 @@ export class CalculatorsController {
   }
 
   @Get('calculators')
-  findAll(@Query('category') category?: string) {
-    return this.service.findAll(category);
+  findAll(
+    @Query('category') category?: string,
+    @Query('lang') lang?: string,
+  ) {
+    return this.service.findAll(category, lang ?? 'en');
   }
 
   @Get('categories')
@@ -37,13 +40,13 @@ export class CalculatorsController {
   }
 
   @Get('search')
-  search(@Query('q') q?: string) {
-    return this.service.search(q ?? '');
+  search(@Query('q') q?: string, @Query('lang') lang?: string) {
+    return this.service.search(q ?? '', lang ?? 'en');
   }
 
   @Get('calculators/:slug')
-  findOne(@Param('slug') slug: string) {
-    const def = this.service.findOne(slug);
+  findOne(@Param('slug') slug: string, @Query('lang') lang?: string) {
+    const def = this.service.findOne(slug, lang ?? 'en');
     if (!def) {
       throw new NotFoundException({ error: 'Calculator not found' });
     }

@@ -6,6 +6,8 @@ import {
   getCalculatorBySlug,
   getCalculatorsByCategory,
   getPopularCalculators,
+  localizeCalculators,
+  localizeDefinition,
   searchCalculators,
 } from '@zen-calculator/calculators';
 import type {
@@ -22,19 +24,23 @@ export interface CategoryCount {
 
 @Injectable()
 export class CalculatorsService {
-  findAll(category?: string): CalculatorDefinition[] {
+  findAll(category?: string, lang = 'en'): CalculatorDefinition[] {
+    let defs: CalculatorDefinition[];
     if (category) {
       const match = categories.find(
         (c) => c.toLowerCase() === category.toLowerCase(),
       );
       if (!match) return [];
-      return getCalculatorsByCategory(match);
+      defs = getCalculatorsByCategory(match);
+    } else {
+      defs = calculators;
     }
-    return calculators;
+    return localizeCalculators(defs, lang);
   }
 
-  findOne(slug: string): CalculatorDefinition | undefined {
-    return getCalculatorBySlug(slug);
+  findOne(slug: string, lang = 'en'): CalculatorDefinition | undefined {
+    const def = getCalculatorBySlug(slug);
+    return def ? localizeDefinition(def, lang) : undefined;
   }
 
   listCategories(): CategoryCount[] {
@@ -44,13 +50,13 @@ export class CalculatorsService {
     }));
   }
 
-  search(query: string): CalculatorDefinition[] {
+  search(query: string, lang = 'en'): CalculatorDefinition[] {
     if (!query.trim()) return [];
-    return searchCalculators(query);
+    return searchCalculators(query, lang);
   }
 
-  getPopular(): CalculatorDefinition[] {
-    return getPopularCalculators();
+  getPopular(lang = 'en'): CalculatorDefinition[] {
+    return localizeCalculators(getPopularCalculators(), lang);
   }
 
   evaluate(

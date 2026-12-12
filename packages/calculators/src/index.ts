@@ -1,6 +1,8 @@
 import type { CalculatorDefinition, Category } from "./types";
+import { localizeCalculators } from "./localize";
 export * from "./types";
 export * from "./engine";
+export * from "./localize";
 
 import bmi from "./definitions/bmi-calculator.json";
 import bmr from "./definitions/bmr-calculator.json";
@@ -204,10 +206,14 @@ export function getCalculatorsByCategory(category: Category): CalculatorDefiniti
   return calculators.filter((c) => c.category === category);
 }
 
-export function searchCalculators(query: string): CalculatorDefinition[] {
+export function searchCalculators(
+  query: string,
+  locale = "en",
+): CalculatorDefinition[] {
   const q = query.trim().toLowerCase();
-  if (!q) return calculators;
-  return calculators.filter((c) =>
+  const defs = localizeCalculators(calculators, locale);
+  if (!q) return defs;
+  return defs.filter((c) =>
     [c.title, c.description, c.category, ...c.keywords]
       .join(" ")
       .toLowerCase()

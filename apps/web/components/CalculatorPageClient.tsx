@@ -1,8 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-import type { CalculatorDefinition } from "@zen-calculator/calculators";
+import {
+  localizeCalculators,
+  localizeDefinition,
+  type CalculatorDefinition,
+} from "@zen-calculator/calculators";
 import CalculatorForm from "@/components/CalculatorForm";
 import CalculatorCard from "@/components/CalculatorCard";
 import CalculatorContent from "@/components/CalculatorContent";
@@ -15,7 +20,19 @@ export default function CalculatorPageClient({
   def: CalculatorDefinition;
   related: CalculatorDefinition[];
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+
+  // Calculator content is locale-aware: the active language's overlay is
+  // merged onto the English definition (English fallback when untranslated).
+  const localized = useMemo(
+    () => localizeDefinition(def, i18n.language),
+    [def, i18n.language],
+  );
+  const localizedRelated = useMemo(
+    () => localizeCalculators(related, i18n.language),
+    [related, i18n.language],
+  );
+  const { title, description, formulaText, howItWorks, content } = localized;
 
   return (
     <div>
@@ -38,7 +55,7 @@ export default function CalculatorPageClient({
         </Link>
         <span aria-hidden="true">›</span>
         <span className="rounded-full bg-sage-100 px-3 py-1 font-semibold text-sage-800">
-          {def.title}
+          {title}
         </span>
       </nav>
 
@@ -47,19 +64,19 @@ export default function CalculatorPageClient({
           {t(`categories.${def.category}`)}
         </span>
         <h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-[2.75rem]">
-          {def.title}
+          {title}
         </h1>
         <p className="mt-3 max-w-3xl text-base leading-relaxed text-ink/60 sm:text-lg">
-          {def.description}
+          {description}
         </p>
       </div>
 
       <div className="mt-9">
-        <CalculatorForm def={def} />
+        <CalculatorForm def={localized} />
       </div>
 
       <div className="mt-10 grid gap-5 lg:grid-cols-2">
-        {def.formulaText ? (
+        {formulaText ? (
           <section className="rounded-3xl border border-sage-200/70 bg-white p-6 shadow-card sm:p-7">
             <h2 className="flex items-center gap-2.5 text-base font-bold text-ink">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-sage-100 text-sm font-extrabold text-sage-700">
@@ -68,7 +85,7 @@ export default function CalculatorPageClient({
               {t("sections.formula")}
             </h2>
             <p className="mt-4 rounded-2xl bg-mist px-4 py-3.5 font-mono text-sm leading-relaxed text-sage-800">
-              {def.formulaText}
+              {formulaText}
             </p>
           </section>
         ) : null}
@@ -80,14 +97,14 @@ export default function CalculatorPageClient({
             {t("sections.howItWorks")}
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink/70">
-            {def.howItWorks}
+            {howItWorks}
           </p>
         </section>
       </div>
 
-      <CalculatorContent content={def.content} />
+      <CalculatorContent content={content} />
 
-      {related.length > 0 ? (
+      {localizedRelated.length > 0 ? (
         <section className="mt-14">
           <div className="flex items-end justify-between gap-4">
             <h2 className="text-2xl font-extrabold tracking-tight text-ink">
@@ -101,7 +118,7 @@ export default function CalculatorPageClient({
             </Link>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((d) => (
+            {localizedRelated.map((d) => (
               <CalculatorCard key={d.slug} def={d} />
             ))}
           </div>

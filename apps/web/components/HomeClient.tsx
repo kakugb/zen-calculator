@@ -26,7 +26,7 @@ export default function HomeClient({
   categories: Category[];
   popular: CalculatorDefinition[];
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [query, setQuery] = useState("");
 
   const counts = useMemo(() => {
@@ -39,8 +39,8 @@ export default function HomeClient({
 
   const searching = query.trim().length > 0;
   const results = useMemo(
-    () => (searching ? searchCalculators(query.trim()) : []),
-    [searching, query],
+    () => (searching ? searchCalculators(query.trim(), i18n.language) : []),
+    [searching, query, i18n.language],
   );
 
   return (

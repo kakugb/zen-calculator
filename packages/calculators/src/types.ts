@@ -139,3 +139,55 @@ export interface EvaluationResult {
   values: Record<string, number | string>;
   error?: string;
 }
+
+/**
+ * Per-locale translation overlay for one calculator.
+ *
+ * Overlays live in `src/locales/<lng>/<slug>.json` (one file per calculator
+ * per locale) and are merged onto the English definition by
+ * `localizeDefinition()` in localize.ts. English is the fallback: any field
+ * missing from an overlay renders in English. Only fields listed here are
+ * translatable — ids, values, formulas, units of measure and numeric defaults
+ * never change.
+ *
+ * Translation rules:
+ * - Natural, correct target-language prose (never transliteration).
+ * - Numbers, units (kg, cm, %, $), formula symbols and Latin acronyms
+ *   (BMI, EMI, GPA) stay as-is; translate the words around them.
+ * - Worked examples: translate the text, keep every number identical and
+ *   re-verify the arithmetic before merging.
+ * - `keywords` should include target-language search words AND the Latin
+ *   acronym/term when the calculator is known by one (e.g. "BMI").
+ */
+export interface TranslationInput {
+  /** Must match an input id in the English definition. */
+  id: string;
+  label?: string;
+  placeholder?: string;
+  /** Full option list with translated labels (values must match English). */
+  options?: SelectOption[];
+}
+
+export interface TranslationOutput {
+  /** Must match an output id in the English definition. */
+  id: string;
+  label?: string;
+  unit?: string;
+  /** Band labels; matched to English bands by `max` value. */
+  bands?: OutputBand[];
+}
+
+export interface CalculatorTranslation {
+  title?: string;
+  description?: string;
+  keywords?: string[];
+  inputs?: TranslationInput[];
+  outputs?: TranslationOutput[];
+  /** Unit labels for unit-conversion calculators, keyed by unit key. */
+  units?: Record<string, string>;
+  /** Human-readable formula; symbols stay Latin, words translated. */
+  formulaText?: string;
+  howItWorks?: string;
+  /** Full long-form article, same shape as CalculatorContent. */
+  content?: CalculatorContent;
+}

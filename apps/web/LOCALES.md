@@ -28,12 +28,24 @@ these languages.
 
 ## Calculator content (titles, descriptions, formulas, "How it works")
 
-Calculator titles, descriptions, input labels, `formulaText` and `howItWorks`
-come from the `@zen-calculator/calculators` package and are **English for all
-locales**. They are not translated in any locale file, so they always render
-in English via the i18next English fallback. Translating calculator content
-is a separate content task (one JSON per calculator per locale) and is not
-attempted here.
+Calculator content is locale-aware. English definitions in
+`packages/calculators/src/definitions/` are the source of truth; per-locale
+overlays in `packages/calculators/src/locales/<lng>/<slug>.json` are merged
+onto them by `localizeDefinition()` (`packages/calculators/src/localize.ts`).
+Any field missing from an overlay falls back to English. The web app renders
+the active language's content on calculator pages, cards, search results and
+category lists; the API serves it with `?lang=<lng>`.
+
+| Locale | Calculator content |
+| ------ | ------------------ |
+| Urdu (`ur`) | **Complete** — all 90 calculators fully translated: titles, descriptions, keywords, input/output labels (incl. select options and band labels), unit labels, formula text, how-it-works, and the full ~600-800-word article. Numbers, units and formula symbols stay Latin. RTL. |
+| Other 18 locales | English fallback for calculator content. UI chrome is translated (see above); translating their calculator content is a future batch — same overlay pattern as Urdu. |
+
+## Flags
+
+The language switcher shows **real flag images**, not emoji flags: local SVG
+files in `apps/web/public/flags/` (e.g. `gb.svg`, `pk.svg`), rendered with
+`<img>`. No runtime CDN dependency.
 
 ## RTL
 

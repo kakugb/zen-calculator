@@ -1,15 +1,29 @@
+"use client";
+
 import Link from "next/link";
-import type { CalculatorDefinition } from "@zen-calculator/calculators";
+import { useMemo } from "react";
+import { useTranslation } from "react-i18next";
+import {
+  localizeDefinition,
+  type CalculatorDefinition,
+} from "@zen-calculator/calculators";
 
 export default function CalculatorCard({ def }: { def: CalculatorDefinition }) {
+  const { t, i18n } = useTranslation();
+  // Card titles/descriptions follow the active language (English fallback).
+  const localized = useMemo(
+    () => localizeDefinition(def, i18n.language),
+    [def, i18n.language],
+  );
+  const { category, title, description, slug } = localized;
   return (
     <Link
-      href={`/${def.slug}`}
+      href={`/${slug}`}
       className="group relative flex flex-col rounded-3xl border border-sage-200/70 bg-white p-5 shadow-card transition hover:-translate-y-1 hover:border-sage-300 hover:shadow-lift"
     >
       <span className="flex items-center justify-between gap-2">
         <span className="w-fit rounded-full bg-sage-100 px-2.5 py-1 text-xs font-bold text-sage-700">
-          {def.category}
+          {t(`categories.${category}`)}
         </span>
         <span
           className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sm text-sage-700 opacity-0 transition group-hover:opacity-100"
@@ -19,10 +33,10 @@ export default function CalculatorCard({ def }: { def: CalculatorDefinition }) {
         </span>
       </span>
       <span className="mt-3 text-base font-bold leading-snug text-ink group-hover:text-sage-700">
-        {def.title}
+        {title}
       </span>
       <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-ink/60">
-        {def.description}
+        {description}
       </span>
     </Link>
   );

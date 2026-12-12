@@ -25,32 +25,38 @@ import zh from "../public/locales/zh/common.json";
 export interface LocaleInfo {
   code: string;
   label: string; // native name shown in the switcher
-  /** Most recognizable flag for the language, shown in the switcher. */
+  /** Flag file in public/flags/ (real SVG image, e.g. "gb" -> /flags/gb.svg). */
   flag: string;
 }
 
 export const SUPPORTED_LOCALES: LocaleInfo[] = [
-  { code: "en", label: "English", flag: "🇬🇧" },
-  { code: "ur", label: "اردو", flag: "🇵🇰" },
-  { code: "hi", label: "हिन्दी", flag: "🇮🇳" },
-  { code: "ar", label: "العربية", flag: "🇸🇦" },
-  { code: "es", label: "Español", flag: "🇪🇸" },
-  { code: "fr", label: "Français", flag: "🇫🇷" },
-  { code: "de", label: "Deutsch", flag: "🇩🇪" },
-  { code: "tr", label: "Türkçe", flag: "🇹🇷" },
-  { code: "pt", label: "Português", flag: "🇵🇹" },
-  { code: "ru", label: "Русский", flag: "🇷🇺" },
-  { code: "zh", label: "中文", flag: "🇨🇳" },
-  { code: "ja", label: "日本語", flag: "🇯🇵" },
-  { code: "id", label: "Bahasa Indonesia", flag: "🇮🇩" },
-  { code: "bn", label: "বাংলা", flag: "🇧🇩" },
-  { code: "pa", label: "ਪੰਜਾਬੀ", flag: "🇮🇳" },
-  { code: "fa", label: "فارسی", flag: "🇮🇷" },
-  { code: "it", label: "Italiano", flag: "🇮🇹" },
-  { code: "nl", label: "Nederlands", flag: "🇳🇱" },
-  { code: "ko", label: "한국어", flag: "🇰🇷" },
-  { code: "ms", label: "Bahasa Melayu", flag: "🇲🇾" },
+  { code: "en", label: "English", flag: "gb" },
+  { code: "ur", label: "اردو", flag: "pk" },
+  { code: "hi", label: "हिन्दी", flag: "in" },
+  { code: "ar", label: "العربية", flag: "sa" },
+  { code: "es", label: "Español", flag: "es" },
+  { code: "fr", label: "Français", flag: "fr" },
+  { code: "de", label: "Deutsch", flag: "de" },
+  { code: "tr", label: "Türkçe", flag: "tr" },
+  { code: "pt", label: "Português", flag: "pt" },
+  { code: "ru", label: "Русский", flag: "ru" },
+  { code: "zh", label: "中文", flag: "cn" },
+  { code: "ja", label: "日本語", flag: "jp" },
+  { code: "id", label: "Bahasa Indonesia", flag: "id" },
+  { code: "bn", label: "বাংলা", flag: "bd" },
+  { code: "pa", label: "ਪੰਜਾਬੀ", flag: "in" },
+  { code: "fa", label: "فارسی", flag: "ir" },
+  { code: "it", label: "Italiano", flag: "it" },
+  { code: "nl", label: "Nederlands", flag: "nl" },
+  { code: "ko", label: "한국어", flag: "kr" },
+  { code: "ms", label: "Bahasa Melayu", flag: "my" },
 ];
+
+/** Local public path of a locale's real flag image. */
+export function flagSrc(locale: LocaleInfo | string): string {
+  const code = typeof locale === "string" ? locale : locale.flag;
+  return `/flags/${code}.svg`;
+}
 
 export const RTL_LOCALES = ["ur", "ar", "fa"];
 
