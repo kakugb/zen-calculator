@@ -1,0 +1,21 @@
+{
+  "description": "JSON-driven calculator definitions and a safe formula engine for Zen Calculator.",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "license": "MIT",
+  "main": "dist/index.js",
+  "name": "@zen-calculator/calculators",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-definitions.mjs",
+    "test": "node scripts/smoke-test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "types": "dist/index.d.ts",
+  "version": "0.1.0"
+}

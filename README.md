@@ -1,0 +1,164 @@
+# Zen Calculator
+
+A fast, beautiful, multi-language calculator hub — an original design with a
+calm Zen aesthetic (sage green + warm neutrals, rounded cards, generous
+whitespace). Thousands of free calculators across Finance, Health, Math,
+Physics, Construction, Statistics and Everyday Life.
+
+This repository is a monorepo. Batch 1 ships **40 calculators**; new
+calculators are added as single JSON files (see below) and pushed daily.
+
+## Tech stack
+
+| Piece | Technology |
+| --- | --- |
+| Frontend | Next.js 15 (App Router, TypeScript) + TailwindCSS 3 |
+| Backend | NestJS 11 (TypeScript) |
+| Calculator data | JSON definitions in `packages/calculators` |
+| Formula engine | Small safe expression evaluator (no `eval`) |
+| i18n | i18next, 20 locales (see `LOCALES.md`) |
+| Package manager | npm workspaces (Node >= 20) |
+
+## Project structure
+
+```
+zen-calculator/
+├── apps/
+│   ├── web/                 # Next.js frontend (port 3000)
+│   │   ├── app/             # App Router: home, /<slug>, /category/<name>
+│   │   ├── components/      # Header, CalculatorForm, grids, footer
+│   │   ├── lib/             # i18n setup, category helpers
+│   │   └── public/locales/  # 20 locale files (common.json each)
+│   └── api/                 # NestJS backend (port 3001)
+│       └── src/calculators/ # Controller + service
+├── packages/
+│   └── calculators/         # Shared package
+│       ├── src/
+│       │   ├── engine.ts    # Safe formula engine
+│       │   ├── types.ts     # JSON schema types
+│       │   ├── index.ts     # Loads all definitions + helpers
+│       │   └── definitions/ # One JSON file per calculator
+│       └── scripts/smoke-test.js
+├── LOCALES.md               # Translation coverage
+└── README.md
+```
+
+## Setup
+
+```bash
+# Install all workspaces
+npm install
+
+# Build everything (calculators package, then API, then web)
+npm run build
+```
+
+### Run the web app
+
+```bash
+npm run dev:web     # http://localhost:3000
+# or production:
+npm run build --workspace=@zen-calculator/web
+npm start --workspace=@zen-calculator/web
+```
+
+### Run the API
+
+```bash
+npm run dev:api     # http://localhost:3001/api/health
+# or production:
+npm run build --workspace=@zen-calculator/api
+npm start --workspace=@zen-calculator/api
+```
+
+Set `NEXT_PUBLIC_SITE_URL` for the web app (sitemap/SEO) and `PORT` for the
+API when deploying. The API defaults to port 3001 with CORS enabled.
+
+## API endpoints
+
+| Method | Path | Description |
+| --- | --- | --- |
+| GET | `/api/health` | Status + calculator count |
+| GET | `/api/calculators` | All definitions (`?category=` filters) |
+| GET | `/api/calculators/:slug` | One definition (404 if unknown) |
+| GET | `/api/categories` | Categories with counts |
+| GET | `/api/search?q=...` | Search by title/description/keywords |
+| POST | `/api/calculate` | `{slug, inputs}` → `{slug, values}` |
+
+## How to add a new calculator
+
+Add **one JSON file** to `packages/calculators/src/definitions/<slug>.json`
+and import it in `packages/calculators/src/index.ts` (add the import + one
+line in the `calculators` array). No other code changes are needed — the
+website and API pick it up automatically.
+
+### Definition schema
+
+```jsonc
+{
+  "id": "bmi",                          // short unique id
+  "slug": "bmi-calculator",             // URL: /bmi-calculator
+  "title": "BMI Calculator",
+  "description": "Short SEO description (<=160 chars).",
+  "category": "Health",                 // Finance|Health|Math|Physics|Construction|Statistics|Everyday Life
+  "keywords": ["bmi", "body mass index"],
+  "popular": true,                      // optional: show on homepage
+  "inputs": [
+    { "id": "weight", "label": "Weight", "type": "number", "unit": "kg",
+      "default": 70, "min": 1, "max": 500 },
+    { "id": "gender", "label": "Gender", "type": "select", "default": "male",
+      "options": [{ "value": "male", "label": "Male" }] }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "weight / ((height / 100) * (height / 100))",
+    "outputs": [
+      { "id": "bmi", "label": "Your BMI", "decimals": 1 },
+      { "id": "category", "label": "Category", "kind": "band", "source": "bmi",
+        "bands": [{ "max": 18.5, "label": "Underweight" }, { "max": null, "label": "Obese" }] }
+    ]
+  },
+  "formulaText": "BMI = weight (kg) / height (m)^2",
+  "howItWorks": "Short plain-language explanation."
+}
+```
+
+**Input types:** `number`, `select` (with `options`), `list` (comma-separated
+numbers, e.g. `2, 4, 4, 5`), `date` (`YYYY-MM-DD`).
+
+**Calculation types:**
+- `formula` — a safe expression over input ids. Operators: `+ - * / % ^`,
+  comparisons `== != < <= > >=`, logic `&& ||`, parentheses. Functions:
+  `if(cond, a, b)`, `sqrt`, `pow`, `log` (base 10), `ln`, `exp`, `abs`, `min`,
+  `max`, `round`, `floor`, `ceil`, `sum`, `count`, `mean`, `median`, `mode`,
+  `stdev`, `stdev_sample`, `age_years`, `age_months`, `age_days`. Secondary
+  outputs may have their own `expression` referencing inputs and earlier
+  outputs. Never use `eval` — the engine is a small parser in `engine.ts`.
+- `unit-conversion` — provide `units` as `{ key: { label, factor } }`
+  (factor in the base unit); the UI renders value + from/to selects.
+- `temperature` — converts between Celsius, Fahrenheit and Kelvin.
+
+**After adding a definition**, run the checks:
+
+```bash
+npm run build --workspace=@zen-calculator/calculators
+npm run test --workspace=@zen-calculator/calculators   # smoke tests incl. a full sweep of all definitions
+```
+
+## Batch 1 — the first 40 calculators
+
+**Health:** BMI, BMR, Body Fat %, Ideal Weight, Calorie Needs, Water Intake.
+**Finance:** Loan EMI, Compound Interest, Simple Interest, Mortgage Payment,
+Salary to Hourly, Tip, Discount, Sales Tax, Savings Goal.
+**Math:** Percentage, Percentage Increase/Decrease, Square Root, Exponent,
+Log, Pythagorean Theorem, Slope, Area of Circle, Circumference, Length
+Converter.
+**Physics:** Speed, Distance, Time, Temperature Converter.
+**Construction:** Square Footage, Concrete Volume, Paint Needed, Tile Needed.
+**Statistics:** GPA, Grade %, Mean/Median/Mode, Standard Deviation,
+Probability.
+**Everyday Life:** Age, Fuel Cost.
+
+## License
+
+MIT.
