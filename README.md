@@ -159,6 +159,23 @@ Converter.
 Probability.
 **Everyday Life:** Age, Fuel Cost.
 
+## Batch 2 — 50 more calculators (total 90)
+
+**Finance:** Future Value, Present Value, ROI, Inflation, Debt-to-Income Ratio,
+Overtime Pay, Credit Card Payoff, Down Payment, Break-Even.
+**Health:** Running Pace, Target Heart Rate, Protein Intake, Waist-to-Hip Ratio,
+Lean Body Mass, Steps to Calories, Carbohydrate Intake, Body Surface Area,
+Weight Loss Time.
+**Math:** Rectangle Area, Triangle Area, Trapezoid Area, Sphere Volume,
+Cylinder Volume, Cone Volume, Cube Volume, Quadratic Equation,
+Distance Between Two Points.
+**Physics:** Kinetic Energy, Potential Energy, Force, Work, Power, Momentum,
+Ohm's Law.
+**Construction:** Brick, Drywall, Flooring, Fence, Roofing, Gravel, Wallpaper.
+**Statistics:** Variance, Weighted Average, Coefficient of Variation, Z-Score.
+**Everyday Life:** Weight Converter, Volume Converter, Area Converter,
+Speed Converter, Date Difference.
+
 ## License
 
 MIT.
