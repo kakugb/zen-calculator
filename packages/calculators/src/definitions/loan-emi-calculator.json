@@ -1,1 +1,119 @@
-{"calculation":{"expression":"principal * (rate / 1200) * pow(1 + rate / 1200, months) / (pow(1 + rate / 1200, months) - 1)","outputs":[{"decimals":2,"id":"emi","label":"Monthly EMI","unit":"$"},{"decimals":2,"expression":"emi * months - principal","id":"totalInterest","label":"Total interest","unit":"$"},{"decimals":2,"expression":"emi * months","id":"totalPayment","label":"Total payment","unit":"$"}],"type":"formula"},"category":"Finance","description":"Calculate your Equated Monthly Installment (EMI) for a loan, plus the total interest and total amount you will pay.","formulaText":"EMI = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly interest rate.","howItWorks":"EMI is the fixed monthly amount that repays your loan over the chosen term. Early payments mostly cover interest; later payments mostly reduce the principal.","id":"loan-emi","inputs":[{"default":100000,"id":"principal","label":"Loan amount","max":100000000,"min":0,"type":"number","unit":"$"},{"default":10,"id":"rate","label":"Annual interest rate","max":100,"min":0,"type":"number","unit":"%"},{"default":12,"id":"months","label":"Loan term","max":600,"min":1,"type":"number","unit":"months"}],"keywords":["emi","loan emi","monthly installment","loan payment"],"popular":true,"slug":"loan-emi-calculator","title":"Loan EMI Calculator"}
+{
+  "calculation": {
+    "expression": "principal * (rate / 1200) * pow(1 + rate / 1200, months) / (pow(1 + rate / 1200, months) - 1)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "emi",
+        "label": "Monthly EMI",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "emi * months - principal",
+        "id": "totalInterest",
+        "label": "Total interest",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "emi * months",
+        "id": "totalPayment",
+        "label": "Total payment",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Calculate your Equated Monthly Installment (EMI) for a loan, plus the total interest and total amount you will pay.",
+  "formulaText": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly interest rate.",
+  "howItWorks": "EMI is the fixed monthly amount that repays your loan over the chosen term. Early payments mostly cover interest; later payments mostly reduce the principal.",
+  "id": "loan-emi",
+  "inputs": [
+    {
+      "default": 100000,
+      "id": "principal",
+      "label": "Loan amount",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 10,
+      "id": "rate",
+      "label": "Annual interest rate",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    },
+    {
+      "default": 12,
+      "id": "months",
+      "label": "Loan term",
+      "max": 600,
+      "min": 1,
+      "type": "number",
+      "unit": "months"
+    }
+  ],
+  "keywords": [
+    "emi",
+    "loan emi",
+    "monthly installment",
+    "loan payment"
+  ],
+  "popular": true,
+  "slug": "loan-emi-calculator",
+  "title": "Loan EMI Calculator",
+  "content": {
+    "intro": [
+      "An Equated Monthly Installment, or EMI, is the fixed amount you pay every month until a loan is fully repaid. Whether you are borrowing for a car, a home, or a personal expense, knowing your EMI before you sign tells you exactly what the loan will cost you each month, and whether that payment fits comfortably in your budget.",
+      "This calculator works out your monthly EMI from the loan amount, the annual interest rate, and the loan term. It also shows the total interest you will pay over the life of the loan and the total amount you will repay, so you can compare lenders and loan terms side by side before committing."
+    ],
+    "howToUse": [
+      "Step 1: Enter the loan amount you plan to borrow, for example $100,000 for a car loan.",
+      "Step 2: Type in the annual interest rate quoted by the lender, such as 10%.",
+      "Step 3: Set the loan term in months, using 12 months for a one-year loan or 60 months for five years.",
+      "Step 4: Read your monthly EMI, total interest, and total repayment instantly, then adjust the term or rate to compare options.",
+      "Step 5: Try a longer term to lower the monthly payment, or a shorter term to cut the total interest."
+    ],
+    "formula": [
+      "The EMI formula spreads the loan and its interest evenly across every month of the term. First, the annual rate is divided by 12 to get the monthly rate. That monthly rate is then used to calculate a fixed payment that covers both interest and principal each month, so the balance reaches exactly zero with the final payment.",
+      "Because interest is charged on the remaining balance, early payments mostly cover interest, while later payments mostly reduce the principal. A longer term lowers the monthly EMI but raises the total interest, which is why comparing the total repayment matters as much as the monthly figure."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A one-year loan of $100,000",
+        "text": "You borrow $100,000 at 10% annual interest for 12 months. The monthly rate is 10% divided by 12, or 0.8333%. Plugging these numbers into the EMI formula gives a monthly payment of $8,791.59. Over 12 months you pay $105,499.08 in total, of which $5,499.08 is interest. A shorter term keeps the interest low, but the monthly payment is high."
+      },
+      {
+        "title": "Example 2 \u2014 A two-year loan of $20,000",
+        "text": "You borrow $20,000 at 8% annual interest for 24 months. The EMI formula gives a monthly payment of $904.55. The total repayment is $21,709.20, so the loan costs $1,709.20 in interest. Compared with the one-year loan above, the smaller amount and lower rate keep the monthly payment under $1,000. Stretching the term to 36 months would lower the payment further but raise the total interest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is an EMI?",
+        "answer": "An EMI, or Equated Monthly Installment, is a fixed monthly payment that repays a loan over a set term. Each payment covers part of the interest and part of the principal, so the loan balance falls to zero by the final payment."
+      },
+      {
+        "question": "Does a longer loan term always cost more?",
+        "answer": "Yes, in total interest. A longer term lowers your monthly EMI, which can make a loan feel affordable, but interest keeps adding up for more months. Always compare the total repayment, not just the monthly payment, before choosing a term."
+      },
+      {
+        "question": "Can I reduce my EMI after taking a loan?",
+        "answer": "You can lower the total interest by making extra payments toward the principal, which shortens the loan. Some lenders also let you refinance at a lower rate or extend the term, but extending the term usually increases the total interest you pay."
+      },
+      {
+        "question": "Why is the first EMI mostly interest?",
+        "answer": "Interest is charged on the outstanding balance, which is largest at the start of the loan. As you repay the principal month by month, the balance shrinks, so less of each later payment goes to interest and more goes to reducing what you owe."
+      }
+    ],
+    "tips": [
+      "Compare at least three lenders before borrowing, because a rate difference of even 1% can change the total interest by thousands on a large loan. Keep the EMI below about 40% of your monthly income so you still have room for savings and unexpected expenses. A shorter term costs more each month but saves a lot of interest overall."
+    ]
+  }
+}

@@ -1,1 +1,117 @@
-{"id":"overtime-pay","slug":"overtime-pay-calculator","title":"Overtime Pay Calculator","description":"Calculate weekly pay including overtime at time-and-a-half (1.5x) your hourly rate.","category":"Finance","keywords":["overtime","overtime pay","weekly pay"],"inputs":[{"id":"rate","label":"Hourly rate","type":"number","default":20,"min":0,"max":1000,"unit":"$"},{"id":"regularHours","label":"Regular hours","type":"number","default":40,"min":0,"max":168,"unit":"hours"},{"id":"overtimeHours","label":"Overtime hours","type":"number","default":10,"min":0,"max":168,"unit":"hours"}],"calculation":{"type":"formula","expression":"rate * regularHours + rate * 1.5 * overtimeHours","outputs":[{"id":"totalPay","label":"Total weekly pay","decimals":2,"unit":"$"},{"id":"regularPay","label":"Regular pay","decimals":2,"unit":"$","expression":"rate * regularHours"},{"id":"overtimePay","label":"Overtime pay","decimals":2,"unit":"$","expression":"rate * 1.5 * overtimeHours"}]},"formulaText":"Total pay = hourly rate x regular hours + 1.5 x hourly rate x overtime hours.","howItWorks":"Overtime is usually paid at 1.5 times the normal hourly rate. This calculator separates regular pay from the overtime premium so you can see both."}
+{
+  "id": "overtime-pay",
+  "slug": "overtime-pay-calculator",
+  "title": "Overtime Pay Calculator",
+  "description": "Calculate weekly pay including overtime at time-and-a-half (1.5x) your hourly rate.",
+  "category": "Finance",
+  "keywords": [
+    "overtime",
+    "overtime pay",
+    "weekly pay"
+  ],
+  "inputs": [
+    {
+      "id": "rate",
+      "label": "Hourly rate",
+      "type": "number",
+      "default": 20,
+      "min": 0,
+      "max": 1000,
+      "unit": "$"
+    },
+    {
+      "id": "regularHours",
+      "label": "Regular hours",
+      "type": "number",
+      "default": 40,
+      "min": 0,
+      "max": 168,
+      "unit": "hours"
+    },
+    {
+      "id": "overtimeHours",
+      "label": "Overtime hours",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 168,
+      "unit": "hours"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "rate * regularHours + rate * 1.5 * overtimeHours",
+    "outputs": [
+      {
+        "id": "totalPay",
+        "label": "Total weekly pay",
+        "decimals": 2,
+        "unit": "$"
+      },
+      {
+        "id": "regularPay",
+        "label": "Regular pay",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "rate * regularHours"
+      },
+      {
+        "id": "overtimePay",
+        "label": "Overtime pay",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "rate * 1.5 * overtimeHours"
+      }
+    ]
+  },
+  "formulaText": "Total pay = hourly rate x regular hours + 1.5 x hourly rate x overtime hours.",
+  "howItWorks": "Overtime is usually paid at 1.5 times the normal hourly rate. This calculator separates regular pay from the overtime premium so you can see both.",
+  "content": {
+    "intro": [
+      "Overtime pay is the extra money you earn for working beyond your regular hours, and in many countries it is paid at a premium rate, usually time-and-a-half. A few extra hours a week can add a meaningful amount to your pay, but it is not always clear how much until payday.",
+      "This calculator works out your total weekly pay from your hourly rate, your regular hours, and your overtime hours. It separates the regular pay from the overtime pay, so you can see exactly what those extra hours are worth. It also helps you check your pay slip and make sure the overtime hours were paid correctly."
+    ],
+    "howToUse": [
+      "Step 1: Enter your hourly rate, for example $20.",
+      "Step 2: Enter your regular hours for the week, usually 40 for a full-time schedule.",
+      "Step 3: Enter your overtime hours, the hours worked beyond the regular ones, in the same week.",
+      "Step 4: Read your regular pay, overtime pay, and total weekly pay. and compare the overtime premium with your regular hours.",
+      "Step 5: Multiply the weekly total by 52 to estimate what a year of similar weeks would pay."
+    ],
+    "formula": [
+      "The total pay is the hourly rate times the regular hours, plus 1.5 times the hourly rate times the overtime hours. The 1.5 multiplier is time-and-a-half: each overtime hour pays one and a half times the normal rate, so at $20 an hour an overtime hour is worth $30.",
+      "Regular pay is simply the rate times the regular hours. For 40 regular hours at $20 an hour, that is $800. Overtime pay is 1.5 times the rate times the overtime hours, so 10 overtime hours add $300, making the total $1,100."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — $20 an hour, 40 regular hours, 10 overtime hours",
+        "text": "Your rate is $20 an hour, you work 40 regular hours and 10 overtime hours. Regular pay is $20 times 40, which is $800. Overtime pay is $20 times 1.5 times 10, which is $300. Your total weekly pay is $1,100. The 10 overtime hours are worth as much as 15 regular hours."
+      },
+      {
+        "title": "Example 2 — $25 an hour, 40 regular hours, 8 overtime hours",
+        "text": "Your rate is $25 an hour, you work 40 regular hours and 8 overtime hours. Regular pay is $25 times 40, which is $1,000. Overtime pay is $25 times 1.5 times 8, which is $300. Your total weekly pay is $1,300. Working those 8 extra hours adds almost a third to the regular weekly pay."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is time-and-a-half?",
+        "answer": "Time-and-a-half means 1.5 times your normal hourly rate. At $20 an hour, an overtime hour pays $30. Some jobs pay double time, 2 times the rate, for Sundays or public holidays. Double time is 2 times the rate, and it is sometimes paid on public holidays."
+      },
+      {
+        "question": "When does overtime start?",
+        "answer": "It depends on your contract and local law. In the United States, overtime usually starts after 40 hours in a week, while in some places it starts after 8 hours in a day. Check your employment contract for the exact rule."
+      },
+      {
+        "question": "Is overtime pay taxed differently?",
+        "answer": "No, it is taxed as ordinary income, but a bigger paycheque can push you into a higher tax bracket for that period. Some payroll systems withhold extra tax on overtime, which is usually corrected when you file your tax return."
+      },
+      {
+        "question": "Should I take overtime or time off instead?",
+        "answer": "It depends on your priorities. Overtime adds income, but extra hours can lead to fatigue and less time with family. If you are offered time off in lieu, compare its value with the overtime pay before choosing. If the time off is worth more to you than the extra cash, take the time off."
+      }
+    ],
+    "tips": [
+      "Track your hours carefully, including start and finish times, so your pay matches the hours you actually worked. If your overtime rate is not time-and-a-half, check your contract, because some jobs pay a different premium or a flat rate. Keep a simple record of your hours each week, so any pay error is easy to spot and prove."
+    ]
+  }
+}

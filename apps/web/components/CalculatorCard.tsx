@@ -5,15 +5,23 @@ export default function CalculatorCard({ def }: { def: CalculatorDefinition }) {
   return (
     <Link
       href={`/${def.slug}`}
-      className="group flex flex-col rounded-2xl border border-sage-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sage-400 hover:shadow-md"
+      className="group relative flex flex-col rounded-3xl border border-sage-200/70 bg-white p-5 shadow-card transition hover:-translate-y-1 hover:border-sage-300 hover:shadow-lift"
     >
-      <span className="w-fit rounded-full bg-sage-100 px-2.5 py-1 text-xs font-semibold text-sage-700">
-        {def.category}
+      <span className="flex items-center justify-between gap-2">
+        <span className="w-fit rounded-full bg-sage-100 px-2.5 py-1 text-xs font-bold text-sage-700">
+          {def.category}
+        </span>
+        <span
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sm text-sage-700 opacity-0 transition group-hover:opacity-100"
+          aria-hidden="true"
+        >
+          →
+        </span>
       </span>
-      <span className="mt-3 text-base font-semibold text-ink group-hover:text-sage-700">
+      <span className="mt-3 text-base font-bold leading-snug text-ink group-hover:text-sage-700">
         {def.title}
       </span>
-      <span className="mt-1 line-clamp-2 text-sm leading-relaxed text-ink/60">
+      <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-ink/60">
         {def.description}
       </span>
     </Link>

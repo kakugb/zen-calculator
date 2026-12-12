@@ -1,1 +1,94 @@
-{"calculation":{"expression":"3.14159265358979 * pow(radius, 2)","outputs":[{"decimals":2,"id":"area","label":"Area"},{"decimals":2,"expression":"radius * 2","id":"diameter","label":"Diameter"}],"type":"formula"},"category":"Math","description":"Calculate the area of a circle from its radius.","formulaText":"Area = pi x r^2","howItWorks":"Multiply pi (about 3.14159) by the square of the radius. The diameter is simply twice the radius.","id":"area-circle","inputs":[{"default":5,"id":"radius","label":"Radius","max":1000000,"min":0,"type":"number","unit":""}],"keywords":["area of circle","circle area","pi r squared"],"slug":"area-of-circle-calculator","title":"Area of a Circle Calculator"}
+{
+  "calculation": {
+    "expression": "3.14159265358979 * pow(radius, 2)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "area",
+        "label": "Area"
+      },
+      {
+        "decimals": 2,
+        "expression": "radius * 2",
+        "id": "diameter",
+        "label": "Diameter"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Calculate the area of a circle from its radius.",
+  "formulaText": "Area = pi x r^2",
+  "howItWorks": "Multiply pi (about 3.14159) by the square of the radius. The diameter is simply twice the radius.",
+  "id": "area-circle",
+  "inputs": [
+    {
+      "default": 5,
+      "id": "radius",
+      "label": "Radius",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "area of circle",
+    "circle area",
+    "pi r squared"
+  ],
+  "slug": "area-of-circle-calculator",
+  "title": "Area of a Circle Calculator",
+  "content": {
+    "intro": [
+      "The area of a circle is the amount of flat space it covers, and it depends only on the radius, the distance from the centre to the edge. Because the radius is squared, a small increase in radius makes the area grow quickly: doubling the radius makes the area four times bigger. That fact matters for pizza sizes, garden beds, and pipes.",
+      "This calculator finds the area of a circle from its radius, and also gives the diameter, which is twice the radius. Enter the radius in any unit and the area comes back in the matching square units, to two decimal places."
+    ],
+    "howToUse": [
+      "Step 1: Enter the radius, the distance from the centre of the circle to its edge.",
+      "Step 2: Read the area, given in square units matching your radius units.",
+      "Step 3: Read the diameter underneath, which is simply twice the radius.",
+      "Step 4: If you only know the diameter, halve it first to get the radius, then enter that value.",
+      "Step 5: Sense-check the area: it must be a little more than three times the radius squared, since pi is about 3.14, and doubling the radius should multiply the area by four."
+    ],
+    "formula": [
+      "The area equals pi times the radius squared, written A equals pi r squared. Pi is about 3.14159, the ratio of any circle's circumference to its diameter. For a radius of 5, the radius squared is 25, and 25 times pi is about 78.54, so the area is 78.54 square units.",
+      "The diameter is twice the radius, so for a radius of 5 the diameter is 10. If you know the diameter instead, halve it to get the radius before squaring. A common mistake is to square the diameter, which gives an area four times too large."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Radius 5",
+        "text": "Find the area of a circle with radius 5. Square the radius to get 25, then multiply by pi, about 3.14159, which gives 78.54. The area is 78.54 square units, and the diameter is twice 5, which is 10. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Radius 3",
+        "text": "Find the area of a circle with radius 3. Square the radius to get 9, then multiply by pi, which gives 28.27. The area is 28.27 square units, and the diameter is twice 3, which is 6. A circle of radius 3 covers about 28 square units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Radius 10",
+        "text": "Find the area of a circle with radius 10. Square the radius to get 100, then multiply by pi, which gives 314.16. The area is 314.16 square units, and the diameter is twice 10, which is 20. Doubling the radius from 5 to 10 multiplied the area by four. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between radius and diameter?",
+        "answer": "The radius runs from the centre to the edge, while the diameter runs all the way across through the centre. The diameter is exactly twice the radius, so a circle with radius 5 has a diameter of 10, which is worth remembering."
+      },
+      {
+        "question": "Why is the radius squared in the formula?",
+        "answer": "Area is two-dimensional, so it grows with the square of any length. Squaring the radius captures that: doubling the radius multiplies the area by four, and tripling it multiplies the area by nine. Tripling the radius multiplies the area by nine for the same reason."
+      },
+      {
+        "question": "What value of pi should I use?",
+        "answer": "Use 3.14159 for most work, which is accurate to five decimal places. The calculator uses a longer value internally, about 3.14159265358979, and rounds the answer to two decimal places. Using 3.14 is fine for rough estimates, which is worth remembering."
+      },
+      {
+        "question": "How do I find the area if I only know the circumference?",
+        "answer": "First find the radius by dividing the circumference by 2 times pi, then use the area formula. For a circumference of 31.42, the radius is 31.42 divided by 6.2832, which is 5, and the area is 78.54 square units, which is worth remembering."
+      }
+    ],
+    "tips": [
+      "Always square the radius, not the diameter, and keep the radius and the answer in matching units: centimetres give square centimetres. When comparing round objects, compare areas, not diameters: a 10-inch pizza has about 78.54 square inches, while a 14-inch pizza has about 153.94, nearly double. For a quick estimate, use 3.14 for pi, then refine the answer with the calculator when precision matters."
+    ]
+  }
+}

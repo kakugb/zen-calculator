@@ -1,1 +1,98 @@
-{"id":"force","slug":"force-calculator","title":"Force Calculator","description":"Calculate force with Newton's second law, F = mass x acceleration.","category":"Physics","keywords":["force calculator","newton second law","f ma"],"inputs":[{"id":"mass","label":"Mass","type":"number","default":5,"min":0,"max":1000000,"unit":"kg"},{"id":"acceleration","label":"Acceleration","type":"number","default":2,"min":0,"max":1000000,"unit":"m/s^2"}],"calculation":{"type":"formula","expression":"mass * acceleration","outputs":[{"id":"force","label":"Force","decimals":2,"unit":"N"}]},"formulaText":"F = mass x acceleration (Newton's second law).","howItWorks":"Force is what makes mass accelerate. Push a 5 kg object with 10 newtons and it accelerates at 2 metres per second squared."}
+{
+  "id": "force",
+  "slug": "force-calculator",
+  "title": "Force Calculator",
+  "description": "Calculate force with Newton's second law, F = mass x acceleration.",
+  "category": "Physics",
+  "keywords": [
+    "force calculator",
+    "newton second law",
+    "f ma"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Mass",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "kg"
+    },
+    {
+      "id": "acceleration",
+      "label": "Acceleration",
+      "type": "number",
+      "default": 2,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m/s^2"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "mass * acceleration",
+    "outputs": [
+      {
+        "id": "force",
+        "label": "Force",
+        "decimals": 2,
+        "unit": "N"
+      }
+    ]
+  },
+  "formulaText": "F = mass x acceleration (Newton's second law).",
+  "howItWorks": "Force is what makes mass accelerate. Push a 5 kg object with 10 newtons and it accelerates at 2 metres per second squared.",
+  "content": {
+    "intro": [
+      "Force is a push or a pull, and this Force Calculator finds it using Newton's second law: force equals mass times acceleration. It is the starting point for understanding how objects speed up, slow down and change direction.",
+      "Engineers use it to size motors and brakes, teachers use it for classroom physics, and athletes meet it whenever they accelerate. The answer is given in newtons, the unit named after Isaac Newton, whose second law connects force, mass and acceleration in one simple rule. It also helps when sizing everyday things, from the push needed to move furniture to the thrust a small rocket motor must produce."
+    ],
+    "howToUse": [
+      "Step 1: Enter the mass of the object in kilograms.",
+      "Step 2: Enter the acceleration in metres per second squared (m/s²).",
+      "Step 3: Read the force in newtons. A larger mass or a larger acceleration both increase the force.",
+      "Step 4: For slowing down, the same formula gives the braking force, with the acceleration as a positive size of the deceleration.",
+      "Step 5: Try doubling the mass while keeping the acceleration fixed, and watch the required force exactly double. Compare the result with the weight of the object to get a feel for its size."
+    ],
+    "formula": [
+      "Newton's second law says F = m × a. A 5 kg object accelerating at 2 m/s² needs 5 times 2, which is 10 newtons of force. The relationship is direct: double the mass and you need double the force for the same acceleration, and double the acceleration and you need double the force.",
+      "One newton is the force needed to accelerate one kilogram by one metre per second squared. That definition makes the units work out neatly: kilograms times m/s² gives newtons, with no extra conversion factor needed. The same law works in reverse too: if you know the force and the mass, dividing force by mass gives the acceleration."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Pushing a 5 kg object at 2 m/s²",
+        "text": "A 5 kg object accelerates at 2 m/s². The force is 5 times 2, which is 10 newtons. This is the calculator's default example: a gentle push, roughly the weight of a one-kilogram bag held in your hand. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 2 — Pushing a 10 kg box at 3 m/s²",
+        "text": "A 10 kg box accelerates at 3 m/s². The force is 10 times 3, which is 30 newtons. In practice you would need a little more, because friction between the box and the floor also has to be overcome. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 3 — Accelerating a 1,000 kg car at 2.5 m/s²",
+        "text": "A 1,000 kg car accelerates at 2.5 m/s². The force is 1,000 times 2.5, which is 2,500 newtons. A real engine must provide this plus extra force to fight air resistance and rolling friction. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a newton?",
+        "answer": "A newton is the unit of force. One newton accelerates a one-kilogram mass by one metre per second squared. For scale, the weight of a small apple is about one newton, and an average adult weighs roughly 700 newtons."
+      },
+      {
+        "question": "What is the difference between mass and weight?",
+        "answer": "Mass is how much matter an object contains, measured in kilograms, and it never changes. Weight is the force gravity exerts on that mass, measured in newtons. On Earth, weight is mass times 9.81; on the Moon it is much less."
+      },
+      {
+        "question": "Can I use this for braking force?",
+        "answer": "Yes. Enter the size of the deceleration as a positive acceleration. A 1,000 kg car slowing at 5 m/s² needs a braking force of 5,000 newtons. The direction is opposite to the motion, but the size is the same."
+      },
+      {
+        "question": "What if the object is not accelerating?",
+        "answer": "Then the net force is zero, because acceleration is zero. The object may still have forces acting on it, such as gravity and a supporting surface, but they balance out. This calculator gives the net force that causes acceleration."
+      }
+    ],
+    "tips": [
+      "When estimating, remember that force scales with both mass and acceleration, so a heavy object that must stop quickly needs a very large force. That is why truck brakes are far bigger than car brakes. In homework, always check your units first: mass in kilograms and acceleration in m/s² give newtons directly."
+    ]
+  }
+}

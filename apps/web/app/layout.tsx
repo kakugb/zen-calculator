@@ -40,8 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         className={`${inter.variable} flex min-h-screen flex-col bg-cream font-sans text-ink`}
       >
         <I18nProvider>
+          <div
+            className="h-1 w-full bg-gradient-to-r from-sage-600 via-sage-300 to-sage-700"
+            aria-hidden="true"
+          />
           <Header />
-          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6">
             {children}
           </main>
           <Footer />

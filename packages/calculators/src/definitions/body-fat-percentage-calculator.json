@@ -1,1 +1,128 @@
-{"calculation":{"expression":"if(gender == 'male', 495 / (1.0324 - 0.19077 * log(waist - neck) + 0.15456 * log(height)) - 450, 495 / (1.29579 - 0.35004 * log(waist + hip - neck) + 0.221 * log(height)) - 450)","outputs":[{"decimals":1,"id":"bodyFat","label":"Body fat","unit":"%"}],"type":"formula"},"category":"Health","description":"Estimate your body fat percentage with the U.S. Navy method using your waist, neck, hip and height measurements.","formulaText":"U.S. Navy method: uses log measurements of waist, neck, hip and height.","howItWorks":"The U.S. Navy formula estimates body fat from circumference measurements. It is an estimate — DEXA scans and other clinical methods are more precise.","id":"body-fat","inputs":[{"default":"male","id":"gender","label":"Gender","options":[{"label":"Male","value":"male"},{"label":"Female","value":"female"}],"type":"select"},{"default":85,"id":"waist","label":"Waist circumference","max":300,"min":20,"type":"number","unit":"cm"},{"default":38,"id":"neck","label":"Neck circumference","max":100,"min":10,"type":"number","unit":"cm"},{"default":95,"id":"hip","label":"Hip circumference (women only)","max":300,"min":20,"type":"number","unit":"cm"},{"default":175,"id":"height","label":"Height","max":300,"min":50,"type":"number","unit":"cm"}],"keywords":["body fat","body fat percentage","navy method","fat"],"slug":"body-fat-percentage-calculator","title":"Body Fat Percentage Calculator"}
+{
+  "calculation": {
+    "expression": "if(gender == 'male', 495 / (1.0324 - 0.19077 * log(waist - neck) + 0.15456 * log(height)) - 450, 495 / (1.29579 - 0.35004 * log(waist + hip - neck) + 0.221 * log(height)) - 450)",
+    "outputs": [
+      {
+        "decimals": 1,
+        "id": "bodyFat",
+        "label": "Body fat",
+        "unit": "%"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Estimate your body fat percentage with the U.S. Navy method using your waist, neck, hip and height measurements.",
+  "formulaText": "U.S. Navy method: uses log measurements of waist, neck, hip and height.",
+  "howItWorks": "The U.S. Navy formula estimates body fat from circumference measurements. It is an estimate \u2014 DEXA scans and other clinical methods are more precise.",
+  "id": "body-fat",
+  "inputs": [
+    {
+      "default": "male",
+      "id": "gender",
+      "label": "Gender",
+      "options": [
+        {
+          "label": "Male",
+          "value": "male"
+        },
+        {
+          "label": "Female",
+          "value": "female"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": 85,
+      "id": "waist",
+      "label": "Waist circumference",
+      "max": 300,
+      "min": 20,
+      "type": "number",
+      "unit": "cm"
+    },
+    {
+      "default": 38,
+      "id": "neck",
+      "label": "Neck circumference",
+      "max": 100,
+      "min": 10,
+      "type": "number",
+      "unit": "cm"
+    },
+    {
+      "default": 95,
+      "id": "hip",
+      "label": "Hip circumference (women only)",
+      "max": 300,
+      "min": 20,
+      "type": "number",
+      "unit": "cm"
+    },
+    {
+      "default": 175,
+      "id": "height",
+      "label": "Height",
+      "max": 300,
+      "min": 50,
+      "type": "number",
+      "unit": "cm"
+    }
+  ],
+  "keywords": [
+    "body fat",
+    "body fat percentage",
+    "navy method",
+    "fat"
+  ],
+  "slug": "body-fat-percentage-calculator",
+  "title": "Body Fat Percentage Calculator",
+  "content": {
+    "intro": [
+      "Body fat percentage tells you what share of your weight is fat, rather than muscle, bone and water. Two people can weigh the same and have very different body fat percentages, which is why this number is often more useful than weight alone when you are tracking fitness or a change in body shape.",
+      "This calculator uses the U.S. Navy method, developed for the American military. It needs only a tape measure \u2014 your waist, neck and hip circumferences and your height \u2014 and it is one of the most practical ways to estimate body fat at home without expensive equipment."
+    ],
+    "howToUse": [
+      "Step 1: Select your gender. Men need waist and neck measurements; women also need a hip measurement.",
+      "Step 2: Measure your waist at the narrowest point, usually just above the belly button, and your neck just below the Adam's apple. Keep the tape level and snug, not tight.",
+      "Step 3: Women should also measure the widest part of the hips. Enter your height in centimetres.",
+      "Step 4: Read your estimated body fat percentage. Remember it is an estimate, usually accurate to within a few percentage points."
+    ],
+    "formula": [
+      "The U.S. Navy formula uses logarithms of your circumferences. For men it is 495 / (1.0324 - 0.19077 x log10(waist - neck) + 0.15456 x log10(height)) - 450. For women, waist + hip - neck replaces waist - neck, with different constants: 495 / (1.29579 - 0.35004 x log10(waist + hip - neck) + 0.221 x log10(height)) - 450.",
+      "The idea is simple: a larger waist relative to the neck suggests more abdominal fat, while height puts the measurements in proportion. The logarithms compress the numbers so that a few centimetres of difference move the result by a realistic amount."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A man with a 16.9% result",
+        "text": "A man with a waist of 85 cm, a neck of 38 cm and a height of 175 cm: waist minus neck is 47. Plugging the numbers into the Navy formula gives 495 / (1.0324 - 0.19077 x log10(47) + 0.15456 x log10(175)) - 450, which works out to 16.9% body fat."
+      },
+      {
+        "title": "Example 2 \u2014 A woman with a 29.9% result",
+        "text": "A woman with a waist of 75 cm, hips of 100 cm, a neck of 32 cm and a height of 165 cm: waist plus hip minus neck is 143. Using the women's Navy formula, 495 / (1.29579 - 0.35004 x log10(143) + 0.221 x log10(165)) - 450 gives 29.9% body fat."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How accurate is the Navy method?",
+        "answer": "It is typically accurate to within about 3 to 4 percentage points of a DEXA scan, which is the clinical standard. That is good enough to track changes over time, but a single reading should be treated as a rough guide, not an exact figure."
+      },
+      {
+        "question": "What is a healthy body fat percentage?",
+        "answer": "General guidance puts healthy ranges around 10 to 20% for men and 18 to 28% for women, with higher values normal for older adults. Athletes fall lower. These are broad guides, and a doctor can advise on what is healthy for you personally."
+      },
+      {
+        "question": "Why do women need a hip measurement?",
+        "answer": "Women typically store more fat around the hips and thighs, so the hip measurement helps the formula account for that pattern. Without it, the estimate would be less accurate for women, whose fat distribution differs from men's."
+      },
+      {
+        "question": "Should I measure before or after eating?",
+        "answer": "Measure in the morning before eating, after using the bathroom, and breathe out naturally. Measuring after a meal can add a centimetre or two to your waist, which would shift the result. Consistency matters more than the time of day."
+      }
+    ],
+    "tips": [
+      "Take each measurement twice and use the average, keeping the tape level and snug but not digging in. Track the trend over weeks rather than worrying about a single reading, and pair the result with your weight and waist size for a fuller picture of your progress."
+    ]
+  }
+}

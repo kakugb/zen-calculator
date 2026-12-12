@@ -79,6 +79,37 @@ export type Category =
   | "Statistics"
   | "Everyday Life";
 
+/**
+ * One worked example: a short title plus the example as flowing text with
+ * real numbers and the final result. Every number in the text MUST be
+ * verified against the definition's formula before the content is merged.
+ */
+export interface ContentExample {
+  title: string;
+  text: string;
+}
+
+export interface ContentFaq {
+  question: string;
+  answer: string;
+}
+
+/**
+ * Long-form article content for a calculator (~600-800 words in total),
+ * rendered on the calculator page below the calculator itself. Sections:
+ * intro (what it does), howToUse (one step per string), formula (the
+ * formula explained in plain words), examples (2-3 worked examples),
+ * faqs (3-5 questions), tips (common uses / practical advice).
+ */
+export interface CalculatorContent {
+  intro: string[];
+  howToUse: string[];
+  formula: string[];
+  examples: ContentExample[];
+  faqs: ContentFaq[];
+  tips?: string[];
+}
+
 export interface CalculatorDefinition {
   id: string;
   slug: string;
@@ -94,6 +125,11 @@ export interface CalculatorDefinition {
   formulaText?: string;
   /** Short "how it works" explanation shown on the calculator page. */
   howItWorks: string;
+  /**
+   * Long-form article content (~600-800 words). Optional in the type so
+   * older definitions still load, but every shipped calculator must have it.
+   */
+  content?: CalculatorContent;
 }
 
 export type InputValues = Record<string, number | string | number[]>;

@@ -1,1 +1,100 @@
-{"id":"carbohydrate-intake","slug":"carbohydrate-intake-calculator","title":"Carbohydrate Intake Calculator","description":"Work out how many grams of carbohydrates you should eat per day from your calories and carb share.","category":"Health","keywords":["carbohydrate intake","daily carbs","carb needs"],"inputs":[{"id":"calories","label":"Daily calories","type":"number","default":2000,"min":0,"max":20000,"unit":"kcal"},{"id":"percent","label":"Carbs share","type":"number","default":50,"min":0,"max":100,"unit":"%"}],"calculation":{"type":"formula","expression":"calories * percent / 100 / 4","outputs":[{"id":"carbs","label":"Daily carbohydrates","decimals":0,"unit":"g/day"},{"id":"carbCalories","label":"Calories from carbs","decimals":0,"unit":"kcal","expression":"calories * percent / 100"}]},"formulaText":"Carbs (g) = Daily calories x carb share / 4 (each gram of carbohydrate has 4 calories).","howItWorks":"Carbohydrates provide 4 calories per gram. If half your calories come from carbs, a 2000-calorie diet means about 250 g of carbs a day."}
+{
+  "id": "carbohydrate-intake",
+  "slug": "carbohydrate-intake-calculator",
+  "title": "Carbohydrate Intake Calculator",
+  "description": "Work out how many grams of carbohydrates you should eat per day from your calories and carb share.",
+  "category": "Health",
+  "keywords": [
+    "carbohydrate intake",
+    "daily carbs",
+    "carb needs"
+  ],
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Daily calories",
+      "type": "number",
+      "default": 2000,
+      "min": 0,
+      "max": 20000,
+      "unit": "kcal"
+    },
+    {
+      "id": "percent",
+      "label": "Carbs share",
+      "type": "number",
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "calories * percent / 100 / 4",
+    "outputs": [
+      {
+        "id": "carbs",
+        "label": "Daily carbohydrates",
+        "decimals": 0,
+        "unit": "g/day"
+      },
+      {
+        "id": "carbCalories",
+        "label": "Calories from carbs",
+        "decimals": 0,
+        "unit": "kcal",
+        "expression": "calories * percent / 100"
+      }
+    ]
+  },
+  "formulaText": "Carbs (g) = Daily calories x carb share / 4 (each gram of carbohydrate has 4 calories).",
+  "howItWorks": "Carbohydrates provide 4 calories per gram. If half your calories come from carbs, a 2000-calorie diet means about 250 g of carbs a day.",
+  "content": {
+    "intro": [
+      "Carbohydrates are the body's main fuel \u2014 they power your brain, your muscles and your daily activity. But how many grams you need depends on how many calories you eat and what share of them should come from carbs. This calculator turns those two numbers into a daily gram target you can actually plan meals around.",
+      "The usual guidance is that 45 to 65 percent of calories should come from carbohydrates, with the rest split between protein and fat. Athletes and very active people tend towards the higher end, while people aiming to lose weight often sit lower."
+    ],
+    "howToUse": [
+      "Step 1: Enter your daily calorie target in kilocalories \u2014 your maintenance calories, or the target you are eating to.",
+      "Step 2: Enter the share of those calories you want from carbohydrates, as a percentage. The default is 50 percent.",
+      "Step 3: Read your daily carbohydrate target in grams per day.",
+      "Step 4: Check the calories from carbs too, so you can see how the split fits with your protein and fat targets."
+    ],
+    "formula": [
+      "The calculation uses the fact that each gram of carbohydrate provides 4 calories. First, the calories from carbs are worked out: daily calories x carb share / 100. Then that is divided by 4 to get grams. So carbs in grams = calories x percent / 100 / 4.",
+      "For example, on a 2,000-calorie diet with half the calories from carbs, the carb calories are 1,000, and 1,000 divided by 4 gives 250 grams. If you raise the share to 60 percent, the same diet gives 300 grams instead."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 2,000 calories at 50% carbs",
+        "text": "On a 2,000-calorie diet with 50% of calories from carbs, the calories from carbs are 2,000 x 50 / 100 = 1,000 kcal. Dividing by 4 calories per gram gives 1,000 / 4 = 250 grams of carbohydrates per day."
+      },
+      {
+        "title": "Example 2 \u2014 2,500 calories at 45% carbs",
+        "text": "On a 2,500-calorie diet with 45% of calories from carbs, the calories from carbs are 2,500 x 45 / 100 = 1,125 kcal. Dividing by 4 gives 1,125 / 4 = 281.25, which rounds to 281 grams of carbohydrates per day."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What percentage of calories should come from carbs?",
+        "answer": "Most dietary guidelines suggest 45 to 65 percent of calories from carbohydrates. Active people and athletes often need the higher end, while people cutting calories may go lower. The exact split matters less than eating enough protein and choosing mostly whole, unprocessed foods."
+      },
+      {
+        "question": "Are all carbohydrates the same?",
+        "answer": "No. Whole grains, fruit, vegetables and legumes bring fibre, vitamins and minerals along with their carbs, while sugary drinks, sweets and white flour offer quick energy with little nutrition. Two diets can have the same carb grams but very different health effects."
+      },
+      {
+        "question": "Do carbs make you gain weight?",
+        "answer": "Not on their own. Weight gain comes from eating more calories than you burn, whatever the source. Carbs are easy to overeat because they are in so many tasty foods, but a calorie-controlled diet with plenty of carbs can still lead to weight loss."
+      },
+      {
+        "question": "How many carbs do athletes need?",
+        "answer": "Endurance athletes often need 5 to 10 grams of carbohydrate per kilogram of body weight a day, and sometimes more during heavy training. For a 70 kg runner that is 350 to 700 grams a day \u2014 far above the general population's needs, because their energy use is so much higher."
+      }
+    ],
+    "tips": [
+      "Build your carb target around whole foods \u2014 oats, rice, potatoes, bread, fruit and beans \u2014 rather than sugary snacks. If you train hard, eat most of your carbs around your workouts, when your muscles are most ready to use them."
+    ]
+  }
+}

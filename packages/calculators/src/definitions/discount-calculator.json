@@ -1,1 +1,102 @@
-{"calculation":{"expression":"price * discountPercent / 100","outputs":[{"decimals":2,"id":"savings","label":"You save","unit":"$"},{"decimals":2,"expression":"price - savings","id":"finalPrice","label":"Sale price","unit":"$"}],"type":"formula"},"category":"Finance","description":"Find the sale price after a discount, and see exactly how much you save.","formulaText":"Discount = price x discount % / 100; sale price = price - discount.","howItWorks":"Multiply the price by the discount percentage to find your saving, then subtract it from the original price.","id":"discount","inputs":[{"default":100,"id":"price","label":"Original price","max":1000000,"min":0,"type":"number","unit":"$"},{"default":20,"id":"discountPercent","label":"Discount","max":100,"min":0,"type":"number","unit":"%"}],"keywords":["discount","sale price","percent off","savings"],"slug":"discount-calculator","title":"Discount Calculator"}
+{
+  "calculation": {
+    "expression": "price * discountPercent / 100",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "savings",
+        "label": "You save",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "price - savings",
+        "id": "finalPrice",
+        "label": "Sale price",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Find the sale price after a discount, and see exactly how much you save.",
+  "formulaText": "Discount = price x discount % / 100; sale price = price - discount.",
+  "howItWorks": "Multiply the price by the discount percentage to find your saving, then subtract it from the original price.",
+  "id": "discount",
+  "inputs": [
+    {
+      "default": 100,
+      "id": "price",
+      "label": "Original price",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 20,
+      "id": "discountPercent",
+      "label": "Discount",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    }
+  ],
+  "keywords": [
+    "discount",
+    "sale price",
+    "percent off",
+    "savings"
+  ],
+  "slug": "discount-calculator",
+  "title": "Discount Calculator",
+  "content": {
+    "intro": [
+      "Sale signs are designed to make a deal look bigger than it is. A 30% discount sounds generous, but what does it actually save you in dollars, and what will you really pay at the checkout? The answers are not always obvious at a glance.",
+      "This calculator takes the original price and the discount percentage and shows exactly how much you save and what the final sale price is. Use it while shopping to compare deals, check that a sale price is correct, or decide whether a discount is worth it. It works for clothes, electronics, furniture, and any other item with a percentage discount."
+    ],
+    "howToUse": [
+      "Step 1: Enter the original price of the item before any discount, for example $250.",
+      "Step 2: Enter the discount percentage, such as 30% off. exactly as shown on the sale sign.",
+      "Step 3: Read how much you save and the final sale price. and compare the saving with the original price.",
+      "Step 4: Repeat with a different discount to compare two offers on the same item.",
+      "Step 5: Check the final price against your budget before deciding whether the deal is worth it."
+    ],
+    "formula": [
+      "The discount amount is the original price multiplied by the discount percentage and divided by 100. A 30% discount on a $250 item is $250 x 30 / 100, which is $75. The sale price is the original price minus the discount, so $250 minus $75 is $175.",
+      "A percentage off always means the same fraction of the price, whatever the price is. That is why a 50% discount halves the price, and a 25% discount leaves you paying three quarters of the original amount. That is why comparing the final price, not the percentage, is the honest way to judge a deal."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $250 jacket at 30% off",
+        "text": "A jacket costs $250 and the store offers 30% off. The saving is $250 x 30 / 100, which is $75.00. The sale price is $250 minus $75, which is $175.00. If the same jacket were 40% off instead, you would save $100.00 and pay $150.00. That is a real saving, but only if you actually needed the jacket."
+      },
+      {
+        "title": "Example 2 — An $80 item at 25% off",
+        "text": "An item costs $80 with a 25% discount. The saving is $80 x 25 / 100, which is $20.00, so the sale price is $60.00. A quarter off means you pay three quarters of the price, and $60 is exactly three quarters of $80. The same maths works for any price and any percentage off."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does 30% off mean?",
+        "answer": "It means the price is reduced by 30%, so you pay 70% of the original price. On a $100 item, 30% off saves you $30 and the sale price is $70. You pay the remaining 70%, which is why the saving is easy to work out."
+      },
+      {
+        "question": "How do I work out two discounts in a row?",
+        "answer": "Apply them one at a time. A 20% discount followed by another 10% is not 30% off: the second discount applies to the already reduced price, so the total saving is 28%, not 30%. Always apply each discount to the new, lower price to get the right answer."
+      },
+      {
+        "question": "Is a bigger discount always a better deal?",
+        "answer": "Not necessarily. Compare the final prices, not the percentages. A 40% discount on an overpriced item can still cost more than a 20% discount on the same item at a fairer shop. The final price you pay is the only number that really matters."
+      },
+      {
+        "question": "Can I use this for a sale price I already know?",
+        "answer": "Yes, in reverse. If an item now costs $60 after a 25% discount, the original price was $60 divided by 0.75, which is $80. You can check it by entering $80 and 25% here. This reverse calculation is handy when a shop only shows the sale price."
+      }
+    ],
+    "tips": [
+      "Watch out for inflated original prices: some shops raise the price before a sale so the discount looks bigger. Check the price history or compare the same item elsewhere before deciding that a deal is genuinely good value. A genuine bargain is one where the final price is lower than the same item elsewhere."
+    ]
+  }
+}

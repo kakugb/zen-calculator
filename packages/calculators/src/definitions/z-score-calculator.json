@@ -1,1 +1,95 @@
-{"id":"z-score","slug":"z-score-calculator","title":"Z-Score Calculator","description":"Calculate a z-score: how many standard deviations a value is from the mean of a dataset.","category":"Statistics","keywords":["z-score","z score","standard score"],"inputs":[{"id":"value","label":"Value","type":"number","default":7,"min":-1000000,"max":1000000,"unit":""},{"id":"values","label":"Dataset (comma separated)","type":"list","default":"2, 4, 4, 4, 5, 5, 7, 9","placeholder":"2, 4, 4, 4, 5, 5, 7, 9"}],"calculation":{"type":"formula","expression":"(value - mean(values)) / stdev(values)","outputs":[{"id":"zScore","label":"Z-score","decimals":2}]},"formulaText":"Z = (Value - Mean) / Standard deviation.","howItWorks":"A z-score of 1 means the value sits one standard deviation above the mean; a negative z-score means it is below the mean."}
+{
+  "id": "z-score",
+  "slug": "z-score-calculator",
+  "title": "Z-Score Calculator",
+  "description": "Calculate a z-score: how many standard deviations a value is from the mean of a dataset.",
+  "category": "Statistics",
+  "keywords": [
+    "z-score",
+    "z score",
+    "standard score"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Value",
+      "type": "number",
+      "default": 7,
+      "min": -1000000,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "values",
+      "label": "Dataset (comma separated)",
+      "type": "list",
+      "default": "2, 4, 4, 4, 5, 5, 7, 9",
+      "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "(value - mean(values)) / stdev(values)",
+    "outputs": [
+      {
+        "id": "zScore",
+        "label": "Z-score",
+        "decimals": 2
+      }
+    ]
+  },
+  "formulaText": "Z = (Value - Mean) / Standard deviation.",
+  "howItWorks": "A z-score of 1 means the value sits one standard deviation above the mean; a negative z-score means it is below the mean.",
+  "content": {
+    "intro": [
+      "A z-score tells you how unusual a single value is, and this Z-Score Calculator finds it from the value and the dataset it belongs to. It measures the distance from the average in units of standard deviation, so a z-score of 2 means two standard deviations above the mean.",
+      "Teachers use it to compare test scores across different exams, doctors use it for growth charts, and analysts use it to flag outliers. Because z-scores have no units, scores from completely different tests can be compared directly. It is also used in quality control, where a measurement with a large z-score can signal that a process has gone out of adjustment."
+    ],
+    "howToUse": [
+      "Step 1: Enter the value you want to judge, for example a test score of 7.",
+      "Step 2: Enter the dataset it comes from, separated by commas, for example 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Step 3: Read the z-score. A positive value is above the mean, a negative one is below it.",
+      "Step 4: A z-score beyond 2 or below minus 2 marks an unusual value worth a closer look.",
+      "Step 5: Try the largest value in your dataset and see how many standard deviations above the mean it sits."
+    ],
+    "formula": [
+      "A z-score is the value minus the mean, divided by the standard deviation: Z = (X − mean) / SD. For the value 7 in the dataset 2, 4, 4, 4, 5, 5, 7, 9, the mean is 5 and the population standard deviation is 2, so Z is 7 minus 5 divided by 2, which is 1.00.",
+      "The sign shows the direction: positive means above average, negative means below. The size shows how far: a z-score of 1 is one standard deviation away, and a z-score of 0 means the value equals the mean exactly."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Value 7 in 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "The dataset has a mean of 5.00 and a population standard deviation of 2.00. The value 7 is 2 above the mean, so its z-score is 2 divided by 2, which is 1.00. It sits one standard deviation above average. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — Value 9 in the same dataset",
+        "text": "The same dataset has a mean of 5.00 and a standard deviation of 2.00. The value 9 is 4 above the mean, so its z-score is 4 divided by 2, which is 2.00. This is the highest value in the set, two standard deviations above the mean. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — Value 2 in the same dataset",
+        "text": "The value 2 is 3 below the mean of 5.00, so its z-score is minus 3 divided by 2, which is −1.50. The negative sign shows it is below average, and it is the lowest value in the dataset. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does a z-score of 0 mean?",
+        "answer": "It means the value equals the mean exactly. The numerator of the formula is zero, so the result is zero. About half the values in a dataset are above the mean and half below, and the mean itself has a z-score of zero."
+      },
+      {
+        "question": "What z-score counts as an outlier?",
+        "answer": "A common rule is that values beyond 2 or below minus 2 are unusual, and beyond 3 or minus 3 are strong outliers. In a bell-shaped distribution, about 95 percent of values fall between minus 2 and 2, so anything outside deserves attention."
+      },
+      {
+        "question": "Can I compare z-scores from different tests?",
+        "answer": "Yes, that is their main strength. A z-score of 1.5 on a maths test and 1.5 on an English test mean the same thing: one and a half standard deviations above the class average, whatever the raw marks were."
+      },
+      {
+        "question": "Does the z-score use population or sample standard deviation?",
+        "answer": "This calculator uses the population standard deviation of the dataset you enter. If your dataset is a sample from a larger group, the sample standard deviation is slightly larger, so the z-score would be slightly smaller in size."
+      }
+    ],
+    "tips": [
+      "Use z-scores to spot errors as well as excellence: a test score with a z-score of 4 may be a data entry mistake rather than a genius result. When comparing people across different tests, always standardise with z-scores first, because raw marks on a hard test and an easy test are not directly comparable."
+    ]
+  }
+}

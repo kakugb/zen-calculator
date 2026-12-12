@@ -1,1 +1,119 @@
-{"calculation":{"expression":"if(gender == 'male', 10 * weight + 6.25 * height - 5 * age + 5, 10 * weight + 6.25 * height - 5 * age - 161)","outputs":[{"decimals":0,"id":"bmr","label":"Your BMR","unit":"calories/day"}],"type":"formula"},"category":"Health","description":"Calculate your Basal Metabolic Rate (BMR) — the calories your body burns at rest each day — using the Mifflin-St Jeor equation.","formulaText":"Men: BMR = 10 x weight + 6.25 x height - 5 x age + 5. Women: BMR = 10 x weight + 6.25 x height - 5 x age - 161.","howItWorks":"The Mifflin-St Jeor equation estimates the energy your body needs at complete rest. Multiply your BMR by an activity factor to estimate your total daily calorie needs.","id":"bmr","inputs":[{"default":"male","id":"gender","label":"Gender","options":[{"label":"Male","value":"male"},{"label":"Female","value":"female"}],"type":"select"},{"default":70,"id":"weight","label":"Weight","max":500,"min":1,"type":"number","unit":"kg"},{"default":175,"id":"height","label":"Height","max":300,"min":50,"type":"number","unit":"cm"},{"default":30,"id":"age","label":"Age","max":120,"min":1,"type":"number","unit":"years"}],"keywords":["bmr","basal metabolic rate","metabolism","calories at rest"],"slug":"bmr-calculator","title":"BMR Calculator"}
+{
+  "calculation": {
+    "expression": "if(gender == 'male', 10 * weight + 6.25 * height - 5 * age + 5, 10 * weight + 6.25 * height - 5 * age - 161)",
+    "outputs": [
+      {
+        "decimals": 0,
+        "id": "bmr",
+        "label": "Your BMR",
+        "unit": "calories/day"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Calculate your Basal Metabolic Rate (BMR) \u2014 the calories your body burns at rest each day \u2014 using the Mifflin-St Jeor equation.",
+  "formulaText": "Men: BMR = 10 x weight + 6.25 x height - 5 x age + 5. Women: BMR = 10 x weight + 6.25 x height - 5 x age - 161.",
+  "howItWorks": "The Mifflin-St Jeor equation estimates the energy your body needs at complete rest. Multiply your BMR by an activity factor to estimate your total daily calorie needs.",
+  "id": "bmr",
+  "inputs": [
+    {
+      "default": "male",
+      "id": "gender",
+      "label": "Gender",
+      "options": [
+        {
+          "label": "Male",
+          "value": "male"
+        },
+        {
+          "label": "Female",
+          "value": "female"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": 70,
+      "id": "weight",
+      "label": "Weight",
+      "max": 500,
+      "min": 1,
+      "type": "number",
+      "unit": "kg"
+    },
+    {
+      "default": 175,
+      "id": "height",
+      "label": "Height",
+      "max": 300,
+      "min": 50,
+      "type": "number",
+      "unit": "cm"
+    },
+    {
+      "default": 30,
+      "id": "age",
+      "label": "Age",
+      "max": 120,
+      "min": 1,
+      "type": "number",
+      "unit": "years"
+    }
+  ],
+  "keywords": [
+    "bmr",
+    "basal metabolic rate",
+    "metabolism",
+    "calories at rest"
+  ],
+  "slug": "bmr-calculator",
+  "title": "BMR Calculator",
+  "content": {
+    "intro": [
+      "Basal Metabolic Rate, or BMR, is the number of calories your body burns in a day if you did absolutely nothing \u2014 just lying still, breathing, keeping your heart beating and your body warm. For most people it accounts for well over half of all the calories they use each day, so it is the foundation of any calorie plan.",
+      "Knowing your BMR helps you set sensible eating targets. Eat around your total daily needs and your weight stays stable; eat below them and you lose weight; eat above them and you gain. This calculator uses the Mifflin-St Jeor equation, which researchers consider the most reliable simple formula for healthy adults."
+    ],
+    "howToUse": [
+      "Step 1: Select your gender, since men and women have different constants in the formula.",
+      "Step 2: Enter your weight in kilograms and your height in centimetres, as accurately as you can.",
+      "Step 3: Enter your age in years. BMR falls slowly with age, so your age matters to the result.",
+      "Step 4: Read your BMR in calories per day. Remember this is your resting burn only \u2014 your total daily needs are higher once activity is added."
+    ],
+    "formula": [
+      "The Mifflin-St Jeor equation is: for men, BMR = 10 x weight (kg) + 6.25 x height (cm) - 5 x age (years) + 5; for women, the same terms are used but the final constant is -161 instead of +5. Weight adds calories, height adds a little, and age subtracts a little each year.",
+      "Each term reflects how the body works: more body mass needs more energy to maintain, taller people have more tissue to support, and metabolism slows gradually as we age. The result is an estimate, typically within about ten percent of a laboratory measurement for most healthy adults."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 30-year-old man",
+        "text": "A 30-year-old man weighing 70 kg and 175 cm tall: 10 x 70 is 700, 6.25 x 175 is 1,093.75, and 5 x 30 is 150. So 700 + 1,093.75 - 150 + 5 = 1,648.75, which rounds to 1,649 calories per day at complete rest."
+      },
+      {
+        "title": "Example 2 \u2014 A 40-year-old woman",
+        "text": "A 40-year-old woman weighing 60 kg and 165 cm tall: 10 x 60 is 600, 6.25 x 165 is 1,031.25, and 5 x 40 is 200. So 600 + 1,031.25 - 200 - 161 = 1,270.25, which rounds to 1,270 calories per day at rest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between BMR and TDEE?",
+        "answer": "BMR is the calories you burn at complete rest. TDEE, total daily energy expenditure, is your BMR multiplied by an activity factor, covering everything you do in a day. TDEE is the number that matters for weight loss or gain, while BMR is its starting point."
+      },
+      {
+        "question": "Is the Mifflin-St Jeor equation accurate?",
+        "answer": "For most healthy adults it is the most accurate of the common formulas, usually within about ten percent of measured values. It is less reliable for very muscular people, older adults or people with certain medical conditions, where a clinical measurement is better."
+      },
+      {
+        "question": "Why is my BMR lower than my friend's?",
+        "answer": "BMR depends mainly on weight, height, age and sex. A heavier, taller, younger man will usually have a higher BMR than a lighter, shorter, older woman. Muscle also burns more energy than fat, so body composition plays a role the formula cannot see."
+      },
+      {
+        "question": "Should I eat exactly my BMR in calories?",
+        "answer": "No. Your BMR is what you would burn lying in bed all day, so eating only that much while living normally creates a large deficit. Use your total daily needs, including activity, as your guide, and change it gradually rather than drastically."
+      }
+    ],
+    "tips": [
+      "Treat your BMR as a baseline, not a target. Multiply it by an activity factor \u2014 roughly 1.2 if you are sedentary up to 1.9 if you are very active \u2014 to estimate your total daily calories, and adjust that figure over a few weeks based on how your weight actually changes."
+    ]
+  }
+}

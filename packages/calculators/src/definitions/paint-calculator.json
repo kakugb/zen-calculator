@@ -1,1 +1,121 @@
-{"calculation":{"expression":"area * coats / coverage","outputs":[{"decimals":2,"id":"gallons","label":"Paint needed","unit":"gallons"},{"decimals":0,"expression":"ceil(gallons)","id":"gallonsRounded","label":"Buy (rounded up)","unit":"gallons"},{"decimals":2,"expression":"gallons * 3.78541","id":"liters","label":"Paint needed","unit":"liters"}],"type":"formula"},"category":"Construction","description":"Work out how many gallons of paint you need for a wall or room, including the number of coats.","formulaText":"Gallons = area x coats / coverage per gallon.","howItWorks":"One gallon typically covers about 350 sq ft. Multiply your area by the number of coats, divide by the coverage, and round up — paint is sold in whole gallons.","id":"paint","inputs":[{"default":400,"id":"area","label":"Area to paint","max":1000000,"min":0,"type":"number","unit":"sq ft"},{"default":2,"id":"coats","label":"Number of coats","max":10,"min":1,"type":"number","unit":""},{"default":350,"id":"coverage","label":"Coverage per gallon","max":10000,"min":1,"type":"number","unit":"sq ft"}],"keywords":["paint","paint needed","gallons of paint","wall paint"],"slug":"paint-calculator","title":"Paint Calculator"}
+{
+  "calculation": {
+    "expression": "area * coats / coverage",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "gallons",
+        "label": "Paint needed",
+        "unit": "gallons"
+      },
+      {
+        "decimals": 0,
+        "expression": "ceil(gallons)",
+        "id": "gallonsRounded",
+        "label": "Buy (rounded up)",
+        "unit": "gallons"
+      },
+      {
+        "decimals": 2,
+        "expression": "gallons * 3.78541",
+        "id": "liters",
+        "label": "Paint needed",
+        "unit": "liters"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Construction",
+  "description": "Work out how many gallons of paint you need for a wall or room, including the number of coats.",
+  "formulaText": "Gallons = area x coats / coverage per gallon.",
+  "howItWorks": "One gallon typically covers about 350 sq ft. Multiply your area by the number of coats, divide by the coverage, and round up \u2014 paint is sold in whole gallons.",
+  "id": "paint",
+  "inputs": [
+    {
+      "default": 400,
+      "id": "area",
+      "label": "Area to paint",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "sq ft"
+    },
+    {
+      "default": 2,
+      "id": "coats",
+      "label": "Number of coats",
+      "max": 10,
+      "min": 1,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 350,
+      "id": "coverage",
+      "label": "Coverage per gallon",
+      "max": 10000,
+      "min": 1,
+      "type": "number",
+      "unit": "sq ft"
+    }
+  ],
+  "keywords": [
+    "paint",
+    "paint needed",
+    "gallons of paint",
+    "wall paint"
+  ],
+  "slug": "paint-calculator",
+  "title": "Paint Calculator",
+  "content": {
+    "intro": [
+      "Paint is sold in gallons, but walls are measured in square feet, so working out how much to buy is not always obvious. Buy too little and you run out halfway through the second coat; buy too much and you are left with expensive paint that dries out in the tin. A paint calculator bridges that gap by turning your wall area, the number of coats and the paint's coverage into a clear number of gallons.",
+      "This calculator works for walls, ceilings, rooms and even exterior surfaces. Enter the total area to paint, how many coats you plan, and the coverage printed on the tin, and it tells you the gallons needed, the whole gallons to buy, and the same amount in litres."
+    ],
+    "howToUse": [
+      "Step 1: Measure each wall's height and width, multiply them, and add the results together for the total area in square feet. Subtract large windows and doors if you want a tighter estimate.",
+      "Step 2: Enter the total area, then choose the number of coats. Two coats is standard for a good finish, especially over a darker colour.",
+      "Step 3: Enter the coverage per gallon from the paint tin, usually around 350 square feet per gallon.",
+      "Step 4: Read the gallons needed and buy the rounded-up whole gallons, since paint is sold in full tins."
+    ],
+    "formula": [
+      "The formula is simple: Gallons = area x coats / coverage per gallon. The area is multiplied by the number of coats because every coat covers the same wall again, and then divided by the coverage, which is how many square feet one gallon covers. With 400 square feet, two coats and 350 square feet per gallon, that is 400 x 2 / 350 = 2.29 gallons.",
+      "Because paint is sold in whole gallons, the result is rounded up: 2.29 gallons means buying 3 gallons. To convert to litres, multiply gallons by 3.78541, since one US gallon equals 3.78541 litres. So 2.29 gallons is about 8.65 litres."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 400 sq ft room, two coats",
+        "text": "A room with 400 square feet of wall area needs two coats of paint that covers 350 square feet per gallon. The paint needed is 400 x 2 / 350 = 2.29 gallons, which is 2.29 x 3.78541 = 8.65 litres. Rounded up, you should buy 3 gallons."
+      },
+      {
+        "title": "Example 2 \u2014 A 600 sq ft area, two coats, lower coverage",
+        "text": "A larger job covers 600 square feet with two coats, using a paint that covers only 300 square feet per gallon. The calculation is 600 x 2 / 300 = 4 gallons exactly, or 4 x 3.78541 = 15.14 litres. Because the result is already a whole number, you buy exactly 4 gallons."
+      },
+      {
+        "title": "Example 3 \u2014 A small 150 sq ft accent wall, one coat",
+        "text": "An accent wall of 150 square feet needs just one coat at 350 square feet per gallon. That is 150 x 1 / 350 = 0.43 gallons, or 0.43 x 3.78541 = 1.62 litres. Since paint is sold in whole gallons, you buy 1 gallon and keep the rest for touch-ups."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many square feet does one gallon of paint cover?",
+        "answer": "Most interior paints cover about 350 square feet per gallon for one coat. Check the tin, because coverage varies by brand, surface texture and colour, from around 250 to 400 square feet."
+      },
+      {
+        "question": "Do I really need two coats?",
+        "answer": "Usually yes. The first coat seals and colours the surface, while the second coat gives an even finish and full colour depth. One coat is often enough only when repainting the same colour."
+      },
+      {
+        "question": "Should I subtract windows and doors from the area?",
+        "answer": "You can, and it gives a tighter estimate. Many painters skip this because the leftover paint is useful for touch-ups, and window frames often need painting too."
+      },
+      {
+        "question": "Does the calculator work for ceilings?",
+        "answer": "Yes. Measure the ceiling area as length times width and enter it the same way. Ceilings often need the same two coats, though a flat ceiling paint may cover slightly less per gallon."
+      }
+    ],
+    "tips": [
+      "Always buy paint from the same batch for one room, because tins from different batches can vary slightly in shade. Keep a small amount of leftover paint in a sealed jar for touch-ups, and stir each tin well before use, since pigment settles at the bottom."
+    ]
+  }
+}

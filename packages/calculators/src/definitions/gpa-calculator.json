@@ -1,1 +1,94 @@
-{"calculation":{"expression":"mean(grades)","outputs":[{"decimals":2,"id":"gpa","label":"Your GPA","unit":"out of 4.0"},{"decimals":0,"expression":"count(grades)","id":"courses","label":"Courses counted"}],"type":"formula"},"category":"Statistics","description":"Calculate your Grade Point Average (GPA) from your course grades on a 4.0 scale.","formulaText":"GPA = sum of grade points / number of courses.","howItWorks":"Enter each course grade on the 4.0 scale (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0), separated by commas. The GPA is the average of all grades.","id":"gpa","inputs":[{"default":"3.7, 4.0, 3.3, 3.0","id":"grades","label":"Course grades (0–4 scale, comma separated)","placeholder":"3.7, 4.0, 3.3, 3.0","type":"list"}],"keywords":["gpa","grade point average","gpa calculator","grades"],"slug":"gpa-calculator","title":"GPA Calculator"}
+{
+  "calculation": {
+    "expression": "mean(grades)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "gpa",
+        "label": "Your GPA",
+        "unit": "out of 4.0"
+      },
+      {
+        "decimals": 0,
+        "expression": "count(grades)",
+        "id": "courses",
+        "label": "Courses counted"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Statistics",
+  "description": "Calculate your Grade Point Average (GPA) from your course grades on a 4.0 scale.",
+  "formulaText": "GPA = sum of grade points / number of courses.",
+  "howItWorks": "Enter each course grade on the 4.0 scale (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0), separated by commas. The GPA is the average of all grades.",
+  "id": "gpa",
+  "inputs": [
+    {
+      "default": "3.7, 4.0, 3.3, 3.0",
+      "id": "grades",
+      "label": "Course grades (0–4 scale, comma separated)",
+      "placeholder": "3.7, 4.0, 3.3, 3.0",
+      "type": "list"
+    }
+  ],
+  "keywords": [
+    "gpa",
+    "grade point average",
+    "gpa calculator",
+    "grades"
+  ],
+  "slug": "gpa-calculator",
+  "title": "GPA Calculator",
+  "content": {
+    "intro": [
+      "Your Grade Point Average, or GPA, sums up your academic performance in a single number, and this GPA Calculator works it out from your course grades on the standard 4.0 scale. Colleges, employers and scholarship committees all read it as a quick measure of how consistently you performed.",
+      "On the 4.0 scale, an A is worth 4.0, a B is 3.0, a C is 2.0, a D is 1.0 and an F is 0. The calculator averages the grade points across your courses, so one strong term can lift the result and one weak course pulls it down. It also helps with planning, because you can test what grades you need next term to reach the GPA you are aiming for."
+    ],
+    "howToUse": [
+      "Step 1: List your course grades as grade points on the 4.0 scale, for example 3.7, 4.0, 3.3, 3.0.",
+      "Step 2: Separate the grades with commas and enter them in the grades field.",
+      "Step 3: Read your GPA out of 4.0 and the number of courses counted.",
+      "Step 4: To test a future result, add the grade you expect for a new course and see how the GPA moves.",
+      "Step 5: Add the grade you expect in a future course and see how far your GPA moves before the term begins."
+    ],
+    "formula": [
+      "GPA is the sum of your grade points divided by the number of courses. With grades of 3.7, 4.0, 3.3 and 3.0, the sum is 14.0, and dividing by 4 courses gives a GPA of 3.50. Every course counts equally in this simple average.",
+      "Note that this calculator uses an unweighted average: each course contributes the same amount, whatever its credit hours. Some schools weight courses by credits, so a four-credit course counts double a two-credit one. Check your school's method before comparing results. Because every course counts equally here, a single poor grade hurts most when you have taken only a few courses so far."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Grades 3.7, 4.0, 3.3, 3.0",
+        "text": "Four courses with grades 3.7, 4.0, 3.3 and 3.0 sum to 14.0 grade points. Dividing by 4 courses gives a GPA of 3.50 out of 4.0. This is a strong result, roughly a mix of A and B grades. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — Grades 4.0, 3.0, 3.0, 2.0",
+        "text": "Four courses with grades 4.0, 3.0, 3.0 and 2.0 sum to 12.0 grade points. Dividing by 4 gives a GPA of 3.00. The single C grade pulls the average down a full half point from a straight-A result. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — Grades 4.0, 4.0, 3.7",
+        "text": "Three courses with grades 4.0, 4.0 and 3.7 sum to 11.7 grade points. Dividing by 3 gives a GPA of 3.90. With fewer courses, each grade carries more weight, so one B-plus grade still leaves a very high GPA. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good GPA?",
+        "answer": "On a 4.0 scale, 3.5 and above is generally strong, 3.0 is a solid B average, and many competitive programmes look for 3.7 or higher. Standards differ by school and country, so compare your GPA with your own institution's averages, not a single global cutoff."
+      },
+      {
+        "question": "How do letter grades convert to grade points?",
+        "answer": "On the common scale, A is 4.0, B is 3.0, C is 2.0, D is 1.0 and F is 0. Many schools use plus and minus grades too, such as A-minus at 3.7 and B-plus at 3.3. Check your school's table, because these values can vary."
+      },
+      {
+        "question": "Does this calculator weight courses by credits?",
+        "answer": "No, it gives each course equal weight, which is the simple unweighted GPA. If your courses carry different credit hours, use a weighted average instead, multiplying each grade by its credits before dividing by total credits."
+      },
+      {
+        "question": "Can I raise my GPA with one more course?",
+        "answer": "Yes, but the effect shrinks as you add courses. With 4 courses at 3.50, one more A at 4.0 lifts you to 3.60. With 20 courses, the same A moves you only slightly, so steady improvement across many courses matters most."
+      }
+    ],
+    "tips": [
+      "Track your GPA each term rather than once a year, so a slipping grade is caught early while there is still time to recover. If your school uses plus and minus grades, enter the exact grade points from its table, since an A-minus at 3.7 and an A at 4.0 change the average noticeably."
+    ]
+  }
+}

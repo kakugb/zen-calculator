@@ -1,1 +1,110 @@
-{"id":"weight-loss-time","slug":"weight-loss-time-calculator","title":"Weight Loss Time Calculator","description":"Estimate how many weeks it will take to reach your target weight at a safe weekly loss rate.","category":"Health","keywords":["weight loss time","how long to lose weight","weight loss plan"],"inputs":[{"id":"current","label":"Current weight","type":"number","default":90,"min":1,"max":500,"unit":"kg"},{"id":"target","label":"Target weight","type":"number","default":80,"min":1,"max":500,"unit":"kg"},{"id":"weeklyLoss","label":"Weekly weight loss","type":"number","default":0.5,"min":0.1,"max":10,"unit":"kg/week","step":0.1}],"calculation":{"type":"formula","expression":"(current - target) / weeklyLoss","outputs":[{"id":"weeks","label":"Weeks to reach target","decimals":1,"unit":"weeks"},{"id":"totalLoss","label":"Total weight to lose","decimals":1,"unit":"kg","expression":"current - target"}]},"formulaText":"Weeks = (Current weight - Target weight) / Weekly loss.","howItWorks":"Losing 0.5 to 1 kg a week is generally considered safe and sustainable. Faster loss is harder to keep off, so a steady rate usually wins."}
+{
+  "id": "weight-loss-time",
+  "slug": "weight-loss-time-calculator",
+  "title": "Weight Loss Time Calculator",
+  "description": "Estimate how many weeks it will take to reach your target weight at a safe weekly loss rate.",
+  "category": "Health",
+  "keywords": [
+    "weight loss time",
+    "how long to lose weight",
+    "weight loss plan"
+  ],
+  "inputs": [
+    {
+      "id": "current",
+      "label": "Current weight",
+      "type": "number",
+      "default": 90,
+      "min": 1,
+      "max": 500,
+      "unit": "kg"
+    },
+    {
+      "id": "target",
+      "label": "Target weight",
+      "type": "number",
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "unit": "kg"
+    },
+    {
+      "id": "weeklyLoss",
+      "label": "Weekly weight loss",
+      "type": "number",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 10,
+      "unit": "kg/week",
+      "step": 0.1
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "(current - target) / weeklyLoss",
+    "outputs": [
+      {
+        "id": "weeks",
+        "label": "Weeks to reach target",
+        "decimals": 1,
+        "unit": "weeks"
+      },
+      {
+        "id": "totalLoss",
+        "label": "Total weight to lose",
+        "decimals": 1,
+        "unit": "kg",
+        "expression": "current - target"
+      }
+    ]
+  },
+  "formulaText": "Weeks = (Current weight - Target weight) / Weekly loss.",
+  "howItWorks": "Losing 0.5 to 1 kg a week is generally considered safe and sustainable. Faster loss is harder to keep off, so a steady rate usually wins.",
+  "content": {
+    "intro": [
+      "How long will it take to reach your target weight? That is the first question most people ask when they start losing weight, and the answer depends on only two things: how much you need to lose, and how fast you lose it each week. This calculator turns those two numbers into a timeline in weeks.",
+      "A steady loss of 0.5 to 1 kg a week is generally considered safe and sustainable \u2014 fast enough to see progress, slow enough to keep muscle and avoid exhaustion. Faster loss is possible, but it is harder to maintain and more likely to be regained."
+    ],
+    "howToUse": [
+      "Step 1: Enter your current weight in kilograms.",
+      "Step 2: Enter your target weight in kilograms. It must be lower than your current weight for the calculation to make sense.",
+      "Step 3: Enter how much weight you expect to lose each week, in kilograms. The default is 0.5 kg a week, a steady and realistic rate.",
+      "Step 4: Read how many weeks it will take, along with the total weight you need to lose."
+    ],
+    "formula": [
+      "The formula is a simple division: weeks = (current weight - target weight) / weekly loss. The difference between your current and target weight is the total amount to lose, and dividing it by your weekly rate spreads it out over time.",
+      "For example, losing 10 kg at 0.5 kg a week takes 10 / 0.5 = 20 weeks. The same 10 kg at 1 kg a week takes only 10 weeks, but that faster rate demands a much larger daily calorie deficit and is harder to sustain for most people."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 From 90 kg to 80 kg at 0.5 kg a week",
+        "text": "A person weighing 90 kg with a target of 80 kg needs to lose 90 - 80 = 10 kg. At 0.5 kg a week, that takes 10 / 0.5 = 20.0 weeks \u2014 about five months of steady progress at a sustainable pace."
+      },
+      {
+        "title": "Example 2 \u2014 From 100 kg to 85 kg at 0.75 kg a week",
+        "text": "A person weighing 100 kg with a target of 85 kg needs to lose 100 - 85 = 15 kg. At 0.75 kg a week, that takes 15 / 0.75 = 20.0 weeks. The larger total is balanced by the faster weekly rate, so the timeline is the same as in the first example."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How fast can I safely lose weight?",
+        "answer": "Most health bodies suggest 0.5 to 1 kg a week. Faster loss is possible, especially at the start when water weight drops, but rates above 1 kg a week are hard to sustain and can cost you muscle. Very fast loss should be supervised by a doctor."
+      },
+      {
+        "question": "Why does weight loss slow down over time?",
+        "answer": "As you get lighter, your body burns fewer calories, so the same diet produces a smaller deficit. This is normal and expected. When progress stalls for several weeks, a small cut in calories or a little more activity usually restarts it."
+      },
+      {
+        "question": "What if my weight goes up some weeks?",
+        "answer": "That is normal. Water, salt, glycogen and the timing of meals can move the scales by a kilogram or more in a day. Judge your progress by the trend over several weeks, not by any single weighing, and weigh yourself under the same conditions each time."
+      },
+      {
+        "question": "Should I set a target date or a target weight?",
+        "answer": "A target weight with a realistic timeline works better than a fixed date, because your body does not follow a calendar. Use the calculator's week count as a guide, then adjust it as you learn your real rate of loss over the first month."
+      }
+    ],
+    "tips": [
+      "Plan for plateaus: they happen to almost everyone, usually after a few weeks. When the scales stall, check your portions and activity honestly before cutting calories further, and remember that keeping the weight off matters more than losing it quickly."
+    ]
+  }
+}

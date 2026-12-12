@@ -1,1 +1,101 @@
-{"id":"down-payment","slug":"down-payment-calculator","title":"Down Payment Calculator","description":"Calculate the down payment and loan amount for a home or car purchase.","category":"Finance","keywords":["down payment","home down payment","car down payment"],"inputs":[{"id":"price","label":"Purchase price","type":"number","default":400000,"min":0,"max":100000000,"unit":"$"},{"id":"percent","label":"Down payment","type":"number","default":20,"min":0,"max":100,"unit":"%"}],"calculation":{"type":"formula","expression":"price * percent / 100","outputs":[{"id":"downPayment","label":"Down payment","decimals":2,"unit":"$"},{"id":"loanAmount","label":"Loan amount","decimals":2,"unit":"$","expression":"price - downPayment"}]},"formulaText":"Down payment = Price x down payment %. Loan amount = Price - Down payment.","howItWorks":"The down payment is the part you pay upfront; the rest is borrowed. A larger down payment means a smaller loan and less interest overall."}
+{
+  "id": "down-payment",
+  "slug": "down-payment-calculator",
+  "title": "Down Payment Calculator",
+  "description": "Calculate the down payment and loan amount for a home or car purchase.",
+  "category": "Finance",
+  "keywords": [
+    "down payment",
+    "home down payment",
+    "car down payment"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Purchase price",
+      "type": "number",
+      "default": 400000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "percent",
+      "label": "Down payment",
+      "type": "number",
+      "default": 20,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "price * percent / 100",
+    "outputs": [
+      {
+        "id": "downPayment",
+        "label": "Down payment",
+        "decimals": 2,
+        "unit": "$"
+      },
+      {
+        "id": "loanAmount",
+        "label": "Loan amount",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "price - downPayment"
+      }
+    ]
+  },
+  "formulaText": "Down payment = Price x down payment %. Loan amount = Price - Down payment.",
+  "howItWorks": "The down payment is the part you pay upfront; the rest is borrowed. A larger down payment means a smaller loan and less interest overall.",
+  "content": {
+    "intro": [
+      "A down payment is the cash you pay upfront when you buy a home or a car, and the rest of the price is covered by a loan. The size of the down payment shapes everything that follows: a bigger one means a smaller loan, lower monthly payments, and less interest over the life of the loan.",
+      "This calculator works out the down payment from the purchase price and the percentage you plan to pay, and shows the loan amount you will need. Use it when you are saving for a home, comparing cars, or working out how much you need before you can buy."
+    ],
+    "howToUse": [
+      "Step 1: Enter the purchase price, for example $400,000 for a home.",
+      "Step 2: Enter the down payment as a percentage of the price, such as 20%.",
+      "Step 3: Read the down payment in dollars and the remaining loan amount. which is the size of the mortgage or car loan.",
+      "Step 4: Try a different percentage to see how the loan amount changes.",
+      "Step 5: Compare the loan amount with your monthly budget to make sure the repayments are affordable."
+    ],
+    "formula": [
+      "The down payment is the purchase price multiplied by the down payment percentage and divided by 100. A 20% down payment on a $400,000 home is $400,000 times 20 divided by 100, which is $80,000. The loan amount is the price minus the down payment, so $400,000 minus $80,000 is $320,000.",
+      "A 20% down payment is a common target for a home, because many lenders waive private mortgage insurance at that level. For a car, 10 to 20% is typical, and a larger down payment protects you from owing more than the car is worth."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $400,000 home with a 20% down payment",
+        "text": "You buy a home for $400,000 and pay 20% upfront. The down payment is $400,000 times 20 divided by 100, which is $80,000. The loan amount is $400,000 minus $80,000, which is $320,000. At 20% down, most lenders will not charge private mortgage insurance, which saves money every month."
+      },
+      {
+        "title": "Example 2 — A $30,000 car with a 15% down payment",
+        "text": "You buy a car for $30,000 and pay 15% upfront. The down payment is $30,000 times 15 divided by 100, which is $4,500. The loan amount is $30,000 minus $4,500, which is $25,500. The larger the down payment, the smaller the monthly car payment and the less interest you pay."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much down payment do I need for a house?",
+        "answer": "It depends on the loan type. Conventional loans often allow 3 to 5% down, but 20% avoids private mortgage insurance. Some government-backed loans allow as little as 0 to 3.5% down for eligible buyers. Ask your lender which loan types you qualify for before you start house hunting."
+      },
+      {
+        "question": "What is private mortgage insurance?",
+        "answer": "Private mortgage insurance, or PMI, is an extra monthly charge lenders add when the down payment is under 20%. It protects the lender, not you, and it usually costs 0.3 to 1.5% of the loan amount per year. Once you reach 20% equity, you can usually ask the lender to remove it."
+      },
+      {
+        "question": "Can I use gift money for a down payment?",
+        "answer": "Often yes, especially from family, but the lender will usually ask for a gift letter stating the money does not need to be repaid. Rules vary by loan type, so check with your lender before relying on it. Keep a paper trail, because the lender will want to see where the money came from."
+      },
+      {
+        "question": "Is a bigger down payment always better?",
+        "answer": "Usually, but not always. A bigger down payment lowers the loan and the interest, but it also ties up cash you might need for moving costs, repairs, or an emergency fund. Keep a cash cushion after you buy. An emergency fund is worth more than a slightly smaller loan in the first year."
+      }
+    ],
+    "tips": [
+      "Save your down payment in a separate high-interest savings account so you are not tempted to spend it, and check whether you qualify for a first-time buyer programme or a down payment assistance grant in your area. The more you save before buying, the less you borrow and the less interest you pay overall."
+    ]
+  }
+}

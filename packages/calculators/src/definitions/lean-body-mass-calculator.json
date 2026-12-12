@@ -1,1 +1,116 @@
-{"id":"lean-body-mass","slug":"lean-body-mass-calculator","title":"Lean Body Mass Calculator","description":"Estimate your lean body mass (everything except fat) with the Boer formula.","category":"Health","keywords":["lean body mass","lbm","fat-free mass"],"inputs":[{"id":"gender","label":"Gender","type":"select","default":"male","options":[{"value":"male","label":"Male"},{"value":"female","label":"Female"}]},{"id":"weight","label":"Body weight","type":"number","default":80,"min":1,"max":500,"unit":"kg"},{"id":"height","label":"Height","type":"number","default":180,"min":50,"max":300,"unit":"cm"}],"calculation":{"type":"formula","expression":"if(gender == 'male', 0.407 * weight + 0.267 * height - 19.2, 0.252 * weight + 0.473 * height - 48.3)","outputs":[{"id":"lbm","label":"Lean body mass","decimals":1,"unit":"kg"},{"id":"fatMass","label":"Body fat mass","decimals":1,"unit":"kg","expression":"weight - lbm"}]},"formulaText":"Men: LBM = 0.407 x weight + 0.267 x height - 19.2. Women: LBM = 0.252 x weight + 0.473 x height - 48.3.","howItWorks":"Lean body mass is your weight minus body fat \u2014 muscle, bone, water and organs. The Boer formula estimates it from weight, height and sex."}
+{
+  "id": "lean-body-mass",
+  "slug": "lean-body-mass-calculator",
+  "title": "Lean Body Mass Calculator",
+  "description": "Estimate your lean body mass (everything except fat) with the Boer formula.",
+  "category": "Health",
+  "keywords": [
+    "lean body mass",
+    "lbm",
+    "fat-free mass"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Gender",
+      "type": "select",
+      "default": "male",
+      "options": [
+        {
+          "value": "male",
+          "label": "Male"
+        },
+        {
+          "value": "female",
+          "label": "Female"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Body weight",
+      "type": "number",
+      "default": 80,
+      "min": 1,
+      "max": 500,
+      "unit": "kg"
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 180,
+      "min": 50,
+      "max": 300,
+      "unit": "cm"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "if(gender == 'male', 0.407 * weight + 0.267 * height - 19.2, 0.252 * weight + 0.473 * height - 48.3)",
+    "outputs": [
+      {
+        "id": "lbm",
+        "label": "Lean body mass",
+        "decimals": 1,
+        "unit": "kg"
+      },
+      {
+        "id": "fatMass",
+        "label": "Body fat mass",
+        "decimals": 1,
+        "unit": "kg",
+        "expression": "weight - lbm"
+      }
+    ]
+  },
+  "formulaText": "Men: LBM = 0.407 x weight + 0.267 x height - 19.2. Women: LBM = 0.252 x weight + 0.473 x height - 48.3.",
+  "howItWorks": "Lean body mass is your weight minus body fat \u2014 muscle, bone, water and organs. The Boer formula estimates it from weight, height and sex.",
+  "content": {
+    "intro": [
+      "Lean body mass is everything in your body that is not fat \u2014 your muscles, bones, organs, skin and the water inside them. It is the part of you that does the work: it burns calories, moves you around and keeps you strong. Knowing it helps you set better goals than weight alone ever could.",
+      "This calculator uses the Boer formula, which estimates lean body mass from your weight, height and sex. It also shows your fat mass, which is simply your total weight minus your lean mass, so you can see the split between the two."
+    ],
+    "howToUse": [
+      "Step 1: Select your gender, since men and women have different constants in the Boer formula.",
+      "Step 2: Enter your body weight in kilograms and your height in centimetres.",
+      "Step 3: Read your lean body mass in kilograms, shown to one decimal place.",
+      "Step 4: Check your fat mass too \u2014 your weight minus your lean mass \u2014 to see how much of your weight is fat."
+    ],
+    "formula": [
+      "The Boer formula for men is: LBM = 0.407 x weight (kg) + 0.267 x height (cm) - 19.2. For women it is: LBM = 0.252 x weight (kg) + 0.473 x height (cm) - 48.3. The different constants reflect that women, on average, carry a higher proportion of body fat at the same weight and height.",
+      "Fat mass is then worked out by subtraction: fat mass = total weight - lean body mass. Dividing fat mass by total weight gives an estimated body fat percentage, although the Boer formula was designed for lean mass itself, so that percentage is a rough guide rather than a precise measurement."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 An 80 kg man, 180 cm tall",
+        "text": "For a man weighing 80 kg and 180 cm tall: 0.407 x 80 is 32.56, 0.267 x 180 is 48.06, so 32.56 + 48.06 - 19.2 = 61.4 kg of lean body mass. His fat mass is 80 - 61.4 = 18.6 kg, which is about 23% of his weight."
+      },
+      {
+        "title": "Example 2 \u2014 A 60 kg woman, 165 cm tall",
+        "text": "For a woman weighing 60 kg and 165 cm tall: 0.252 x 60 is 15.12, 0.473 x 165 is 78.05, so 15.12 + 78.05 - 48.3 = 44.9 kg of lean body mass. Her fat mass is 60 - 44.9 = 15.1 kg, which is about 25% of her weight."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between lean body mass and muscle mass?",
+        "answer": "Lean body mass includes everything except fat \u2014 muscle, bone, organs, skin and water. Muscle mass is only the muscle part of that. Lean body mass is easier to estimate from height and weight, while true muscle mass needs a scan or specialised measurement."
+      },
+      {
+        "question": "Why would I track lean body mass?",
+        "answer": "When you lose weight, you want to lose fat, not muscle. If your weight falls but your lean mass stays steady, the loss is mostly fat, which is ideal. If lean mass falls too, you may need more protein or strength training to protect your muscle."
+      },
+      {
+        "question": "How accurate is the Boer formula?",
+        "answer": "It is a reasonable estimate for most adults, but it was developed from a specific group of people and can be less accurate for very muscular, very lean or very tall individuals. For tracking changes in yourself over time, the trend is more useful than the absolute number."
+      },
+      {
+        "question": "How can I increase my lean body mass?",
+        "answer": "Strength training is the main driver, plus enough protein \u2014 roughly 1.4 to 2.2 grams per kilogram of body weight a day \u2014 and enough total calories to support muscle growth. Gains are slow, typically a kilogram or two of muscle in several months for a beginner."
+      }
+    ],
+    "tips": [
+      "Use lean body mass to judge your weight loss honestly. If the scales drop but your lean mass is falling too, add strength training and protein rather than cutting calories further \u2014 keeping muscle is what keeps your metabolism and strength up."
+    ]
+  }
+}

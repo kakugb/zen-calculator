@@ -1,1 +1,113 @@
-{"id":"gravel","slug":"gravel-calculator","title":"Gravel Calculator","description":"Calculate how much gravel you need by volume and weight for a driveway, path or base.","category":"Construction","keywords":["gravel calculator","gravel volume","gravel weight"],"inputs":[{"id":"length","label":"Length","type":"number","default":5,"min":0,"max":1000000,"unit":"m"},{"id":"width","label":"Width","type":"number","default":4,"min":0,"max":1000000,"unit":"m"},{"id":"depth","label":"Depth","type":"number","default":0.1,"min":0,"max":100,"unit":"m"}],"calculation":{"type":"formula","expression":"length * width * depth","outputs":[{"id":"volume","label":"Volume","decimals":2,"unit":"m^3"},{"id":"weight","label":"Weight","decimals":2,"unit":"tonnes","expression":"volume * 1.6"}]},"formulaText":"Volume = Length x Width x Depth. Weight = Volume x 1.6 tonnes per m^3.","howItWorks":"Gravel is sold by weight or volume. Loose gravel weighs about 1.6 tonnes per cubic metre, so volume times 1.6 gives the order weight."}
+{
+  "id": "gravel",
+  "slug": "gravel-calculator",
+  "title": "Gravel Calculator",
+  "description": "Calculate how much gravel you need by volume and weight for a driveway, path or base.",
+  "category": "Construction",
+  "keywords": [
+    "gravel calculator",
+    "gravel volume",
+    "gravel weight"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Length",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "width",
+      "label": "Width",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "depth",
+      "label": "Depth",
+      "type": "number",
+      "default": 0.1,
+      "min": 0,
+      "max": 100,
+      "unit": "m"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "length * width * depth",
+    "outputs": [
+      {
+        "id": "volume",
+        "label": "Volume",
+        "decimals": 2,
+        "unit": "m^3"
+      },
+      {
+        "id": "weight",
+        "label": "Weight",
+        "decimals": 2,
+        "unit": "tonnes",
+        "expression": "volume * 1.6"
+      }
+    ]
+  },
+  "formulaText": "Volume = Length x Width x Depth. Weight = Volume x 1.6 tonnes per m^3.",
+  "howItWorks": "Gravel is sold by weight or volume. Loose gravel weighs about 1.6 tonnes per cubic metre, so volume times 1.6 gives the order weight.",
+  "content": {
+    "intro": [
+      "Gravel is ordered by weight or by volume, and suppliers quote it both ways, which makes it easy to order the wrong amount. A driveway that is a little deeper than planned can need tonnes more than expected, while a thin layer leaves the ground showing through. A gravel calculator turns three measurements into a volume in cubic metres and a weight in tonnes.",
+      "This calculator multiplies length, width and depth to get the volume, then converts it to weight using the density of loose gravel, about 1.6 tonnes per cubic metre. It works for driveways, paths, patios and garden beds, and it helps you compare a quote priced per tonne with one priced per cubic metre."
+    ],
+    "howToUse": [
+      "Step 1: Measure the length of the area in metres.",
+      "Step 2: Measure the width in metres.",
+      "Step 3: Decide the depth in metres. A driveway usually needs 0.1 metres, about 10 cm, while a light garden path may need only 0.05 metres.",
+      "Step 4: Read the volume in cubic metres and the weight in tonnes, and order that amount, rounding up to the supplier's minimum load if needed."
+    ],
+    "formula": [
+      "The volume formula is: Volume = length x width x depth, with all measurements in metres. An area 5 metres long, 4 metres wide and 0.1 metres deep therefore needs 5 x 4 x 0.1 = 2 cubic metres of gravel. Depth matters most, because doubling the depth doubles the whole order.",
+      "Weight comes from the density of loose gravel, about 1.6 tonnes per cubic metre: Weight = volume x 1.6. So 2 cubic metres weighs 2 x 1.6 = 3.2 tonnes. Wet gravel is heavier, and different stone types vary slightly, so treat the weight as an estimate and confirm with your supplier."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 5 m by 4 m driveway, 0.1 m deep",
+        "text": "A driveway 5 metres long and 4 metres wide with gravel 0.1 metres deep needs 5 x 4 x 0.1 = 2 cubic metres. At 1.6 tonnes per cubic metre, that weighs 2 x 1.6 = 3.2 tonnes. Most suppliers deliver by the tonne, so you would order about 3.5 tonnes to allow for settling."
+      },
+      {
+        "title": "Example 2 \u2014 A 10 m by 3 m path, 0.15 m deep",
+        "text": "A path 10 metres long and 3 metres wide, 0.15 metres deep, needs 10 x 3 x 0.15 = 4.5 cubic metres of gravel. The weight is 4.5 x 1.6 = 7.2 tonnes. A standard tipper truck carries around 20 tonnes, so this is a small single delivery."
+      },
+      {
+        "title": "Example 3 \u2014 A 6 m by 2.5 m garden bed, 0.2 m deep",
+        "text": "A garden bed 6 metres by 2.5 metres with a deep 0.2 metre layer needs 6 x 2.5 x 0.2 = 3 cubic metres. That weighs 3 x 1.6 = 4.8 tonnes. For a decorative top layer only, a depth of 0.05 metres would need just a quarter of that amount."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How deep should gravel be on a driveway?",
+        "answer": "A driveway needs about 0.1 metres, or 10 cm, of gravel over a compacted base. Anything thinner shows the ground beneath and shifts under tyres, while anything much thicker wastes money."
+      },
+      {
+        "question": "How many tonnes are in a cubic metre of gravel?",
+        "answer": "Loose gravel weighs about 1.6 tonnes per cubic metre. Multiply your volume in cubic metres by 1.6 to get the weight in tonnes."
+      },
+      {
+        "question": "Is gravel sold by weight or by volume?",
+        "answer": "Both, depending on the supplier. Bulk gravel is usually sold by the tonne, while bagged gravel is sold by volume or by the bag. This calculator gives you both figures so you can compare."
+      },
+      {
+        "question": "Should I order extra gravel?",
+        "answer": "Yes, order about 10 percent extra. Gravel settles and compacts after it is laid, edges spread out, and the ground underneath is rarely perfectly level."
+      }
+    ],
+    "tips": [
+      "Lay a weed membrane under the gravel and compact the ground first, or the stones will sink into soft soil and weeds will grow through. Edge the area with timber or stone so the gravel stays in place, and top it up once a year because gravel thins out with use and weather."
+    ]
+  }
+}

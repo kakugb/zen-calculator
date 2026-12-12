@@ -1,1 +1,105 @@
-{"calculation":{"expression":"speed * time","outputs":[{"decimals":2,"id":"distanceKm","label":"Distance","unit":"km"},{"decimals":2,"expression":"distanceKm / 1.60934","id":"distanceMi","label":"Distance","unit":"miles"}],"type":"formula"},"category":"Physics","description":"Calculate how far you travel from your speed and time.","formulaText":"Distance = speed x time.","howItWorks":"Multiply your speed by the time travelled. At 60 km/h for 2 hours you cover 120 km.","id":"distance","inputs":[{"default":60,"id":"speed","label":"Speed","max":1000000,"min":0,"type":"number","unit":"km/h"},{"default":2,"id":"time","label":"Time","max":1000000,"min":0,"type":"number","unit":"hours"}],"keywords":["distance","how far","speed time distance"],"slug":"distance-calculator","title":"Distance Calculator"}
+{
+  "calculation": {
+    "expression": "speed * time",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "distanceKm",
+        "label": "Distance",
+        "unit": "km"
+      },
+      {
+        "decimals": 2,
+        "expression": "distanceKm / 1.60934",
+        "id": "distanceMi",
+        "label": "Distance",
+        "unit": "miles"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Physics",
+  "description": "Calculate how far you travel from your speed and time.",
+  "formulaText": "Distance = speed x time.",
+  "howItWorks": "Multiply your speed by the time travelled. At 60 km/h for 2 hours you cover 120 km.",
+  "id": "distance",
+  "inputs": [
+    {
+      "default": 60,
+      "id": "speed",
+      "label": "Speed",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "km/h"
+    },
+    {
+      "default": 2,
+      "id": "time",
+      "label": "Time",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "hours"
+    }
+  ],
+  "keywords": [
+    "distance",
+    "how far",
+    "speed time distance"
+  ],
+  "slug": "distance-calculator",
+  "title": "Distance Calculator",
+  "content": {
+    "intro": [
+      "Distance is how far you travel, and this Distance Calculator finds it from your speed and the time you keep moving. It is the tool to reach for when you know roughly how fast you will go and how long you have, but not how far that will take you.",
+      "Drivers use it to plan fuel stops, runners use it to design training routes, and travellers use it to judge whether a destination is reachable in a day. The result is shown in both kilometres and miles, so it works wherever you are. It also helps when comparing options: two routes with different speeds and times can be judged fairly once both distances are known."
+    ],
+    "howToUse": [
+      "Step 1: Enter your speed in kilometres per hour, for example 60 km/h for a steady drive on a main road.",
+      "Step 2: Enter the time you will travel in hours, using decimals for part-hours, such as 2.5 for two and a half hours.",
+      "Step 3: Read the distance in kilometres and miles. Adjust the speed or time to see how a faster pace or a longer trip changes the result.",
+      "Step 4: For a real journey, allow extra time for stops, since this calculation assumes you move at the same speed throughout.",
+      "Step 5: Try a second set of values to compare trips, such as a faster motorway route against a slower scenic road."
+    ],
+    "formula": [
+      "Distance is speed multiplied by time. At 60 km/h for 2 hours you cover 60 times 2, which is 120 kilometres. The formula only works when the units match: kilometres per hour with hours gives kilometres, and miles per hour with hours gives miles.",
+      "To convert the answer to miles, divide the kilometres by 1.60934. So 120 km is 74.56 miles, and 200 km is 124.27 miles. The calculator performs this conversion automatically, so you can read both figures at once. Remember that the speed in the formula is the average speed for the whole trip, not the fastest speed you reach at any moment."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Driving at 60 km/h for 2 hours",
+        "text": "A driver holds 60 km/h for 2 hours. Distance is 60 times 2, which is 120 km. In miles that is 120 divided by 1.60934, or 74.56 miles. This matches the familiar rule that an hour at 60 km/h covers 60 km. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — Driving at 80 km/h for 2.5 hours",
+        "text": "A driver holds 80 km/h for 2.5 hours. Distance is 80 times 2.5, which is 200 km, or 124.27 miles. If the driver stopped for 30 minutes, the moving time would be 2 hours and the distance would fall to 160 km, so breaks matter. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — Cycling at 25 km/h for 3 hours",
+        "text": "A cyclist rides at 25 km/h for 3 hours. Distance is 25 times 3, which is 75 km. In miles that is 75 divided by 1.60934, or 46.60 miles. A steady pace like this is a solid target for a weekend training ride. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What if my speed changes during the trip?",
+        "answer": "Use your average speed for the whole trip. If you drive fast on a motorway and slowly through towns, estimate the average across the journey. Splitting the trip into sections and adding the distances gives a more accurate total."
+      },
+      {
+        "question": "How do I enter 30 minutes as a time?",
+        "answer": "Divide the minutes by 60: 30 minutes is 0.5 hours, 15 minutes is 0.25 hours and 45 minutes is 0.75 hours. Add that decimal to the whole hours before entering the time."
+      },
+      {
+        "question": "Can I use miles per hour instead of km/h?",
+        "answer": "Enter the speed in km/h for the most direct result. To convert mph to km/h, multiply by 1.60934. For example, 50 mph is about 80.47 km/h, and at that speed for 2 hours you cover about 160.93 km."
+      },
+      {
+        "question": "Does the calculator include stops?",
+        "answer": "No. It assumes you move at the entered speed for the whole time. If you plan a 30-minute break, subtract it from the travel time first, or the distance will come out too high. The same conversion works in reverse: divide a distance in kilometres by 1.60934 to get the distance in miles."
+      }
+    ],
+    "tips": [
+      "Plan fuel and rest stops from the distance, not just the time: a 200 km stretch at 80 km/h takes 2.5 hours of driving, so schedule a break around the halfway mark. Runners can reverse the idea too, choosing a route distance first and then working out the time it will take at their usual pace."
+    ]
+  }
+}

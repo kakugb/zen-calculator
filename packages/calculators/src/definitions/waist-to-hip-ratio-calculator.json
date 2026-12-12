@@ -1,1 +1,113 @@
-{"id":"waist-to-hip-ratio","slug":"waist-to-hip-ratio-calculator","title":"Waist-to-Hip Ratio Calculator","description":"Calculate your waist-to-hip ratio (WHR) \u2014 a simple indicator of body fat distribution and health risk.","category":"Health","keywords":["waist to hip ratio","whr","body fat distribution"],"inputs":[{"id":"waist","label":"Waist circumference","type":"number","default":85,"min":1,"max":300,"unit":"cm"},{"id":"hip","label":"Hip circumference","type":"number","default":95,"min":1,"max":300,"unit":"cm"}],"calculation":{"type":"formula","expression":"waist / hip","outputs":[{"id":"whr","label":"Waist-to-hip ratio","decimals":2},{"id":"risk","label":"Health risk","decimals":2,"kind":"band","source":"whr","bands":[{"max":0.85,"label":"Low health risk"},{"max":0.95,"label":"Moderate risk"},{"max":null,"label":"High risk"}]}]},"formulaText":"WHR = Waist circumference / Hip circumference.","howItWorks":"Fat stored around the waist carries more health risk than fat around the hips. A ratio below 0.85 is generally low risk; above 0.95 is higher risk."}
+{
+  "id": "waist-to-hip-ratio",
+  "slug": "waist-to-hip-ratio-calculator",
+  "title": "Waist-to-Hip Ratio Calculator",
+  "description": "Calculate your waist-to-hip ratio (WHR) \u2014 a simple indicator of body fat distribution and health risk.",
+  "category": "Health",
+  "keywords": [
+    "waist to hip ratio",
+    "whr",
+    "body fat distribution"
+  ],
+  "inputs": [
+    {
+      "id": "waist",
+      "label": "Waist circumference",
+      "type": "number",
+      "default": 85,
+      "min": 1,
+      "max": 300,
+      "unit": "cm"
+    },
+    {
+      "id": "hip",
+      "label": "Hip circumference",
+      "type": "number",
+      "default": 95,
+      "min": 1,
+      "max": 300,
+      "unit": "cm"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "waist / hip",
+    "outputs": [
+      {
+        "id": "whr",
+        "label": "Waist-to-hip ratio",
+        "decimals": 2
+      },
+      {
+        "id": "risk",
+        "label": "Health risk",
+        "decimals": 2,
+        "kind": "band",
+        "source": "whr",
+        "bands": [
+          {
+            "max": 0.85,
+            "label": "Low health risk"
+          },
+          {
+            "max": 0.95,
+            "label": "Moderate risk"
+          },
+          {
+            "max": null,
+            "label": "High risk"
+          }
+        ]
+      }
+    ]
+  },
+  "formulaText": "WHR = Waist circumference / Hip circumference.",
+  "howItWorks": "Fat stored around the waist carries more health risk than fat around the hips. A ratio below 0.85 is generally low risk; above 0.95 is higher risk.",
+  "content": {
+    "intro": [
+      "Waist-to-hip ratio, or WHR, is a simple number that says something weight alone cannot: where your body stores its fat. Fat carried around the waist, near the organs, is linked to a higher risk of heart disease and type 2 diabetes than fat carried around the hips and thighs.",
+      "All you need is a tape measure. Divide your waist circumference by your hip circumference and you get a ratio \u2014 below 0.85 is generally considered low risk, 0.85 to 0.95 is moderate risk, and above 0.95 is higher risk. It is a quick, free check that complements BMI nicely."
+    ],
+    "howToUse": [
+      "Step 1: Measure your waist at its narrowest point, usually just above the belly button. Breathe out naturally and keep the tape level.",
+      "Step 2: Measure your hips at their widest point, usually around the buttocks, with the tape level.",
+      "Step 3: Enter both measurements in centimetres. Both should use the same unit.",
+      "Step 4: Read your ratio and its risk band. A lower ratio means more of your fat sits around the hips than the waist."
+    ],
+    "formula": [
+      "The formula is a single division: WHR = waist circumference / hip circumference. If your waist is 85 cm and your hips are 95 cm, the ratio is 85 / 95 = 0.89. Because it is a ratio, it has no unit \u2014 it works with centimetres, inches or any other unit, as long as both measurements use the same one.",
+      "The risk bands used here are below 0.85 for low health risk, 0.85 to 0.95 for moderate risk, and above 0.95 for high risk. These are general guides originally based on studies of men, and some health bodies use slightly lower thresholds for women \u2014 roughly 0.80 and 0.85. The trend over time matters as much as the single number."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A ratio of 0.89",
+        "text": "A person with a waist of 85 cm and hips of 95 cm has a ratio of 85 / 95 = 0.89. That falls in the moderate risk band of 0.85 to 0.95, suggesting that some fat is carried around the waist and that losing a few centimetres there would be a sensible goal."
+      },
+      {
+        "title": "Example 2 \u2014 A ratio of 0.78",
+        "text": "A person with a waist of 78 cm and hips of 100 cm has a ratio of 78 / 100 = 0.78. That is below 0.85, so it falls in the low health risk band. Fat is carried more around the hips than the waist, which is the pattern linked with lower health risk."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a healthy waist-to-hip ratio?",
+        "answer": "Below 0.85 is generally considered low risk, 0.85 to 0.95 is moderate risk and above 0.95 is higher risk. Some guidelines use lower cut-offs for women, around 0.80 and 0.85. Whatever the exact threshold, a falling ratio over time is a good sign."
+      },
+      {
+        "question": "Is WHR better than BMI?",
+        "answer": "It answers a different question. BMI tells you about total weight for your height, while WHR tells you about fat distribution. Used together they give a fuller picture than either alone \u2014 a person can have a healthy BMI but a high WHR, or the reverse."
+      },
+      {
+        "question": "How do I measure my waist correctly?",
+        "answer": "Stand relaxed, breathe out naturally and place the tape at the narrowest point of your torso, usually just above the belly button. Keep the tape level, snug but not tight, and do not pull your stomach in. Measure twice and average the results."
+      },
+      {
+        "question": "Can I reduce my waist-to-hip ratio?",
+        "answer": "Yes, mainly by losing abdominal fat through a calorie deficit, regular exercise and less alcohol, and by building muscle in the hips and legs. Spot reduction does not work \u2014 the body loses fat from all over, and the waist usually shrinks as overall body fat falls."
+      }
+    ],
+    "tips": [
+      "Measure monthly, at the same time of day and in the same way, and track the trend rather than a single reading. Even a fall of 0.02 or 0.03 in your ratio is meaningful progress, and it usually goes hand in hand with a smaller waist and better blood sugar and blood pressure."
+    ]
+  }
+}

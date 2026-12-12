@@ -1,1 +1,100 @@
-{"calculation":{"expression":"2 * 3.14159265358979 * radius","outputs":[{"decimals":2,"id":"circumference","label":"Circumference"},{"decimals":2,"expression":"3.14159265358979 * pow(radius, 2)","id":"area","label":"Area"},{"decimals":2,"expression":"radius * 2","id":"diameter","label":"Diameter"}],"type":"formula"},"category":"Math","description":"Find the circumference, area and diameter of a circle from its radius.","formulaText":"Circumference = 2 x pi x r","howItWorks":"The circumference is the distance around a circle. It equals two times pi times the radius — or pi times the diameter.","id":"circumference","inputs":[{"default":5,"id":"radius","label":"Radius","max":1000000,"min":0,"type":"number","unit":""}],"keywords":["circumference","circle perimeter","pi d"],"slug":"circumference-calculator","title":"Circumference Calculator"}
+{
+  "calculation": {
+    "expression": "2 * 3.14159265358979 * radius",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "circumference",
+        "label": "Circumference"
+      },
+      {
+        "decimals": 2,
+        "expression": "3.14159265358979 * pow(radius, 2)",
+        "id": "area",
+        "label": "Area"
+      },
+      {
+        "decimals": 2,
+        "expression": "radius * 2",
+        "id": "diameter",
+        "label": "Diameter"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Find the circumference, area and diameter of a circle from its radius.",
+  "formulaText": "Circumference = 2 x pi x r",
+  "howItWorks": "The circumference is the distance around a circle. It equals two times pi times the radius — or pi times the diameter.",
+  "id": "circumference",
+  "inputs": [
+    {
+      "default": 5,
+      "id": "radius",
+      "label": "Radius",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "circumference",
+    "circle perimeter",
+    "pi d"
+  ],
+  "slug": "circumference-calculator",
+  "title": "Circumference Calculator",
+  "content": {
+    "intro": [
+      "The circumference is the distance all the way around a circle, the length you would walk if you followed its edge. It is the circular equivalent of a perimeter, and it appears whenever you need a belt, a fence around a round pool, or the distance a wheel travels in one turn.",
+      "This calculator finds the circumference from the radius, and also gives the area and the diameter. Enter the radius and all three values appear at once, each to two decimal places, so one input answers the three most common circle questions. From measuring a tree trunk with a tape to sizing a belt for a machine, the circumference is the number you actually need."
+    ],
+    "howToUse": [
+      "Step 1: Enter the radius, the distance from the centre of the circle to its edge.",
+      "Step 2: Read the circumference, the distance around the circle.",
+      "Step 3: Read the area and the diameter shown underneath.",
+      "Step 4: If you only know the diameter, halve it to get the radius before entering it.",
+      "Step 5: Sense-check the circumference: it should be a little more than six times the radius, since 2 times pi is about 6.28, and it must be shorter than the perimeter of the square drawn around the circle."
+    ],
+    "formula": [
+      "The circumference equals 2 times pi times the radius, written C equals 2 pi r. Pi is about 3.14159. For a radius of 5, that is 2 times 3.14159 times 5, which is 31.42. The same result comes from pi times the diameter, since the diameter is twice the radius.",
+      "The area uses the same radius: pi times the radius squared. For a radius of 5, that is pi times 25, which is 78.54 square units. The diameter is simply twice the radius, so for a radius of 5 it is 10."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Radius 5",
+        "text": "Find the circumference of a circle with radius 5. Multiply 2 by pi and by 5, which gives 31.42. The circumference is 31.42 units, the area is pi times 25, which is 78.54 square units, and the diameter is 10. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Radius 7",
+        "text": "Find the circumference of a circle with radius 7. Multiply 2 by pi and by 7, which gives 43.98. The circumference is 43.98 units, the area is pi times 49, which is 153.94 square units, and the diameter is 14. A wheel this size rolls 43.98 units per turn. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Radius 2",
+        "text": "Find the circumference of a circle with radius 2. Multiply 2 by pi and by 2, which gives 12.57. The circumference is 12.57 units, the area is pi times 4, which is also 12.57 square units, and the diameter is 4. Radius 2 is the one size where the two numbers match. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between circumference and perimeter?",
+        "answer": "They are the same idea: the distance around a shape. Perimeter is the general word, used for polygons, while circumference is the special name for the distance around a circle. Both are measured in ordinary length units, which is worth remembering."
+      },
+      {
+        "question": "How far does a wheel travel in one turn?",
+        "answer": "Exactly one circumference. A wheel with radius 5 travels 31.42 units per revolution, so after 10 turns it has covered 314.2 units. That is how odometers convert wheel rotations into distance travelled. Two turns cover twice the circumference, and so on."
+      },
+      {
+        "question": "Can I use the diameter instead of the radius?",
+        "answer": "Yes. The circumference equals pi times the diameter, which is the same formula, since the diameter is twice the radius. If the diameter is 10, the circumference is pi times 10, which is 31.42. Halving the diameter first also works if you prefer using the radius."
+      },
+      {
+        "question": "Why does pi appear in the formula?",
+        "answer": "Pi is defined as the ratio of a circle's circumference to its diameter, so it is built into every circle. That ratio is the same, about 3.14159, for every circle, big or small, which is what makes the formula work."
+      }
+    ],
+    "tips": [
+      "Remember that circumference grows in step with the radius, while area grows with its square: doubling the radius doubles the circumference but quadruples the area. For fencing or edging, add a little extra to the circumference for joins and waste. Always keep the radius and circumference in the same units."
+    ]
+  }
+}

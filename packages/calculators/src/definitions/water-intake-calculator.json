@@ -1,1 +1,119 @@
-{"calculation":{"expression":"weight * activity","outputs":[{"decimals":0,"id":"ml","label":"Daily water","unit":"ml"},{"decimals":2,"expression":"ml / 1000","id":"liters","label":"Daily water","unit":"liters"},{"decimals":1,"expression":"ml / 250","id":"glasses","label":"Glasses (250 ml each)","unit":"glasses"}],"type":"formula"},"category":"Health","description":"Find out how much water you should drink each day based on your body weight and activity level.","formulaText":"Daily water (ml) = weight (kg) x 30–40 ml, depending on activity.","howItWorks":"A common guideline is 30–40 ml of water per kilogram of body weight per day. You need more in hot weather or with intense exercise, and some water comes from food.","id":"water-intake","inputs":[{"default":70,"id":"weight","label":"Weight","max":500,"min":1,"type":"number","unit":"kg"},{"default":35,"id":"activity","label":"Activity level","options":[{"label":"Low activity","value":30},{"label":"Moderate activity","value":35},{"label":"High activity / hot climate","value":40}],"type":"select"}],"keywords":["water intake","how much water","hydration","daily water"],"slug":"water-intake-calculator","title":"Water Intake Calculator"}
+{
+  "calculation": {
+    "expression": "weight * activity",
+    "outputs": [
+      {
+        "decimals": 0,
+        "id": "ml",
+        "label": "Daily water",
+        "unit": "ml"
+      },
+      {
+        "decimals": 2,
+        "expression": "ml / 1000",
+        "id": "liters",
+        "label": "Daily water",
+        "unit": "liters"
+      },
+      {
+        "decimals": 1,
+        "expression": "ml / 250",
+        "id": "glasses",
+        "label": "Glasses (250 ml each)",
+        "unit": "glasses"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Find out how much water you should drink each day based on your body weight and activity level.",
+  "formulaText": "Daily water (ml) = weight (kg) x 30\u201340 ml, depending on activity.",
+  "howItWorks": "A common guideline is 30\u201340 ml of water per kilogram of body weight per day. You need more in hot weather or with intense exercise, and some water comes from food.",
+  "id": "water-intake",
+  "inputs": [
+    {
+      "default": 70,
+      "id": "weight",
+      "label": "Weight",
+      "max": 500,
+      "min": 1,
+      "type": "number",
+      "unit": "kg"
+    },
+    {
+      "default": 35,
+      "id": "activity",
+      "label": "Activity level",
+      "options": [
+        {
+          "label": "Low activity",
+          "value": 30
+        },
+        {
+          "label": "Moderate activity",
+          "value": 35
+        },
+        {
+          "label": "High activity / hot climate",
+          "value": 40
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "water intake",
+    "how much water",
+    "hydration",
+    "daily water"
+  ],
+  "slug": "water-intake-calculator",
+  "title": "Water Intake Calculator",
+  "content": {
+    "intro": [
+      "Water makes up about sixty percent of your body, and every system in it \u2014 from your brain to your kidneys \u2014 depends on staying hydrated. Yet most people guess how much to drink, and the old advice of eight glasses a day is only a rough average that ignores body size, activity and climate.",
+      "This calculator personalises the guideline: it multiplies your body weight by 30 to 40 millilitres per kilogram, depending on how active you are. A heavier, very active person in a hot climate needs considerably more water than a lighter, sedentary person in a cool one."
+    ],
+    "howToUse": [
+      "Step 1: Enter your weight in kilograms.",
+      "Step 2: Choose your activity level \u2014 low, moderate, or high activity and hot climate.",
+      "Step 3: Read your daily water target in millilitres, litres and 250 ml glasses, so you can picture it as bottles or cups.",
+      "Step 4: Spread the amount through the day rather than drinking it all at once, and remember that food and other drinks contribute too."
+    ],
+    "formula": [
+      "The formula is simple: daily water in millilitres equals your weight in kilograms multiplied by a factor for your activity level. Low activity uses 30 ml per kilogram, moderate activity uses 35 ml, and high activity or a hot climate uses 40 ml per kilogram.",
+      "The factor reflects that active people lose more water through sweat, and heat increases sweat further. The result is an estimate for total water intake, and roughly a fifth of it normally comes from food, so the amount you need to drink is slightly less than the headline number."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 70 kg moderately active person",
+        "text": "A person weighing 70 kg with moderate activity uses a factor of 35 ml per kilogram. So 70 x 35 = 2,450 ml, which is 2.45 litres, or 2,450 divided by 250 = 9.8 glasses of water a day."
+      },
+      {
+        "title": "Example 2 \u2014 An 80 kg highly active person",
+        "text": "A person weighing 80 kg who is highly active or lives in a hot climate uses a factor of 40 ml per kilogram. So 80 x 40 = 3,200 ml, which is 3.20 litres, or 3,200 divided by 250 = 12.8 glasses of water a day."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does tea, coffee or juice count towards my water intake?",
+        "answer": "Mostly, yes. Tea, coffee, milk and juice all contribute fluid, and food itself supplies about a fifth of daily water. Plain water is still the best choice because it has no sugar or caffeine, but other drinks do count towards the total."
+      },
+      {
+        "question": "Can I drink too much water?",
+        "answer": "Yes, though it is rare. Drinking far more than you need in a short time can dilute the sodium in your blood, a condition called hyponatraemia. Spreading your intake through the day and drinking to thirst during exercise is the safe approach for most people."
+      },
+      {
+        "question": "Do I need more water when I exercise?",
+        "answer": "Yes. An hour of hard exercise can cost you half a litre to over a litre of sweat. Drink before, during and after exercise, and in hot weather or long sessions, consider a drink with electrolytes to replace the salts you lose."
+      },
+      {
+        "question": "Why does the calculator ask for my weight?",
+        "answer": "Larger bodies hold more water and lose more of it, so their needs are higher. A 50 kg person and a 100 kg person drinking the same amount would be very differently hydrated, which is why a one-size-fits-all number like eight glasses is only a rough guide."
+      }
+    ],
+    "tips": [
+      "Keep a reusable bottle at your desk or in your bag and refill it through the day \u2014 it is far easier to reach a target when you can see your progress. Pale yellow urine is a handy everyday check that you are drinking enough."
+    ]
+  }
+}

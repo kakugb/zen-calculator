@@ -1,1 +1,169 @@
-{"id":"weight-converter","slug":"weight-converter","title":"Weight Converter","description":"Convert between kilograms, grams, pounds, ounces, stones and tonnes instantly.","category":"Everyday Life","keywords":["weight converter","kg to lbs","pounds to kg"],"inputs":[{"id":"value","label":"Value","type":"number","default":1,"min":0,"max":1000000000,"unit":""},{"id":"fromUnit","label":"From","type":"select","default":"kg","options":[{"value":"kg","label":"Kilograms"},{"value":"g","label":"Grams"},{"value":"lb","label":"Pounds"},{"value":"oz","label":"Ounces"},{"value":"st","label":"Stones"},{"value":"t","label":"Tonnes"}]},{"id":"toUnit","label":"To","type":"select","default":"lb","options":[{"value":"kg","label":"Kilograms"},{"value":"g","label":"Grams"},{"value":"lb","label":"Pounds"},{"value":"oz","label":"Ounces"},{"value":"st","label":"Stones"},{"value":"t","label":"Tonnes"}]}],"calculation":{"type":"unit-conversion","units":{"kg":{"label":"Kilograms","factor":1},"g":{"label":"Grams","factor":0.001},"lb":{"label":"Pounds","factor":0.45359237},"oz":{"label":"Ounces","factor":0.0283495231},"st":{"label":"Stones","factor":6.35029},"t":{"label":"Tonnes","factor":1000}}},"formulaText":"Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.","howItWorks":"Every unit is converted through kilograms first. For example, 1 pound = 0.45359237 kg."}
+{
+  "id": "weight-converter",
+  "slug": "weight-converter",
+  "title": "Weight Converter",
+  "description": "Convert between kilograms, grams, pounds, ounces, stones and tonnes instantly.",
+  "category": "Everyday Life",
+  "keywords": [
+    "weight converter",
+    "kg to lbs",
+    "pounds to kg"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Value",
+      "type": "number",
+      "default": 1,
+      "min": 0,
+      "max": 1000000000,
+      "unit": ""
+    },
+    {
+      "id": "fromUnit",
+      "label": "From",
+      "type": "select",
+      "default": "kg",
+      "options": [
+        {
+          "value": "kg",
+          "label": "Kilograms"
+        },
+        {
+          "value": "g",
+          "label": "Grams"
+        },
+        {
+          "value": "lb",
+          "label": "Pounds"
+        },
+        {
+          "value": "oz",
+          "label": "Ounces"
+        },
+        {
+          "value": "st",
+          "label": "Stones"
+        },
+        {
+          "value": "t",
+          "label": "Tonnes"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "To",
+      "type": "select",
+      "default": "lb",
+      "options": [
+        {
+          "value": "kg",
+          "label": "Kilograms"
+        },
+        {
+          "value": "g",
+          "label": "Grams"
+        },
+        {
+          "value": "lb",
+          "label": "Pounds"
+        },
+        {
+          "value": "oz",
+          "label": "Ounces"
+        },
+        {
+          "value": "st",
+          "label": "Stones"
+        },
+        {
+          "value": "t",
+          "label": "Tonnes"
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "type": "unit-conversion",
+    "units": {
+      "kg": {
+        "label": "Kilograms",
+        "factor": 1
+      },
+      "g": {
+        "label": "Grams",
+        "factor": 0.001
+      },
+      "lb": {
+        "label": "Pounds",
+        "factor": 0.45359237
+      },
+      "oz": {
+        "label": "Ounces",
+        "factor": 0.0283495231
+      },
+      "st": {
+        "label": "Stones",
+        "factor": 6.35029
+      },
+      "t": {
+        "label": "Tonnes",
+        "factor": 1000
+      }
+    }
+  },
+  "formulaText": "Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.",
+  "howItWorks": "Every unit is converted through kilograms first. For example, 1 pound = 0.45359237 kg.",
+  "content": {
+    "intro": [
+      "Weight is measured in different units around the world, and the numbers are not easy to convert in your head. A recipe in grams, a gym weight in pounds, a parcel in kilograms and a person's weight in stones all need the same skill: moving accurately between units. A weight converter does that instantly and exactly.",
+      "This converter handles kilograms, grams, pounds, ounces, stones and tonnes, converting through kilograms as the base unit. It is useful for cooking, travel, fitness, postage and science, wherever a weight appears in an unfamiliar unit."
+    ],
+    "howToUse": [
+      "Step 1: Enter the weight value you want to convert.",
+      "Step 2: Choose the unit it is currently in, such as kilograms, pounds or stones.",
+      "Step 3: Choose the unit you want to convert to.",
+      "Step 4: Read the converted result. You can swap the units to convert back and check the answer."
+    ],
+    "formula": [
+      "Every conversion goes through kilograms first. Each unit has a fixed factor, which is how many kilograms one unit equals: 1 kilogram is 1 kg, 1 gram is 0.001 kg, 1 pound is 0.45359237 kg, 1 ounce is 0.0283495231 kg, 1 stone is 6.35029 kg, and 1 tonne is 1,000 kg.",
+      "The formula is: result = value x from-factor / to-factor. To convert 70 kilograms to pounds, multiply 70 by 1 and divide by 0.45359237, giving 70 / 0.45359237 = 154.32 pounds. Converting back works the same way, so 154.32 pounds times 0.45359237 gives 70 kilograms again."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 70 kg to pounds",
+        "text": "A person weighing 70 kilograms wants the figure in pounds. Using the factor 1 pound = 0.45359237 kg, the conversion is 70 / 0.45359237 = 154.32 pounds. So 70 kg is about 154.32 lb, a useful check when a gym or a health form asks for pounds."
+      },
+      {
+        "title": "Example 2 \u2014 10 lb to kilograms",
+        "text": "A bag of flour weighing 10 pounds converts to kilograms by multiplying by the pound factor: 10 x 0.45359237 = 4.54 kg. That is why a 10 lb bag and a 4.5 kg bag on a supermarket shelf are almost the same weight."
+      },
+      {
+        "title": "Example 3 \u2014 5 stones to kilograms, and 16 ounces to pounds",
+        "text": "A weight of 5 stones is 5 x 6.35029 = 31.75 kilograms. And 16 ounces is exactly 1 pound, because 16 x 0.0283495231 = 0.45359237 kg, which divided by the pound factor 0.45359237 gives 1 pound. There are 16 ounces in every pound."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many pounds are in a kilogram?",
+        "answer": "There are 2.20462 pounds in one kilogram. Multiply kilograms by 2.20462 to get pounds, or divide pounds by 2.20462 to get kilograms."
+      },
+      {
+        "question": "How many grams are in an ounce?",
+        "answer": "One ounce is 28.35 grams, because 0.0283495231 kg is 28.3495231 grams. A 100 gram bar of chocolate is therefore about 3.53 ounces."
+      },
+      {
+        "question": "What is a stone?",
+        "answer": "A stone is a British unit equal to 14 pounds, or 6.35029 kilograms. Body weight in the UK is often given in stones and pounds, such as 11 stone 4 pounds."
+      },
+      {
+        "question": "How many kilograms are in a tonne?",
+        "answer": "One tonne is exactly 1,000 kilograms. It is the metric tonne, used worldwide for vehicles, freight and industrial weights."
+      }
+    ],
+    "tips": [
+      "For quick estimates, remember that 1 kg is about 2.2 lb and 1 lb is about 0.45 kg, but use the converter for exact figures when accuracy matters, such as medicine doses, postage or competition weigh-ins. Always check whether a pound figure is the avoirdupois pound used here, not a troy pound."
+    ]
+  }
+}

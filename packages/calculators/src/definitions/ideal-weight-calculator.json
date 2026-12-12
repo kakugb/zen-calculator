@@ -1,1 +1,114 @@
-{"calculation":{"expression":"if(gender == 'male', 50 + 2.3 * (height / 2.54 - 60), 45.5 + 2.3 * (height / 2.54 - 60))","outputs":[{"decimals":1,"id":"idealWeight","label":"Ideal weight (Devine)","unit":"kg"},{"decimals":1,"expression":"18.5 * ((height / 100) * (height / 100))","id":"lowEnd","label":"Healthy range — low (BMI 18.5)","unit":"kg"},{"decimals":1,"expression":"24.9 * ((height / 100) * (height / 100))","id":"highEnd","label":"Healthy range — high (BMI 24.9)","unit":"kg"}],"type":"formula"},"category":"Health","description":"Find your ideal body weight range using the Devine formula and a healthy BMI range for your height.","formulaText":"Devine: men 50 kg + 2.3 kg per inch over 5 ft; women 45.5 kg + 2.3 kg per inch over 5 ft.","howItWorks":"The Devine formula gives a single ideal weight for your height and gender. The healthy range comes from the BMI range 18.5–24.9, which suits most adults better than a single number.","id":"ideal-weight","inputs":[{"default":"male","id":"gender","label":"Gender","options":[{"label":"Male","value":"male"},{"label":"Female","value":"female"}],"type":"select"},{"default":175,"id":"height","label":"Height","max":300,"min":50,"type":"number","unit":"cm"}],"keywords":["ideal weight","healthy weight","devine formula"],"slug":"ideal-weight-calculator","title":"Ideal Weight Calculator"}
+{
+  "calculation": {
+    "expression": "if(gender == 'male', 50 + 2.3 * (height / 2.54 - 60), 45.5 + 2.3 * (height / 2.54 - 60))",
+    "outputs": [
+      {
+        "decimals": 1,
+        "id": "idealWeight",
+        "label": "Ideal weight (Devine)",
+        "unit": "kg"
+      },
+      {
+        "decimals": 1,
+        "expression": "18.5 * ((height / 100) * (height / 100))",
+        "id": "lowEnd",
+        "label": "Healthy range \u2014 low (BMI 18.5)",
+        "unit": "kg"
+      },
+      {
+        "decimals": 1,
+        "expression": "24.9 * ((height / 100) * (height / 100))",
+        "id": "highEnd",
+        "label": "Healthy range \u2014 high (BMI 24.9)",
+        "unit": "kg"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Find your ideal body weight range using the Devine formula and a healthy BMI range for your height.",
+  "formulaText": "Devine: men 50 kg + 2.3 kg per inch over 5 ft; women 45.5 kg + 2.3 kg per inch over 5 ft.",
+  "howItWorks": "The Devine formula gives a single ideal weight for your height and gender. The healthy range comes from the BMI range 18.5\u201324.9, which suits most adults better than a single number.",
+  "id": "ideal-weight",
+  "inputs": [
+    {
+      "default": "male",
+      "id": "gender",
+      "label": "Gender",
+      "options": [
+        {
+          "label": "Male",
+          "value": "male"
+        },
+        {
+          "label": "Female",
+          "value": "female"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": 175,
+      "id": "height",
+      "label": "Height",
+      "max": 300,
+      "min": 50,
+      "type": "number",
+      "unit": "cm"
+    }
+  ],
+  "keywords": [
+    "ideal weight",
+    "healthy weight",
+    "devine formula"
+  ],
+  "slug": "ideal-weight-calculator",
+  "title": "Ideal Weight Calculator",
+  "content": {
+    "intro": [
+      "Ideal weight is a simple idea with a complicated reality: there is no single perfect weight for a person, only a range that suits their height, build and health. This calculator gives you two views \u2014 a single target from the Devine formula and a healthy range based on BMI \u2014 so you can aim for a band rather than a magic number.",
+      "The Devine formula dates from the 1970s, when it was created to help doctors dose medicines. It remains popular because it is easy to understand, while the BMI-based range of 18.5 to 24.9 reflects the weight range linked with the lowest health risks for most adults."
+    ],
+    "howToUse": [
+      "Step 1: Select your gender, since the Devine formula starts from a different base weight for men and women.",
+      "Step 2: Enter your height in centimetres. The formula converts it to inches internally, because it was written in imperial units.",
+      "Step 3: Read your ideal weight from the Devine formula, shown in kilograms to one decimal place.",
+      "Step 4: Look at the healthy range as well \u2014 the weights that would put your BMI between 18.5 and 24.9. Most people find a range more useful than a single number."
+    ],
+    "formula": [
+      "The Devine formula starts from a base weight at five feet tall: 50 kg for men and 45.5 kg for women. For every inch above five feet, it adds 2.3 kg. In symbols, for men: ideal weight = 50 + 2.3 x (height in inches - 60), and for women the base is 45.5 kg.",
+      "The healthy range comes from BMI instead. The low end is 18.5 x height in metres squared, and the high end is 24.9 x height in metres squared. This range usually spans several kilograms, which is realistic \u2014 a healthy weight depends on muscle, bone structure and age as well as height."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 175 cm man",
+        "text": "A man who is 175 cm tall is about 68.9 inches, which is 8.9 inches above five feet. The Devine formula gives 50 + 2.3 x 8.9 = 70.5 kg. His healthy BMI range is 18.5 x 1.75 squared = 56.7 kg up to 24.9 x 1.75 squared = 76.3 kg."
+      },
+      {
+        "title": "Example 2 \u2014 A 165 cm woman",
+        "text": "A woman who is 165 cm tall is about 65.0 inches, which is 5.0 inches above five feet. The Devine formula gives 45.5 + 2.3 x 5.0 = 56.9 kg. Her healthy BMI range is 18.5 x 1.65 squared = 50.4 kg up to 24.9 x 1.65 squared = 67.8 kg."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Devine formula still used today?",
+        "answer": "Yes, mainly in medicine for drug dosing, where a standard reference weight is needed. For personal health goals, the BMI-based healthy range is usually more useful, because it accepts that a range of weights can be healthy for one height."
+      },
+      {
+        "question": "What if my weight is above the ideal range?",
+        "answer": "Being above the range does not automatically mean you are unhealthy, especially if you carry a lot of muscle. Look at your BMI, waist size and activity level together, and talk to a healthcare professional before setting a weight-loss target."
+      },
+      {
+        "question": "Does ideal weight change with age?",
+        "answer": "The Devine formula does not include age, but in practice a slightly higher weight is common and often acceptable in older adults. Muscle loss with age also matters, so strength and mobility count at least as much as the number on the scales."
+      },
+      {
+        "question": "Why is there a range, not one number?",
+        "answer": "People of the same height have different bone structures, muscle mass and body shapes, so a single ideal weight would be misleading. A range of several kilograms reflects that natural variation and gives you a realistic target to aim for."
+      }
+    ],
+    "tips": [
+      "Aim for the healthy range rather than the single Devine number, and remember that how you feel, how you move and your blood pressure and blood sugar matter more than hitting an exact weight. If you are working towards a target, losing half a kilogram a week is a steady, sustainable pace."
+    ]
+  }
+}

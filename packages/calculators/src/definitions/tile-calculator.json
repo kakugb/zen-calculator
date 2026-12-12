@@ -1,1 +1,114 @@
-{"calculation":{"expression":"area / tileArea","outputs":[{"decimals":0,"id":"tiles","label":"Tiles needed (exact)","unit":"tiles"},{"decimals":0,"expression":"ceil(tiles * (1 + waste / 100))","id":"tilesWithWaste","label":"Tiles to buy (with waste)","unit":"tiles"}],"type":"formula"},"category":"Construction","description":"Calculate how many tiles you need for a floor, including extra for cuts and waste.","formulaText":"Tiles = floor area / area of one tile, plus a waste percentage.","howItWorks":"Divide the floor area by the area of one tile. Add 10% extra for a simple layout (more for diagonal patterns) to cover cuts and breakage.","id":"tile","inputs":[{"default":120,"id":"area","label":"Floor area","max":1000000,"min":0,"type":"number","unit":"sq ft"},{"default":1,"id":"tileArea","label":"Area of one tile","max":10000,"min":0,"type":"number","unit":"sq ft"},{"default":10,"id":"waste","label":"Extra for waste/cuts","max":50,"min":0,"type":"number","unit":"%"}],"keywords":["tile","tiles needed","floor tiles","tiling"],"slug":"tile-calculator","title":"Tile Calculator"}
+{
+  "calculation": {
+    "expression": "area / tileArea",
+    "outputs": [
+      {
+        "decimals": 0,
+        "id": "tiles",
+        "label": "Tiles needed (exact)",
+        "unit": "tiles"
+      },
+      {
+        "decimals": 0,
+        "expression": "ceil(tiles * (1 + waste / 100))",
+        "id": "tilesWithWaste",
+        "label": "Tiles to buy (with waste)",
+        "unit": "tiles"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Construction",
+  "description": "Calculate how many tiles you need for a floor, including extra for cuts and waste.",
+  "formulaText": "Tiles = floor area / area of one tile, plus a waste percentage.",
+  "howItWorks": "Divide the floor area by the area of one tile. Add 10% extra for a simple layout (more for diagonal patterns) to cover cuts and breakage.",
+  "id": "tile",
+  "inputs": [
+    {
+      "default": 120,
+      "id": "area",
+      "label": "Floor area",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "sq ft"
+    },
+    {
+      "default": 1,
+      "id": "tileArea",
+      "label": "Area of one tile",
+      "max": 10000,
+      "min": 0,
+      "type": "number",
+      "unit": "sq ft"
+    },
+    {
+      "default": 10,
+      "id": "waste",
+      "label": "Extra for waste/cuts",
+      "max": 50,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    }
+  ],
+  "keywords": [
+    "tile",
+    "tiles needed",
+    "floor tiles",
+    "tiling"
+  ],
+  "slug": "tile-calculator",
+  "title": "Tile Calculator",
+  "content": {
+    "intro": [
+      "Tiling a floor starts with a simple question: how many tiles do I need? Get it wrong and you either run out mid-job, with the risk that a new batch is a slightly different shade, or you end up with boxes of expensive tiles you will never use. A tile calculator gives you an exact count plus a sensible allowance for cuts and breakage.",
+      "This calculator divides your floor area by the area of one tile, then adds your chosen waste percentage. The result tells you the exact number of tiles and the number to buy, so you can order with confidence whether you are tiling a bathroom, a kitchen or a whole house."
+    ],
+    "howToUse": [
+      "Step 1: Measure the floor area in square feet. For a rectangular room, multiply length by width; for an odd shape, split it into rectangles and add the areas together.",
+      "Step 2: Work out the area of one tile in square feet. A 12 inch by 12 inch tile covers 1 square foot, while a 6 inch by 6 inch tile covers 0.25 square feet.",
+      "Step 3: Enter the floor area, the area of one tile, and your waste percentage. Ten percent is standard for a straight layout.",
+      "Step 4: Buy the 'tiles to buy' number, which already includes the waste allowance, rounded up to whole tiles."
+    ],
+    "formula": [
+      "The exact number of tiles is the floor area divided by the area of one tile: Tiles = floor area / tile area. A 120 square foot floor with tiles of 1 square foot each needs exactly 120 tiles. The area of one tile is its length times its width, both measured in feet, so a 12 inch by 12 inch tile is 1 foot by 1 foot, or 1 square foot.",
+      "Tiles are cut at edges and around fixtures, and some break, so a waste allowance is added: Tiles to buy = ceil(tiles x (1 + waste / 100)). With 10 percent waste, 120 tiles becomes 120 x 1.10 = 132 tiles. Diagonal layouts need more waste, usually 15 to 20 percent."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 120 sq ft bathroom, 1 sq ft tiles, 10% waste",
+        "text": "A bathroom floor of 120 square feet uses tiles that each cover 1 square foot. The exact count is 120 / 1 = 120 tiles. Adding 10 percent waste gives 120 x 1.10 = 132 tiles to buy, which covers cuts around the bath and toilet plus a few spares."
+      },
+      {
+        "title": "Example 2 \u2014 A 200 sq ft kitchen, 0.5 sq ft tiles, 15% waste",
+        "text": "A kitchen floor of 200 square feet uses tiles of 0.5 square feet each, laid diagonally. The exact count is 200 / 0.5 = 400 tiles. With 15 percent waste for the diagonal pattern, you need 400 x 1.15 = 460 tiles to buy."
+      },
+      {
+        "title": "Example 3 \u2014 A 90 sq ft hallway, 2 sq ft tiles, 10% waste",
+        "text": "A hallway of 90 square feet uses large tiles of 2 square feet each. The exact count is 90 / 2 = 45 tiles. Adding 10 percent waste gives 45 x 1.10 = 49.5, rounded up to 50 tiles to buy."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much waste should I allow for tiles?",
+        "answer": "Allow 10 percent for a straight grid layout. For diagonal layouts, herringbone patterns or rooms with many corners, allow 15 to 20 percent, because far more tiles need cutting."
+      },
+      {
+        "question": "How do I work out the area of one tile?",
+        "answer": "Multiply the tile's length by its width in feet. A 12 inch by 12 inch tile is 1 square foot, a 6 inch by 6 inch tile is 0.25 square feet, and an 18 inch by 18 inch tile is 2.25 square feet."
+      },
+      {
+        "question": "Why buy spare tiles?",
+        "answer": "Tiles from a later production batch can differ slightly in shade, and a tile may crack years later. Keeping a few spares from the same batch lets you replace one tile invisibly."
+      },
+      {
+        "question": "Does the calculator include grout gaps?",
+        "answer": "No, it divides the floor area by the tile area directly. Grout gaps are tiny compared with the tile, and the waste allowance more than covers them."
+      }
+    ],
+    "tips": [
+      "Buy all your tiles at once from the same batch, and check the batch number on every box before you leave the store. Lay a dry run of tiles before mixing any adhesive, so you can plan the cuts and avoid a sliver of tile along the most visible wall."
+    ]
+  }
+}

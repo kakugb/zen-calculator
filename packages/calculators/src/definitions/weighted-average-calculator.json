@@ -1,1 +1,132 @@
-{"id":"weighted-average","slug":"weighted-average-calculator","title":"Weighted Average Calculator","description":"Calculate a weighted average where each value counts according to its weight.","category":"Statistics","keywords":["weighted average","weighted mean"],"inputs":[{"id":"score1","label":"Value 1","type":"number","default":90,"min":0,"max":1000000,"unit":""},{"id":"weight1","label":"Weight 1","type":"number","default":30,"min":0,"max":1000000,"unit":""},{"id":"score2","label":"Value 2","type":"number","default":80,"min":0,"max":1000000,"unit":""},{"id":"weight2","label":"Weight 2","type":"number","default":30,"min":0,"max":1000000,"unit":""},{"id":"score3","label":"Value 3","type":"number","default":70,"min":0,"max":1000000,"unit":""},{"id":"weight3","label":"Weight 3","type":"number","default":40,"min":0,"max":1000000,"unit":""}],"calculation":{"type":"formula","expression":"(score1 * weight1 + score2 * weight2 + score3 * weight3) / (weight1 + weight2 + weight3)","outputs":[{"id":"weightedAverage","label":"Weighted average","decimals":2}]},"formulaText":"Weighted average = (Value 1 x Weight 1 + ...) / Total weight.","howItWorks":"Unlike a plain average, a weighted average lets some values count more than others \u2014 for example exam parts worth different percentages of a grade."}
+{
+  "id": "weighted-average",
+  "slug": "weighted-average-calculator",
+  "title": "Weighted Average Calculator",
+  "description": "Calculate a weighted average where each value counts according to its weight.",
+  "category": "Statistics",
+  "keywords": [
+    "weighted average",
+    "weighted mean"
+  ],
+  "inputs": [
+    {
+      "id": "score1",
+      "label": "Value 1",
+      "type": "number",
+      "default": 90,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "weight1",
+      "label": "Weight 1",
+      "type": "number",
+      "default": 30,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "score2",
+      "label": "Value 2",
+      "type": "number",
+      "default": 80,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "weight2",
+      "label": "Weight 2",
+      "type": "number",
+      "default": 30,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "score3",
+      "label": "Value 3",
+      "type": "number",
+      "default": 70,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "weight3",
+      "label": "Weight 3",
+      "type": "number",
+      "default": 40,
+      "min": 0,
+      "max": 1000000,
+      "unit": ""
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "(score1 * weight1 + score2 * weight2 + score3 * weight3) / (weight1 + weight2 + weight3)",
+    "outputs": [
+      {
+        "id": "weightedAverage",
+        "label": "Weighted average",
+        "decimals": 2
+      }
+    ]
+  },
+  "formulaText": "Weighted average = (Value 1 x Weight 1 + ...) / Total weight.",
+  "howItWorks": "Unlike a plain average, a weighted average lets some values count more than others — for example exam parts worth different percentages of a grade.",
+  "content": {
+    "intro": [
+      "A weighted average lets some values count more than others, and this Weighted Average Calculator finds it from three values and their weights. It is the fair way to combine results when the parts are not equally important.",
+      "Exam grades are the classic case: a final exam worth 40 percent should influence the result more than a quiz worth 30 percent. The same idea applies to investment returns, product ratings and survey scores, wherever importance differs. It is also used far beyond school, for example when a shopper weighs product reviews by how detailed and recent they are. The same method works for survey scores and product ratings wherever some opinions should count more."
+    ],
+    "howToUse": [
+      "Step 1: Enter the first value and its weight, for example a score of 90 with a weight of 30.",
+      "Step 2: Enter the second and third values with their weights in the same way.",
+      "Step 3: Read the weighted average. Values with bigger weights pull the result towards themselves.",
+      "Step 4: Weights do not need to add to 100; the calculator divides by their total automatically.",
+      "Step 5: Try setting one weight to zero to see how the result changes when that value stops counting at all."
+    ],
+    "formula": [
+      "A weighted average is the sum of each value times its weight, divided by the sum of the weights. With scores of 90, 80 and 70 weighted 30, 30 and 40, the numerator is 2,700 plus 2,400 plus 2,800, which is 7,900. Dividing by the total weight of 100 gives 79.00.",
+      "When all the weights are equal, the weighted average is just the ordinary average. The weights only matter when they differ, and the result always falls between the smallest and largest values, pulled towards the most heavily weighted ones."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Scores 90, 80, 70 weighted 30, 30, 40",
+        "text": "Multiply each score by its weight: 90 times 30 is 2,700, 80 times 30 is 2,400, and 70 times 40 is 2,800. The total is 7,900, and the weights sum to 100, so the weighted average is 79.00. The plain average would be 80.00. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — Scores 95, 85, 75 weighted 50, 30, 20",
+        "text": "Multiply each score by its weight: 95 times 50 is 4,750, 85 times 30 is 2,550, and 75 times 20 is 1,500. The total is 8,800, and the weights sum to 100, so the weighted average is 88.00. The high weight on 95 pulls the result up. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — Scores 100 and 60 weighted 25 and 75",
+        "text": "Using two values, 100 times 25 is 2,500 and 60 times 75 is 4,500. The total is 7,000, and the weights sum to 100, so the weighted average is 70.00. The low score dominates because its weight is three times larger. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do the weights have to add up to 100?",
+        "answer": "No. The formula divides by the total of the weights, whatever it is, so weights of 3, 3 and 4 give the same answer as 30, 30 and 40. Percentages are convenient, but any positive numbers work."
+      },
+      {
+        "question": "When should I use a weighted average instead of a plain average?",
+        "answer": "Whenever the values are not equally important. Exam parts with different marks, investments of different sizes, and courses with different credit hours all need weighting. A plain average treats every value equally, which can be misleading."
+      },
+      {
+        "question": "Can a weight be zero?",
+        "answer": "Yes, and it means that value is ignored entirely. A zero weight removes the value from the calculation, which is useful when a component does not apply. At least one weight must be positive, or there is nothing to average."
+      },
+      {
+        "question": "How is a weighted average used for GPA?",
+        "answer": "Each course grade is multiplied by its credit hours, the results are added, and the total is divided by the total credits. A four-credit course then counts twice as much as a two-credit course, which is fairer than treating them equally."
+      }
+    ],
+    "tips": [
+      "Write the weights down before you start, and check they match the real importance of each part: a common error is weighting an exam at 40 percent but entering 30. If the weights are percentages, they should add to 100, which is a quick way to catch a typing mistake."
+    ]
+  }
+}

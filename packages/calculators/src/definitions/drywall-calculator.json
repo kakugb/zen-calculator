@@ -1,1 +1,104 @@
-{"id":"drywall","slug":"drywall-calculator","title":"Drywall Calculator","description":"Estimate how many drywall sheets you need to cover a wall or ceiling.","category":"Construction","keywords":["drywall calculator","drywall sheets","plasterboard"],"inputs":[{"id":"length","label":"Wall length","type":"number","default":5,"min":0,"max":1000000,"unit":"m"},{"id":"height","label":"Wall height","type":"number","default":4,"min":0,"max":1000000,"unit":"m"}],"calculation":{"type":"formula","expression":"ceil(length * height / 2.88)","outputs":[{"id":"sheets","label":"Drywall sheets needed","decimals":0,"unit":"sheets"},{"id":"wallArea","label":"Wall area","decimals":2,"unit":"m^2","expression":"length * height"}]},"formulaText":"Sheets = ceil(Wall area / 2.88), for standard 1.2 m x 2.4 m sheets.","howItWorks":"A standard drywall sheet covers 2.88 square metres. Divide the wall area by that and round up \u2014 you cannot buy part of a sheet."}
+{
+  "id": "drywall",
+  "slug": "drywall-calculator",
+  "title": "Drywall Calculator",
+  "description": "Estimate how many drywall sheets you need to cover a wall or ceiling.",
+  "category": "Construction",
+  "keywords": [
+    "drywall calculator",
+    "drywall sheets",
+    "plasterboard"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Wall length",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "height",
+      "label": "Wall height",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "ceil(length * height / 2.88)",
+    "outputs": [
+      {
+        "id": "sheets",
+        "label": "Drywall sheets needed",
+        "decimals": 0,
+        "unit": "sheets"
+      },
+      {
+        "id": "wallArea",
+        "label": "Wall area",
+        "decimals": 2,
+        "unit": "m^2",
+        "expression": "length * height"
+      }
+    ]
+  },
+  "formulaText": "Sheets = ceil(Wall area / 2.88), for standard 1.2 m x 2.4 m sheets.",
+  "howItWorks": "A standard drywall sheet covers 2.88 square metres. Divide the wall area by that and round up \u2014 you cannot buy part of a sheet.",
+  "content": {
+    "intro": [
+      "Drywall, also called plasterboard, is sold in large sheets, so the key question on any wall or ceiling job is how many sheets you need. Guess too low and you lose a day fetching more; guess too high and you have paid for sheets that end up as offcuts. A drywall calculator gives you the exact sheet count from just two measurements.",
+      "This calculator divides your wall area by the area of one standard sheet, 1.2 metres by 2.4 metres, and rounds up. It works for single walls, whole rooms and ceilings, and it also shows the total wall area so you can check the maths yourself."
+    ],
+    "howToUse": [
+      "Step 1: Measure the wall length in metres, from one end to the other.",
+      "Step 2: Measure the wall height in metres, from floor to ceiling.",
+      "Step 3: Enter both numbers. The calculator shows the wall area and the number of sheets needed, rounded up.",
+      "Step 4: For a whole room, repeat for each wall and add the sheet counts together, or add the areas first and calculate once."
+    ],
+    "formula": [
+      "The formula is: Sheets = ceil(wall area / 2.88). The wall area is length times height, and 2.88 square metres is the area of one standard drywall sheet, which measures 1.2 metres by 2.4 metres (1.2 x 2.4 = 2.88). A wall 5 metres long and 4 metres high has an area of 20 square metres, so 20 / 2.88 = 6.94 sheets.",
+      "The result is always rounded up to the next whole number, because you cannot buy part of a sheet. So 6.94 sheets becomes 7 sheets. Rounding up also gives you a small offcut allowance for mistakes and awkward corners, though very large or oddly shaped walls may still need an extra sheet."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A wall 5 m by 4 m",
+        "text": "A wall 5 metres long and 4 metres high has an area of 5 x 4 = 20 square metres. One standard sheet covers 2.88 square metres, so 20 / 2.88 = 6.94 sheets. Rounded up, you need 7 sheets of drywall."
+      },
+      {
+        "title": "Example 2 \u2014 A wall 6 m by 3 m",
+        "text": "A wall 6 metres long and 3 metres high has an area of 6 x 3 = 18 square metres. Dividing by 2.88 gives 18 / 2.88 = 6.25 sheets, which rounds up to 7 sheets. The offcut from the seventh sheet can cover a small patch or a window reveal."
+      },
+      {
+        "title": "Example 3 \u2014 A wall 10 m by 3 m",
+        "text": "A long wall 10 metres by 3 metres has an area of 10 x 3 = 30 square metres. Dividing by 2.88 gives 30 / 2.88 = 10.42 sheets, rounded up to 11 sheets. For a wall this long, check whether the sheets fit through doorways before ordering."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What size is a standard drywall sheet?",
+        "answer": "A standard sheet is 1.2 metres by 2.4 metres, covering 2.88 square metres. Larger sheets of 1.2 by 3 metres exist, but the calculator uses the common 2.4 metre size."
+      },
+      {
+        "question": "Why does the calculator round up?",
+        "answer": "Drywall is only sold in whole sheets, so 6.94 sheets means you must buy 7. The extra part-sheet is useful for offcuts, patches and mistakes."
+      },
+      {
+        "question": "Can I use this for a ceiling?",
+        "answer": "Yes. Enter the ceiling length and width instead of wall length and height. The area maths is identical, though ceilings usually need thicker sheets and two people to lift them safely."
+      },
+      {
+        "question": "Should I subtract doors and windows?",
+        "answer": "For a rough estimate you can leave them in, since the offcuts are useful. For an accurate order on a large job, subtract the area of openings first to avoid buying too many sheets."
+      }
+    ],
+    "tips": [
+      "Plan the sheet layout before cutting, so the joints fall on studs and you waste as little as possible. Carry sheets on edge with a helper, because a full sheet is large and awkward, and store them flat in a dry place so they do not warp before you fit them."
+    ]
+  }
+}

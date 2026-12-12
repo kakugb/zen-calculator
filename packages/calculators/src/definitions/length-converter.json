@@ -1,1 +1,195 @@
-{"calculation":{"type":"unit-conversion","units":{"cm":{"factor":0.01,"label":"Centimeters"},"ft":{"factor":0.3048,"label":"Feet"},"in":{"factor":0.0254,"label":"Inches"},"km":{"factor":1000,"label":"Kilometers"},"m":{"factor":1,"label":"Meters"},"mi":{"factor":1609.344,"label":"Miles"},"mm":{"factor":0.001,"label":"Millimeters"},"yd":{"factor":0.9144,"label":"Yards"}}},"category":"Math","description":"Convert between meters, kilometers, centimeters, miles, yards, feet and inches instantly.","formulaText":"Convert via meters: multiply by the 'from' factor, divide by the 'to' factor.","howItWorks":"Every unit is converted through meters first. For example, 1 mile = 1609.344 meters, so miles are multiplied by 1609.344 and then divided by 0.3048 to get feet.","id":"length-converter","inputs":[{"default":1,"id":"value","label":"Value","max":1000000000,"min":0,"type":"number","unit":""},{"default":"m","id":"fromUnit","label":"From","options":[{"label":"Meters","value":"m"},{"label":"Kilometers","value":"km"},{"label":"Centimeters","value":"cm"},{"label":"Millimeters","value":"mm"},{"label":"Miles","value":"mi"},{"label":"Yards","value":"yd"},{"label":"Feet","value":"ft"},{"label":"Inches","value":"in"}],"type":"select"},{"default":"ft","id":"toUnit","label":"To","options":[{"label":"Meters","value":"m"},{"label":"Kilometers","value":"km"},{"label":"Centimeters","value":"cm"},{"label":"Millimeters","value":"mm"},{"label":"Miles","value":"mi"},{"label":"Yards","value":"yd"},{"label":"Feet","value":"ft"},{"label":"Inches","value":"in"}],"type":"select"}],"keywords":["length converter","unit converter","meters to feet","km to miles"],"slug":"length-converter","title":"Length Converter"}
+{
+  "calculation": {
+    "type": "unit-conversion",
+    "units": {
+      "cm": {
+        "factor": 0.01,
+        "label": "Centimeters"
+      },
+      "ft": {
+        "factor": 0.3048,
+        "label": "Feet"
+      },
+      "in": {
+        "factor": 0.0254,
+        "label": "Inches"
+      },
+      "km": {
+        "factor": 1000,
+        "label": "Kilometers"
+      },
+      "m": {
+        "factor": 1,
+        "label": "Meters"
+      },
+      "mi": {
+        "factor": 1609.344,
+        "label": "Miles"
+      },
+      "mm": {
+        "factor": 0.001,
+        "label": "Millimeters"
+      },
+      "yd": {
+        "factor": 0.9144,
+        "label": "Yards"
+      }
+    }
+  },
+  "category": "Math",
+  "description": "Convert between meters, kilometers, centimeters, miles, yards, feet and inches instantly.",
+  "formulaText": "Convert via meters: multiply by the 'from' factor, divide by the 'to' factor.",
+  "howItWorks": "Every unit is converted through meters first. For example, 1 mile = 1609.344 meters, so miles are multiplied by 1609.344 and then divided by 0.3048 to get feet.",
+  "id": "length-converter",
+  "inputs": [
+    {
+      "default": 1,
+      "id": "value",
+      "label": "Value",
+      "max": 1000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": "m",
+      "id": "fromUnit",
+      "label": "From",
+      "options": [
+        {
+          "label": "Meters",
+          "value": "m"
+        },
+        {
+          "label": "Kilometers",
+          "value": "km"
+        },
+        {
+          "label": "Centimeters",
+          "value": "cm"
+        },
+        {
+          "label": "Millimeters",
+          "value": "mm"
+        },
+        {
+          "label": "Miles",
+          "value": "mi"
+        },
+        {
+          "label": "Yards",
+          "value": "yd"
+        },
+        {
+          "label": "Feet",
+          "value": "ft"
+        },
+        {
+          "label": "Inches",
+          "value": "in"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": "ft",
+      "id": "toUnit",
+      "label": "To",
+      "options": [
+        {
+          "label": "Meters",
+          "value": "m"
+        },
+        {
+          "label": "Kilometers",
+          "value": "km"
+        },
+        {
+          "label": "Centimeters",
+          "value": "cm"
+        },
+        {
+          "label": "Millimeters",
+          "value": "mm"
+        },
+        {
+          "label": "Miles",
+          "value": "mi"
+        },
+        {
+          "label": "Yards",
+          "value": "yd"
+        },
+        {
+          "label": "Feet",
+          "value": "ft"
+        },
+        {
+          "label": "Inches",
+          "value": "in"
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "length converter",
+    "unit converter",
+    "meters to feet",
+    "km to miles"
+  ],
+  "slug": "length-converter",
+  "title": "Length Converter",
+  "content": {
+    "intro": [
+      "Length is measured in different units around the world: metres and kilometres in most countries, miles, yards, feet, and inches in the United States, and centimetres and millimetres for small things. Converting between them by hand means remembering awkward factors like 1.609344 kilometres in a mile, so mistakes are easy.",
+      "This converter changes any length between metres, kilometres, centimetres, millimetres, miles, yards, feet, and inches instantly. Pick the unit you have and the unit you want, enter the value, and the converted length appears, worked out through metres as the common base. Getting a conversion wrong can mean ordering the wrong size, so a reliable converter is worth keeping close at hand."
+    ],
+    "howToUse": [
+      "Step 1: Enter the length value you want to convert, for example 5.",
+      "Step 2: Choose the unit you are converting from, such as kilometres.",
+      "Step 3: Choose the unit you are converting to, such as miles.",
+      "Step 4: Read the converted value, and swap the units to convert back and check your answer.",
+      "Step 5: Check the conversion by converting back: convert the answer from the new unit to the old unit, and you should return to the number you started with, allowing for small rounding differences."
+    ],
+    "formula": [
+      "Every conversion goes through metres. Each unit has a factor giving how many metres it equals: a kilometre is 1000 metres, a mile is 1609.344 metres, a foot is 0.3048 metres, and an inch is 0.0254 metres. To convert, multiply the value by the from-unit factor to get metres, then divide by the to-unit factor.",
+      "For example, 5 kilometres is 5 times 1000, which is 5000 metres, and 5000 divided by 1609.344 gives about 3.1069 miles. The same two-step rule works for every pair of units, so only eight factors are needed for all conversions."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Five kilometres to miles",
+        "text": "Convert 5 kilometres to miles. Multiply 5 by 1000 to get 5000 metres, then divide 5000 by 1609.344, the metres in a mile, which gives 3.1069. So 5 kilometres is about 3.1069 miles, or roughly 3.11 miles. A 5-kilometre run is just over three miles. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - One mile to feet",
+        "text": "Convert 1 mile to feet. Multiply 1 by 1609.344 to get 1609.344 metres, then divide by 0.3048, the metres in a foot, which gives 5280. So 1 mile is exactly 5280 feet, the standard definition used in the United States. This is a useful number to remember. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Twelve inches to centimetres",
+        "text": "Convert 12 inches to centimetres. Multiply 12 by 0.0254 to get 0.3048 metres, then divide by 0.01, the metres in a centimetre, which gives 30.48. So 12 inches is 30.48 centimetres, which is why a foot is about 30 centimetres. Try the same method with your own numbers to practise. A ruler shows the same result."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many feet are in a mile?",
+        "answer": "There are exactly 5280 feet in a mile. This comes from the definitions: a mile is 1609.344 metres and a foot is 0.3048 metres, and 1609.344 divided by 0.3048 is exactly 5280. It is one of the few exact imperial conversions worth memorising."
+      },
+      {
+        "question": "How many centimetres are in an inch?",
+        "answer": "There are exactly 2.54 centimetres in an inch, because an inch is defined as 0.0254 metres and a centimetre is 0.01 metres. So 12 inches is 30.48 centimetres, and 1 centimetre is about 0.3937 inches. The same factor converts any inch measurement into centimetres."
+      },
+      {
+        "question": "Why convert through metres?",
+        "answer": "Using metres as a single middle step means only eight factors are needed instead of one for every possible pair of units. It also keeps the maths consistent: multiply by the from factor, divide by the to factor, and the answer is always correct."
+      },
+      {
+        "question": "What is the difference between a yard and a metre?",
+        "answer": "A yard is 0.9144 metres, so it is slightly shorter than a metre. Three feet make a yard, and one metre is about 1.0936 yards. For rough estimates, a yard and a metre are close, but they are not equal."
+      }
+    ],
+    "tips": [
+      "For quick estimates, remember that a kilometre is about 0.62 miles, a metre is about 3.28 feet, and an inch is about 2.54 centimetres. When precision matters, such as in construction or engineering, use the exact factors rather than rounded ones, and double-check which unit is the from unit and which is the to unit."
+    ]
+  }
+}

@@ -1,1 +1,110 @@
-{"id":"break-even","slug":"break-even-calculator","title":"Break-Even Calculator","description":"Find how many units you must sell to cover your costs \u2014 the break-even point of a business.","category":"Finance","keywords":["break even","break-even point","business costs"],"inputs":[{"id":"fixed","label":"Fixed costs","type":"number","default":10000,"min":0,"max":100000000,"unit":"$"},{"id":"price","label":"Price per unit","type":"number","default":50,"min":0,"max":100000000,"unit":"$"},{"id":"variable","label":"Variable cost per unit","type":"number","default":30,"min":0,"max":100000000,"unit":"$"}],"calculation":{"type":"formula","expression":"fixed / (price - variable)","outputs":[{"id":"units","label":"Break-even units","decimals":0,"unit":"units"},{"id":"revenue","label":"Revenue at break-even","decimals":2,"unit":"$","expression":"units * price"}]},"formulaText":"Break-even units = Fixed costs / (Price per unit - Variable cost per unit).","howItWorks":"Each sale contributes the price minus its variable cost toward the fixed costs. Once sales pass the break-even point, every extra sale is profit."}
+{
+  "id": "break-even",
+  "slug": "break-even-calculator",
+  "title": "Break-Even Calculator",
+  "description": "Find how many units you must sell to cover your costs — the break-even point of a business.",
+  "category": "Finance",
+  "keywords": [
+    "break even",
+    "break-even point",
+    "business costs"
+  ],
+  "inputs": [
+    {
+      "id": "fixed",
+      "label": "Fixed costs",
+      "type": "number",
+      "default": 10000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "price",
+      "label": "Price per unit",
+      "type": "number",
+      "default": 50,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "variable",
+      "label": "Variable cost per unit",
+      "type": "number",
+      "default": 30,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "fixed / (price - variable)",
+    "outputs": [
+      {
+        "id": "units",
+        "label": "Break-even units",
+        "decimals": 0,
+        "unit": "units"
+      },
+      {
+        "id": "revenue",
+        "label": "Revenue at break-even",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "units * price"
+      }
+    ]
+  },
+  "formulaText": "Break-even units = Fixed costs / (Price per unit - Variable cost per unit).",
+  "howItWorks": "Each sale contributes the price minus its variable cost toward the fixed costs. Once sales pass the break-even point, every extra sale is profit.",
+  "content": {
+    "intro": [
+      "Every business needs to know its break-even point: the number of units it must sell before it starts making a profit. Below that point the business loses money, and above it every extra sale adds to the profit. It is one of the first numbers a new business should work out.",
+      "This calculator finds the break-even point from your fixed costs, the price per unit, and the variable cost per unit. It also shows the revenue at break-even, so you can see how much money must come in before the business turns a profit. It turns a vague business idea into a concrete sales target you can plan around."
+    ],
+    "howToUse": [
+      "Step 1: Enter your fixed costs, such as rent and salaries, for example $10,000.",
+      "Step 2: Enter the price you charge per unit, such as $50.",
+      "Step 3: Enter the variable cost per unit, what each unit costs you to make or buy.",
+      "Step 4: Read the break-even units and the revenue at break-even.",
+      "Step 5: Try a higher price or a lower variable cost to see how the break-even point falls. and how much sooner the business turns a profit."
+    ],
+    "formula": [
+      "The break-even units equal the fixed costs divided by the contribution margin, which is the price per unit minus the variable cost per unit. With fixed costs of $10,000, a price of $50, and a variable cost of $30, the margin is $20, and $10,000 divided by $20 is 500 units.",
+      "Revenue at break-even is the break-even units times the price per unit, so 500 units at $50 is $25,000. Each sale contributes its margin toward the fixed costs, and once sales pass the break-even point, every extra sale is profit."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Fixed costs of $10,000, price $50, variable cost $30",
+        "text": "Your fixed costs are $10,000 a month, you sell each unit for $50, and each unit costs $30 to make. The contribution margin is $50 minus $30, which is $20. The break-even point is $10,000 divided by $20, which is 500 units. The revenue at break-even is 500 times $50, which is $25,000."
+      },
+      {
+        "title": "Example 2 — Fixed costs of $12,000, price $40, variable cost $25",
+        "text": "Your fixed costs are $12,000, you sell each unit for $40, and each unit costs $25 to make. The contribution margin is $40 minus $25, which is $15. The break-even point is $12,000 divided by $15, which is 800 units. The revenue at break-even is 800 times $40, which is $32,000."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are fixed costs?",
+        "answer": "Fixed costs stay the same whatever you sell, such as rent, salaries, insurance, and software subscriptions. Variable costs change with each unit sold, such as materials, packaging, and delivery. Knowing which costs are fixed and which are variable is the first step in the calculation."
+      },
+      {
+        "question": "What if the price is lower than the variable cost?",
+        "answer": "Then every sale loses money and there is no break-even point at all. The business can never cover its fixed costs, so the price must rise or the variable cost must fall before the business can work. In that case the business model itself needs to change before it can ever work."
+      },
+      {
+        "question": "How can I lower my break-even point?",
+        "answer": "Raise the price, cut the variable cost per unit, or reduce fixed costs. Even a small price rise helps a lot when the margin is thin, because the whole increase goes toward covering the fixed costs. A bigger margin means each sale covers the fixed costs faster, so fewer sales are needed."
+      },
+      {
+        "question": "Is break-even the same as making a profit?",
+        "answer": "No, break-even is the point where profit is exactly zero: revenue covers all costs but nothing is left over. Real profit only starts after you sell more than the break-even number of units. It is the starting line for profit, not the finish line."
+      }
+    ],
+    "tips": [
+      "Recalculate your break-even point whenever costs or prices change, because a small change in the margin can move it by hundreds of units. Use it to set sales targets and to test whether a new product or a price change is really worth doing. and revisit it before launching any new product or service."
+    ]
+  }
+}

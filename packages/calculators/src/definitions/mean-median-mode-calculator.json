@@ -1,1 +1,105 @@
-{"calculation":{"expression":"mean(values)","outputs":[{"decimals":2,"id":"mean","label":"Mean (average)"},{"decimals":2,"expression":"median(values)","id":"median","label":"Median"},{"decimals":2,"expression":"mode(values)","id":"mode","label":"Mode"},{"decimals":0,"expression":"count(values)","id":"count","label":"Count"}],"type":"formula"},"category":"Statistics","description":"Find the mean, median and mode of any list of numbers.","formulaText":"Mean = sum / count. Median = middle value. Mode = most frequent value.","howItWorks":"The mean is the average of all numbers, the median is the middle value when sorted, and the mode is the value that appears most often.","id":"mean-median-mode","inputs":[{"default":"4, 8, 15, 16, 23, 42","id":"values","label":"Numbers (comma separated)","placeholder":"4, 8, 15, 16, 23, 42","type":"list"}],"keywords":["mean","median","mode","average"],"slug":"mean-median-mode-calculator","title":"Mean, Median, Mode Calculator"}
+{
+  "calculation": {
+    "expression": "mean(values)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "mean",
+        "label": "Mean (average)"
+      },
+      {
+        "decimals": 2,
+        "expression": "median(values)",
+        "id": "median",
+        "label": "Median"
+      },
+      {
+        "decimals": 2,
+        "expression": "mode(values)",
+        "id": "mode",
+        "label": "Mode"
+      },
+      {
+        "decimals": 0,
+        "expression": "count(values)",
+        "id": "count",
+        "label": "Count"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Statistics",
+  "description": "Find the mean, median and mode of any list of numbers.",
+  "formulaText": "Mean = sum / count. Median = middle value. Mode = most frequent value.",
+  "howItWorks": "The mean is the average of all numbers, the median is the middle value when sorted, and the mode is the value that appears most often.",
+  "id": "mean-median-mode",
+  "inputs": [
+    {
+      "default": "4, 8, 15, 16, 23, 42",
+      "id": "values",
+      "label": "Numbers (comma separated)",
+      "placeholder": "4, 8, 15, 16, 23, 42",
+      "type": "list"
+    }
+  ],
+  "keywords": [
+    "mean",
+    "median",
+    "mode",
+    "average"
+  ],
+  "slug": "mean-median-mode-calculator",
+  "title": "Mean, Median, Mode Calculator",
+  "content": {
+    "intro": [
+      "Mean, median and mode are the three classic averages, and this calculator finds all of them from any list of numbers. Together they describe a dataset far better than any one of them alone, because each one answers a slightly different question about what is typical.",
+      "The mean is the ordinary average, the median is the middle value, and the mode is the most common value. Teachers use them for test scores, businesses use them for sales figures, and researchers use them to summarise almost any set of measurements. They are also the first step in almost every data analysis, because no deeper statistic makes sense until you know what is typical."
+    ],
+    "howToUse": [
+      "Step 1: Enter your numbers separated by commas, for example 4, 8, 15, 16, 23, 42.",
+      "Step 2: Check the count to make sure all your numbers were entered.",
+      "Step 3: Read the mean, median and mode side by side and compare them.",
+      "Step 4: If the mean and median differ a lot, look for an outlier pulling the mean away from the middle.",
+      "Step 5: Add an extreme value to your list and watch the mean move while the median barely changes."
+    ],
+    "formula": [
+      "The mean is the sum of all numbers divided by how many there are. For 4, 8, 15, 16, 23 and 42, the sum is 108 and there are 6 numbers, so the mean is 18.00. The median is the middle value once the numbers are sorted; with an even count, it is the average of the two middle values.",
+      "The mode is the value that appears most often. In 2, 4, 4, 4, 5, 5, 7, 9 the mode is 4, because it appears three times. Some datasets have no mode, when every value appears once, and some have two modes."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 4, 8, 15, 16, 23, 42",
+        "text": "These six numbers sum to 108, so the mean is 108 divided by 6, which is 18.00. Sorted, the two middle values are 15 and 16, so the median is 15.50. No value repeats, so there is no mode in this dataset. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "These eight numbers sum to 40, so the mean is 5.00. The two middle values are 4 and 5, giving a median of 4.50. The value 4 appears three times, more than any other, so the mode is 4.00. Here all three averages are close together. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — 3, 7, 7, 9, 12",
+        "text": "These five numbers sum to 38, so the mean is 38 divided by 5, which is 7.60. The middle value of the sorted list is 7, so the median is 7.00. The value 7 appears twice, so the mode is also 7.00. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When is the median better than the mean?",
+        "answer": "When the data has outliers. A single huge salary can drag the mean of a small group far above what anyone actually earns, while the median stays in the middle. That is why house prices and incomes are usually reported as medians."
+      },
+      {
+        "question": "What if there is no mode?",
+        "answer": "Then the dataset has no mode, which is a valid answer. It happens whenever every value appears the same number of times. With continuous measurements, exact repeats are rare, so the mode is less useful than the mean or median."
+      },
+      {
+        "question": "Can a dataset have two modes?",
+        "answer": "Yes, it is called bimodal. If two different values tie for the highest frequency, both are modes. Bimodal data often means two different groups are mixed together, such as test scores from two different classes."
+      },
+      {
+        "question": "Does the order I enter numbers matter?",
+        "answer": "No. The mean uses the sum, and the median and mode use the sorted values, so any order gives the same answers. Enter the numbers in whatever order is easiest, separated by commas."
+      }
+    ],
+    "tips": [
+      "Always look at all three averages together: when they agree, the data is fairly symmetric, and when they disagree, the shape of the data is telling you something. A mean well above the median usually means a few large values are pulling the average up, so report the median as the typical value."
+    ]
+  }
+}

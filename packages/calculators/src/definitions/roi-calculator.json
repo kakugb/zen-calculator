@@ -1,1 +1,102 @@
-{"id":"roi","slug":"roi-calculator","title":"ROI Calculator","description":"Calculate return on investment (ROI) as a percentage, plus the net profit of an investment.","category":"Finance","keywords":["roi","return on investment","investment return"],"inputs":[{"id":"cost","label":"Initial investment","type":"number","default":1000,"min":0,"max":100000000,"unit":"$"},{"id":"gain","label":"Final value","type":"number","default":1500,"min":0,"max":100000000,"unit":"$"}],"calculation":{"type":"formula","expression":"(gain - cost) / cost * 100","outputs":[{"id":"roi","label":"Return on investment","decimals":2,"unit":"%"},{"id":"profit","label":"Net profit","decimals":2,"unit":"$","expression":"gain - cost"}]},"formulaText":"ROI = (Final value - Cost) / Cost x 100.","howItWorks":"ROI tells you how much profit you made relative to what you put in. A 50% ROI means you earned half your investment back as profit.","popular":true}
+{
+  "id": "roi",
+  "slug": "roi-calculator",
+  "title": "ROI Calculator",
+  "description": "Calculate return on investment (ROI) as a percentage, plus the net profit of an investment.",
+  "category": "Finance",
+  "keywords": [
+    "roi",
+    "return on investment",
+    "investment return"
+  ],
+  "inputs": [
+    {
+      "id": "cost",
+      "label": "Initial investment",
+      "type": "number",
+      "default": 1000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "gain",
+      "label": "Final value",
+      "type": "number",
+      "default": 1500,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "(gain - cost) / cost * 100",
+    "outputs": [
+      {
+        "id": "roi",
+        "label": "Return on investment",
+        "decimals": 2,
+        "unit": "%"
+      },
+      {
+        "id": "profit",
+        "label": "Net profit",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "gain - cost"
+      }
+    ]
+  },
+  "formulaText": "ROI = (Final value - Cost) / Cost x 100.",
+  "howItWorks": "ROI tells you how much profit you made relative to what you put in. A 50% ROI means you earned half your investment back as profit.",
+  "popular": true,
+  "content": {
+    "intro": [
+      "Return on investment, or ROI, is the simplest way to judge whether an investment was worth it. It expresses your profit as a percentage of what you put in, so a $500 profit on $1,000 looks very different from the same $500 profit on $100,000. It is the first number most investors calculate, because it turns any gain or loss into a single comparable percentage.",
+      "This calculator works out the ROI from the initial cost and the final value, and shows the net profit in dollars. Use it to compare shares, property, a small business, or even a marketing campaign, on the same simple scale."
+    ],
+    "howToUse": [
+      "Step 1: Enter the initial investment, the total amount you put in.",
+      "Step 2: Enter the final value, what the investment is worth now or what you sold it for.",
+      "Step 3: Read the ROI as a percentage and the net profit in dollars. and check whether the profit was worth the risk.",
+      "Step 4: Repeat for another investment to compare the two side by side.",
+      "Step 5: Note how long the investment was held, since ROI alone does not show the time involved."
+    ],
+    "formula": [
+      "The ROI formula is (Final value minus Cost) divided by Cost, multiplied by 100. The profit is the final value minus the cost. If you invest $1,000 and sell for $1,500, the profit is $500, and the ROI is $500 divided by $1,000 times 100, which is 50%.",
+      "A positive ROI means you made money, and a negative ROI means you lost money. ROI does not account for time, so a 50% return over one year is far better than the same 50% over ten years, which is why investors also look at the annualised return."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Invest $1,000, sell for $1,500",
+        "text": "You invest $1,000 in shares and later sell them for $1,500. The profit is $1,500 minus $1,000, which is $500. The ROI is $500 divided by $1,000 times 100, which is 50%. Every dollar you invested returned $1.50, so the investment earned half its cost again as profit. That is a strong return for a single investment."
+      },
+      {
+        "title": "Example 2 — Invest $5,000, sell for $6,800",
+        "text": "You invest $5,000 in a small business and later sell your share for $6,800. The profit is $6,800 minus $5,000, which is $1,800. The ROI is $1,800 divided by $5,000 times 100, which is 36%. Although the profit in dollars is larger than in the first example, the ROI is lower, because more money was at risk."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good ROI?",
+        "answer": "It depends on the risk and the time involved. The stock market has historically returned around 7 to 10% a year on average. A 50% ROI is excellent over one year, but ordinary over ten years. High-risk investments should offer a higher expected ROI to be worth the gamble."
+      },
+      {
+        "question": "Can ROI be negative?",
+        "answer": "Yes. If you sell for less than you paid, the profit is negative and so is the ROI. Selling a $2,000 investment for $1,600 gives a loss of $400, which is an ROI of minus 20%. A negative ROI is a loss, and the size of the loss is measured by the same formula."
+      },
+      {
+        "question": "Should I include fees and taxes in the cost?",
+        "answer": "Yes, for an honest result. Brokerage fees, purchase costs, and taxes are all part of what you paid, so include them in the initial investment to avoid overstating your return. Leaving them out makes the return look better than it really was."
+      },
+      {
+        "question": "Does ROI account for time?",
+        "answer": "No, and that is its main weakness. A 36% ROI over one year and the same 36% over five years are very different results. For time comparisons, also calculate the annualised return. Annualising the return, dividing it by the years held, gives a fairer comparison."
+      }
+    ],
+    "tips": [
+      "Use ROI to compare investments of different sizes on equal footing, but always note the time period and the risk involved. A high ROI on a risky bet is not the same as a modest ROI on a safe investment, so never judge an investment by ROI alone. and remember that past returns never guarantee future results."
+    ]
+  }
+}

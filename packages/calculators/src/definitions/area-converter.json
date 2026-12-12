@@ -1,1 +1,181 @@
-{"id":"area-converter","slug":"area-converter","title":"Area Converter","description":"Convert between square metres, square feet, acres, hectares, square yards and more.","category":"Everyday Life","keywords":["area converter","acres to square metres","sq ft to sq m"],"inputs":[{"id":"value","label":"Value","type":"number","default":1,"min":0,"max":1000000000,"unit":""},{"id":"fromUnit","label":"From","type":"select","default":"acre","options":[{"value":"m2","label":"Square metres"},{"value":"km2","label":"Square kilometres"},{"value":"ft2","label":"Square feet"},{"value":"yd2","label":"Square yards"},{"value":"acre","label":"Acres"},{"value":"hectare","label":"Hectares"},{"value":"cm2","label":"Square centimetres"}]},{"id":"toUnit","label":"To","type":"select","default":"m2","options":[{"value":"m2","label":"Square metres"},{"value":"km2","label":"Square kilometres"},{"value":"ft2","label":"Square feet"},{"value":"yd2","label":"Square yards"},{"value":"acre","label":"Acres"},{"value":"hectare","label":"Hectares"},{"value":"cm2","label":"Square centimetres"}]}],"calculation":{"type":"unit-conversion","units":{"m2":{"label":"Square metres","factor":1},"km2":{"label":"Square kilometres","factor":1000000},"ft2":{"label":"Square feet","factor":0.092903},"yd2":{"label":"Square yards","factor":0.836127},"acre":{"label":"Acres","factor":4046.86},"hectare":{"label":"Hectares","factor":10000},"cm2":{"label":"Square centimetres","factor":0.0001}}},"formulaText":"Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.","howItWorks":"Every unit is converted through square metres first. For example, 1 acre = 4046.86 square metres."}
+{
+  "id": "area-converter",
+  "slug": "area-converter",
+  "title": "Area Converter",
+  "description": "Convert between square metres, square feet, acres, hectares, square yards and more.",
+  "category": "Everyday Life",
+  "keywords": [
+    "area converter",
+    "acres to square metres",
+    "sq ft to sq m"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Value",
+      "type": "number",
+      "default": 1,
+      "min": 0,
+      "max": 1000000000,
+      "unit": ""
+    },
+    {
+      "id": "fromUnit",
+      "label": "From",
+      "type": "select",
+      "default": "acre",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Square metres"
+        },
+        {
+          "value": "km2",
+          "label": "Square kilometres"
+        },
+        {
+          "value": "ft2",
+          "label": "Square feet"
+        },
+        {
+          "value": "yd2",
+          "label": "Square yards"
+        },
+        {
+          "value": "acre",
+          "label": "Acres"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectares"
+        },
+        {
+          "value": "cm2",
+          "label": "Square centimetres"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "To",
+      "type": "select",
+      "default": "m2",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Square metres"
+        },
+        {
+          "value": "km2",
+          "label": "Square kilometres"
+        },
+        {
+          "value": "ft2",
+          "label": "Square feet"
+        },
+        {
+          "value": "yd2",
+          "label": "Square yards"
+        },
+        {
+          "value": "acre",
+          "label": "Acres"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectares"
+        },
+        {
+          "value": "cm2",
+          "label": "Square centimetres"
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "type": "unit-conversion",
+    "units": {
+      "m2": {
+        "label": "Square metres",
+        "factor": 1
+      },
+      "km2": {
+        "label": "Square kilometres",
+        "factor": 1000000
+      },
+      "ft2": {
+        "label": "Square feet",
+        "factor": 0.092903
+      },
+      "yd2": {
+        "label": "Square yards",
+        "factor": 0.836127
+      },
+      "acre": {
+        "label": "Acres",
+        "factor": 4046.86
+      },
+      "hectare": {
+        "label": "Hectares",
+        "factor": 10000
+      },
+      "cm2": {
+        "label": "Square centimetres",
+        "factor": 0.0001
+      }
+    }
+  },
+  "formulaText": "Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.",
+  "howItWorks": "Every unit is converted through square metres first. For example, 1 acre = 4046.86 square metres.",
+  "content": {
+    "intro": [
+      "Land and floor space are measured in a surprising number of units. A property listing may give square feet, a farm may be priced per acre, a map may use hectares, and a building plan may use square metres. Comparing them in your head is slow and error-prone, especially with large numbers. An area converter makes every unit speak the same language.",
+      "This converter handles square metres, square kilometres, square feet, square yards, acres, hectares and square centimetres, converting through square metres as the base unit. It is useful for property, farming, construction and any document where an area appears in an unfamiliar unit."
+    ],
+    "howToUse": [
+      "Step 1: Enter the area value you want to convert.",
+      "Step 2: Choose the unit it is currently in, such as acres, square feet or hectares.",
+      "Step 3: Choose the unit you want to convert to.",
+      "Step 4: Read the converted result. For very large areas, square kilometres or hectares usually give the clearest number."
+    ],
+    "formula": [
+      "Every conversion goes through square metres first. Each unit has a fixed factor, which is how many square metres one unit equals: 1 square metre is 1, 1 square kilometre is 1,000,000, 1 square foot is 0.092903, 1 square yard is 0.836127, 1 acre is 4,046.86, 1 hectare is 10,000, and 1 square centimetre is 0.0001.",
+      "The formula is: result = value x from-factor / to-factor. To convert 5 acres to square metres, multiply 5 by 4,046.86, giving 20,234.30 square metres. To convert 100 square feet to square metres, multiply 100 by 0.092903, giving 9.29 square metres. The same method works for any pair of units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 1 acre to square metres",
+        "text": "One acre converts to square metres by multiplying by the acre factor: 1 x 4,046.86 = 4,046.86 square metres. That is roughly the size of a football field without the surrounding area, and it is the standard figure used in land sales in the United States."
+      },
+      {
+        "title": "Example 2 \u2014 5 acres to square metres, and 100 sq ft to sq m",
+        "text": "Five acres is 5 x 4,046.86 = 20,234.30 square metres, a little over two hectares. Separately, a room of 100 square feet is 100 x 0.092903 = 9.29 square metres, which is a typical size for a small bedroom."
+      },
+      {
+        "title": "Example 3 \u2014 1 hectare to acres, and 1 square kilometre to hectares",
+        "text": "One hectare is 10,000 square metres, so in acres it is 10,000 / 4,046.86 = 2.47 acres. And one square kilometre is 1,000,000 square metres, which divided by 10,000 gives exactly 100 hectares. A square kilometre is therefore 100 hectares or about 247.11 acres."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many square metres are in an acre?",
+        "answer": "One acre is 4,046.86 square metres. Multiply acres by 4,046.86 to get square metres, or divide square metres by 4,046.86 to get acres."
+      },
+      {
+        "question": "How many acres are in a hectare?",
+        "answer": "One hectare is 2.47 acres, because a hectare is 10,000 square metres and 10,000 / 4,046.86 = 2.47. A hectare is slightly less than two and a half acres."
+      },
+      {
+        "question": "How many square feet are in a square metre?",
+        "answer": "One square metre is 10.76 square feet, because 1 / 0.092903 = 10.76. A room of 250 square metres is therefore 250 / 0.092903 = 2,690.98 square feet."
+      },
+      {
+        "question": "What is the difference between an acre and a hectare?",
+        "answer": "Both measure land, but a hectare is metric and larger: one hectare is 10,000 square metres, while one acre is 4,046.86 square metres. A hectare equals 2.47 acres."
+      }
+    ],
+    "tips": [
+      "When comparing property listings, convert everything to the same unit before comparing prices, because a price per acre and a price per hectare look very different for the same land. For a rough sense of scale, remember that an acre is about 4,047 square metres, a hectare is about two and a half acres, and a square metre is about 10.76 square feet."
+    ]
+  }
+}

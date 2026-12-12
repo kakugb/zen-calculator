@@ -1,1 +1,110 @@
-{"calculation":{"expression":"(goal - current) / monthly","outputs":[{"decimals":1,"id":"months","label":"Time to reach your goal","unit":"months"},{"decimals":2,"expression":"months / 12","id":"years","label":"Time to reach your goal","unit":"years"}],"type":"formula"},"category":"Finance","description":"Find out how long it will take to reach your savings goal with regular monthly contributions.","formulaText":"Months = (goal - already saved) / monthly contribution.","howItWorks":"Divide what you still need by what you save each month. This simple estimate ignores interest — with interest you would get there a little sooner.","id":"savings-goal","inputs":[{"default":10000,"id":"goal","label":"Savings goal","max":100000000,"min":0,"type":"number","unit":"$"},{"default":2000,"id":"current","label":"Already saved","max":100000000,"min":0,"type":"number","unit":"$"},{"default":500,"id":"monthly","label":"Monthly contribution","max":1000000,"min":1,"type":"number","unit":"$"}],"keywords":["savings goal","save money","how long to save"],"slug":"savings-goal-calculator","title":"Savings Goal Calculator"}
+{
+  "calculation": {
+    "expression": "(goal - current) / monthly",
+    "outputs": [
+      {
+        "decimals": 1,
+        "id": "months",
+        "label": "Time to reach your goal",
+        "unit": "months"
+      },
+      {
+        "decimals": 2,
+        "expression": "months / 12",
+        "id": "years",
+        "label": "Time to reach your goal",
+        "unit": "years"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Find out how long it will take to reach your savings goal with regular monthly contributions.",
+  "formulaText": "Months = (goal - already saved) / monthly contribution.",
+  "howItWorks": "Divide what you still need by what you save each month. This simple estimate ignores interest — with interest you would get there a little sooner.",
+  "id": "savings-goal",
+  "inputs": [
+    {
+      "default": 10000,
+      "id": "goal",
+      "label": "Savings goal",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 2000,
+      "id": "current",
+      "label": "Already saved",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 500,
+      "id": "monthly",
+      "label": "Monthly contribution",
+      "max": 1000000,
+      "min": 1,
+      "type": "number",
+      "unit": "$"
+    }
+  ],
+  "keywords": [
+    "savings goal",
+    "save money",
+    "how long to save"
+  ],
+  "slug": "savings-goal-calculator",
+  "title": "Savings Goal Calculator",
+  "content": {
+    "intro": [
+      "A savings goal feels vague until you turn it into a monthly number. Whether you are saving for a holiday, a car, a house deposit, or an emergency fund, knowing how long it will take at your current saving rate tells you whether the plan is realistic, or whether you need to save more each month. Breaking the goal into monthly steps makes it feel achievable instead of overwhelming.",
+      "This calculator works out how many months it will take to reach your goal, based on what you have already saved and what you can set aside each month. It gives you a clear timeline you can actually plan around."
+    ],
+    "howToUse": [
+      "Step 1: Enter your savings goal, for example $10,000 for a house deposit.",
+      "Step 2: Enter what you have already saved toward that goal.",
+      "Step 3: Enter how much you can save each month, such as $500.",
+      "Step 4: Read how many months it will take, and the same time in years. so you can see the finish date.",
+      "Step 5: Adjust the monthly amount up or down to find a timeline that fits your income and your deadline each month."
+    ],
+    "formula": [
+      "The time to reach your goal is the amount you still need divided by your monthly contribution. The amount still needed is the goal minus what you have already saved. If your goal is $10,000 and you have $2,000, you still need $8,000, and saving $500 a month takes 16 months.",
+      "This is a simple estimate that ignores interest. If your savings earn interest, you will reach the goal a little sooner. The years figure is simply the months divided by 12, so 16 months is about 1.3 years. That makes this calculator a slightly cautious estimate, which is a good thing when you are planning."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Saving $10,000 with $2,000 already saved",
+        "text": "Your goal is $10,000, you have already saved $2,000, and you save $500 a month. You still need $8,000, and $8,000 divided by $500 is 16 months, or about 1.3 years. If you raise the monthly saving to $800, the time falls to 10 months. That is less than a year and a half of steady saving."
+      },
+      {
+        "title": "Example 2 — Saving $12,000 with $2,000 already saved",
+        "text": "Your goal is $12,000, you have already saved $2,000, and you save $400 a month. You still need $10,000, and $10,000 divided by $400 is 25 months, or about 2.1 years. Saving $500 a month instead would cut the time to 20 months. Even a small monthly increase shortens the wait noticeably."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What if I have already saved more than my goal?",
+        "answer": "Then you have already reached it. The calculator would give zero or a negative number of months, which simply means the goal is done and you can set a new, bigger one. Celebrate the milestone, then set the next goal a little higher."
+      },
+      {
+        "question": "Does the calculator include interest on my savings?",
+        "answer": "No, it ignores interest, so it is a slightly conservative estimate. If your savings earn interest, you will reach the goal a little sooner than the calculator says. Even a small rate of interest shortens the wait by a few weeks over a long goal."
+      },
+      {
+        "question": "How much should I save each month?",
+        "answer": "A common guideline is to save at least 20% of your income, though any regular amount helps. Start with what you can afford, automate the transfer on payday, and increase it whenever your income rises. The key is consistency: a smaller amount saved every month beats an occasional large deposit."
+      },
+      {
+        "question": "What counts as a good savings goal?",
+        "answer": "A good goal is specific, with a clear amount and a date. An emergency fund of three to six months of expenses is a strong first goal, before saving for a holiday, a car, or a house deposit. Break a big goal into smaller monthly targets so progress stays visible and motivating."
+      }
+    ],
+    "tips": [
+      "Automate your saving so the money moves on payday before you can spend it, and keep the goal in a separate account. Review the goal every few months: a small increase in the monthly amount can cut the waiting time by months. A windfall, like a tax refund, can be added as a lump sum to jump ahead."
+    ]
+  }
+}

@@ -1,1 +1,96 @@
-{"id":"cube-volume","slug":"cube-volume-calculator","title":"Cube Volume Calculator","description":"Calculate the volume and surface area of a cube from its side length.","category":"Math","keywords":["cube volume","volume of cube","cube surface area"],"inputs":[{"id":"side","label":"Side length","type":"number","default":4,"min":0,"max":1000000,"unit":"units"}],"calculation":{"type":"formula","expression":"pow(side, 3)","outputs":[{"id":"volume","label":"Volume","decimals":2,"unit":"cubic units"},{"id":"surfaceArea","label":"Surface area","decimals":2,"unit":"sq units","expression":"6 * pow(side, 2)"}]},"formulaText":"Volume = side^3. Surface area = 6 x side^2.","howItWorks":"A cube has six identical square faces. Its volume is the side length multiplied by itself three times."}
+{
+  "id": "cube-volume",
+  "slug": "cube-volume-calculator",
+  "title": "Cube Volume Calculator",
+  "description": "Calculate the volume and surface area of a cube from its side length.",
+  "category": "Math",
+  "keywords": [
+    "cube volume",
+    "volume of cube",
+    "cube surface area"
+  ],
+  "inputs": [
+    {
+      "id": "side",
+      "label": "Side length",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "pow(side, 3)",
+    "outputs": [
+      {
+        "id": "volume",
+        "label": "Volume",
+        "decimals": 2,
+        "unit": "cubic units"
+      },
+      {
+        "id": "surfaceArea",
+        "label": "Surface area",
+        "decimals": 2,
+        "unit": "sq units",
+        "expression": "6 * pow(side, 2)"
+      }
+    ]
+  },
+  "formulaText": "Volume = side^3. Surface area = 6 x side^2.",
+  "howItWorks": "A cube has six identical square faces. Its volume is the side length multiplied by itself three times.",
+  "content": {
+    "intro": [
+      "A cube is the simplest three-dimensional shape: six identical square faces, twelve equal edges, and eight corners. Dice, boxes, and ice cubes are all cubes, and their volume is the amount of space they hold inside. Because every edge is the same length, the whole calculation needs just one measurement.",
+      "This calculator finds the volume and the surface area of a cube from its side length. Enter the side and it returns the volume in cubic units and the surface area in square units, each to two decimal places. Boxes, rooms, and storage containers are often close to cubes, so this quick calculation helps with packing and planning."
+    ],
+    "howToUse": [
+      "Step 1: Enter the side length, the length of any edge of the cube.",
+      "Step 2: Read the volume, given in cubic units.",
+      "Step 3: Read the surface area underneath, given in square units.",
+      "Step 4: Change the side length to see how quickly the volume grows when the side increases.",
+      "Step 5: Check the volume by cubing the side again in your head for small numbers: a side of 4 must give 64, a side of 5 must give 125, and doubling the side must multiply the volume by eight."
+    ],
+    "formula": [
+      "The volume equals the side length cubed, written V equals s cubed. That means multiplying the side by itself three times: length times width times height, where all three are the same. For a side of 4, that is 4 times 4 times 4, which is 64 cubic units.",
+      "The surface area equals 6 times the side squared, written A equals 6 s squared. A cube has six square faces, each with area s squared, so the total is six times that. For a side of 4, each face is 16 square units, and six faces give 96 square units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Side 4",
+        "text": "Find the volume and surface area of a cube with side 4. The volume is 4 cubed, which is 4 times 4 times 4, giving 64 cubic units. The surface area is 6 times 4 squared, which is 6 times 16, giving 96 square units. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Side 3",
+        "text": "Find the volume and surface area of a cube with side 3. The volume is 3 cubed, which is 3 times 3 times 3, giving 27 cubic units. The surface area is 6 times 3 squared, which is 6 times 9, giving 54 square units. A die with side 3 holds 27 cubic units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Side 5",
+        "text": "Find the volume and surface area of a cube with side 5. The volume is 5 cubed, which is 5 times 5 times 5, giving 125 cubic units. The surface area is 6 times 5 squared, which is 6 times 25, giving 150 square units. Raising the side from 4 to 5 nearly doubled the volume. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a cube and a square?",
+        "answer": "A square is flat and two-dimensional, with an area, while a cube is solid and three-dimensional, with a volume and a surface area. A cube is made of six squares, and its volume is the side cubed, which is worth remembering."
+      },
+      {
+        "question": "How do I find the side if I know the volume?",
+        "answer": "Take the cube root of the volume. If a cube has a volume of 64 cubic units, its side is the cube root of 64, which is 4, because 4 times 4 times 4 is 64. The cube root undoes cubing."
+      },
+      {
+        "question": "Why does doubling the side multiply the volume by eight?",
+        "answer": "Because volume depends on the side cubed, and 2 cubed is 8. Each of the three dimensions doubles, so the volume grows by 2 times 2 times 2. The surface area, which depends on the side squared, grows by only four times."
+      },
+      {
+        "question": "What is the surface area used for?",
+        "answer": "Surface area tells you how much material covers the cube, such as wrapping paper, paint, or cardboard. For a cube of side 4, you need 96 square units of material to cover all six faces, before allowing for overlaps, which is worth remembering."
+      }
+    ],
+    "tips": [
+      "One measurement is enough, since every edge of a cube is the same length. Keep the side and the answers in matching units, and remember that volume is cubic while surface area is square. When comparing boxes, compare volumes, not side lengths: a side of 5 holds almost twice the volume of a side of 4."
+    ]
+  }
+}

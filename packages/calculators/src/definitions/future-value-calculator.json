@@ -1,1 +1,127 @@
-{"id":"future-value","slug":"future-value-calculator","title":"Future Value Calculator","description":"Project the future value of savings with an initial deposit plus regular monthly contributions and compound interest.","category":"Finance","keywords":["future value","investment growth","savings projection"],"inputs":[{"id":"initial","label":"Initial deposit","type":"number","default":5000,"min":0,"max":100000000,"unit":"$"},{"id":"monthly","label":"Monthly contribution","type":"number","default":200,"min":0,"max":100000000,"unit":"$"},{"id":"rate","label":"Annual interest rate","type":"number","default":6,"min":0,"max":100,"unit":"%"},{"id":"years","label":"Years","type":"number","default":10,"min":0,"max":100,"unit":"years"}],"calculation":{"type":"formula","expression":"initial * pow(1 + rate / 1200, years * 12) + monthly * (pow(1 + rate / 1200, years * 12) - 1) / (rate / 1200)","outputs":[{"id":"futureValue","label":"Future value","decimals":2,"unit":"$"},{"id":"totalContributions","label":"Total contributions","decimals":2,"unit":"$","expression":"initial + monthly * years * 12"},{"id":"interestEarned","label":"Interest earned","decimals":2,"unit":"$","expression":"futureValue - totalContributions"}]},"formulaText":"FV = P(1+r)^n + PMT x ((1+r)^n - 1) / r, with r the monthly rate and n the number of months.","howItWorks":"Your money grows in two ways: the initial deposit compounds, and each monthly contribution compounds from the month it is added. The interest earned is the future value minus everything you paid in.","popular":true}
+{
+  "id": "future-value",
+  "slug": "future-value-calculator",
+  "title": "Future Value Calculator",
+  "description": "Project the future value of savings with an initial deposit plus regular monthly contributions and compound interest.",
+  "category": "Finance",
+  "keywords": [
+    "future value",
+    "investment growth",
+    "savings projection"
+  ],
+  "inputs": [
+    {
+      "id": "initial",
+      "label": "Initial deposit",
+      "type": "number",
+      "default": 5000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "monthly",
+      "label": "Monthly contribution",
+      "type": "number",
+      "default": 200,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "rate",
+      "label": "Annual interest rate",
+      "type": "number",
+      "default": 6,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    },
+    {
+      "id": "years",
+      "label": "Years",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "unit": "years"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "initial * pow(1 + rate / 1200, years * 12) + monthly * (pow(1 + rate / 1200, years * 12) - 1) / (rate / 1200)",
+    "outputs": [
+      {
+        "id": "futureValue",
+        "label": "Future value",
+        "decimals": 2,
+        "unit": "$"
+      },
+      {
+        "id": "totalContributions",
+        "label": "Total contributions",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "initial + monthly * years * 12"
+      },
+      {
+        "id": "interestEarned",
+        "label": "Interest earned",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "futureValue - totalContributions"
+      }
+    ]
+  },
+  "formulaText": "FV = P(1+r)^n + PMT x ((1+r)^n - 1) / r, with r the monthly rate and n the number of months.",
+  "howItWorks": "Your money grows in two ways: the initial deposit compounds, and each monthly contribution compounds from the month it is added. The interest earned is the future value minus everything you paid in.",
+  "popular": true,
+  "content": {
+    "intro": [
+      "Future value answers a simple but powerful question: what will my money be worth one day? Whether you are saving for retirement, a house deposit, or a child's education, knowing the future value of regular contributions helps you set a realistic plan and stick to it.",
+      "This calculator projects how much your savings will grow, combining an initial deposit with monthly contributions and compound interest over a chosen number of years. It also shows how much you paid in and how much of the final amount is interest earned. Seeing the future value can motivate you to start now rather than later, because time does most of the work."
+    ],
+    "howToUse": [
+      "Step 1: Enter your initial deposit, the lump sum you start with.",
+      "Step 2: Enter your monthly contribution, the amount you will add every month.",
+      "Step 3: Enter the annual interest rate you expect to earn, such as 6% for a balanced investment.",
+      "Step 4: Enter the number of years you will keep saving, for example 10 or 20 years.",
+      "Step 5: Read the future value, your total contributions, and the interest earned. and notice how much of the total is interest."
+    ],
+    "formula": [
+      "The future value has two parts. The initial deposit grows by compound interest: P times (1+r) to the power of n, where r is the monthly rate and n is the number of months. Each monthly contribution also compounds from the month it is added, using the annuity formula PMT times ((1+r) to the power of n minus 1) divided by r.",
+      "The monthly rate is the annual rate divided by 12 and by 100. Because every contribution earns interest for a different length of time, the total grows faster than the sum of the contributions, and the gap widens the longer you save."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — $5,000 now plus $200 a month at 6% for 10 years",
+        "text": "You start with $5,000 and add $200 every month at 6% annual interest for 10 years. The monthly rate is 0.5% over 120 months. The future value is $41,872.85. Your total contributions are $29,000, so the interest earned is $12,872.85, nearly a third of the final amount."
+      },
+      {
+        "title": "Example 2 — $10,000 now plus $100 a month at 4% for 5 years",
+        "text": "You start with $10,000 and add $100 every month at 4% annual interest for 5 years. The monthly rate is 0.3333% over 60 months. The future value is $18,839.86. Your total contributions are $16,000, so the interest earned is $2,839.86 over the five years. The interest is a smaller share here because five years is a short time for compounding."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between future value and compound interest?",
+        "answer": "Compound interest grows a single deposit, while future value also adds regular monthly contributions. Future value is the better tool for a savings plan where you keep adding money each month. The future value calculator is built for exactly that kind of regular saving plan."
+      },
+      {
+        "question": "What interest rate should I use?",
+        "answer": "Use a realistic long-term rate for your investment. Savings accounts may earn 2 to 5%, while diversified investments have historically averaged around 7% a year before inflation, though with much more risk. Using a lower rate gives a cautious estimate, while a higher rate shows the upside."
+      },
+      {
+        "question": "Does the calculator adjust for inflation?",
+        "answer": "No, the result is in nominal dollars, the actual amount you will have. To see its buying power, use the inflation calculator to work out what that future amount will be worth in today's money. That lets you judge whether the future amount will actually buy what you hope for."
+      },
+      {
+        "question": "What if I stop contributing after a few years?",
+        "answer": "The money already saved keeps compounding, so it still grows. You can work this out in two steps: calculate the value when you stop contributing, then grow that amount with the compound interest calculator for the remaining years. Money left invested keeps working for you, even when you stop adding to it."
+      }
+    ],
+    "tips": [
+      "Increasing your monthly contribution by even $50 can add thousands to the final amount over a decade, thanks to compounding. Start with what you can afford, automate the contribution, and raise it a little each time your income goes up. The earlier you start, the less you need to save each month to reach the same goal."
+    ]
+  }
+}

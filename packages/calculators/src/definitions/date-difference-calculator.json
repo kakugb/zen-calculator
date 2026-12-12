@@ -1,1 +1,98 @@
-{"id":"date-difference","slug":"date-difference-calculator","title":"Date Difference Calculator","description":"Find the number of days and weeks between two dates.","category":"Everyday Life","keywords":["date difference","days between dates","how many days"],"inputs":[{"id":"startDate","label":"Start date","type":"date","default":"2026-01-01"},{"id":"endDate","label":"End date","type":"date","default":"2026-01-11"}],"calculation":{"type":"formula","expression":"age_days(startDate) - age_days(endDate)","outputs":[{"id":"days","label":"Days between dates","decimals":0,"unit":"days"},{"id":"weeks","label":"Weeks between dates","decimals":2,"unit":"weeks","expression":"days / 7"}]},"formulaText":"Days = days from start date to today minus days from end date to today.","howItWorks":"The calculator counts the days from each date to today and subtracts them, which leaves exactly the gap between the two dates."}
+{
+  "id": "date-difference",
+  "slug": "date-difference-calculator",
+  "title": "Date Difference Calculator",
+  "description": "Find the number of days and weeks between two dates.",
+  "category": "Everyday Life",
+  "keywords": [
+    "date difference",
+    "days between dates",
+    "how many days"
+  ],
+  "inputs": [
+    {
+      "id": "startDate",
+      "label": "Start date",
+      "type": "date",
+      "default": "2026-01-01"
+    },
+    {
+      "id": "endDate",
+      "label": "End date",
+      "type": "date",
+      "default": "2026-01-11"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "age_days(startDate) - age_days(endDate)",
+    "outputs": [
+      {
+        "id": "days",
+        "label": "Days between dates",
+        "decimals": 0,
+        "unit": "days"
+      },
+      {
+        "id": "weeks",
+        "label": "Weeks between dates",
+        "decimals": 2,
+        "unit": "weeks",
+        "expression": "days / 7"
+      }
+    ]
+  },
+  "formulaText": "Days = days from start date to today minus days from end date to today.",
+  "howItWorks": "The calculator counts the days from each date to today and subtracts them, which leaves exactly the gap between the two dates.",
+  "content": {
+    "intro": [
+      "Counting the days between two dates sounds easy until you try it by hand. Months have different lengths, February changes in leap years, and a gap that crosses a year boundary is hard to add up without a calendar. A date difference calculator gives you the exact gap in days and weeks in seconds.",
+      "This calculator subtracts one date from another, so you can find how long until a holiday, how many days a project ran, or how long ago an event happened. It counts the days from the start date to the end date, and also shows the same gap in weeks."
+    ],
+    "howToUse": [
+      "Step 1: Enter the start date using the date picker, for example the day a project began.",
+      "Step 2: Enter the end date, for example today, a deadline or the day the project finished.",
+      "Step 3: Read the number of days between the two dates.",
+      "Step 4: Check the weeks figure as well, which is the days divided by 7, useful for planning in weeks rather than days."
+    ],
+    "formula": [
+      "The calculator counts the days from each date to today and subtracts them, which leaves exactly the gap between the two dates: Days = days from start date to today minus days from end date to today. In practice this is the same as subtracting the start date from the end date on a calendar. From 1 January 2026 to 11 January 2026 is 10 days, because 11 minus 1 is 10.",
+      "Weeks are the days divided by 7: Weeks = days / 7. So 10 days is 10 / 7 = 1.43 weeks, and 45 days is 45 / 7 = 6.43 weeks. Note that the count excludes the start date and includes the end date, which is the standard way of measuring a gap, so the same date twice gives zero days."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 1 January 2026 to 11 January 2026",
+        "text": "From 1 January 2026 to 11 January 2026 there are 10 days, because 11 minus 1 is 10. In weeks that is 10 / 7 = 1.43 weeks. This is the calculator's default example, and it shows that the gap counts the days after the start date up to the end date."
+      },
+      {
+        "title": "Example 2 \u2014 1 March 2026 to 15 April 2026",
+        "text": "From 1 March 2026 to 15 April 2026 there are 45 days: March has 31 days, so 30 days remain in March after the 1st, plus 15 days in April. In weeks that is 45 / 7 = 6.43 weeks, which is useful for planning a six and a half week project."
+      },
+      {
+        "title": "Example 3 \u2014 1 June 2026 to 25 December 2026, and a leap year check",
+        "text": "From 1 June 2026 to 25 December 2026 there are 207 days, or 207 / 7 = 29.57 weeks. Leap years matter too: from 28 February 2024 to 1 March 2024 is 2 days, not 1, because 2024 is a leap year and 29 February falls in between."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the count include the start date?",
+        "answer": "No. The count measures the days after the start date up to the end date. From 1 January to 11 January is 10 days, and the same date entered twice gives zero days."
+      },
+      {
+        "question": "How are leap years handled?",
+        "answer": "Leap years are handled automatically. A gap crossing 29 February in a leap year includes that extra day, so 28 February to 1 March 2024 is 2 days, not 1."
+      },
+      {
+        "question": "Can the end date be before the start date?",
+        "answer": "The calculator is designed for an end date after the start date. If you enter the dates the other way round, swap them so the earlier date is the start date and the later date is the end date."
+      },
+      {
+        "question": "What is the weeks figure for?",
+        "answer": "Weeks are the days divided by 7, shown to two decimal places. It is handy for project planning, pregnancy tracking and holiday countdowns, where people often think in weeks rather than days."
+      }
+    ],
+    "tips": [
+      "When counting down to an event, enter today as the start date and the event as the end date, and check the result the same way each time so the count stays consistent. For contracts and deadlines, confirm whether the other party counts the start day, because a one-day difference can matter for a legal deadline."
+    ]
+  }
+}

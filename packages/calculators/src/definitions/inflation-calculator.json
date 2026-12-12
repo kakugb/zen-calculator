@@ -1,1 +1,110 @@
-{"id":"inflation","slug":"inflation-calculator","title":"Inflation Calculator","description":"See how inflation changes prices over time \u2014 what something will cost in the future.","category":"Finance","keywords":["inflation","future price","purchasing power"],"inputs":[{"id":"price","label":"Current price","type":"number","default":100,"min":0,"max":100000000,"unit":"$"},{"id":"rate","label":"Annual inflation rate","type":"number","default":3,"min":0,"max":100,"unit":"%"},{"id":"years","label":"Years","type":"number","default":10,"min":0,"max":100,"unit":"years"}],"calculation":{"type":"formula","expression":"price * pow(1 + rate / 100, years)","outputs":[{"id":"futurePrice","label":"Future price","decimals":2,"unit":"$"},{"id":"increase","label":"Total increase","decimals":2,"unit":"$","expression":"futurePrice - price"}]},"formulaText":"Future price = Current price x (1 + inflation rate)^years.","howItWorks":"Even modest inflation adds up: at 3% a year, prices rise by about a third in a decade. This calculator compounds the inflation rate year by year."}
+{
+  "id": "inflation",
+  "slug": "inflation-calculator",
+  "title": "Inflation Calculator",
+  "description": "See how inflation changes prices over time — what something will cost in the future.",
+  "category": "Finance",
+  "keywords": [
+    "inflation",
+    "future price",
+    "purchasing power"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Current price",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "rate",
+      "label": "Annual inflation rate",
+      "type": "number",
+      "default": 3,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    },
+    {
+      "id": "years",
+      "label": "Years",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "unit": "years"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "price * pow(1 + rate / 100, years)",
+    "outputs": [
+      {
+        "id": "futurePrice",
+        "label": "Future price",
+        "decimals": 2,
+        "unit": "$"
+      },
+      {
+        "id": "increase",
+        "label": "Total increase",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "futurePrice - price"
+      }
+    ]
+  },
+  "formulaText": "Future price = Current price x (1 + inflation rate)^years.",
+  "howItWorks": "Even modest inflation adds up: at 3% a year, prices rise by about a third in a decade. This calculator compounds the inflation rate year by year.",
+  "content": {
+    "intro": [
+      "Inflation quietly shrinks what your money can buy. A coffee that costs $3 today will not cost $3 in ten years, and a salary that never rises is effectively a pay cut every year. Even a modest inflation rate of 3% compounds into a large change over a decade.",
+      "This calculator shows what a price will become after a number of years at a given annual inflation rate. Use it to plan retirement, to see how much your savings need to grow just to keep up, or to understand why prices felt so much lower when you were younger. It also shows how much your income must rise just to stand still."
+    ],
+    "howToUse": [
+      "Step 1: Enter the current price of the item, for example $100.",
+      "Step 2: Enter the annual inflation rate, such as 3%, based on recent averages or your central bank's target.",
+      "Step 3: Enter the number of years into the future.",
+      "Step 4: Read the future price and the total increase. and compare the future price with what you pay today.",
+      "Step 5: Try a higher rate, such as 5%, to see how much worse the picture looks if inflation rises."
+    ],
+    "formula": [
+      "The future price is the current price multiplied by (1 + inflation rate) to the power of the number of years. At 3% inflation for 10 years, a $100 item becomes $100 times 1.03 to the power of 10, which is $134.39. The increase is the future price minus the current price, here $34.39.",
+      "Inflation compounds, so the effect accelerates over time. At 3% a year, prices rise by about a third in a decade and roughly double in 24 years, which is why long-term savers need investments that beat inflation."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $100 item at 3% inflation for 10 years",
+        "text": "An item costs $100 today, and inflation runs at 3% a year. After 10 years the price is $100 times 1.03 to the power of 10, which is $134.39. The total increase is $34.39. In other words, $100 in ten years will only buy what about $74.41 buys today."
+      },
+      {
+        "title": "Example 2 — A $250 item at 5% inflation for 5 years",
+        "text": "An item costs $250 today, and inflation runs at 5% a year. After 5 years the price is $250 times 1.05 to the power of 5, which is $319.07. The total increase is $69.07. At 5% inflation, prices rise by more than a quarter in just five years."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What inflation rate should I use?",
+        "answer": "Central banks in many countries target around 2% a year, and long-term averages are often 2 to 3%. For a cautious retirement plan, many people test 3% to make sure their savings still hold up. Testing a higher rate shows whether your plan survives if inflation runs hot."
+      },
+      {
+        "question": "Does inflation affect my savings?",
+        "answer": "Yes. If your savings earn 2% while inflation is 3%, your money loses 1% of its buying power each year, even though the balance grows. Investments need to beat inflation to truly grow your wealth. That is why cash sitting in a low-rate account slowly loses real value over time."
+      },
+      {
+        "question": "Why do prices not rise evenly?",
+        "answer": "Inflation is an average across many goods and services. Some things, like electronics, often get cheaper, while housing, healthcare, and education often rise faster than the average rate. Your personal inflation rate depends on what you actually spend money on."
+      },
+      {
+        "question": "How does inflation affect a fixed salary?",
+        "answer": "A salary that stays the same loses buying power every year. At 3% inflation, a $50,000 salary is worth only about $37,000 in today's buying power after 10 years, which is why pay rises need to at least match inflation."
+      }
+    ],
+    "tips": [
+      "When planning for the future, always think in real terms, after inflation, not just nominal dollars. A retirement fund that looks large in 30 years may buy far less than you expect once decades of inflation are taken into account. Wages, pensions, and savings all need to grow at least as fast as inflation to hold their value."
+    ]
+  }
+}

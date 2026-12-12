@@ -1,1 +1,110 @@
-{"id":"present-value","slug":"present-value-calculator","title":"Present Value Calculator","description":"Find how much a future sum of money is worth today at a given discount rate.","category":"Finance","keywords":["present value","discounted value","time value of money"],"inputs":[{"id":"future","label":"Future amount","type":"number","default":20000,"min":0,"max":100000000,"unit":"$"},{"id":"rate","label":"Discount rate","type":"number","default":5,"min":0,"max":100,"unit":"%"},{"id":"years","label":"Years","type":"number","default":10,"min":0,"max":100,"unit":"years"}],"calculation":{"type":"formula","expression":"future / pow(1 + rate / 100, years)","outputs":[{"id":"presentValue","label":"Present value","decimals":2,"unit":"$"},{"id":"discount","label":"Discount","decimals":2,"unit":"$","expression":"future - presentValue"}]},"formulaText":"PV = FV / (1 + r)^n.","howItWorks":"Money in the future is worth less today because it could be earning interest meanwhile. The present value discounts the future amount back at the chosen rate."}
+{
+  "id": "present-value",
+  "slug": "present-value-calculator",
+  "title": "Present Value Calculator",
+  "description": "Find how much a future sum of money is worth today at a given discount rate.",
+  "category": "Finance",
+  "keywords": [
+    "present value",
+    "discounted value",
+    "time value of money"
+  ],
+  "inputs": [
+    {
+      "id": "future",
+      "label": "Future amount",
+      "type": "number",
+      "default": 20000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    },
+    {
+      "id": "years",
+      "label": "Years",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "unit": "years"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "future / pow(1 + rate / 100, years)",
+    "outputs": [
+      {
+        "id": "presentValue",
+        "label": "Present value",
+        "decimals": 2,
+        "unit": "$"
+      },
+      {
+        "id": "discount",
+        "label": "Discount",
+        "decimals": 2,
+        "unit": "$",
+        "expression": "future - presentValue"
+      }
+    ]
+  },
+  "formulaText": "PV = FV / (1 + r)^n.",
+  "howItWorks": "Money in the future is worth less today because it could be earning interest meanwhile. The present value discounts the future amount back at the chosen rate.",
+  "content": {
+    "intro": [
+      "A dollar today is worth more than a dollar in ten years, because money today can be invested and earn interest. Present value is the tool that puts a price on that idea: it tells you what a future sum of money is worth right now. It is one of the most useful ideas in finance, and it underpins how bonds, loans, and investments are priced.",
+      "This calculator discounts a future amount back to today at a chosen rate. Investors use it to judge whether a future payout is worth the price, businesses use it to compare projects, and savers use it to work out how much they need to invest today to reach a future goal."
+    ],
+    "howToUse": [
+      "Step 1: Enter the future amount, the sum you expect to receive.",
+      "Step 2: Enter the discount rate, the return you could earn elsewhere, such as 5% a year.",
+      "Step 3: Enter the number of years until you receive the money.",
+      "Step 4: Read the present value and the discount, which is how much value time takes away. from the future amount.",
+      "Step 5: Compare the present value with the price being asked today to judge whether the deal is fair."
+    ],
+    "formula": [
+      "The present value formula is PV = FV divided by (1 + r) to the power of n. Here FV is the future amount, r is the discount rate as a decimal, and n is the number of years. The denominator grows with both the rate and the time, so a distant or heavily discounted amount is worth much less today.",
+      "The discount is simply the future amount minus the present value. For example, $20,000 due in 10 years at 5% is worth $12,278.27 today, so the discount is $7,721.73. The further away the money is, the bigger that discount becomes."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — $20,000 in 10 years at 5%",
+        "text": "You are promised $20,000 in 10 years, and you could earn 5% a year elsewhere. The present value is $20,000 divided by 1.05 to the power of 10, which is $12,278.27. The discount is $7,721.73. In other words, investing $12,278.27 today at 5% would grow to $20,000 in 10 years. That is the amount you would need to invest today to receive $20,000 in ten years."
+      },
+      {
+        "title": "Example 2 — $50,000 in 5 years at 6%",
+        "text": "You are promised $50,000 in 5 years, and your discount rate is 6%. The present value is $50,000 divided by 1.06 to the power of 5, which is $37,362.91. The discount is $12,637.09. If someone offered you $35,000 today instead of $50,000 in 5 years, you should refuse, because $35,000 is less than the present value."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What discount rate should I use?",
+        "answer": "Use the return you could reasonably earn on a similar investment, or your cost of borrowing. A higher rate means you value the future money less today, so the present value falls. A riskier investment deserves a higher discount rate, which lowers the present value."
+      },
+      {
+        "question": "Why is present value less than the future amount?",
+        "answer": "Because of the time value of money. Money received today can be invested and earn interest, so a future payment must be discounted to reflect the interest you give up by waiting. That lost interest is exactly what the discount measures."
+      },
+      {
+        "question": "Can present value be used for a series of payments?",
+        "answer": "Yes, by discounting each payment separately and adding them up. That is how bonds, annuities, and loan repayments are valued, though this calculator handles a single lump sum. Each payment is discounted for its own timing, then all the values are added together."
+      },
+      {
+        "question": "What does a negative present value mean?",
+        "answer": "It usually means the inputs are being read the wrong way round. Present value is positive for a future receipt, and it is compared against a cost today: if the cost is higher than the present value, the deal loses money."
+      }
+    ],
+    "tips": [
+      "Use present value whenever you compare money at different times, such as a lump sum versus yearly payments, or two investments that pay out in different years. Always use the same discount rate for every option you compare. If the present value is higher than the price, the deal is good value; if it is lower, walk away."
+    ]
+  }
+}

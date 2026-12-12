@@ -1,1 +1,119 @@
-{"id":"debt-to-income","slug":"debt-to-income-calculator","title":"Debt-to-Income Ratio Calculator","description":"Calculate your debt-to-income (DTI) ratio \u2014 the share of your gross monthly income that goes to debt payments.","category":"Finance","keywords":["dti","debt to income ratio","loan affordability"],"inputs":[{"id":"debt","label":"Total monthly debt payments","type":"number","default":1500,"min":0,"max":100000000,"unit":"$"},{"id":"income","label":"Gross monthly income","type":"number","default":5000,"min":0,"max":100000000,"unit":"$"}],"calculation":{"type":"formula","expression":"debt / income * 100","outputs":[{"id":"dti","label":"Debt-to-income ratio","decimals":1,"unit":"%"},{"id":"rating","label":"Rating","decimals":2,"kind":"band","source":"dti","bands":[{"max":20,"label":"Excellent"},{"max":35,"label":"Good"},{"max":43,"label":"Acceptable"},{"max":null,"label":"High"}]}]},"formulaText":"DTI = Monthly debt payments / Gross monthly income x 100.","howItWorks":"Lenders use DTI to judge affordability: under 35% is generally comfortable, while over 43% makes new loans hard to get. Lower is better."}
+{
+  "id": "debt-to-income",
+  "slug": "debt-to-income-calculator",
+  "title": "Debt-to-Income Ratio Calculator",
+  "description": "Calculate your debt-to-income (DTI) ratio — the share of your gross monthly income that goes to debt payments.",
+  "category": "Finance",
+  "keywords": [
+    "dti",
+    "debt to income ratio",
+    "loan affordability"
+  ],
+  "inputs": [
+    {
+      "id": "debt",
+      "label": "Total monthly debt payments",
+      "type": "number",
+      "default": 1500,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    },
+    {
+      "id": "income",
+      "label": "Gross monthly income",
+      "type": "number",
+      "default": 5000,
+      "min": 0,
+      "max": 100000000,
+      "unit": "$"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "debt / income * 100",
+    "outputs": [
+      {
+        "id": "dti",
+        "label": "Debt-to-income ratio",
+        "decimals": 1,
+        "unit": "%"
+      },
+      {
+        "id": "rating",
+        "label": "Rating",
+        "decimals": 2,
+        "kind": "band",
+        "source": "dti",
+        "bands": [
+          {
+            "max": 20,
+            "label": "Excellent"
+          },
+          {
+            "max": 35,
+            "label": "Good"
+          },
+          {
+            "max": 43,
+            "label": "Acceptable"
+          },
+          {
+            "max": null,
+            "label": "High"
+          }
+        ]
+      }
+    ]
+  },
+  "formulaText": "DTI = Monthly debt payments / Gross monthly income x 100.",
+  "howItWorks": "Lenders use DTI to judge affordability: under 35% is generally comfortable, while over 43% makes new loans hard to get. Lower is better.",
+  "content": {
+    "intro": [
+      "Your debt-to-income ratio, or DTI, is the share of your gross monthly income that goes toward debt payments. Lenders look at it before approving a mortgage, a car loan, or a credit card, because it shows how much room you have for a new payment. It is a quick health check for your finances, and it is worth knowing before you apply for any new loan.",
+      "This calculator works out your DTI from your total monthly debt payments and your gross monthly income, and rates the result. A lower ratio means more financial breathing room and a better chance of loan approval. Knowing your number in advance lets you fix problems before a lender sees them."
+    ],
+    "howToUse": [
+      "Step 1: Add up all your monthly debt payments, including rent or mortgage, car loans, student loans, and minimum card payments. and any other regular loan payments you make each month.",
+      "Step 2: Enter your gross monthly income, your pay before tax.",
+      "Step 3: Read your DTI as a percentage and its rating.",
+      "Step 4: Try a lower debt figure to see how paying off a loan would improve your ratio.",
+      "Step 5: Repeat the calculation after paying off a debt to see how much your ratio improves."
+    ],
+    "formula": [
+      "The DTI formula is monthly debt payments divided by gross monthly income, multiplied by 100. If you pay $1,500 a month in debts and earn $5,000 a month before tax, your DTI is $1,500 divided by $5,000 times 100, which is 30%.",
+      "The rating bands are: 20% or less is Excellent, up to 35% is Good, up to 43% is Acceptable, and above 43% is High. Most mortgage lenders prefer a DTI under 43%, and many want it under 36%. Lenders also look at your credit history and your income stability, not just the ratio alone."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — $1,500 of debt on a $5,000 income",
+        "text": "Your monthly debt payments total $1,500 and your gross monthly income is $5,000. Your DTI is $1,500 divided by $5,000 times 100, which is 30.0%. That falls in the Good band, since it is between 20% and 35%. You have room for a new loan, though keeping debts lower is always better."
+      },
+      {
+        "title": "Example 2 — $2,200 of debt on a $6,000 income",
+        "text": "Your monthly debt payments total $2,200 and your gross monthly income is $6,000. Your DTI is $2,200 divided by $6,000 times 100, which is 36.7%. That falls in the Acceptable band, since it is between 35% and 43%. A lender may still approve a loan, but the margin is thin, so paying down a debt first would help."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What debts count in a DTI calculation?",
+        "answer": "Include rent or mortgage, car loans, student loans, credit card minimum payments, and any other regular loan payments. Everyday spending like food, utilities, and subscriptions is not counted as debt. Groceries, transport, and entertainment are living costs, not debts, so they are left out."
+      },
+      {
+        "question": "Is gross or net income used?",
+        "answer": "Gross income, your pay before tax and deductions. Lenders use gross income because it is standard and easy to verify from pay slips and tax returns. Your lender can verify gross income easily from pay slips and tax returns, which is why it is the standard figure."
+      },
+      {
+        "question": "What is a good DTI ratio?",
+        "answer": "Under 20% is excellent, and under 35% is good and comfortable for most lenders. Between 35% and 43% is acceptable but tight, while above 43% makes new loans hard to get. Staying well below the limit gives you room for unexpected expenses and future borrowing."
+      },
+      {
+        "question": "How can I lower my DTI?",
+        "answer": "Either pay down debts or raise your income. Paying off a small loan completely removes its payment from the calculation, which often improves the ratio more than making extra payments on a large loan. A higher income also helps, but paying down debt is usually the faster route."
+      }
+    ],
+    "tips": [
+      "Check your DTI before applying for a loan, and avoid taking on new debt in the months beforehand. If your ratio is above 43%, focus on clearing the smallest debts first to bring it down quickly. A low DTI also gives you room to handle emergencies without taking on expensive new debt."
+    ]
+  }
+}

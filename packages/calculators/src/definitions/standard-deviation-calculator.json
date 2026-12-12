@@ -1,1 +1,99 @@
-{"calculation":{"expression":"stdev(values)","outputs":[{"decimals":2,"id":"population","label":"Population std. deviation"},{"decimals":2,"expression":"stdev_sample(values)","id":"sample","label":"Sample std. deviation"},{"decimals":2,"expression":"mean(values)","id":"mean","label":"Mean"}],"type":"formula"},"category":"Statistics","description":"Calculate the population and sample standard deviation of a list of numbers.","formulaText":"sigma = sqrt(sum((x - mean)^2) / N). Sample uses N - 1.","howItWorks":"Standard deviation measures how spread out numbers are around the mean. Use the population version when you have all the data, the sample version when your numbers are a sample of a larger set.","id":"standard-deviation","inputs":[{"default":"2, 4, 4, 4, 5, 5, 7, 9","id":"values","label":"Numbers (comma separated)","placeholder":"2, 4, 4, 4, 5, 5, 7, 9","type":"list"}],"keywords":["standard deviation","variance","stdev","sigma"],"slug":"standard-deviation-calculator","title":"Standard Deviation Calculator"}
+{
+  "calculation": {
+    "expression": "stdev(values)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "population",
+        "label": "Population std. deviation"
+      },
+      {
+        "decimals": 2,
+        "expression": "stdev_sample(values)",
+        "id": "sample",
+        "label": "Sample std. deviation"
+      },
+      {
+        "decimals": 2,
+        "expression": "mean(values)",
+        "id": "mean",
+        "label": "Mean"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Statistics",
+  "description": "Calculate the population and sample standard deviation of a list of numbers.",
+  "formulaText": "sigma = sqrt(sum((x - mean)^2) / N). Sample uses N - 1.",
+  "howItWorks": "Standard deviation measures how spread out numbers are around the mean. Use the population version when you have all the data, the sample version when your numbers are a sample of a larger set.",
+  "id": "standard-deviation",
+  "inputs": [
+    {
+      "default": "2, 4, 4, 4, 5, 5, 7, 9",
+      "id": "values",
+      "label": "Numbers (comma separated)",
+      "placeholder": "2, 4, 4, 4, 5, 5, 7, 9",
+      "type": "list"
+    }
+  ],
+  "keywords": [
+    "standard deviation",
+    "variance",
+    "stdev",
+    "sigma"
+  ],
+  "slug": "standard-deviation-calculator",
+  "title": "Standard Deviation Calculator",
+  "content": {
+    "intro": [
+      "Standard deviation measures how spread out numbers are around their average, and this calculator finds both the population and sample versions from any list of numbers. A small value means the numbers cluster tightly; a large value means they are widely scattered.",
+      "It is one of the most used statistics in science, finance and quality control. Test scores, factory measurements and investment returns are all judged partly by their standard deviation, because the average alone hides how consistent the results really are. It is also the basis for bell-curve thinking in exams and experiments, where most results sit within a few standard deviations of the mean."
+    ],
+    "howToUse": [
+      "Step 1: Enter your numbers separated by commas, for example 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Step 2: Read the mean first, since the spread is measured around it.",
+      "Step 3: Use the population value when your list is the whole dataset, and the sample value when it is only part of a larger set.",
+      "Step 4: Compare the standard deviation with the mean to judge whether the spread is large or small.",
+      "Step 5: Add one extreme value to your list and watch the standard deviation grow sharply."
+    ],
+    "formula": [
+      "Standard deviation is the square root of the average squared distance from the mean. For 2, 4, 4, 4, 5, 5, 7, 9, the mean is 5. The squared distances from 5 are 9, 1, 1, 1, 0, 0, 4 and 16, which sum to 32. Dividing by 8 gives a variance of 4, and the square root is a population standard deviation of 2.00.",
+      "The sample version divides by 7 instead of 8, giving a variance of 4.57 and a standard deviation of 2.14. Dividing by one less than the count corrects for the fact that a sample tends to underestimate the spread of the full population."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "This classic dataset has a mean of 5.00. The population standard deviation is 2.00 and the sample standard deviation is 2.14. The small difference comes from dividing by 8 for the population and by 7 for the sample. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — 10, 20, 30, 40, 50",
+        "text": "These five numbers have a mean of 30.00. The squared distances from the mean sum to 1,000, so the population variance is 200 and the population standard deviation is 14.14. The sample standard deviation is 15.81, larger because it divides by 4. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — 5, 5, 5, 5",
+        "text": "Four identical values have a mean of 5.00, and every distance from the mean is zero. The standard deviation is therefore 0.00 for both the population and the sample: there is no spread at all. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I use population or sample standard deviation?",
+        "answer": "Use the population version when your numbers are the entire group you care about, such as all students in a class. Use the sample version when your numbers are a sample drawn from a larger group, such as 50 voters surveyed out of millions."
+      },
+      {
+        "question": "What does a standard deviation of zero mean?",
+        "answer": "It means every value is identical, so there is no spread at all. All the numbers equal the mean. Any difference between values, however small, makes the standard deviation positive. With identical values there is no variation at all, so the spread is zero and the mean describes the whole dataset perfectly."
+      },
+      {
+        "question": "What is the 68-95-99.7 rule?",
+        "answer": "For roughly bell-shaped data, about 68 percent of values fall within one standard deviation of the mean, 95 percent within two, and 99.7 percent within three. It is a quick way to judge whether a value is ordinary or unusual."
+      },
+      {
+        "question": "Why square the distances from the mean?",
+        "answer": "Because plain distances above and below the mean cancel out to zero. Squaring makes every distance positive, so they can be averaged, and the final square root brings the result back to the original units."
+      }
+    ],
+    "tips": [
+      "Never report a standard deviation without the mean: a spread of 2 is tiny for values around 1,000 but huge for values around 5. To compare spread across datasets with different scales, divide the standard deviation by the mean, which gives the coefficient of variation as a percentage. A quick rule of thumb is that about two thirds of roughly bell-shaped data falls within one standard deviation of the mean."
+    ]
+  }
+}

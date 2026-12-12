@@ -1,1 +1,105 @@
-{"id":"ohms-law","slug":"ohms-law-calculator","title":"Ohm's Law Calculator","description":"Calculate voltage, current and resistance with Ohm's law, plus the power dissipated.","category":"Physics","keywords":["ohms law","voltage current resistance","ohm law"],"inputs":[{"id":"current","label":"Current","type":"number","default":2,"min":0,"max":1000000,"unit":"A"},{"id":"resistance","label":"Resistance","type":"number","default":5,"min":0,"max":1000000,"unit":"ohm"}],"calculation":{"type":"formula","expression":"current * resistance","outputs":[{"id":"voltage","label":"Voltage","decimals":2,"unit":"V"},{"id":"power","label":"Power","decimals":2,"unit":"W","expression":"voltage * current"}]},"formulaText":"V = I x R. Power = V x I.","howItWorks":"Ohm's law links voltage, current and resistance in a circuit: raise the resistance at the same current and the voltage rises with it."}
+{
+  "id": "ohms-law",
+  "slug": "ohms-law-calculator",
+  "title": "Ohm's Law Calculator",
+  "description": "Calculate voltage, current and resistance with Ohm's law, plus the power dissipated.",
+  "category": "Physics",
+  "keywords": [
+    "ohms law",
+    "voltage current resistance",
+    "ohm law"
+  ],
+  "inputs": [
+    {
+      "id": "current",
+      "label": "Current",
+      "type": "number",
+      "default": 2,
+      "min": 0,
+      "max": 1000000,
+      "unit": "A"
+    },
+    {
+      "id": "resistance",
+      "label": "Resistance",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "ohm"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "current * resistance",
+    "outputs": [
+      {
+        "id": "voltage",
+        "label": "Voltage",
+        "decimals": 2,
+        "unit": "V"
+      },
+      {
+        "id": "power",
+        "label": "Power",
+        "decimals": 2,
+        "unit": "W",
+        "expression": "voltage * current"
+      }
+    ]
+  },
+  "formulaText": "V = I x R. Power = V x I.",
+  "howItWorks": "Ohm's law links voltage, current and resistance in a circuit: raise the resistance at the same current and the voltage rises with it.",
+  "content": {
+    "intro": [
+      "Ohm's law is the foundation of electrical circuits, and this Ohm's Law Calculator uses it to find voltage from current and resistance, and the power the circuit dissipates. With just two numbers you can predict how a circuit will behave before you build it.",
+      "Electricians, students and hobbyists use it daily: sizing a resistor for an LED, checking a heater element, or working out why a fuse keeps blowing. Voltage is measured in volts, current in amps and resistance in ohms. It also helps when choosing batteries and chargers, since the voltage, current and resistance must all match for a circuit to work safely."
+    ],
+    "howToUse": [
+      "Step 1: Enter the current flowing through the circuit in amps.",
+      "Step 2: Enter the resistance in ohms.",
+      "Step 3: Read the voltage in volts and the power in watts. The power tells you how much heat the resistor will produce.",
+      "Step 4: If the power looks too high for your components, increase the resistance or reduce the current.",
+      "Step 5: Try a higher resistance with the same current and watch the voltage rise in direct proportion. Then check the power as well, since a higher voltage at the same current means more heat."
+    ],
+    "formula": [
+      "Ohm's law says voltage equals current times resistance: V = I × R. A current of 2 amps through 5 ohms gives 2 times 5, which is 10 volts. Raise the resistance at the same current and the voltage rises with it, which is exactly how a dimmer switch works.",
+      "Power is voltage times current: P = V × I. At 10 volts and 2 amps the power is 20 watts. Because voltage itself is current times resistance, power can also be written as current squared times resistance, which is why high currents cause so much heating."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 2 A through 5 ohms",
+        "text": "A current of 2 amps flows through a 5-ohm resistor. The voltage is 2 times 5, which is 10 volts. The power is 10 times 2, which is 20 watts, so the resistor turns 20 joules of electrical energy into heat every second. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — 3 A through 4 ohms",
+        "text": "A current of 3 amps flows through a 4-ohm resistor. The voltage is 3 times 4, which is 12 volts. The power is 12 times 3, which is 36 watts. A resistor here would need a rating above 36 watts to survive. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — 0.5 A through 12 ohms",
+        "text": "A current of 0.5 amps flows through a 12-ohm resistor. The voltage is 0.5 times 12, which is 6 volts. The power is 6 times 0.5, which is 3 watts, a small load such as a torch bulb circuit. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What do V, I and R stand for?",
+        "answer": "V is voltage in volts, the electrical pressure pushing current around a circuit. I is current in amps, the flow of charge. R is resistance in ohms, how much the circuit opposes that flow. Ohm's law links the three."
+      },
+      {
+        "question": "Why does a resistor get hot?",
+        "answer": "Because it turns electrical energy into heat. The power dissipated is voltage times current, so a resistor carrying 2 amps at 10 volts produces 20 watts of heat. That is useful in a heater, but it can destroy an undersized resistor."
+      },
+      {
+        "question": "What happens if resistance is zero?",
+        "answer": "Theoretically the current becomes enormous for any voltage, which is a short circuit. In practice, wires have small resistance and the power supply limits the current, but short circuits are dangerous and are what fuses and breakers protect against."
+      },
+      {
+        "question": "Can I use Ohm's law for any component?",
+        "answer": "It applies exactly to ohmic resistors, where resistance stays constant. Many real components, such as diodes and filament bulbs, change resistance with temperature or voltage, so Ohm's law gives only an approximate answer for them."
+      }
+    ],
+    "tips": [
+      "Always check the power rating, not just the resistance: a resistor that handles the voltage may still burn out if the watts are too high. Work in amps and ohms consistently, converting milliamps by dividing by 1,000 first, since 500 mA is 0.5 A and mixing units is the most common beginner error."
+    ]
+  }
+}

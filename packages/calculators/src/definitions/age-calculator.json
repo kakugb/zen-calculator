@@ -1,1 +1,101 @@
-{"calculation":{"expression":"age_years(birthDate)","outputs":[{"decimals":0,"id":"years","label":"Age","unit":"years"},{"decimals":0,"expression":"age_months(birthDate)","id":"months","label":"Age","unit":"months"},{"decimals":0,"expression":"age_days(birthDate)","id":"days","label":"Age","unit":"days"}],"type":"formula"},"category":"Everyday Life","description":"Calculate your exact age in years, months and days from your date of birth.","formulaText":"Age = today - date of birth, counted in full years, months and days.","howItWorks":"Your age is the time from your birth date to today. Years count only completed birthdays, so the result is your exact current age.","id":"age","inputs":[{"default":"1995-06-15","id":"birthDate","label":"Date of birth","type":"date"}],"keywords":["age","age calculator","how old","date of birth"],"popular":true,"slug":"age-calculator","title":"Age Calculator"}
+{
+  "calculation": {
+    "expression": "age_years(birthDate)",
+    "outputs": [
+      {
+        "decimals": 0,
+        "id": "years",
+        "label": "Age",
+        "unit": "years"
+      },
+      {
+        "decimals": 0,
+        "expression": "age_months(birthDate)",
+        "id": "months",
+        "label": "Age",
+        "unit": "months"
+      },
+      {
+        "decimals": 0,
+        "expression": "age_days(birthDate)",
+        "id": "days",
+        "label": "Age",
+        "unit": "days"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Everyday Life",
+  "description": "Calculate your exact age in years, months and days from your date of birth.",
+  "formulaText": "Age = today - date of birth, counted in full years, months and days.",
+  "howItWorks": "Your age is the time from your birth date to today. Years count only completed birthdays, so the result is your exact current age.",
+  "id": "age",
+  "inputs": [
+    {
+      "default": "1995-06-15",
+      "id": "birthDate",
+      "label": "Date of birth",
+      "type": "date"
+    }
+  ],
+  "keywords": [
+    "age",
+    "age calculator",
+    "how old",
+    "date of birth"
+  ],
+  "popular": true,
+  "slug": "age-calculator",
+  "title": "Age Calculator",
+  "content": {
+    "intro": [
+      "Age seems simple until you need it exactly. Forms ask for your age in years, doctors want it in months for a baby, and some applications want the total number of days you have lived. Counting that by hand means working through leap years and months of different lengths, which is slow and easy to get wrong. An age calculator does it instantly from your date of birth.",
+      "This calculator takes your date of birth and today's date and returns your age in years, in total months and in total days. It counts only completed birthdays, so the year figure is your exact current age, not the age you will turn next."
+    ],
+    "howToUse": [
+      "Step 1: Enter your date of birth using the date picker, or type it in year, month and day order.",
+      "Step 2: Check that the date is correct, especially the year, since a single wrong digit changes the whole result.",
+      "Step 3: Read your age in years, which counts only birthdays you have already had.",
+      "Step 4: Use the months and days figures when a form asks for total months lived or total days lived."
+    ],
+    "formula": [
+      "Age is the time from your birth date to today, counted in full years, months and days. The years figure is today's year minus your birth year, minus one if your birthday has not happened yet this year. So someone born on 15 June 1995 is 31 years old on 13 December 2026, because their 31st birthday passed in June.",
+      "The months figure counts every completed calendar month since birth, and the days figure counts every single day, including leap days. The same person has lived 377 completed months and 11,504 days by 13 December 2026. Leap years add an extra day every four years, which is why the day count cannot be worked out by multiplying years by 365."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 Born 15 June 1995, as of 13 December 2026",
+        "text": "Someone born on 15 June 1995 is 31 years old on 13 December 2026, because their 31st birthday was in June. In total months that is 377 completed months, and in total days it is 11,504 days. Broken down, the age is 31 years, 5 months and 28 days."
+      },
+      {
+        "title": "Example 2 \u2014 Born 1 January 2000, as of 13 December 2026",
+        "text": "Someone born on 1 January 2000 is 26 years old on 13 December 2026, with their 27th birthday still two weeks away. That is 323 completed months in total, and 9,843 days lived. The breakdown is 26 years, 11 months and 12 days."
+      },
+      {
+        "title": "Example 3 \u2014 Born 20 March 2010, as of 13 December 2026",
+        "text": "A child born on 20 March 2010 is 16 years old on 13 December 2026. In total months that is 200 completed months, and in total days it is 6,112 days. The breakdown is 16 years, 8 months and 23 days, which is the figure a school or doctor usually wants."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the calculator say I am 31 when I turn 32 next year?",
+        "answer": "Age counts only completed birthdays. You turn 32 on your next birthday, so until that day you are 31. The calculator always gives your current age, not your next one."
+      },
+      {
+        "question": "What is the difference between total months and years and months?",
+        "answer": "Total months is the whole count since birth, such as 377 months. Years and months is the same age split up, such as 31 years and 5 months, which also adds to 377 months."
+      },
+      {
+        "question": "Does the calculator count leap years?",
+        "answer": "Yes. Leap days such as 29 February 2024 are counted as real days, so the total days figure is exact. That is why multiplying years by 365 gives a slightly wrong answer."
+      },
+      {
+        "question": "Can I calculate the age of a baby in months?",
+        "answer": "Yes, the total months figure is ideal for babies and young children. A baby born six months ago shows as 0 years but 6 months, which is how doctors and health visitors usually record it."
+      }
+    ],
+    "tips": [
+      "Double-check the birth year before trusting the result, because a typo there changes the age by years, not days. If you need an age for a form, use the years figure, but for medical or legal purposes, quote the exact date of birth alongside it to avoid any doubt."
+    ]
+  }
+}

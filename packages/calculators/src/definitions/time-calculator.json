@@ -1,1 +1,106 @@
-{"calculation":{"expression":"distance / speed","outputs":[{"decimals":2,"id":"hours","label":"Time","unit":"hours"},{"decimals":0,"expression":"hours * 60","id":"minutes","label":"Time","unit":"minutes"}],"type":"formula"},"category":"Physics","description":"Calculate how long a journey takes from distance and speed.","formulaText":"Time = distance / speed.","howItWorks":"Divide the distance by your speed. A 120 km trip at 60 km/h takes 2 hours.","id":"time","inputs":[{"default":120,"id":"distance","label":"Distance","max":100000000,"min":0,"type":"number","unit":"km"},{"default":60,"id":"speed","label":"Speed","max":1000000,"min":0,"type":"number","unit":"km/h"}],"keywords":["time","travel time","how long","journey time"],"slug":"time-calculator","title":"Time Calculator"}
+{
+  "calculation": {
+    "expression": "distance / speed",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "hours",
+        "label": "Time",
+        "unit": "hours"
+      },
+      {
+        "decimals": 0,
+        "expression": "hours * 60",
+        "id": "minutes",
+        "label": "Time",
+        "unit": "minutes"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Physics",
+  "description": "Calculate how long a journey takes from distance and speed.",
+  "formulaText": "Time = distance / speed.",
+  "howItWorks": "Divide the distance by your speed. A 120 km trip at 60 km/h takes 2 hours.",
+  "id": "time",
+  "inputs": [
+    {
+      "default": 120,
+      "id": "distance",
+      "label": "Distance",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "km"
+    },
+    {
+      "default": 60,
+      "id": "speed",
+      "label": "Speed",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "km/h"
+    }
+  ],
+  "keywords": [
+    "time",
+    "travel time",
+    "how long",
+    "journey time"
+  ],
+  "slug": "time-calculator",
+  "title": "Time Calculator",
+  "content": {
+    "intro": [
+      "Time is the missing piece of many travel plans, and this Time Calculator finds it from the distance you need to cover and the speed you expect to travel at. Enter the two numbers you know, and it tells you how long the journey will take in hours and minutes.",
+      "It is useful for drivers estimating arrival times, students checking homework problems, and anyone comparing routes. A shorter route at a slower speed is not always quicker, and this calculation makes the trade-off obvious in seconds. It also settles everyday arguments about which route is faster, because a longer motorway route can still beat a shorter slow road."
+    ],
+    "howToUse": [
+      "Step 1: Enter the distance of your journey in kilometres, for example 120 km.",
+      "Step 2: Enter your expected speed in kilometres per hour, for example 60 km/h.",
+      "Step 3: Read the travel time in hours and in minutes. Use the minutes figure when the trip is under an hour.",
+      "Step 4: Add time for breaks, traffic and slow sections, since the result assumes a constant speed throughout.",
+      "Step 5: Compare two routes by entering each distance and speed in turn and noting which gives the shorter time."
+    ],
+    "formula": [
+      "Time is distance divided by speed. A 120 km trip at 60 km/h takes 120 divided by 60, which is 2 hours. The units must match: kilometres divided by kilometres per hour leaves hours, which is exactly the answer you want.",
+      "To get minutes, multiply the hours by 60. So 2 hours is 120 minutes, and a 0.5-hour trip is 30 minutes. The calculator shows both figures, so you can read whichever is more useful for your plans. If your speed is given in metres per second instead, convert it to km/h first by multiplying by 3.6."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 120 km at 60 km/h",
+        "text": "A 120 km trip at 60 km/h takes 120 divided by 60, which is 2 hours, or 120 minutes. This is the classic textbook example: at 60 km/h you cover one kilometre every minute, so 120 km takes 120 minutes. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — 240 km at 80 km/h",
+        "text": "A 240 km motorway trip at 80 km/h takes 240 divided by 80, which is 3 hours, or 180 minutes. Driving faster helps: at 120 km/h the same trip would take only 2 hours, but fuel use and safety limits may make that unwise. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — 150 km at 50 km/h",
+        "text": "A 150 km trip on slower roads at 50 km/h takes 150 divided by 50, which is 3 hours, or 180 minutes. Even though the distance is shorter than the motorway example, the lower speed makes the journey just as long. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the calculator show both hours and minutes?",
+        "answer": "Hours are convenient for long trips, but minutes are clearer for short ones. A 0.25-hour result means little at a glance, while 15 minutes is instantly clear. Both numbers describe the same time."
+      },
+      {
+        "question": "What speed should I enter for a real drive?",
+        "answer": "Use a realistic average, not the speed limit. Town driving, traffic lights and roadworks all pull the average down. For a mixed journey, 50 to 60 km/h is often a safer planning figure than the fastest speed you will reach."
+      },
+      {
+        "question": "Can I use this for running or walking?",
+        "answer": "Yes. Enter the distance in kilometres and your pace as speed in km/h. A 10 km run at 10 km/h takes exactly 1 hour. Walking at 5 km/h, the same 10 km takes 2 hours."
+      },
+      {
+        "question": "What if the distance is in miles?",
+        "answer": "Convert miles to kilometres first by multiplying by 1.60934, then enter the result. A 100-mile trip is about 160.93 km, so at 80 km/h it takes about 2.01 hours, or roughly 2 hours."
+      }
+    ],
+    "tips": [
+      "Work backwards from your deadline: if you must arrive in 3 hours and the trip is 240 km, you need an average of 80 km/h. If that average is unrealistic, leave earlier rather than speeding. Always round your planned arrival a little later than the calculation, because real roads rarely match a constant speed."
+    ]
+  }
+}

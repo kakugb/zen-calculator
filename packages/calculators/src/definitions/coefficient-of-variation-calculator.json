@@ -1,1 +1,87 @@
-{"id":"coefficient-of-variation","slug":"coefficient-of-variation-calculator","title":"Coefficient of Variation Calculator","description":"Calculate the coefficient of variation (CV) \u2014 relative variability as a percentage of the mean.","category":"Statistics","keywords":["coefficient of variation","cv","relative variability"],"inputs":[{"id":"values","label":"Numbers (comma separated)","type":"list","default":"2, 4, 4, 4, 5, 5, 7, 9","placeholder":"2, 4, 4, 4, 5, 5, 7, 9"}],"calculation":{"type":"formula","expression":"stdev(values) / mean(values) * 100","outputs":[{"id":"cv","label":"Coefficient of variation","decimals":2,"unit":"%"}]},"formulaText":"CV = (Standard deviation / Mean) x 100.","howItWorks":"CV expresses spread relative to the average, so you can compare variability between datasets with very different scales."}
+{
+  "id": "coefficient-of-variation",
+  "slug": "coefficient-of-variation-calculator",
+  "title": "Coefficient of Variation Calculator",
+  "description": "Calculate the coefficient of variation (CV) — relative variability as a percentage of the mean.",
+  "category": "Statistics",
+  "keywords": [
+    "coefficient of variation",
+    "cv",
+    "relative variability"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Numbers (comma separated)",
+      "type": "list",
+      "default": "2, 4, 4, 4, 5, 5, 7, 9",
+      "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "stdev(values) / mean(values) * 100",
+    "outputs": [
+      {
+        "id": "cv",
+        "label": "Coefficient of variation",
+        "decimals": 2,
+        "unit": "%"
+      }
+    ]
+  },
+  "formulaText": "CV = (Standard deviation / Mean) x 100.",
+  "howItWorks": "CV expresses spread relative to the average, so you can compare variability between datasets with very different scales.",
+  "content": {
+    "intro": [
+      "The coefficient of variation, or CV, measures spread relative to the average, and this calculator finds it as a percentage. It answers a question that standard deviation alone cannot: is this dataset more variable than that one, when the two have very different scales?",
+      "Investors compare the volatility of cheap and expensive shares with it, scientists compare measurements in different units, and quality teams compare production lines. Because it is a percentage, it works across datasets of any size. It is also used in medicine and manufacturing, where a result must be judged against the size of the quantity being measured."
+    ],
+    "howToUse": [
+      "Step 1: Enter your numbers separated by commas, for example 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Step 2: Read the coefficient of variation as a percentage.",
+      "Step 3: A small percentage means the values cluster tightly around the mean; a large one means they are widely spread.",
+      "Step 4: Compare the CV of two datasets to judge which is relatively more variable, even if their averages differ greatly.",
+      "Step 5: Compare the CV of two datasets with very different means to see which one is relatively more variable."
+    ],
+    "formula": [
+      "The coefficient of variation is the standard deviation divided by the mean, multiplied by 100. For 2, 4, 4, 4, 5, 5, 7, 9, the mean is 5 and the population standard deviation is 2, so the CV is 2 divided by 5 times 100, which is 40.00 percent.",
+      "Because the division cancels the units, the CV is a pure number. A dataset of heights in centimetres and a dataset of weights in kilograms can be compared directly, which is impossible with standard deviation alone. The key idea is the division by the mean: it strips away the scale, leaving only the relative size of the spread."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "This dataset has a mean of 5.00 and a population standard deviation of 2.00. The CV is 2 divided by 5 times 100, which is 40.00 percent. The spread is large relative to the average, which makes sense for values ranging from 2 to 9. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 2 — 10, 20, 30, 40, 50",
+        "text": "These five numbers have a mean of 30.00 and a population standard deviation of 14.14. The CV is 14.14 divided by 30 times 100, which is 47.14 percent. This dataset is relatively more variable than the first example, despite its larger values. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 3 — 100, 102, 98, 101, 99",
+        "text": "These five numbers have a mean of 100.00 and a population standard deviation of 1.41. The CV is 1.41 divided by 100 times 100, which is 1.41 percent. The values are very consistent, so the relative spread is tiny. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good coefficient of variation?",
+        "answer": "There is no universal cutoff, because it depends on the field. In laboratory work, a CV under 5 percent is often considered precise, while in finance a CV of 40 percent can be normal. Compare your result with similar datasets rather than a fixed rule."
+      },
+      {
+        "question": "Can the coefficient of variation be negative?",
+        "answer": "It can be if the mean is negative, because the standard deviation is always positive and the sign comes from the mean. In practice, CV is used with positive data such as measurements and prices, where it is always positive."
+      },
+      {
+        "question": "What happens if the mean is zero?",
+        "answer": "The CV is undefined, because you cannot divide by zero. A mean near zero also makes the CV explode to huge values that mean very little. In those cases, use the standard deviation on its own instead."
+      },
+      {
+        "question": "Why not just use standard deviation?",
+        "answer": "Because standard deviation keeps the original units, so a spread of 2 metres cannot be compared with a spread of 2 kilograms. The CV removes the units by dividing by the mean, letting you compare variability across any datasets."
+      }
+    ],
+    "tips": [
+      "Use the CV when you compare two things on different scales, such as the consistency of two machines making parts of very different sizes. Do not use it when the mean is close to zero, since the percentage then becomes unstable and misleading; the plain standard deviation is the safer choice there."
+    ]
+  }
+}

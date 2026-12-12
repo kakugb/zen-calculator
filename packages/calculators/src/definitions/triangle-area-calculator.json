@@ -1,1 +1,97 @@
-{"id":"triangle-area","slug":"triangle-area-calculator","title":"Triangle Area Calculator","description":"Calculate the area of a triangle from its base and height.","category":"Math","keywords":["triangle area","area of triangle"],"inputs":[{"id":"base","label":"Base","type":"number","default":10,"min":0,"max":1000000,"unit":"units"},{"id":"height","label":"Height","type":"number","default":6,"min":0,"max":1000000,"unit":"units"}],"calculation":{"type":"formula","expression":"0.5 * base * height","outputs":[{"id":"area","label":"Area","decimals":2,"unit":"sq units"}]},"formulaText":"Area = 1/2 x Base x Height.","howItWorks":"A triangle covers exactly half the area of a rectangle with the same base and height \u2014 that is why the formula multiplies by one half."}
+{
+  "id": "triangle-area",
+  "slug": "triangle-area-calculator",
+  "title": "Triangle Area Calculator",
+  "description": "Calculate the area of a triangle from its base and height.",
+  "category": "Math",
+  "keywords": [
+    "triangle area",
+    "area of triangle"
+  ],
+  "inputs": [
+    {
+      "id": "base",
+      "label": "Base",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 6,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "0.5 * base * height",
+    "outputs": [
+      {
+        "id": "area",
+        "label": "Area",
+        "decimals": 2,
+        "unit": "sq units"
+      }
+    ]
+  },
+  "formulaText": "Area = 1/2 x Base x Height.",
+  "howItWorks": "A triangle covers exactly half the area of a rectangle with the same base and height — that is why the formula multiplies by one half.",
+  "content": {
+    "intro": [
+      "Triangles appear in roofs, bridges, sails, and garden beds, and their area is the amount of flat space they cover. Unlike a rectangle, a triangle covers only half the area of the rectangle built on the same base and height, which is why the formula includes a half.",
+      "This calculator finds the area of a triangle from its base and its height. Enter the two measurements and it returns the area in square units, to two decimal places, ready for a materials estimate or a homework answer. Roofers, sailors, and gardeners all measure triangular areas, and the same simple rule serves every one of them."
+    ],
+    "howToUse": [
+      "Step 1: Enter the base, the length of the bottom side of the triangle.",
+      "Step 2: Enter the height, the vertical distance from the base to the opposite corner.",
+      "Step 3: Read the area, given in square units.",
+      "Step 4: Double-check that the height is measured at right angles to the base, not along a sloping side.",
+      "Step 5: Check the answer against the matching rectangle: the triangle area must be exactly half of the base times the height, so doubling the base or the height should double the area."
+    ],
+    "formula": [
+      "The area equals one half times the base times the height, written A equals 0.5 times b times h. The half is there because a triangle is exactly half of a rectangle with the same base and height: cut that rectangle diagonally and each half is a triangle. For a base of 10 and a height of 6, the area is half of 60, which is 30.",
+      "The height must be the perpendicular height, measured at right angles to the base. In a right triangle, one side already is the height, but in other triangles the height is a line drawn straight down from the top corner to the base."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Base 10, height 6",
+        "text": "Find the area of a triangle with base 10 and height 6. Multiply 0.5 by 10 and by 6, which is half of 60, giving 30. The area is 30 square units. This is the default example in the calculator, and it is exactly half of a 10 by 6 rectangle. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Base 8, height 5",
+        "text": "Find the area of a triangle with base 8 and height 5. Multiply 0.5 by 8 and by 5, which is half of 40, giving 20. The area is 20 square units. A sail this size would need 20 square units of fabric, before allowing for seams. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Base 12, height 9",
+        "text": "Find the area of a triangle with base 12 and height 9. Multiply 0.5 by 12 and by 9, which is half of 108, giving 54. The area is 54 square units. Doubling the base from 6 to 12 would double the area, since area grows in step with the base. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which side is the base?",
+        "answer": "Any side can be the base, as long as the height is measured at right angles to that side. People usually pick the bottom side as the base, then measure the height straight up from it to the opposite corner."
+      },
+      {
+        "question": "What is the difference between height and a sloping side?",
+        "answer": "The height is the shortest, vertical distance from the base to the opposite corner, measured at right angles. A sloping side is longer than the height, so using it in the formula would overstate the area, which is worth remembering."
+      },
+      {
+        "question": "Does the formula work for every triangle?",
+        "answer": "Yes, it works for right, acute, and obtuse triangles, as long as you use the perpendicular height. If you know all three sides instead, Heron's formula is the alternative, but base and height is the simplest route, which is worth remembering."
+      },
+      {
+        "question": "Why is there a half in the formula?",
+        "answer": "Because a triangle covers exactly half of the rectangle with the same base and height. Two identical triangles fit together to make that rectangle, so one triangle is half its area, which is why the formula multiplies by 0.5, which is worth remembering."
+      }
+    ],
+    "tips": [
+      "Sketch the triangle and mark the base and the perpendicular height before calculating, since mixing the height up with a sloping side is the most common error. Keep base and height in the same units, and remember the answer is in square units. For a right triangle, the two sides around the right angle are the base and the height."
+    ]
+  }
+}

@@ -1,1 +1,116 @@
-{"id":"distance-between-points","slug":"distance-between-points-calculator","title":"Distance Between Two Points Calculator","description":"Find the straight-line distance between two points on a 2D plane.","category":"Math","keywords":["distance between points","coordinate distance","euclidean distance"],"inputs":[{"id":"x1","label":"x1","type":"number","default":0,"min":-1000000,"max":1000000,"unit":""},{"id":"y1","label":"y1","type":"number","default":0,"min":-1000000,"max":1000000,"unit":""},{"id":"x2","label":"x2","type":"number","default":3,"min":-1000000,"max":1000000,"unit":""},{"id":"y2","label":"y2","type":"number","default":4,"min":-1000000,"max":1000000,"unit":""}],"calculation":{"type":"formula","expression":"sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2))","outputs":[{"id":"distance","label":"Distance","decimals":2,"unit":"units"}]},"formulaText":"Distance = sqrt((x2 - x1)^2 + (y2 - y1)^2).","howItWorks":"This is the Pythagorean theorem in disguise: the distance is the hypotenuse of a right triangle built from the differences in x and y."}
+{
+  "id": "distance-between-points",
+  "slug": "distance-between-points-calculator",
+  "title": "Distance Between Two Points Calculator",
+  "description": "Find the straight-line distance between two points on a 2D plane.",
+  "category": "Math",
+  "keywords": [
+    "distance between points",
+    "coordinate distance",
+    "euclidean distance"
+  ],
+  "inputs": [
+    {
+      "id": "x1",
+      "label": "x1",
+      "type": "number",
+      "default": 0,
+      "min": -1000000,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "y1",
+      "label": "y1",
+      "type": "number",
+      "default": 0,
+      "min": -1000000,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "x2",
+      "label": "x2",
+      "type": "number",
+      "default": 3,
+      "min": -1000000,
+      "max": 1000000,
+      "unit": ""
+    },
+    {
+      "id": "y2",
+      "label": "y2",
+      "type": "number",
+      "default": 4,
+      "min": -1000000,
+      "max": 1000000,
+      "unit": ""
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2))",
+    "outputs": [
+      {
+        "id": "distance",
+        "label": "Distance",
+        "decimals": 2,
+        "unit": "units"
+      }
+    ]
+  },
+  "formulaText": "Distance = sqrt((x2 - x1)^2 + (y2 - y1)^2).",
+  "howItWorks": "This is the Pythagorean theorem in disguise: the distance is the hypotenuse of a right triangle built from the differences in x and y.",
+  "content": {
+    "intro": [
+      "The distance between two points is the length of the straight line joining them, the shortest route from one to the other. It is used in mapping, navigation, computer graphics, and geometry, wherever two positions on a flat plane need to be compared, from points on a graph to locations on a map.",
+      "This calculator finds the straight-line distance between any two points on a two-dimensional plane. Enter the coordinates of both points and it returns the distance to two decimal places, using the same rule as the Pythagorean theorem. Maps, games, and graphs all reduce to points on a plane, so this distance is one of the most reused formulas in mathematics."
+    ],
+    "howToUse": [
+      "Step 1: Enter x1 and y1, the coordinates of the first point.",
+      "Step 2: Enter x2 and y2, the coordinates of the second point.",
+      "Step 3: Read the distance, given in the same units as the coordinates.",
+      "Step 4: Swap the points if you like: the distance is the same in either direction.",
+      "Step 5: Check the distance on a sketch: it must be longer than the bigger of the two coordinate gaps, but shorter than the two gaps added together, which is the triangle inequality in action."
+    ],
+    "formula": [
+      "The distance equals the square root of (x2 minus x1) squared plus (y2 minus y1) squared. First find how far apart the points are in x and in y, square both differences, add them, and take the square root. For points (0, 0) and (3, 4), the differences are 3 and 4, their squares are 9 and 16, and the square root of 25 is 5.",
+      "This is the Pythagorean theorem in disguise: the differences in x and y form the legs of a right triangle, and the distance is its hypotenuse. That is why the formula squares the differences, adds them, and takes the square root, exactly as the theorem does."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Points (0, 0) and (3, 4)",
+        "text": "Find the distance between (0, 0) and (3, 4). The difference in x is 3 minus 0, which is 3, and the difference in y is 4 minus 0, which is 4. Square them to get 9 and 16, add them to get 25, and take the square root of 25, which is 5. The distance is 5 units. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Points (1, 2) and (4, 6)",
+        "text": "Find the distance between (1, 2) and (4, 6). The difference in x is 4 minus 1, which is 3, and the difference in y is 6 minus 2, which is 4. Square them to get 9 and 16, add them to get 25, and take the square root of 25, which is 5. The distance is 5 units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Points (0, 0) and (6, 8)",
+        "text": "Find the distance between (0, 0) and (6, 8). The difference in x is 6 minus 0, which is 6, and the difference in y is 8 minus 0, which is 8. Square them to get 36 and 64, add them to get 100, and take the square root of 100, which is 10. The distance is 10 units. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the distance the same if I swap the points?",
+        "answer": "Yes. The differences are squared, so their signs do not matter, and the distance from point A to point B is exactly the same as from B to A. The order of the points never changes the answer, which is worth remembering."
+      },
+      {
+        "question": "What is the distance between a point and itself?",
+        "answer": "It is zero. If both points have the same coordinates, the differences in x and y are both zero, their squares are zero, and the square root of zero is zero. A point is no distance from itself, which is worth remembering."
+      },
+      {
+        "question": "Does this give the distance along a road?",
+        "answer": "No. This is the straight-line distance, as the crow flies, on a flat plane. Road distance is longer, because roads bend and turn, and distances on the curved Earth need a different formula for long journeys, which is worth remembering."
+      },
+      {
+        "question": "Can the coordinates be negative?",
+        "answer": "Yes. Negative coordinates work exactly the same way, because the differences are squared before they are added. The distance between (0, 0) and (minus 3, minus 4) is still 5, since the squares of minus 3 and minus 4 are 9 and 16."
+      }
+    ],
+    "tips": [
+      "Sketch the two points and the right triangle between them when the answer looks surprising: the horizontal and vertical gaps are the legs, and the distance is the hypotenuse. Keep both coordinates in the same units, and remember that squaring removes the sign, so the order of the points does not matter."
+    ]
+  }
+}

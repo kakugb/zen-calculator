@@ -1,1 +1,121 @@
-{"calculation":{"expression":"length * width * (depth / 12)","outputs":[{"decimals":2,"id":"cubicFeet","label":"Volume","unit":"cu ft"},{"decimals":2,"expression":"cubicFeet / 27","id":"cubicYards","label":"Volume","unit":"cu yd"},{"decimals":0,"expression":"ceil(cubicFeet / 0.45)","id":"bags60","label":"60 lb bags needed","unit":"bags"}],"type":"formula"},"category":"Construction","description":"Estimate how much concrete you need for a slab in cubic feet, cubic yards and 60 lb bags.","formulaText":"Volume = length x width x depth (in feet). 1 cubic yard = 27 cubic feet.","howItWorks":"Depth in inches is converted to feet first. A 60 lb bag of concrete yields about 0.45 cubic feet, so the bag count is rounded up — always order a little extra for waste.","id":"concrete","inputs":[{"default":10,"id":"length","label":"Length","max":10000,"min":0,"type":"number","unit":"ft"},{"default":10,"id":"width","label":"Width","max":10000,"min":0,"type":"number","unit":"ft"},{"default":4,"id":"depth","label":"Depth (thickness)","max":1000,"min":0,"type":"number","unit":"inches"}],"keywords":["concrete","concrete volume","cubic yards","slab"],"slug":"concrete-volume-calculator","title":"Concrete Volume Calculator"}
+{
+  "calculation": {
+    "expression": "length * width * (depth / 12)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "cubicFeet",
+        "label": "Volume",
+        "unit": "cu ft"
+      },
+      {
+        "decimals": 2,
+        "expression": "cubicFeet / 27",
+        "id": "cubicYards",
+        "label": "Volume",
+        "unit": "cu yd"
+      },
+      {
+        "decimals": 0,
+        "expression": "ceil(cubicFeet / 0.45)",
+        "id": "bags60",
+        "label": "60 lb bags needed",
+        "unit": "bags"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Construction",
+  "description": "Estimate how much concrete you need for a slab in cubic feet, cubic yards and 60 lb bags.",
+  "formulaText": "Volume = length x width x depth (in feet). 1 cubic yard = 27 cubic feet.",
+  "howItWorks": "Depth in inches is converted to feet first. A 60 lb bag of concrete yields about 0.45 cubic feet, so the bag count is rounded up \u2014 always order a little extra for waste.",
+  "id": "concrete",
+  "inputs": [
+    {
+      "default": 10,
+      "id": "length",
+      "label": "Length",
+      "max": 10000,
+      "min": 0,
+      "type": "number",
+      "unit": "ft"
+    },
+    {
+      "default": 10,
+      "id": "width",
+      "label": "Width",
+      "max": 10000,
+      "min": 0,
+      "type": "number",
+      "unit": "ft"
+    },
+    {
+      "default": 4,
+      "id": "depth",
+      "label": "Depth (thickness)",
+      "max": 1000,
+      "min": 0,
+      "type": "number",
+      "unit": "inches"
+    }
+  ],
+  "keywords": [
+    "concrete",
+    "concrete volume",
+    "cubic yards",
+    "slab"
+  ],
+  "slug": "concrete-volume-calculator",
+  "title": "Concrete Volume Calculator",
+  "content": {
+    "intro": [
+      "Concrete is ordered by volume, so the first question on any slab, patio, driveway or footing job is how much you actually need. Order too little and the pour stops halfway; order too much and you pay for concrete you cannot use. A concrete volume calculator removes that guesswork by turning three simple measurements into cubic feet, cubic yards and the number of 60 lb bags required.",
+      "This calculator takes the length and width of your slab in feet and its thickness in inches, then works out the volume for you. It is useful for DIY patios and shed bases as well as larger jobs, because ready-mix concrete is sold by the cubic yard and bagged concrete by the bag."
+    ],
+    "howToUse": [
+      "Step 1: Measure the length of the area in feet, and the width in feet, from edge to edge.",
+      "Step 2: Decide the slab thickness and enter it in inches. A patio is often 4 inches thick, while a driveway is usually 6 inches.",
+      "Step 3: Read the volume in cubic feet and cubic yards, plus the number of 60 lb bags needed.",
+      "Step 4: Order a little extra, around 5 to 10 percent more, to cover uneven ground, spillage and formwork that is slightly larger than planned."
+    ],
+    "formula": [
+      "Volume is length times width times depth, with every measurement in the same unit. Because the depth is entered in inches, it is first divided by 12 to turn it into feet: Volume (cu ft) = length (ft) x width (ft) x depth (inches) / 12. A slab 10 feet by 10 feet and 4 inches thick is therefore 10 x 10 x 4 / 12 = 33.33 cubic feet.",
+      "Ready-mix concrete is sold by the cubic yard, and one cubic yard equals 27 cubic feet, so divide cubic feet by 27. For bagged concrete, one 60 lb bag yields about 0.45 cubic feet, so the bag count is the volume divided by 0.45 and rounded up, since you cannot buy part of a bag."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 10 ft by 10 ft patio, 4 inches thick",
+        "text": "A patio 10 feet long and 10 feet wide with a depth of 4 inches needs 10 x 10 x 4 / 12 = 33.33 cubic feet of concrete. That is 33.33 / 27 = 1.23 cubic yards. In 60 lb bags, 33.33 / 0.45 = 74.07, rounded up to 75 bags."
+      },
+      {
+        "title": "Example 2 \u2014 A 20 ft by 12 ft driveway section, 6 inches thick",
+        "text": "A driveway section 20 feet by 12 feet and 6 inches thick needs 20 x 12 x 6 / 12 = 120 cubic feet. That equals 120 / 27 = 4.44 cubic yards, so you would order about 4.5 cubic yards of ready-mix. In bags it would be 120 / 0.45 = 266.67, rounded up to 267 bags."
+      },
+      {
+        "title": "Example 3 \u2014 A small 8 ft by 6 ft shed base, 3 inches thick",
+        "text": "A shed base 8 feet by 6 feet and 3 inches thick needs 8 x 6 x 3 / 12 = 12 cubic feet of concrete. That is 12 / 27 = 0.44 cubic yards, which is too small for a ready-mix truck, so bags make sense: 12 / 0.45 = 26.67, rounded up to 27 bags of 60 lb concrete."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many cubic feet are in a cubic yard?",
+        "answer": "There are 27 cubic feet in one cubic yard, because a yard is 3 feet and 3 x 3 x 3 = 27. Divide cubic feet by 27 to get cubic yards."
+      },
+      {
+        "question": "How thick should a concrete patio be?",
+        "answer": "A patio or footpath is usually 4 inches thick. Driveways need 6 inches because they carry vehicles, and a shed base can be 3 to 4 inches thick."
+      },
+      {
+        "question": "Why does the calculator round the bag count up?",
+        "answer": "Bags are only sold whole, so a result of 74.07 bags means you must buy 75. Rounding up also gives a small safety margin for spillage and uneven ground."
+      },
+      {
+        "question": "Should I order extra concrete?",
+        "answer": "Yes, order 5 to 10 percent extra. Ground is rarely perfectly level, formwork can bow out slightly, and running short mid-pour leaves a weak cold joint in the slab."
+      }
+    ],
+    "tips": [
+      "Check the depth of your formwork with a tape measure before ordering, because a slab that is half an inch thicker than planned uses much more concrete than expected. For small jobs under about one cubic yard, bagged concrete is usually cheaper than a ready-mix delivery, which often has a minimum load charge."
+    ]
+  }
+}

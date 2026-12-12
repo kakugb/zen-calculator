@@ -1,1 +1,102 @@
-{"calculation":{"expression":"price * taxRate / 100","outputs":[{"decimals":2,"id":"tax","label":"Sales tax","unit":"$"},{"decimals":2,"expression":"price + tax","id":"total","label":"Total with tax","unit":"$"}],"type":"formula"},"category":"Finance","description":"Work out the sales tax on a purchase and the total you will pay at the checkout.","formulaText":"Tax = price x tax rate / 100","howItWorks":"Sales tax is a percentage added on top of the listed price. Enter your local tax rate to see the true checkout total.","id":"sales-tax","inputs":[{"default":100,"id":"price","label":"Price before tax","max":1000000,"min":0,"type":"number","unit":"$"},{"default":8.5,"id":"taxRate","label":"Tax rate","max":100,"min":0,"type":"number","unit":"%"}],"keywords":["sales tax","tax","checkout total","vat"],"slug":"sales-tax-calculator","title":"Sales Tax Calculator"}
+{
+  "calculation": {
+    "expression": "price * taxRate / 100",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "tax",
+        "label": "Sales tax",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "price + tax",
+        "id": "total",
+        "label": "Total with tax",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Work out the sales tax on a purchase and the total you will pay at the checkout.",
+  "formulaText": "Tax = price x tax rate / 100",
+  "howItWorks": "Sales tax is a percentage added on top of the listed price. Enter your local tax rate to see the true checkout total.",
+  "id": "sales-tax",
+  "inputs": [
+    {
+      "default": 100,
+      "id": "price",
+      "label": "Price before tax",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 8.5,
+      "id": "taxRate",
+      "label": "Tax rate",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    }
+  ],
+  "keywords": [
+    "sales tax",
+    "tax",
+    "checkout total",
+    "vat"
+  ],
+  "slug": "sales-tax-calculator",
+  "title": "Sales Tax Calculator",
+  "content": {
+    "intro": [
+      "The price on the shelf is rarely the price you pay. In many places, sales tax is added at the checkout, so a $100 item can cost $108.50 or more by the time you leave the store. Knowing the tax in advance helps you budget and avoids surprises. The rate depends on where you buy, so the same item can cost different amounts in different places.",
+      "This calculator works out the sales tax on a purchase from the price before tax and your local tax rate, then shows the total you will pay. It is handy for shopping, for online orders that add tax at checkout, and for small business owners quoting prices to customers."
+    ],
+    "howToUse": [
+      "Step 1: Enter the price before tax, for example $499, exactly as shown on the price tag.",
+      "Step 2: Enter your local sales tax rate, such as 6.25%.",
+      "Step 3: Read the tax amount and the total price including tax. and keep the total in mind while you shop.",
+      "Step 4: Change the rate to compare what the same item costs in a different state or city.",
+      "Step 5: Use the total to check that the amount charged at the checkout matches what you expected."
+    ],
+    "formula": [
+      "The sales tax is the price before tax multiplied by the tax rate and divided by 100. At a 6.25% rate, the tax on a $499 item is $499 x 6.25 / 100, which is $31.19. The total you pay is the price plus the tax, so $499 plus $31.19 is $530.19.",
+      "Tax rates vary a lot by location, and some places charge no sales tax at all. Because the tax is a percentage of the price, doubling the price doubles the tax, so expensive purchases are where the rate matters most."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $499 item at 6.25% tax",
+        "text": "You buy an item priced at $499 before tax, and your local tax rate is 6.25%. The tax is $499 x 6.25 / 100, which is $31.19. The total at the checkout is $530.19. If the same item were bought where the rate is 8%, the tax would be $39.92 and the total $538.92."
+      },
+      {
+        "title": "Example 2 — A $250 item at 7% tax",
+        "text": "You buy an item for $250 before tax at a 7% rate. The tax is $250 x 7 / 100, which is $17.50, so the total is $267.50. A quick check: 10% of $250 is $25, and 7% is a little less than three quarters of that, which matches $17.50. That is the amount you would actually pay at the checkout."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is sales tax?",
+        "answer": "Sales tax is a percentage tax added to the price of goods and services at the point of sale, collected by the seller and passed to the government. Rates are set by states, counties, and cities, so they differ by location."
+      },
+      {
+        "question": "Is sales tax the same as VAT?",
+        "answer": "They are similar but not identical. Sales tax is added only at the final sale to the customer, while VAT is collected at each stage of production and distribution. Both raise the price the customer ultimately pays. VAT is built into the displayed price in many countries, while sales tax is added at the till."
+      },
+      {
+        "question": "Do I pay sales tax on online purchases?",
+        "answer": "Usually yes. In the United States, most online sellers now collect sales tax based on where the item is delivered, so the tax appears at checkout just like in a physical store. The rate is based on the delivery address, not on where the seller is located."
+      },
+      {
+        "question": "What if my state has no sales tax?",
+        "answer": "Then the price on the tag is the price you pay, at least for state tax. A few states, such as Oregon and Delaware, have no statewide sales tax, though local taxes may still apply in some places. A few cities in those states may still charge a local tax, so it is worth checking."
+      }
+    ],
+    "tips": [
+      "Always check the tax rate where you will actually buy, not where you live, because rates differ by city and county. When comparing prices between shops or websites, compare the total including tax, since a lower sticker price can end up costing more. A few percent difference in the rate can mean real money on an expensive purchase."
+    ]
+  }
+}

@@ -1,1 +1,157 @@
-{"id":"speed-converter","slug":"speed-converter","title":"Speed Converter","description":"Convert between km/h, mph, metres per second, knots and feet per second.","category":"Everyday Life","keywords":["speed converter","kmh to mph","mph to kmh"],"inputs":[{"id":"value","label":"Value","type":"number","default":100,"min":0,"max":1000000000,"unit":""},{"id":"fromUnit","label":"From","type":"select","default":"kmh","options":[{"value":"ms","label":"Metres per second"},{"value":"kmh","label":"Kilometres per hour"},{"value":"mph","label":"Miles per hour"},{"value":"knots","label":"Knots"},{"value":"fts","label":"Feet per second"}]},{"id":"toUnit","label":"To","type":"select","default":"mph","options":[{"value":"ms","label":"Metres per second"},{"value":"kmh","label":"Kilometres per hour"},{"value":"mph","label":"Miles per hour"},{"value":"knots","label":"Knots"},{"value":"fts","label":"Feet per second"}]}],"calculation":{"type":"unit-conversion","units":{"ms":{"label":"Metres per second","factor":1},"kmh":{"label":"Kilometres per hour","factor":0.277778},"mph":{"label":"Miles per hour","factor":0.44704},"knots":{"label":"Knots","factor":0.514444},"fts":{"label":"Feet per second","factor":0.3048}}},"formulaText":"Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.","howItWorks":"Every unit is converted through metres per second first. For example, 100 km/h = 62.14 mph."}
+{
+  "id": "speed-converter",
+  "slug": "speed-converter",
+  "title": "Speed Converter",
+  "description": "Convert between km/h, mph, metres per second, knots and feet per second.",
+  "category": "Everyday Life",
+  "keywords": [
+    "speed converter",
+    "kmh to mph",
+    "mph to kmh"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Value",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 1000000000,
+      "unit": ""
+    },
+    {
+      "id": "fromUnit",
+      "label": "From",
+      "type": "select",
+      "default": "kmh",
+      "options": [
+        {
+          "value": "ms",
+          "label": "Metres per second"
+        },
+        {
+          "value": "kmh",
+          "label": "Kilometres per hour"
+        },
+        {
+          "value": "mph",
+          "label": "Miles per hour"
+        },
+        {
+          "value": "knots",
+          "label": "Knots"
+        },
+        {
+          "value": "fts",
+          "label": "Feet per second"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "To",
+      "type": "select",
+      "default": "mph",
+      "options": [
+        {
+          "value": "ms",
+          "label": "Metres per second"
+        },
+        {
+          "value": "kmh",
+          "label": "Kilometres per hour"
+        },
+        {
+          "value": "mph",
+          "label": "Miles per hour"
+        },
+        {
+          "value": "knots",
+          "label": "Knots"
+        },
+        {
+          "value": "fts",
+          "label": "Feet per second"
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "type": "unit-conversion",
+    "units": {
+      "ms": {
+        "label": "Metres per second",
+        "factor": 1
+      },
+      "kmh": {
+        "label": "Kilometres per hour",
+        "factor": 0.277778
+      },
+      "mph": {
+        "label": "Miles per hour",
+        "factor": 0.44704
+      },
+      "knots": {
+        "label": "Knots",
+        "factor": 0.514444
+      },
+      "fts": {
+        "label": "Feet per second",
+        "factor": 0.3048
+      }
+    }
+  },
+  "formulaText": "Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.",
+  "howItWorks": "Every unit is converted through metres per second first. For example, 100 km/h = 62.14 mph.",
+  "content": {
+    "intro": [
+      "Speed limits change at borders, and so do the units. A road sign saying 100 means 100 kilometres per hour in most of the world but 100 miles per hour in the United States, which are very different speeds. The same problem appears in weather reports, running, cycling and aviation, where knots, metres per second and feet per second all appear. A speed converter keeps you safe and accurate.",
+      "This converter handles metres per second, kilometres per hour, miles per hour, knots and feet per second, converting through metres per second as the base unit. It is useful for driving abroad, reading a weather forecast, checking a run pace or understanding an aircraft's speed."
+    ],
+    "howToUse": [
+      "Step 1: Enter the speed value you want to convert.",
+      "Step 2: Choose the unit it is currently in, such as km/h, mph or knots.",
+      "Step 3: Choose the unit you want to convert to.",
+      "Step 4: Read the converted result. When driving abroad, convert the local limit before you set off, not while you are driving."
+    ],
+    "formula": [
+      "Every conversion goes through metres per second first. Each unit has a fixed factor, which is how many metres per second one unit equals: 1 metre per second is 1, 1 kilometre per hour is 0.277778, 1 mile per hour is 0.44704, 1 knot is 0.514444, and 1 foot per second is 0.3048.",
+      "The formula is: result = value x from-factor / to-factor. To convert 100 km/h to mph, multiply 100 by 0.277778 and divide by 0.44704, giving 62.14 mph. To convert 60 mph to km/h, multiply 60 by 0.44704 and divide by 0.277778, giving 96.56 km/h. The same method works for any pair of units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 100 km/h to mph",
+        "text": "A speed limit of 100 kilometres per hour converts to miles per hour as 100 x 0.277778 / 0.44704 = 62.14 mph. So a 100 km/h road abroad is roughly a 62 mph road, and driving at 100 mph there would be far over the limit."
+      },
+      {
+        "title": "Example 2 \u2014 60 mph to km/h",
+        "text": "A speed of 60 miles per hour converts to kilometres per hour as 60 x 0.44704 / 0.277778 = 96.56 km/h. That is why the British motorway limit of 70 mph is about 112.65 km/h, close to the 110 or 120 km/h limits used on many European motorways."
+      },
+      {
+        "title": "Example 3 \u2014 10 metres per second, and 20 knots",
+        "text": "A wind speed of 10 metres per second is 10 / 0.277778 = 36 km/h, a strong breeze. And 20 knots, a common sailing and aviation speed, is 20 x 0.514444 / 0.277778 = 37.04 km/h, or 20 x 0.514444 / 0.44704 = 23.02 mph."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many mph is 100 km/h?",
+        "answer": "100 km/h is 62.14 mph. Multiply kilometres per hour by 0.621371 to get miles per hour, or use the converter for an exact figure."
+      },
+      {
+        "question": "What is a knot?",
+        "answer": "A knot is one nautical mile per hour, equal to 1.852 km/h or 1.15 mph. It is the standard speed unit in aviation and sailing, and one knot equals 0.514444 metres per second."
+      },
+      {
+        "question": "How many km/h is one metre per second?",
+        "answer": "One metre per second is exactly 3.6 km/h, because there are 3,600 seconds in an hour and 1,000 metres in a kilometre. So 10 metres per second is 36 km/h."
+      },
+      {
+        "question": "Why do some countries use mph and others km/h?",
+        "answer": "The United States, the United Kingdom and a few others kept miles per hour, while most of the world adopted the metric kilometre per hour. Always check the unit on a speed limit sign when you drive abroad."
+      }
+    ],
+    "tips": [
+      "For a quick mental conversion, multiply km/h by 0.62 to get mph, or multiply mph by 1.61 to get km/h, but use the converter when the exact number matters, such as a speed limit. Remember that a knot is faster than a mile per hour, so a 20 knot wind is about 23 mph, not 20 mph."
+    ]
+  }
+}

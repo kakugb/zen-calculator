@@ -1,1 +1,118 @@
-{"calculation":{"expression":"weight / ((height / 100) * (height / 100))","outputs":[{"decimals":1,"id":"bmi","label":"Your BMI"},{"bands":[{"label":"Underweight","max":18.5},{"label":"Healthy weight","max":25},{"label":"Overweight","max":30},{"label":"Obese","max":null}],"id":"category","kind":"band","label":"Category","source":"bmi"}],"type":"formula"},"category":"Health","description":"Calculate your Body Mass Index (BMI) from your weight and height and see which healthy weight category you fall into.","formulaText":"BMI = weight (kg) / height (m)^2","howItWorks":"BMI divides your weight in kilograms by the square of your height in meters. A BMI of 18.5–24.9 is generally considered a healthy weight for most adults.","id":"bmi","inputs":[{"default":70,"id":"weight","label":"Weight","max":500,"min":1,"type":"number","unit":"kg"},{"default":175,"id":"height","label":"Height","max":300,"min":50,"type":"number","unit":"cm"}],"keywords":["bmi","body mass index","weight","healthy weight"],"popular":true,"slug":"bmi-calculator","title":"BMI Calculator"}
+{
+  "calculation": {
+    "expression": "weight / ((height / 100) * (height / 100))",
+    "outputs": [
+      {
+        "decimals": 1,
+        "id": "bmi",
+        "label": "Your BMI"
+      },
+      {
+        "bands": [
+          {
+            "label": "Underweight",
+            "max": 18.5
+          },
+          {
+            "label": "Healthy weight",
+            "max": 25
+          },
+          {
+            "label": "Overweight",
+            "max": 30
+          },
+          {
+            "label": "Obese",
+            "max": null
+          }
+        ],
+        "id": "category",
+        "kind": "band",
+        "label": "Category",
+        "source": "bmi"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Calculate your Body Mass Index (BMI) from your weight and height and see which healthy weight category you fall into.",
+  "formulaText": "BMI = weight (kg) / height (m)^2",
+  "howItWorks": "BMI divides your weight in kilograms by the square of your height in meters. A BMI of 18.5\u201324.9 is generally considered a healthy weight for most adults.",
+  "id": "bmi",
+  "inputs": [
+    {
+      "default": 70,
+      "id": "weight",
+      "label": "Weight",
+      "max": 500,
+      "min": 1,
+      "type": "number",
+      "unit": "kg"
+    },
+    {
+      "default": 175,
+      "id": "height",
+      "label": "Height",
+      "max": 300,
+      "min": 50,
+      "type": "number",
+      "unit": "cm"
+    }
+  ],
+  "keywords": [
+    "bmi",
+    "body mass index",
+    "weight",
+    "healthy weight"
+  ],
+  "popular": true,
+  "slug": "bmi-calculator",
+  "title": "BMI Calculator",
+  "content": {
+    "intro": [
+      "Body Mass Index, or BMI, is the most widely used screening number for weight. It takes your weight and your height and turns them into a single number, so you can see at a glance whether your weight sits in the range generally considered healthy for your height. Doctors, gyms and health surveys all over the world use it because it is quick, free and needs no special equipment.",
+      "BMI is a screening tool, not a diagnosis. It cannot tell muscle from fat, so a very muscular person can score high without carrying excess fat. Even so, it is a useful starting point: a result outside the healthy range is a good reason to look closer at your diet, activity and overall health, ideally with a healthcare professional."
+    ],
+    "howToUse": [
+      "Step 1: Enter your weight in kilograms. Use a recent weighing, taken in the morning before eating, for the most consistent result.",
+      "Step 2: Enter your height in centimetres. Stand barefoot against a wall and measure from the floor to the top of your head.",
+      "Step 3: Read your BMI, shown to one decimal place, together with its category: underweight, healthy weight, overweight or obese.",
+      "Step 4: Compare your result with the category bands and, if it falls outside the healthy range, consider it a prompt for a closer look rather than a verdict on its own."
+    ],
+    "formula": [
+      "BMI is your weight in kilograms divided by the square of your height in metres. Because height is entered in centimetres, the calculator first converts it to metres by dividing by 100, then squares it. The formula is BMI = weight (kg) / height (m) squared.",
+      "The category bands are fixed: below 18.5 is underweight, 18.5 to 24.9 is healthy weight, 25 to 29.9 is overweight, and 30 or above is obese. These cut-offs come from the World Health Organization and apply to most adults, though they are less reliable for children, pregnant people and elite athletes."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A healthy-weight adult",
+        "text": "A person weighing 70 kg with a height of 175 cm has a height of 1.75 m. Squaring 1.75 gives 3.0625, and 70 divided by 3.0625 is 22.9. Their BMI is 22.9, which falls in the healthy weight band of 18.5 to 24.9."
+      },
+      {
+        "title": "Example 2 \u2014 An overweight result",
+        "text": "A person weighing 85 kg with a height of 170 cm has a height of 1.70 m. Squaring 1.70 gives 2.89, and 85 divided by 2.89 is 29.4. Their BMI is 29.4, which falls in the overweight band of 25 to 29.9, just below the obese threshold of 30."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a healthy BMI?",
+        "answer": "For most adults, a BMI between 18.5 and 24.9 is generally considered healthy. Below 18.5 is classed as underweight and 25 or above as overweight. These are population-level guides, not personal diagnoses, so a result near a boundary is not a cause for alarm on its own."
+      },
+      {
+        "question": "Is BMI accurate for muscular people?",
+        "answer": "Not always. BMI cannot tell muscle from fat, so athletes and people with a lot of muscle can score as overweight or even obese while having low body fat. In that case, waist size, body fat percentage and a clinician's assessment give a fuller picture."
+      },
+      {
+        "question": "Does BMI work for children?",
+        "answer": "Children's BMI is judged against age- and sex-specific growth charts, not the adult bands of 18.5 to 24.9. This calculator uses the adult bands, so it should not be used to judge a child's weight. Ask a paediatrician if you are concerned about a child."
+      },
+      {
+        "question": "How often should I check my BMI?",
+        "answer": "Checking every few months is plenty. Weight naturally fluctuates day to day, so a single reading matters less than the trend over time. Weigh yourself under the same conditions each time, for example in the morning before breakfast."
+      }
+    ],
+    "tips": [
+      "Use BMI as one signal among several. Pair it with your waist measurement, how active you feel and how your clothes fit, and track the trend over months rather than chasing a single number. If your BMI is well outside the healthy range, a doctor or dietitian can help you work out sensible next steps."
+    ]
+  }
+}

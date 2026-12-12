@@ -1,1 +1,113 @@
-{"id":"protein-intake","slug":"protein-intake-calculator","title":"Protein Intake Calculator","description":"Estimate your daily protein needs from your body weight and activity level.","category":"Health","keywords":["protein intake","daily protein","protein needs"],"inputs":[{"id":"weight","label":"Body weight","type":"number","default":70,"min":1,"max":500,"unit":"kg"},{"id":"activity","label":"Activity level","type":"select","default":1.4,"options":[{"value":0.8,"label":"Sedentary (0.8 g/kg)"},{"value":1.0,"label":"Lightly active (1.0 g/kg)"},{"value":1.4,"label":"Moderately active (1.4 g/kg)"},{"value":1.8,"label":"Very active (1.8 g/kg)"},{"value":2.2,"label":"Athlete (2.2 g/kg)"}]}],"calculation":{"type":"formula","expression":"weight * activity","outputs":[{"id":"protein","label":"Daily protein","decimals":0,"unit":"g/day"}]},"formulaText":"Daily protein = Body weight (kg) x protein factor (0.8-2.2 g/kg by activity).","howItWorks":"Active people need more protein to repair and build muscle. The factor rises with activity, from 0.8 g per kg of body weight up to 2.2 g for athletes.","popular":true}
+{
+  "id": "protein-intake",
+  "slug": "protein-intake-calculator",
+  "title": "Protein Intake Calculator",
+  "description": "Estimate your daily protein needs from your body weight and activity level.",
+  "category": "Health",
+  "keywords": [
+    "protein intake",
+    "daily protein",
+    "protein needs"
+  ],
+  "inputs": [
+    {
+      "id": "weight",
+      "label": "Body weight",
+      "type": "number",
+      "default": 70,
+      "min": 1,
+      "max": 500,
+      "unit": "kg"
+    },
+    {
+      "id": "activity",
+      "label": "Activity level",
+      "type": "select",
+      "default": 1.4,
+      "options": [
+        {
+          "value": 0.8,
+          "label": "Sedentary (0.8 g/kg)"
+        },
+        {
+          "value": 1.0,
+          "label": "Lightly active (1.0 g/kg)"
+        },
+        {
+          "value": 1.4,
+          "label": "Moderately active (1.4 g/kg)"
+        },
+        {
+          "value": 1.8,
+          "label": "Very active (1.8 g/kg)"
+        },
+        {
+          "value": 2.2,
+          "label": "Athlete (2.2 g/kg)"
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "weight * activity",
+    "outputs": [
+      {
+        "id": "protein",
+        "label": "Daily protein",
+        "decimals": 0,
+        "unit": "g/day"
+      }
+    ]
+  },
+  "formulaText": "Daily protein = Body weight (kg) x protein factor (0.8-2.2 g/kg by activity).",
+  "howItWorks": "Active people need more protein to repair and build muscle. The factor rises with activity, from 0.8 g per kg of body weight up to 2.2 g for athletes.",
+  "popular": true,
+  "content": {
+    "intro": [
+      "Protein is the building material of the body. It repairs muscle after exercise, supports your immune system and keeps you feeling full after a meal. Yet protein needs vary widely \u2014 a sedentary office worker needs far less than a weightlifter, and most general advice is written for only one of them.",
+      "This calculator scales your daily protein to your body weight and your activity level, from 0.8 grams per kilogram for sedentary people up to 2.2 grams per kilogram for athletes. The result is a daily target in grams that you can spread across your meals."
+    ],
+    "howToUse": [
+      "Step 1: Enter your body weight in kilograms.",
+      "Step 2: Choose the activity level that matches you, from sedentary at 0.8 g/kg up to athlete at 2.2 g/kg.",
+      "Step 3: Read your daily protein target in grams per day.",
+      "Step 4: Split the total across your meals \u2014 for example, a 100 g target works out to roughly 25 g at each of four meals."
+    ],
+    "formula": [
+      "The formula is a simple multiplication: daily protein in grams equals your body weight in kilograms multiplied by a protein factor. The factor depends on activity: 0.8 for sedentary, 1.0 for lightly active, 1.4 for moderately active, 1.8 for very active and 2.2 for athletes.",
+      "The factors reflect how much muscle repair your body has to do. Sedentary people need enough protein to maintain tissue, while people who train hard break down more muscle and need more raw material to rebuild it. The widely quoted minimum of 0.8 g/kg comes from the recommended dietary allowance for adults."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A moderately active 70 kg person",
+        "text": "A person weighing 70 kg who is moderately active uses a factor of 1.4 g/kg. So 70 x 1.4 = 98 grams of protein per day. Spread over three meals, that is about 33 grams per meal \u2014 roughly a palm-sized portion of chicken or fish at each meal."
+      },
+      {
+        "title": "Example 2 \u2014 A very active 85 kg person",
+        "text": "A person weighing 85 kg who is very active uses a factor of 1.8 g/kg. So 85 x 1.8 = 153 grams of protein per day. That is a high target that usually needs protein-rich foods at every meal, such as eggs, dairy, meat, fish, lentils or a protein shake."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much protein do I really need?",
+        "answer": "Most adults need 0.8 to 1.0 g per kilogram of body weight, while people who train regularly need 1.4 to 2.2 g per kilogram. More is not always better \u2014 beyond about 2.2 g/kg there is little extra benefit for muscle building in most people."
+      },
+      {
+        "question": "Can I eat all my protein in one meal?",
+        "answer": "Your body can use a large single dose, but spreading protein across the day works better for muscle repair. Aim for 20 to 40 grams at each meal, including breakfast, which is the meal where most people eat the least protein."
+      },
+      {
+        "question": "Is too much protein harmful?",
+        "answer": "For healthy people, intakes up to around 2.2 g/kg are generally considered safe, though very high intakes can be hard on the kidneys for people with kidney disease. If you have a kidney condition, ask your doctor before raising your protein intake."
+      },
+      {
+        "question": "What are good sources of protein?",
+        "answer": "Animal sources include meat, fish, eggs and dairy; plant sources include lentils, chickpeas, beans, tofu, nuts and seeds. Animal proteins are complete, containing all essential amino acids, while combining different plant foods across the day covers the same ground."
+      }
+    ],
+    "tips": [
+      "Make breakfast count \u2014 add eggs, Greek yoghurt or cottage cheese instead of relying on cereal alone. If you struggle to reach your target from food, a protein shake after training is a convenient way to close the gap without overeating."
+    ]
+  }
+}

@@ -1,1 +1,104 @@
-{"calculation":{"expression":"sqrt(pow(a, 2) + pow(b, 2))","outputs":[{"decimals":2,"id":"c","label":"Hypotenuse (c)"},{"decimals":2,"expression":"a * b / 2","id":"area","label":"Triangle area"}],"type":"formula"},"category":"Math","description":"Find the hypotenuse of a right triangle from its two legs using the Pythagorean theorem.","formulaText":"c = sqrt(a^2 + b^2)","howItWorks":"In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. For a 3-4-5 triangle, the hypotenuse is 5.","id":"pythagorean","inputs":[{"default":3,"id":"a","label":"Side a (leg)","max":1000000,"min":0,"type":"number","unit":""},{"default":4,"id":"b","label":"Side b (leg)","max":1000000,"min":0,"type":"number","unit":""}],"keywords":["pythagorean","hypotenuse","right triangle","a squared plus b squared"],"slug":"pythagorean-theorem-calculator","title":"Pythagorean Theorem Calculator"}
+{
+  "calculation": {
+    "expression": "sqrt(pow(a, 2) + pow(b, 2))",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "c",
+        "label": "Hypotenuse (c)"
+      },
+      {
+        "decimals": 2,
+        "expression": "a * b / 2",
+        "id": "area",
+        "label": "Triangle area"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Find the hypotenuse of a right triangle from its two legs using the Pythagorean theorem.",
+  "formulaText": "c = sqrt(a^2 + b^2)",
+  "howItWorks": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. For a 3-4-5 triangle, the hypotenuse is 5.",
+  "id": "pythagorean",
+  "inputs": [
+    {
+      "default": 3,
+      "id": "a",
+      "label": "Side a (leg)",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 4,
+      "id": "b",
+      "label": "Side b (leg)",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "pythagorean",
+    "hypotenuse",
+    "right triangle",
+    "a squared plus b squared"
+  ],
+  "slug": "pythagorean-theorem-calculator",
+  "title": "Pythagorean Theorem Calculator",
+  "content": {
+    "intro": [
+      "The Pythagorean theorem is one of the most useful facts in all of geometry. In any right triangle, the square of the hypotenuse, the side opposite the right angle, equals the sum of the squares of the other two sides. Builders, surveyors, and navigators have relied on it for thousands of years to find distances they cannot measure directly.",
+      "This calculator finds the hypotenuse from the two shorter sides, called legs, and also gives the area of the triangle. Enter the two legs and it returns the hypotenuse to two decimal places, ready to use on a building site, in a classroom, or in a design."
+    ],
+    "howToUse": [
+      "Step 1: Enter side a, the length of one leg of the right triangle.",
+      "Step 2: Enter side b, the length of the other leg.",
+      "Step 3: Read the hypotenuse, labelled c, which is the longest side of the triangle.",
+      "Step 4: Check the triangle area underneath, which is half of a times b.",
+      "Step 5: Check the result: the hypotenuse must be longer than either leg but shorter than the two legs added together, and squaring it should equal the sum of the squares of the legs."
+    ],
+    "formula": [
+      "The theorem states that a squared plus b squared equals c squared, where c is the hypotenuse. To find c, square both legs, add the squares together, and take the square root of the total. For legs of 3 and 4, that is 9 plus 16, which is 25, and the square root of 25 is 5.",
+      "The area of the right triangle is much simpler: it is half of a times b, because the triangle covers exactly half of the rectangle built on its two legs. For legs of 3 and 4, the area is half of 12, which is 6 square units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - The classic 3-4-5 triangle",
+        "text": "A right triangle has legs of 3 and 4. Square them to get 9 and 16, add them to get 25, and take the square root of 25, which is 5. The hypotenuse is 5. The area is half of 3 times 4, which is 6 square units. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Legs of 5 and 12",
+        "text": "A right triangle has legs of 5 and 12. Square them to get 25 and 144, add them to get 169, and take the square root of 169, which is 13. The hypotenuse is 13. The area is half of 5 times 12, which is 30 square units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Legs of 6 and 8",
+        "text": "A right triangle has legs of 6 and 8. Square them to get 36 and 64, add them to get 100, and take the square root of 100, which is 10. The hypotenuse is 10. The area is half of 6 times 8, which is 24 square units. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the hypotenuse?",
+        "answer": "The hypotenuse is the longest side of a right triangle, and it sits opposite the right angle. It is always longer than either leg, because its square equals the sum of the squares of both legs, which is worth remembering."
+      },
+      {
+        "question": "Does the theorem work for every triangle?",
+        "answer": "No, it works only for right triangles, which have one angle of exactly 90 degrees. For other triangles you need the law of cosines, which is a more general rule that reduces to this theorem when the angle is 90 degrees."
+      },
+      {
+        "question": "What is a Pythagorean triple?",
+        "answer": "A Pythagorean triple is a set of three whole numbers that satisfy the theorem, such as 3, 4, and 5, or 5, 12, and 13. Doubling a triple gives another triple: 6, 8, and 10 also works, since 36 plus 64 equals 100."
+      },
+      {
+        "question": "How do builders use this theorem?",
+        "answer": "Builders check that a corner is square using the 3-4-5 rule: mark 3 units along one wall and 4 along the other, and the diagonal between the marks should be exactly 5. If it is not 5, the corner is not a right angle."
+      }
+    ],
+    "tips": [
+      "Always identify the hypotenuse first: it is the side opposite the right angle and the only side that appears alone on one side of the equation. Keep all three lengths in the same units, and check your answer by squaring the hypotenuse and confirming it equals the sum of the squares of the legs."
+    ]
+  }
+}

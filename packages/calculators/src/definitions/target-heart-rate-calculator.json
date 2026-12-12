@@ -1,1 +1,98 @@
-{"id":"target-heart-rate","slug":"target-heart-rate-calculator","title":"Target Heart Rate Calculator","description":"Find your maximum heart rate and your target exercise heart-rate zone from your age.","category":"Health","keywords":["target heart rate","heart rate zones","max heart rate"],"inputs":[{"id":"age","label":"Age","type":"number","default":30,"min":1,"max":120,"unit":"years"}],"calculation":{"type":"formula","expression":"220 - age","outputs":[{"id":"maxHeartRate","label":"Maximum heart rate","decimals":0,"unit":"bpm"},{"id":"zoneLow","label":"Target zone low (50%)","decimals":1,"unit":"bpm","expression":"maxHeartRate * 0.5"},{"id":"zoneHigh","label":"Target zone high (85%)","decimals":1,"unit":"bpm","expression":"maxHeartRate * 0.85"}]},"formulaText":"Max heart rate = 220 - age. Target zone = 50% to 85% of max.","howItWorks":"Exercising inside your target zone gives the best cardio benefit. The classic estimate of maximum heart rate is 220 minus your age."}
+{
+  "id": "target-heart-rate",
+  "slug": "target-heart-rate-calculator",
+  "title": "Target Heart Rate Calculator",
+  "description": "Find your maximum heart rate and your target exercise heart-rate zone from your age.",
+  "category": "Health",
+  "keywords": [
+    "target heart rate",
+    "heart rate zones",
+    "max heart rate"
+  ],
+  "inputs": [
+    {
+      "id": "age",
+      "label": "Age",
+      "type": "number",
+      "default": 30,
+      "min": 1,
+      "max": 120,
+      "unit": "years"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "220 - age",
+    "outputs": [
+      {
+        "id": "maxHeartRate",
+        "label": "Maximum heart rate",
+        "decimals": 0,
+        "unit": "bpm"
+      },
+      {
+        "id": "zoneLow",
+        "label": "Target zone low (50%)",
+        "decimals": 1,
+        "unit": "bpm",
+        "expression": "maxHeartRate * 0.5"
+      },
+      {
+        "id": "zoneHigh",
+        "label": "Target zone high (85%)",
+        "decimals": 1,
+        "unit": "bpm",
+        "expression": "maxHeartRate * 0.85"
+      }
+    ]
+  },
+  "formulaText": "Max heart rate = 220 - age. Target zone = 50% to 85% of max.",
+  "howItWorks": "Exercising inside your target zone gives the best cardio benefit. The classic estimate of maximum heart rate is 220 minus your age.",
+  "content": {
+    "intro": [
+      "Your target heart rate zone is the range of heartbeats per minute that gives you the best return on your exercise. Train below it and the workout may be too gentle to improve fitness; train far above it and you tire quickly without extra benefit. The zone keeps your effort in the sweet spot.",
+      "This calculator starts from your maximum heart rate \u2014 the fastest your heart can safely beat during hard exercise \u2014 and takes 50 to 85 percent of it as the target zone. It is a simple, widely used guide for anyone starting a cardio routine or checking that their workouts are hard enough."
+    ],
+    "howToUse": [
+      "Step 1: Enter your age in years. Your maximum heart rate falls with age, so this is the only input the calculator needs.",
+      "Step 2: Read your estimated maximum heart rate in beats per minute (bpm).",
+      "Step 3: Read your target zone \u2014 the low end is 50 percent of your maximum and the high end is 85 percent.",
+      "Step 4: During exercise, check your pulse or a fitness watch and aim to stay inside the zone for most of the session."
+    ],
+    "formula": [
+      "The classic estimate of maximum heart rate is 220 minus your age. A 30-year-old therefore has an estimated maximum of 190 beats per minute, while a 60-year-old has an estimated maximum of 160. This formula is a population average, so individual maximums can differ by ten beats or more.",
+      "The target zone is 50 to 85 percent of that maximum. The lower half of the zone suits warm-ups and longer, gentler sessions, while the upper half suits shorter, harder workouts. Beginners should start near the lower end and build up gradually."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 30-year-old",
+        "text": "At age 30, maximum heart rate is 220 - 30 = 190 bpm. The low end of the target zone is 50% of 190, which is 95.0 bpm, and the high end is 85% of 190, which is 161.5 bpm. So the target zone is 95.0 to 161.5 bpm."
+      },
+      {
+        "title": "Example 2 \u2014 A 45-year-old",
+        "text": "At age 45, maximum heart rate is 220 - 45 = 175 bpm. The low end of the target zone is 50% of 175, which is 87.5 bpm, and the high end is 85% of 175, which is 148.8 bpm. So the target zone is 87.5 to 148.8 bpm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is maximum heart rate?",
+        "answer": "It is the highest number of beats per minute your heart reaches during very hard exercise. It falls with age and varies between people. The 220 minus age formula gives an estimate, not a measurement \u2014 a fitness test is needed for an exact value."
+      },
+      {
+        "question": "Is it dangerous to go above my target zone?",
+        "answer": "Briefly going above the zone during hard intervals is normal for healthy, fit people, but sustained very high heart rates are exhausting and unnecessary for most training. If you have a heart condition, high blood pressure or chest pain, ask a doctor before vigorous exercise."
+      },
+      {
+        "question": "How do I measure my heart rate during exercise?",
+        "answer": "A chest strap or wrist-based fitness watch is the easiest way. You can also count your pulse at your wrist for 15 seconds and multiply by four, though this is harder while moving. Many people use the talk test instead: you should still be able to speak in short sentences."
+      },
+      {
+        "question": "Does the target zone change as I get fitter?",
+        "answer": "Your maximum heart rate stays roughly the same, but your resting heart rate falls as fitness improves, and you will be able to do more work at the same heart rate. That is a good sign \u2014 it means your heart is becoming more efficient."
+      }
+    ],
+    "tips": [
+      "Start at the low end of your zone and build up over weeks. Warm up for five to ten minutes before reaching the zone, and cool down afterwards. If you take heart medication such as beta blockers, the formula may not apply \u2014 ask your doctor what target suits you."
+    ]
+  }
+}

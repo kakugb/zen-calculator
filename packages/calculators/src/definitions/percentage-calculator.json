@@ -1,1 +1,104 @@
-{"calculation":{"expression":"percent / 100 * number","outputs":[{"decimals":2,"id":"result","label":"Result"},{"decimals":2,"expression":"number - result","id":"remainder","label":"Remaining amount"}],"type":"formula"},"category":"Math","description":"Calculate X percent of a number, and find what percentage one number is of another.","formulaText":"Result = percent / 100 x number.","howItWorks":"A percentage is just a fraction of 100. Convert the percent to a decimal by dividing by 100, then multiply by the number.","id":"percentage","inputs":[{"default":20,"id":"percent","label":"Percentage","max":1000000,"min":0,"type":"number","unit":"%"},{"default":150,"id":"number","label":"Of number","max":1000000000,"min":0,"type":"number","unit":""}],"keywords":["percentage","percent","percent of"],"popular":true,"slug":"percentage-calculator","title":"Percentage Calculator"}
+{
+  "calculation": {
+    "expression": "percent / 100 * number",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "result",
+        "label": "Result"
+      },
+      {
+        "decimals": 2,
+        "expression": "number - result",
+        "id": "remainder",
+        "label": "Remaining amount"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Calculate X percent of a number, and find what percentage one number is of another.",
+  "formulaText": "Result = percent / 100 x number.",
+  "howItWorks": "A percentage is just a fraction of 100. Convert the percent to a decimal by dividing by 100, then multiply by the number.",
+  "id": "percentage",
+  "inputs": [
+    {
+      "default": 20,
+      "id": "percent",
+      "label": "Percentage",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    },
+    {
+      "default": 150,
+      "id": "number",
+      "label": "Of number",
+      "max": 1000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "percentage",
+    "percent",
+    "percent of"
+  ],
+  "popular": true,
+  "slug": "percentage-calculator",
+  "title": "Percentage Calculator",
+  "content": {
+    "intro": [
+      "Percentages turn awkward fractions into numbers everyone understands at a glance. A percentage simply means parts out of one hundred, so 20 percent is the same as 20 out of every 100, or one fifth. Shops use percentages for discounts, banks use them for interest, and teachers use them for grades, which is why a quick percentage tool saves time again and again.",
+      "This calculator finds a percentage of any number in seconds. Enter the percentage and the number it applies to, and it returns the result plus the amount that remains. That second figure is handy when you want to know what is left after a discount, a tax, or a tip has been taken. Whether it is a sale, a grade, or a budget, percentages turn raw numbers into comparisons anyone can grasp in seconds."
+    ],
+    "howToUse": [
+      "Step 1: Enter the percentage you want to calculate, for example 20 for 20 percent.",
+      "Step 2: Enter the number the percentage applies to, such as a price of 150.",
+      "Step 3: Read the result, which is the percentage amount, and the remaining amount shown underneath.",
+      "Step 4: Change either value to test another scenario, such as a bigger discount or a different total.",
+      "Step 5: Check your answer by estimating first: 10 percent of 150 is 15, so 20 percent should be double that, which is 30, and any result far from your estimate means a value was mistyped."
+    ],
+    "formula": [
+      "The calculation is simple once you remember that percent means per hundred. First divide the percentage by 100 to turn it into a decimal, then multiply that decimal by the number. For 20 percent of 150, that is 20 divided by 100, which is 0.20, times 150, which gives 30. The same steps work for any numbers you enter.",
+      "The remaining amount is just the original number minus the result. In the same example, 150 minus 30 leaves 120. This works for any percentage, including values above 100, which simply give a result larger than the original number."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - A 20 percent discount",
+        "text": "A jacket costs 150 and is reduced by 20 percent. Divide 20 by 100 to get 0.20, then multiply 0.20 by 150, which gives 30. The discount is 30, so the sale price is 150 minus 30, which is 120. You save 30 and pay 120. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - A 15 percent tip",
+        "text": "A meal costs 80 and you want to leave a 15 percent tip. Divide 15 by 100 to get 0.15, then multiply 0.15 by 80, which gives 12. The tip is 12, so the total bill becomes 80 plus 12, which is 92. The calculator shows the tip as 12.00. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - A quarter of a total",
+        "text": "You need 25 percent of 200 for a deposit. Divide 25 by 100 to get 0.25, then multiply 0.25 by 200, which gives 50. The deposit is 50, and the remaining amount is 200 minus 50, which is 150. A quarter is always 25 percent. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does percent actually mean?",
+        "answer": "Percent means per hundred, from the Latin per centum. So 20 percent means 20 parts out of 100. As a fraction it is 20 over 100, which simplifies to one fifth, and as a decimal it is 0.20, which is worth remembering."
+      },
+      {
+        "question": "How do I find what percentage one number is of another?",
+        "answer": "Divide the part by the whole and multiply by 100. For example, 30 out of 150 is 30 divided by 150, which is 0.20, times 100, which gives 20 percent. This calculator finds a percentage of a number rather than that reverse question."
+      },
+      {
+        "question": "Can a percentage be more than 100?",
+        "answer": "Yes. A percentage above 100 simply means the result is larger than the original number. For example, 150 percent of 200 is 300, because 1.50 times 200 equals 300. This happens with growth, markups, and comparisons, which is worth remembering."
+      },
+      {
+        "question": "What is the difference between percent and percentage points?",
+        "answer": "A change from 20 percent to 25 percent is a rise of 5 percentage points, but a relative increase of 25 percent, since 5 divided by 20 is 0.25. The two phrases describe different things, so keep them apart in reports."
+      }
+    ],
+    "tips": [
+      "Use percentages to compare things of different sizes fairly, such as test scores or price rises. Always check whether a percentage applies to the original price or to an already discounted price, because the two give different answers. Rounding to two decimal places keeps money calculations tidy. When a discount applies after another discount, apply them one at a time rather than adding the percentages together."
+    ]
+  }
+}

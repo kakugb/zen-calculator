@@ -1,1 +1,97 @@
-{"id":"potential-energy","slug":"potential-energy-calculator","title":"Potential Energy Calculator","description":"Calculate gravitational potential energy from mass and height.","category":"Physics","keywords":["potential energy","gravitational energy"],"inputs":[{"id":"mass","label":"Mass","type":"number","default":5,"min":0,"max":1000000,"unit":"kg"},{"id":"height","label":"Height","type":"number","default":10,"min":0,"max":1000000,"unit":"m"}],"calculation":{"type":"formula","expression":"mass * 9.81 * height","outputs":[{"id":"energy","label":"Potential energy","decimals":2,"unit":"J"}]},"formulaText":"PE = mass x g x height, with g = 9.81 m/s^2.","howItWorks":"Lifting an object stores energy that is released when it falls. The higher and heavier it is, the more energy is stored."}
+{
+  "id": "potential-energy",
+  "slug": "potential-energy-calculator",
+  "title": "Potential Energy Calculator",
+  "description": "Calculate gravitational potential energy from mass and height.",
+  "category": "Physics",
+  "keywords": [
+    "potential energy",
+    "gravitational energy"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Mass",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "kg"
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "mass * 9.81 * height",
+    "outputs": [
+      {
+        "id": "energy",
+        "label": "Potential energy",
+        "decimals": 2,
+        "unit": "J"
+      }
+    ]
+  },
+  "formulaText": "PE = mass x g x height, with g = 9.81 m/s^2.",
+  "howItWorks": "Lifting an object stores energy that is released when it falls. The higher and heavier it is, the more energy is stored.",
+  "content": {
+    "intro": [
+      "Potential energy is stored energy, and this Potential Energy Calculator finds the gravitational energy stored in an object from its mass and height. Lift a book onto a shelf and you store energy in it; drop it, and that stored energy turns into motion.",
+      "Engineers use it for dams and lifts, teachers use it for falling-object problems, and athletes meet it every time they climb. The energy is measured in joules, and it depends only on how heavy the object is and how high it sits. It also explains everyday systems such as hydroelectric dams, where water held high up stores energy that turbines later release."
+    ],
+    "howToUse": [
+      "Step 1: Enter the mass of the object in kilograms.",
+      "Step 2: Enter its height above the ground (or your chosen reference level) in metres.",
+      "Step 3: Read the stored potential energy in joules. Raise the height or the mass to see the energy grow.",
+      "Step 4: Remember the height is measured from your reference point, so be consistent when comparing objects.",
+      "Step 5: Try doubling the height while keeping the mass fixed, and watch the stored energy exactly double."
+    ],
+    "formula": [
+      "Gravitational potential energy equals mass times gravity times height: PE = m × g × h, with g = 9.81 m/s² on Earth. Energy grows in direct proportion to both mass and height, so doubling either one doubles the energy. There is no squaring here, unlike kinetic energy.",
+      "A 5 kg object at 10 m stores 5 times 9.81 times 10, which is 490.50 joules. The same object at 20 m would store 981 joules, exactly double. The value of g is slightly smaller on a mountain and larger at sea level, but 9.81 is the standard figure."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A 2 kg book on a 5 m shelf",
+        "text": "A 2 kg book sits 5 m above the floor. Its potential energy is 2 times 9.81 times 5, which is 98.10 joules. If the book fell, that stored energy would convert into kinetic energy on the way down. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — A 70 kg person climbing 3 m",
+        "text": "A 70 kg person climbs 3 m up a ladder. The stored energy is 70 times 9.81 times 3, which is 2,060.10 joules. That is the minimum energy the climb required, before allowing for the body's inefficiency. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — A 5 kg object at 10 m",
+        "text": "A 5 kg object held 10 m up stores 5 times 9.81 times 10, which is 490.50 joules. Lifted to 20 m it would store 981 joules, and a 10 kg object at the same 10 m would also store 981 joules, showing the direct proportion. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is g, and why is it 9.81?",
+        "answer": "The letter g stands for the acceleration due to gravity on Earth, about 9.81 metres per second squared. It means a falling object gains 9.81 m/s of speed every second. The exact value varies slightly with location, but 9.81 is the standard used in calculations."
+      },
+      {
+        "question": "Where is the height measured from?",
+        "answer": "From any reference level you choose, such as the floor or the ground. Only the change in height matters for energy differences. A book on a table has more potential energy relative to the floor than relative to the tabletop."
+      },
+      {
+        "question": "Can potential energy be negative?",
+        "answer": "Yes, relative to your reference point. If an object sits below the chosen zero level, its potential energy is negative. The negative sign just means it is below the reference; only differences in energy have physical meaning."
+      },
+      {
+        "question": "What happens to potential energy when an object falls?",
+        "answer": "It converts into kinetic energy. As the height drops, the stored energy becomes energy of motion, so the object speeds up. Ignoring air resistance, the kinetic energy on landing equals the potential energy it started with."
+      }
+    ],
+    "tips": [
+      "Think of height as a battery: lifting water behind a dam stores energy that a turbine later releases as electricity. For homework, always write down your reference level first, because two students using different zeros will get different answers that are both correct as long as they are consistent. For a dam or a reservoir, the same formula applies to huge masses of water, which is why even a modest height stores an enormous amount of energy."
+    ]
+  }
+}

@@ -1,1 +1,105 @@
-{"calculation":{"expression":"(newValue - oldValue) / oldValue * 100","outputs":[{"decimals":2,"id":"change","label":"Percentage change","unit":"%"},{"decimals":2,"expression":"newValue - oldValue","id":"difference","label":"Difference"}],"type":"formula"},"category":"Math","description":"Find the percentage change between two values — how much something increased or decreased in percent.","formulaText":"Change % = (new - old) / old x 100. A positive result is an increase, a negative one a decrease.","howItWorks":"Subtract the old value from the new value, divide by the old value, and multiply by 100. The sign tells you whether it went up or down.","id":"percentage-change","inputs":[{"default":100,"id":"oldValue","label":"Old value","max":1000000000,"min":0,"type":"number","unit":""},{"default":120,"id":"newValue","label":"New value","max":1000000000,"min":0,"type":"number","unit":""}],"keywords":["percentage increase","percentage decrease","percent change","growth"],"slug":"percentage-change-calculator","title":"Percentage Increase / Decrease Calculator"}
+{
+  "calculation": {
+    "expression": "(newValue - oldValue) / oldValue * 100",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "change",
+        "label": "Percentage change",
+        "unit": "%"
+      },
+      {
+        "decimals": 2,
+        "expression": "newValue - oldValue",
+        "id": "difference",
+        "label": "Difference"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Find the percentage change between two values — how much something increased or decreased in percent.",
+  "formulaText": "Change % = (new - old) / old x 100. A positive result is an increase, a negative one a decrease.",
+  "howItWorks": "Subtract the old value from the new value, divide by the old value, and multiply by 100. The sign tells you whether it went up or down.",
+  "id": "percentage-change",
+  "inputs": [
+    {
+      "default": 100,
+      "id": "oldValue",
+      "label": "Old value",
+      "max": 1000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 120,
+      "id": "newValue",
+      "label": "New value",
+      "max": 1000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "percentage increase",
+    "percentage decrease",
+    "percent change",
+    "growth"
+  ],
+  "slug": "percentage-change-calculator",
+  "title": "Percentage Increase / Decrease Calculator",
+  "content": {
+    "intro": [
+      "A percentage change shows how much something has grown or shrunk compared with where it started. A price rise from 100 to 120 is a 20 percent increase, while a fall from 100 to 80 is a 20 percent decrease. The percentage makes the change easy to compare, even when the starting values are very different.",
+      "This calculator works out the percentage change between any two values. Enter the old value and the new value, and it returns the change as a percentage plus the plain difference. A positive answer means an increase and a negative answer means a decrease."
+    ],
+    "howToUse": [
+      "Step 1: Enter the old value, the starting number you are comparing against.",
+      "Step 2: Enter the new value, the later number you want to compare.",
+      "Step 3: Read the percentage change. A positive result is an increase and a negative result is a decrease.",
+      "Step 4: Check the difference underneath, which is the new value minus the old value in ordinary units.",
+      "Step 5: Sense-check the sign and size: an increase gives a positive answer, a decrease gives a negative one, and doubling the starting value should always show a change of exactly 100 percent."
+    ],
+    "formula": [
+      "First subtract the old value from the new value to find the difference. Then divide that difference by the old value, which puts the change in proportion to the starting point. Finally multiply by 100 to express it as a percentage. For 100 rising to 120, the difference is 20, divided by 100 is 0.20, times 100 gives 20 percent.",
+      "The sign of the answer carries the meaning. A positive result means the value went up, a negative result means it went down, and zero means nothing changed. Note that the old value must not be zero, since dividing by zero has no answer."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - A price increase",
+        "text": "A subscription rises from 100 to 120. Subtract 100 from 120 to get a difference of 20. Divide 20 by 100 to get 0.20, then multiply by 100 to get 20 percent. The price increased by 20 percent, and the difference is 20. Working backwards from the answer returns the starting numbers. The calculator shows 20.00 percent."
+      },
+      {
+        "title": "Example 2 - A price decrease",
+        "text": "A phone falls in price from 80 to 60. Subtract 80 from 60 to get a difference of minus 20. Divide minus 20 by 80 to get minus 0.25, then multiply by 100 to get minus 25 percent. The price fell by 25 percent, and the difference is minus 20. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Strong growth",
+        "text": "A small business grows from 50 customers a day to 75. Subtract 50 from 75 to get a difference of 25. Divide 25 by 50 to get 0.50, then multiply by 100 to get 50 percent. Customer numbers grew by 50 percent, and the difference is 25. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does a negative percentage change mean?",
+        "answer": "A negative result means the new value is smaller than the old value, so something decreased. For example, minus 25 percent means the value fell by a quarter. The size of the number tells you how big the fall was."
+      },
+      {
+        "question": "Why divide by the old value and not the new one?",
+        "answer": "Percentage change always measures the change relative to the starting point, so the old value is the reference. Dividing by the new value would answer a different question and give a different, misleading percentage. Using the new value instead would answer a different question entirely."
+      },
+      {
+        "question": "Can percentage change be more than 100 percent?",
+        "answer": "Yes. If a value more than doubles, the increase is over 100 percent. A rise from 50 to 150 is a 200 percent increase, because the difference of 100 is twice the starting value of 50. Tripling a value is a 200 percent increase, for the same reason."
+      },
+      {
+        "question": "What if the old value is zero?",
+        "answer": "Percentage change cannot be calculated from zero, because dividing by zero is undefined. If something starts at zero and becomes positive, describe the change in plain numbers instead, such as rising from 0 to 40. A rise from zero is best reported as a plain difference instead."
+      }
+    ],
+    "tips": [
+      "Use percentage change to compare growth across businesses, investments, or prices of very different sizes. Remember that a 50 percent fall followed by a 50 percent rise does not return to the start: 100 falls to 50, then rises to only 75. Always state the starting value alongside the percentage."
+    ]
+  }
+}

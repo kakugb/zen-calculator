@@ -1,1 +1,124 @@
-{"id":"brick","slug":"brick-calculator","title":"Brick Calculator","description":"Estimate how many bricks you need for a wall, including waste for cuts and breakage.","category":"Construction","keywords":["brick calculator","how many bricks","wall bricks"],"inputs":[{"id":"wallLength","label":"Wall length","type":"number","default":5,"min":0,"max":1000000,"unit":"m"},{"id":"wallHeight","label":"Wall height","type":"number","default":3,"min":0,"max":1000000,"unit":"m"},{"id":"brickLength","label":"Brick length","type":"number","default":20,"min":1,"max":1000,"unit":"cm"},{"id":"brickHeight","label":"Brick height","type":"number","default":10,"min":1,"max":1000,"unit":"cm"},{"id":"waste","label":"Waste allowance","type":"number","default":10,"min":0,"max":100,"unit":"%"}],"calculation":{"type":"formula","expression":"wallLength * wallHeight / ((brickLength / 100) * (brickHeight / 100)) * (1 + waste / 100)","outputs":[{"id":"bricks","label":"Bricks needed","decimals":0,"unit":"bricks"}]},"formulaText":"Bricks = Wall area / Brick face area x (1 + waste %).","howItWorks":"Divide the wall area by the face area of one brick, then add a waste allowance (usually 10%) for cuts and broken bricks."}
+{
+  "id": "brick",
+  "slug": "brick-calculator",
+  "title": "Brick Calculator",
+  "description": "Estimate how many bricks you need for a wall, including waste for cuts and breakage.",
+  "category": "Construction",
+  "keywords": [
+    "brick calculator",
+    "how many bricks",
+    "wall bricks"
+  ],
+  "inputs": [
+    {
+      "id": "wallLength",
+      "label": "Wall length",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "wallHeight",
+      "label": "Wall height",
+      "type": "number",
+      "default": 3,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "brickLength",
+      "label": "Brick length",
+      "type": "number",
+      "default": 20,
+      "min": 1,
+      "max": 1000,
+      "unit": "cm"
+    },
+    {
+      "id": "brickHeight",
+      "label": "Brick height",
+      "type": "number",
+      "default": 10,
+      "min": 1,
+      "max": 1000,
+      "unit": "cm"
+    },
+    {
+      "id": "waste",
+      "label": "Waste allowance",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "wallLength * wallHeight / ((brickLength / 100) * (brickHeight / 100)) * (1 + waste / 100)",
+    "outputs": [
+      {
+        "id": "bricks",
+        "label": "Bricks needed",
+        "decimals": 0,
+        "unit": "bricks"
+      }
+    ]
+  },
+  "formulaText": "Bricks = Wall area / Brick face area x (1 + waste %).",
+  "howItWorks": "Divide the wall area by the face area of one brick, then add a waste allowance (usually 10%) for cuts and broken bricks.",
+  "content": {
+    "intro": [
+      "Building a brick wall starts with knowing how many bricks to order. Too few and work stops while you wait for a delivery, and the new bricks may not match the old ones exactly. Too many and you have paid for a pallet of bricks that will sit in the garden. A brick calculator turns the size of your wall and the size of your bricks into a reliable count.",
+      "This calculator divides the wall area by the face area of one brick, then adds a waste allowance for cuts and breakage. It works for garden walls, house walls and extensions, and it uses metres for the wall and centimetres for the brick, matching the way both are usually measured."
+    ],
+    "howToUse": [
+      "Step 1: Measure the wall length and height in metres, from end to end and from the ground to the top of the wall.",
+      "Step 2: Enter the brick length and height in centimetres. A standard brick face is often 20 cm by 10 cm, but check your actual bricks.",
+      "Step 3: Set the waste allowance. Ten percent is a good default for a straight wall.",
+      "Step 4: Read the number of bricks needed and order that amount, rounding up to whole packs or pallets if your supplier sells them that way."
+    ],
+    "formula": [
+      "The number of bricks is the wall area divided by the face area of one brick, multiplied by one plus the waste percentage: Bricks = wall area / brick face area x (1 + waste %). The brick dimensions are in centimetres, so each is divided by 100 to turn it into metres before multiplying. A 20 cm by 10 cm brick therefore has a face area of 0.20 x 0.10 = 0.02 square metres.",
+      "For a wall 5 metres long and 3 metres high, the wall area is 15 square metres. Dividing by 0.02 gives 750 bricks, and adding 10 percent waste gives 750 x 1.10 = 825 bricks. The formula counts the face of each brick only, so remember that mortar joints are included in the standard brick size used here."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 5 m by 3 m garden wall, 10% waste",
+        "text": "A garden wall 5 metres long and 3 metres high has an area of 5 x 3 = 15 square metres. One brick of 20 cm by 10 cm has a face area of 0.20 x 0.10 = 0.02 square metres. Dividing gives 15 / 0.02 = 750 bricks, and adding 10 percent waste gives 750 x 1.10 = 825 bricks."
+      },
+      {
+        "title": "Example 2 \u2014 A 10 m by 2.5 m wall, 10% waste",
+        "text": "A longer wall 10 metres by 2.5 metres has an area of 25 square metres. With the same 20 cm by 10 cm bricks, that is 25 / 0.02 = 1,250 bricks before waste. Adding 10 percent waste gives 1,250 x 1.10 = 1,375 bricks to order."
+      },
+      {
+        "title": "Example 3 \u2014 A 4 m by 3 m wall with 5% waste",
+        "text": "A wall 4 metres by 3 metres has an area of 12 square metres. Dividing by the 0.02 square metre brick face gives 12 / 0.02 = 600 bricks. With a smaller waste allowance of 5 percent, the total is 600 x 1.05 = 630 bricks."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many bricks are in one square metre?",
+        "answer": "With standard 20 cm by 10 cm bricks, there are 50 bricks per square metre, because one brick face is 0.02 square metres and 1 / 0.02 = 50. Larger bricks reduce that number."
+      },
+      {
+        "question": "How much waste should I allow?",
+        "answer": "Allow 10 percent for a straight wall. Add more, up to 15 percent, for walls with corners, openings, curves or decorative brickwork, where more bricks need cutting."
+      },
+      {
+        "question": "Does the calculator include mortar joints?",
+        "answer": "The standard brick sizes used here already include a typical 10 mm mortar joint in the face dimensions, so the count is realistic for normal brickwork. If your bricks are an unusual size, measure them including the joint."
+      },
+      {
+        "question": "Should I subtract windows and doors?",
+        "answer": "Yes, subtract the area of any openings from the wall area first, or the count will be too high. Measure the wall as one rectangle, then subtract each opening's area before entering the size."
+      }
+    ],
+    "tips": [
+      "Order all your bricks from one batch so the colour matches across the whole wall, and store them on a flat, dry surface under a cover. Buy a few extra bricks beyond the calculated total, because a matching brick is hard to find later if one cracks or chips."
+    ]
+  }
+}

@@ -1,1 +1,139 @@
-{"calculation":{"expression":"principal * pow(1 + (rate / 100) / timesPerYear, timesPerYear * years)","outputs":[{"decimals":2,"id":"finalAmount","label":"Final amount","unit":"$"},{"decimals":2,"expression":"finalAmount - principal","id":"interestEarned","label":"Interest earned","unit":"$"}],"type":"formula"},"category":"Finance","description":"See how your savings or investment grows with compound interest over time.","formulaText":"A = P (1 + r/n)^(nt)","howItWorks":"Compound interest earns interest on both your principal and previously earned interest. The more often it compounds and the longer you leave it, the faster it grows.","id":"compound-interest","inputs":[{"default":10000,"id":"principal","label":"Principal amount","max":100000000,"min":0,"type":"number","unit":"$"},{"default":5,"id":"rate","label":"Annual interest rate","max":100,"min":0,"type":"number","unit":"%"},{"default":10,"id":"years","label":"Time period","max":100,"min":0,"type":"number","unit":"years"},{"default":1,"id":"timesPerYear","label":"Compounded","options":[{"label":"Annually","value":1},{"label":"Semi-annually","value":2},{"label":"Quarterly","value":4},{"label":"Monthly","value":12},{"label":"Daily","value":365}],"type":"select"}],"keywords":["compound interest","investment growth","savings growth"],"popular":true,"slug":"compound-interest-calculator","title":"Compound Interest Calculator"}
+{
+  "calculation": {
+    "expression": "principal * pow(1 + (rate / 100) / timesPerYear, timesPerYear * years)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "finalAmount",
+        "label": "Final amount",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "finalAmount - principal",
+        "id": "interestEarned",
+        "label": "Interest earned",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "See how your savings or investment grows with compound interest over time.",
+  "formulaText": "A = P (1 + r/n)^(nt)",
+  "howItWorks": "Compound interest earns interest on both your principal and previously earned interest. The more often it compounds and the longer you leave it, the faster it grows.",
+  "id": "compound-interest",
+  "inputs": [
+    {
+      "default": 10000,
+      "id": "principal",
+      "label": "Principal amount",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 5,
+      "id": "rate",
+      "label": "Annual interest rate",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    },
+    {
+      "default": 10,
+      "id": "years",
+      "label": "Time period",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "years"
+    },
+    {
+      "default": 1,
+      "id": "timesPerYear",
+      "label": "Compounded",
+      "options": [
+        {
+          "label": "Annually",
+          "value": 1
+        },
+        {
+          "label": "Semi-annually",
+          "value": 2
+        },
+        {
+          "label": "Quarterly",
+          "value": 4
+        },
+        {
+          "label": "Monthly",
+          "value": 12
+        },
+        {
+          "label": "Daily",
+          "value": 365
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "compound interest",
+    "investment growth",
+    "savings growth"
+  ],
+  "popular": true,
+  "slug": "compound-interest-calculator",
+  "title": "Compound Interest Calculator",
+  "content": {
+    "intro": [
+      "Compound interest is the engine behind long-term saving and investing. Unlike simple interest, which only pays on your original deposit, compound interest pays interest on your interest too. That means your money grows faster every year, because each year the interest is calculated on a larger and larger balance.",
+      "This calculator shows how much a deposit will be worth after a chosen number of years at a given annual rate, and how often the interest compounds. Use it to compare savings accounts, plan for retirement, or see how starting a few years earlier can be worth thousands. Small differences in the rate or the time horizon can change the outcome by thousands of dollars."
+    ],
+    "howToUse": [
+      "Step 1: Enter your principal, the amount you invest or deposit at the start.",
+      "Step 2: Enter the annual interest rate, for example 5% for a typical savings account.",
+      "Step 3: Choose how many years you will leave the money invested.",
+      "Step 4: Select how often interest compounds: annually, semi-annually, quarterly, monthly, or daily.",
+      "Step 5: Read the final amount and the interest earned, then try a longer period to see compounding at work., and compare annual with monthly compounding."
+    ],
+    "formula": [
+      "The compound interest formula is A = P (1 + r/n) raised to the power of n times t. Here P is the principal, r is the annual rate as a decimal, n is how many times per year interest compounds, and t is the number of years. Each compounding period adds interest to the balance, so the next period earns interest on a bigger amount.",
+      "Compounding more often gives a slightly higher return, but time matters far more than frequency. Doubling the years you invest grows the final amount much more than switching from annual to monthly compounding, which is why starting early is the most powerful move in saving."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — $10,000 at 5% for 10 years",
+        "text": "You invest $10,000 at 5% annual interest, compounded once a year, for 10 years. The formula gives a final amount of $16,288.95, so you earn $6,288.95 in interest. With simple interest the same deposit would earn only $5,000, which shows how compounding adds an extra $1,288.95 over the decade. Starting just five years earlier would add thousands more."
+      },
+      {
+        "title": "Example 2 — $5,000 at 6% compounded monthly for 5 years",
+        "text": "You deposit $5,000 at 6% annual interest, compounded monthly, for 5 years. The monthly rate is 0.5%, applied 60 times. The final amount is $6,744.25, so the interest earned is $1,744.25. Compounding monthly instead of annually adds a few extra dollars, and the effect grows larger over longer periods."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between compound and simple interest?",
+        "answer": "Simple interest is calculated only on the original principal, so it grows by the same amount every year. Compound interest is calculated on the principal plus all interest earned so far, so the growth speeds up over time. The gap between the two grows larger with every passing year."
+      },
+      {
+        "question": "Does compounding daily make a big difference?",
+        "answer": "Only a small one. Daily compounding beats annual compounding by a few dollars on a typical deposit. The interest rate and the number of years matter far more than how often interest is added. Over a long period, though, even small differences in frequency add up to real money."
+      },
+      {
+        "question": "What happens if the interest rate changes?",
+        "answer": "This calculator assumes a fixed rate for the whole period. In real life, savings rates change, so treat the result as an estimate. You can rerun the calculation with a lower rate to see a conservative outcome. A lower rate gives a safer, more conservative estimate to plan with."
+      },
+      {
+        "question": "Can compound interest work against me?",
+        "answer": "Yes. The same math applies to loans and credit card debt, where unpaid interest gets added to the balance and then earns more interest. That is why carrying a card balance for years becomes so expensive. Paying the balance in full each month avoids that trap entirely."
+      }
+    ],
+    "tips": [
+      "Start early, even with small amounts, because time is the biggest factor in compounding. Reinvest any interest instead of withdrawing it, and compare accounts by their annual percentage yield, which already includes the effect of compounding frequency. Check the rate your bank actually pays, because advertised rates can change, and move your money if a better account appears."
+    ]
+  }
+}

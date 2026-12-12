@@ -1,1 +1,97 @@
-{"id":"work","slug":"work-calculator","title":"Work Calculator","description":"Calculate mechanical work done when a force moves an object over a distance.","category":"Physics","keywords":["work calculator","mechanical work"],"inputs":[{"id":"force","label":"Force","type":"number","default":10,"min":0,"max":1000000,"unit":"N"},{"id":"distance","label":"Distance","type":"number","default":5,"min":0,"max":1000000,"unit":"m"}],"calculation":{"type":"formula","expression":"force * distance","outputs":[{"id":"work","label":"Work done","decimals":2,"unit":"J"}]},"formulaText":"Work = Force x Distance.","howItWorks":"Work is done when a force moves something. Pushing with 10 newtons over 5 metres does 50 joules of work."}
+{
+  "id": "work",
+  "slug": "work-calculator",
+  "title": "Work Calculator",
+  "description": "Calculate mechanical work done when a force moves an object over a distance.",
+  "category": "Physics",
+  "keywords": [
+    "work calculator",
+    "mechanical work"
+  ],
+  "inputs": [
+    {
+      "id": "force",
+      "label": "Force",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 1000000,
+      "unit": "N"
+    },
+    {
+      "id": "distance",
+      "label": "Distance",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "force * distance",
+    "outputs": [
+      {
+        "id": "work",
+        "label": "Work done",
+        "decimals": 2,
+        "unit": "J"
+      }
+    ]
+  },
+  "formulaText": "Work = Force x Distance.",
+  "howItWorks": "Work is done when a force moves something. Pushing with 10 newtons over 5 metres does 50 joules of work.",
+  "content": {
+    "intro": [
+      "Work in physics means a force moving an object over a distance, and this Work Calculator finds it by multiplying the force by the distance. Lifting a box, pushing a trolley and pulling a rope all count as work, as long as something actually moves.",
+      "The result is measured in joules, the same unit used for energy, because work and energy are two sides of one idea: doing work transfers energy. Holding a heavy weight still, however tiring, does no physics work at all, because nothing moves. It is also the starting point for understanding machines, since every engine and motor is judged by how much work it can do."
+    ],
+    "howToUse": [
+      "Step 1: Enter the force you apply in newtons.",
+      "Step 2: Enter the distance the object moves in metres, measured in the direction of the force.",
+      "Step 3: Read the work done in joules. A bigger force or a longer distance both increase the work.",
+      "Step 4: For lifting, the force is the weight of the object, which is its mass times 9.81.",
+      "Step 5: Try the same force over a longer distance and watch the work grow in direct proportion to the distance."
+    ],
+    "formula": [
+      "Work equals force times distance: W = F × d. Pushing with 10 newtons over 5 metres does 10 times 5, which is 50 joules of work. The formula assumes the force acts in the same direction as the movement; a force at an angle does less useful work.",
+      "One joule is one newton-metre, which is why the units combine so cleanly. If you push twice as hard, or twice as far, you do twice the work. Work is a scalar quantity, so it has a size but no direction."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — Pushing with 10 N over 5 m",
+        "text": "A force of 10 newtons moves an object 5 metres. The work done is 10 times 5, which is 50 joules. This is the calculator's default example, and it shows the basic pattern: force times distance equals work. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — Pushing with 20 N over 8 m",
+        "text": "A force of 20 newtons pushes a crate 8 metres across a floor. The work done is 20 times 8, which is 160 joules. Some of this energy becomes kinetic energy of the crate, and some is lost as heat through friction. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — Pulling with 50 N over 12 m",
+        "text": "A force of 50 newtons pulls a load 12 metres. The work done is 50 times 12, which is 600 joules. Doing the same job in half the distance would need twice the force to deliver the same 600 joules. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does holding a weight still count as zero work?",
+        "answer": "Because work needs movement. In physics, work is force times distance moved, and if the distance is zero, the work is zero. Your muscles still burn energy holding the weight, but that energy becomes heat, not mechanical work on the object."
+      },
+      {
+        "question": "What is a joule?",
+        "answer": "A joule is the unit of work and energy. One joule equals one newton applied over one metre. Lifting a small apple one metre takes about one joule, while a 100-watt bulb uses 100 joules every second."
+      },
+      {
+        "question": "Does the direction of the force matter?",
+        "answer": "Yes. Only the part of the force acting along the direction of movement does work. Pushing straight down on a trolley that rolls sideways does no work at all, while pushing along the track does the full amount."
+      },
+      {
+        "question": "How is work related to energy?",
+        "answer": "Work is energy transferred by a force. When you do 50 joules of work on an object, you give it 50 joules of energy, usually as kinetic or potential energy. That is why work and energy share the joule as their unit."
+      }
+    ],
+    "tips": [
+      "For lifting problems, find the force first: a 10 kg box weighs 10 times 9.81, or 98.10 newtons, so lifting it 2 metres does 196.20 joules of work. In everyday terms, work tells you the energy cost of a job, while power tells you how quickly you must supply it."
+    ]
+  }
+}

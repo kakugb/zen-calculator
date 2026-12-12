@@ -1,1 +1,100 @@
-{"id":"pace","slug":"pace-calculator","title":"Running Pace Calculator","description":"Calculate your running pace per kilometre and your average speed from distance and time.","category":"Health","keywords":["running pace","pace per km","running speed"],"inputs":[{"id":"distance","label":"Distance","type":"number","default":5,"min":0,"max":10000,"unit":"km"},{"id":"time","label":"Time","type":"number","default":30,"min":0,"max":100000,"unit":"minutes"}],"calculation":{"type":"formula","expression":"time / distance","outputs":[{"id":"pace","label":"Pace","decimals":2,"unit":"min/km"},{"id":"speed","label":"Average speed","decimals":2,"unit":"km/h","expression":"distance / (time / 60)"}]},"formulaText":"Pace = Time / Distance. Speed = Distance / (Time in hours).","howItWorks":"Pace is the time it takes to cover one kilometre, while speed is the distance covered in one hour. Both describe the same run from opposite sides."}
+{
+  "id": "pace",
+  "slug": "pace-calculator",
+  "title": "Running Pace Calculator",
+  "description": "Calculate your running pace per kilometre and your average speed from distance and time.",
+  "category": "Health",
+  "keywords": [
+    "running pace",
+    "pace per km",
+    "running speed"
+  ],
+  "inputs": [
+    {
+      "id": "distance",
+      "label": "Distance",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 10000,
+      "unit": "km"
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "type": "number",
+      "default": 30,
+      "min": 0,
+      "max": 100000,
+      "unit": "minutes"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "time / distance",
+    "outputs": [
+      {
+        "id": "pace",
+        "label": "Pace",
+        "decimals": 2,
+        "unit": "min/km"
+      },
+      {
+        "id": "speed",
+        "label": "Average speed",
+        "decimals": 2,
+        "unit": "km/h",
+        "expression": "distance / (time / 60)"
+      }
+    ]
+  },
+  "formulaText": "Pace = Time / Distance. Speed = Distance / (Time in hours).",
+  "howItWorks": "Pace is the time it takes to cover one kilometre, while speed is the distance covered in one hour. Both describe the same run from opposite sides.",
+  "content": {
+    "intro": [
+      "Running pace is the time it takes to cover one kilometre, and it is the number runners watch most closely. Unlike total time, pace lets you compare runs of different distances, judge whether you are improving, and plan a race \u2014 if you know your pace, you know your finish time before you start.",
+      "This calculator turns any distance and time into two numbers: your pace in minutes per kilometre and your average speed in kilometres per hour. They describe the same run from opposite sides, and both are useful \u2014 pace for training plans, speed for a quick sense of how fast you were moving."
+    ],
+    "howToUse": [
+      "Step 1: Enter the distance you ran, in kilometres. You can use anything from a single kilometre to a full marathon.",
+      "Step 2: Enter the time it took, in minutes. For example, 30 minutes for a 5 km run.",
+      "Step 3: Read your pace in minutes per kilometre, shown to two decimal places.",
+      "Step 4: Check your average speed in kilometres per hour as well, which is handy when comparing with cycling or other activities."
+    ],
+    "formula": [
+      "Pace is time divided by distance: pace = time in minutes / distance in kilometres. A 30-minute 5 km run gives 30 / 5 = 6.00 minutes per kilometre, which is the same as saying each kilometre took six minutes.",
+      "Speed is the mirror image: speed = distance / time in hours. The same run is 5 km divided by 0.5 hours, which is 10 km/h. Pace and speed are linked by a simple rule \u2014 pace in minutes per kilometre equals 60 divided by speed in kilometres per hour."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 5 km run in 30 minutes",
+        "text": "Running 5 km in 30 minutes gives a pace of 30 / 5 = 6.00 minutes per kilometre. The average speed is 5 km divided by 0.5 hours, which is 10.00 km/h. A 6-minute kilometre is a comfortable jogging pace for many recreational runners."
+      },
+      {
+        "title": "Example 2 \u2014 A 10 km run in 55 minutes",
+        "text": "Running 10 km in 55 minutes gives a pace of 55 / 10 = 5.50 minutes per kilometre. The average speed is 10 km divided by 55/60 hours, which is 10.91 km/h. Over a marathon distance of 42.2 km, that pace would give a finish time of about 3 hours 52 minutes."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good running pace?",
+        "answer": "It depends on your experience and goals. A beginner often runs around 7 to 8 minutes per kilometre, a regular runner around 5 to 6, and a competitive amateur around 4 to 5. The best pace is one you can hold comfortably for your target distance."
+      },
+      {
+        "question": "Is pace the same as speed?",
+        "answer": "They describe the same run, but in opposite units. Pace is time per distance, such as 6 minutes per kilometre, while speed is distance per time, such as 10 km/h. Runners usually talk in pace; most other sports talk in speed."
+      },
+      {
+        "question": "How do I convert pace to a race finish time?",
+        "answer": "Multiply your pace by the race distance. At 6 minutes per kilometre, a 10 km race takes about 60 minutes and a half marathon of 21.1 km takes about 2 hours 7 minutes. That assumes you hold the same pace throughout, which takes practice."
+      },
+      {
+        "question": "Should I run at the same pace every time?",
+        "answer": "No. Good training mixes easy slow runs, which build endurance, with faster sessions like intervals and tempo runs. Most of your weekly running should feel comfortable enough to hold a conversation."
+      }
+    ],
+    "tips": [
+      "Use pace to set training targets, not to judge every run. Hills, heat and tiredness all slow you down, so compare similar routes and conditions. A pace that feels easy on a flat morning may be hard on a hot afternoon, and that is normal."
+    ]
+  }
+}

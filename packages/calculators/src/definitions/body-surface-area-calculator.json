@@ -1,1 +1,93 @@
-{"id":"body-surface-area","slug":"body-surface-area-calculator","title":"Body Surface Area Calculator","description":"Calculate body surface area (BSA) with the Mosteller formula \u2014 used for drug dosing and medical assessment.","category":"Health","keywords":["body surface area","bsa","mosteller"],"inputs":[{"id":"height","label":"Height","type":"number","default":175,"min":50,"max":300,"unit":"cm"},{"id":"weight","label":"Weight","type":"number","default":70,"min":1,"max":500,"unit":"kg"}],"calculation":{"type":"formula","expression":"sqrt(height * weight / 3600)","outputs":[{"id":"bsa","label":"Body surface area","decimals":2,"unit":"m^2"}]},"formulaText":"BSA = sqrt(Height (cm) x Weight (kg) / 3600) \u2014 the Mosteller formula.","howItWorks":"Body surface area is used in medicine to scale drug doses. The Mosteller formula is the most widely used because it only needs height and weight."}
+{
+  "id": "body-surface-area",
+  "slug": "body-surface-area-calculator",
+  "title": "Body Surface Area Calculator",
+  "description": "Calculate body surface area (BSA) with the Mosteller formula \u2014 used for drug dosing and medical assessment.",
+  "category": "Health",
+  "keywords": [
+    "body surface area",
+    "bsa",
+    "mosteller"
+  ],
+  "inputs": [
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 175,
+      "min": 50,
+      "max": 300,
+      "unit": "cm"
+    },
+    {
+      "id": "weight",
+      "label": "Weight",
+      "type": "number",
+      "default": 70,
+      "min": 1,
+      "max": 500,
+      "unit": "kg"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "sqrt(height * weight / 3600)",
+    "outputs": [
+      {
+        "id": "bsa",
+        "label": "Body surface area",
+        "decimals": 2,
+        "unit": "m^2"
+      }
+    ]
+  },
+  "formulaText": "BSA = sqrt(Height (cm) x Weight (kg) / 3600) \u2014 the Mosteller formula.",
+  "howItWorks": "Body surface area is used in medicine to scale drug doses. The Mosteller formula is the most widely used because it only needs height and weight.",
+  "content": {
+    "intro": [
+      "Body surface area, or BSA, is the total area of your skin, measured in square metres. It sounds like a curiosity, but in medicine it is one of the most important numbers there is: drug doses, especially for chemotherapy and some heart medicines, are often scaled to BSA rather than weight alone.",
+      "This calculator uses the Mosteller formula, the most widely used method because it needs only your height and weight. The average adult has a BSA of about 1.7 to 1.9 square metres, and the number rises with both height and weight."
+    ],
+    "howToUse": [
+      "Step 1: Enter your height in centimetres.",
+      "Step 2: Enter your weight in kilograms.",
+      "Step 3: Read your body surface area in square metres, shown to two decimal places.",
+      "Step 4: Remember that this is a clinical estimate. It is useful for understanding drug dosing and medical assessments, but doses should always be decided by a doctor or pharmacist."
+    ],
+    "formula": [
+      "The Mosteller formula is: BSA = square root of (height in cm x weight in kg / 3600). The 3600 is a constant that makes the units work out to square metres. The square root is there because area grows more slowly than weight \u2014 doubling your weight does not double your surface area.",
+      "For example, a person 175 cm tall weighing 70 kg gives 175 x 70 = 12,250, divided by 3600 is 3.40, and the square root of 3.40 is 1.84 square metres. The formula is simple, which is why it is the standard choice in hospitals around the world."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 175 cm and 70 kg",
+        "text": "A person 175 cm tall weighing 70 kg: 175 x 70 = 12,250, and 12,250 / 3,600 = 3.40. The square root of 3.40 is 1.84, so their body surface area is 1.84 square metres \u2014 close to the average for an adult."
+      },
+      {
+        "title": "Example 2 \u2014 180 cm and 80 kg",
+        "text": "A person 180 cm tall weighing 80 kg: 180 x 80 = 14,400, and 14,400 / 3,600 = 4.00. The square root of 4.00 is 2.00, so their body surface area is exactly 2.00 square metres."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is body surface area used for?",
+        "answer": "Mainly in medicine, to scale drug doses \u2014 especially chemotherapy, where the dose must match the patient's size closely. It is also used to assess kidney function, heart output and burn injuries, and in some fitness and nutrition calculations."
+      },
+      {
+        "question": "Why is the Mosteller formula the most popular?",
+        "answer": "Because it is simple and accurate enough for clinical use. It needs only height and weight, unlike older formulas that were harder to calculate. Studies have found it agrees closely with more complex methods for most adults."
+      },
+      {
+        "question": "What is a normal body surface area?",
+        "answer": "The average adult is around 1.7 square metres for women and 1.9 for men, with a typical range of about 1.5 to 2.2. Children are much lower \u2014 a newborn is around 0.25 \u2014 and very tall or heavy adults can exceed 2.5 square metres."
+      },
+      {
+        "question": "Can I use BSA to work out drug doses myself?",
+        "answer": "No. BSA is one input a doctor or pharmacist uses, alongside your diagnosis, other medicines, kidney and liver function and more. Never calculate or adjust a drug dose yourself \u2014 always follow the prescription and ask a professional if you are unsure."
+      }
+    ],
+    "tips": [
+      "BSA is mainly a clinical number, so most people will use it out of curiosity or to understand a medical discussion. If a doctor mentions your BSA, it usually means they are scaling a treatment to your size \u2014 a good sign that the dose is being personalised."
+    ]
+  }
+}

@@ -1,1 +1,193 @@
-{"id":"volume-converter","slug":"volume-converter","title":"Volume Converter","description":"Convert between litres, millilitres, gallons, quarts, pints, cups and fluid ounces.","category":"Everyday Life","keywords":["volume converter","litres to gallons","gallons to litres"],"inputs":[{"id":"value","label":"Value","type":"number","default":1,"min":0,"max":1000000000,"unit":""},{"id":"fromUnit","label":"From","type":"select","default":"gal","options":[{"value":"L","label":"Litres"},{"value":"mL","label":"Millilitres"},{"value":"m3","label":"Cubic metres"},{"value":"gal","label":"Gallons (US)"},{"value":"qt","label":"Quarts (US)"},{"value":"pt","label":"Pints (US)"},{"value":"cup","label":"Cups (US)"},{"value":"floz","label":"Fluid ounces (US)"}]},{"id":"toUnit","label":"To","type":"select","default":"L","options":[{"value":"L","label":"Litres"},{"value":"mL","label":"Millilitres"},{"value":"m3","label":"Cubic metres"},{"value":"gal","label":"Gallons (US)"},{"value":"qt","label":"Quarts (US)"},{"value":"pt","label":"Pints (US)"},{"value":"cup","label":"Cups (US)"},{"value":"floz","label":"Fluid ounces (US)"}]}],"calculation":{"type":"unit-conversion","units":{"L":{"label":"Litres","factor":1},"mL":{"label":"Millilitres","factor":0.001},"m3":{"label":"Cubic metres","factor":1000},"gal":{"label":"Gallons (US)","factor":3.78541},"qt":{"label":"Quarts (US)","factor":0.946353},"pt":{"label":"Pints (US)","factor":0.473176},"cup":{"label":"Cups (US)","factor":0.236588},"floz":{"label":"Fluid ounces (US)","factor":0.0295735}}},"formulaText":"Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.","howItWorks":"Every unit is converted through litres first. For example, 1 US gallon = 3.78541 litres."}
+{
+  "id": "volume-converter",
+  "slug": "volume-converter",
+  "title": "Volume Converter",
+  "description": "Convert between litres, millilitres, gallons, quarts, pints, cups and fluid ounces.",
+  "category": "Everyday Life",
+  "keywords": [
+    "volume converter",
+    "litres to gallons",
+    "gallons to litres"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Value",
+      "type": "number",
+      "default": 1,
+      "min": 0,
+      "max": 1000000000,
+      "unit": ""
+    },
+    {
+      "id": "fromUnit",
+      "label": "From",
+      "type": "select",
+      "default": "gal",
+      "options": [
+        {
+          "value": "L",
+          "label": "Litres"
+        },
+        {
+          "value": "mL",
+          "label": "Millilitres"
+        },
+        {
+          "value": "m3",
+          "label": "Cubic metres"
+        },
+        {
+          "value": "gal",
+          "label": "Gallons (US)"
+        },
+        {
+          "value": "qt",
+          "label": "Quarts (US)"
+        },
+        {
+          "value": "pt",
+          "label": "Pints (US)"
+        },
+        {
+          "value": "cup",
+          "label": "Cups (US)"
+        },
+        {
+          "value": "floz",
+          "label": "Fluid ounces (US)"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "To",
+      "type": "select",
+      "default": "L",
+      "options": [
+        {
+          "value": "L",
+          "label": "Litres"
+        },
+        {
+          "value": "mL",
+          "label": "Millilitres"
+        },
+        {
+          "value": "m3",
+          "label": "Cubic metres"
+        },
+        {
+          "value": "gal",
+          "label": "Gallons (US)"
+        },
+        {
+          "value": "qt",
+          "label": "Quarts (US)"
+        },
+        {
+          "value": "pt",
+          "label": "Pints (US)"
+        },
+        {
+          "value": "cup",
+          "label": "Cups (US)"
+        },
+        {
+          "value": "floz",
+          "label": "Fluid ounces (US)"
+        }
+      ]
+    }
+  ],
+  "calculation": {
+    "type": "unit-conversion",
+    "units": {
+      "L": {
+        "label": "Litres",
+        "factor": 1
+      },
+      "mL": {
+        "label": "Millilitres",
+        "factor": 0.001
+      },
+      "m3": {
+        "label": "Cubic metres",
+        "factor": 1000
+      },
+      "gal": {
+        "label": "Gallons (US)",
+        "factor": 3.78541
+      },
+      "qt": {
+        "label": "Quarts (US)",
+        "factor": 0.946353
+      },
+      "pt": {
+        "label": "Pints (US)",
+        "factor": 0.473176
+      },
+      "cup": {
+        "label": "Cups (US)",
+        "factor": 0.236588
+      },
+      "floz": {
+        "label": "Fluid ounces (US)",
+        "factor": 0.0295735
+      }
+    }
+  },
+  "formulaText": "Convert via the base unit: multiply by the 'from' factor, divide by the 'to' factor.",
+  "howItWorks": "Every unit is converted through litres first. For example, 1 US gallon = 3.78541 litres.",
+  "content": {
+    "intro": [
+      "Volume is one of the most confusing things to convert, because the same word can mean different sizes in different countries. A gallon in the United States is smaller than a gallon in Britain, a cup is not a standard unit everywhere, and recipes switch between litres and millilitres without warning. A volume converter removes that confusion by converting exactly between the common units.",
+      "This converter handles litres, millilitres, cubic metres, US gallons, quarts, pints, cups and fluid ounces, converting through litres as the base unit. It is useful for cooking, fuel, gardening, aquariums and any job where a liquid is measured in an unfamiliar unit."
+    ],
+    "howToUse": [
+      "Step 1: Enter the volume value you want to convert.",
+      "Step 2: Choose the unit it is currently in, such as US gallons, litres or cups.",
+      "Step 3: Choose the unit you want to convert to.",
+      "Step 4: Read the converted result. Remember that this converter uses US gallons, quarts, pints, cups and fluid ounces, not the imperial versions."
+    ],
+    "formula": [
+      "Every conversion goes through litres first. Each unit has a fixed factor, which is how many litres one unit equals: 1 litre is 1 litre, 1 millilitre is 0.001 litres, 1 cubic metre is 1,000 litres, 1 US gallon is 3.78541 litres, 1 US quart is 0.946353 litres, 1 US pint is 0.473176 litres, 1 US cup is 0.236588 litres, and 1 US fluid ounce is 0.0295735 litres.",
+      "The formula is: result = value x from-factor / to-factor. To convert 5 US gallons to litres, multiply 5 by 3.78541, giving 18.93 litres. To go the other way, 2 litres divided by 3.78541 gives 0.53 US gallons. The same method works for any pair of units in the list."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 5 US gallons to litres",
+        "text": "A fuel can holding 5 US gallons converts to litres by multiplying by the gallon factor: 5 x 3.78541 = 18.93 litres. So a 5 gallon can holds about 18.93 litres, which is useful when a car manual gives the tank size in litres."
+      },
+      {
+        "title": "Example 2 \u2014 2 litres to US gallons",
+        "text": "A 2 litre bottle of water converts to US gallons by dividing by the gallon factor: 2 / 3.78541 = 0.53 gallons. That is just over half a US gallon, which helps when an American recipe or a car specification uses gallons."
+      },
+      {
+        "title": "Example 3 \u2014 Cups and fluid ounces to litres",
+        "text": "One US cup is 0.236588 litres, or 236.59 millilitres, so a recipe needing 2 cups needs about 473 millilitres. And 8 US fluid ounces is 8 x 0.0295735 = 0.24 litres, which is why a standard 8 ounce glass holds about a quarter of a litre."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many litres are in a US gallon?",
+        "answer": "One US gallon is 3.78541 litres. The imperial gallon used in Britain is larger, at 4.54609 litres, so always check which gallon a figure refers to."
+      },
+      {
+        "question": "How many millilitres are in a litre?",
+        "answer": "There are exactly 1,000 millilitres in one litre. A 500 millilitre bottle is therefore half a litre, and a 250 millilitre cup is a quarter of a litre."
+      },
+      {
+        "question": "How many cups are in a litre?",
+        "answer": "One US cup is 0.236588 litres, so one litre holds about 4.23 US cups. A recipe asking for 4 cups needs just under one litre of liquid."
+      },
+      {
+        "question": "What is the difference between a fluid ounce and an ounce?",
+        "answer": "A fluid ounce measures volume, while an ounce measures weight. One US fluid ounce is 0.0295735 litres, but one ounce of weight is 28.35 grams, so they are not interchangeable."
+      }
+    ],
+    "tips": [
+      "Always check whether a recipe uses US or metric cups, because a metric cup is 250 millilitres while a US cup is 236.59 millilitres, and the difference matters in baking. When converting fuel, remember the US gallon is smaller than the imperial gallon, so American mpg figures look higher than British ones for the same car."
+    ]
+  }
+}

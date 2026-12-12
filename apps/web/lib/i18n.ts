@@ -25,29 +25,31 @@ import zh from "../public/locales/zh/common.json";
 export interface LocaleInfo {
   code: string;
   label: string; // native name shown in the switcher
+  /** Most recognizable flag for the language, shown in the switcher. */
+  flag: string;
 }
 
 export const SUPPORTED_LOCALES: LocaleInfo[] = [
-  { code: "en", label: "English" },
-  { code: "ur", label: "اردو" },
-  { code: "hi", label: "हिन्दी" },
-  { code: "ar", label: "العربية" },
-  { code: "es", label: "Español" },
-  { code: "fr", label: "Français" },
-  { code: "de", label: "Deutsch" },
-  { code: "tr", label: "Türkçe" },
-  { code: "pt", label: "Português" },
-  { code: "ru", label: "Русский" },
-  { code: "zh", label: "中文" },
-  { code: "ja", label: "日本語" },
-  { code: "id", label: "Bahasa Indonesia" },
-  { code: "bn", label: "বাংলা" },
-  { code: "pa", label: "ਪੰਜਾਬੀ" },
-  { code: "fa", label: "فارسی" },
-  { code: "it", label: "Italiano" },
-  { code: "nl", label: "Nederlands" },
-  { code: "ko", label: "한국어" },
-  { code: "ms", label: "Bahasa Melayu" },
+  { code: "en", label: "English", flag: "🇬🇧" },
+  { code: "ur", label: "اردو", flag: "🇵🇰" },
+  { code: "hi", label: "हिन्दी", flag: "🇮🇳" },
+  { code: "ar", label: "العربية", flag: "🇸🇦" },
+  { code: "es", label: "Español", flag: "🇪🇸" },
+  { code: "fr", label: "Français", flag: "🇫🇷" },
+  { code: "de", label: "Deutsch", flag: "🇩🇪" },
+  { code: "tr", label: "Türkçe", flag: "🇹🇷" },
+  { code: "pt", label: "Português", flag: "🇵🇹" },
+  { code: "ru", label: "Русский", flag: "🇷🇺" },
+  { code: "zh", label: "中文", flag: "🇨🇳" },
+  { code: "ja", label: "日本語", flag: "🇯🇵" },
+  { code: "id", label: "Bahasa Indonesia", flag: "🇮🇩" },
+  { code: "bn", label: "বাংলা", flag: "🇧🇩" },
+  { code: "pa", label: "ਪੰਜਾਬੀ", flag: "🇮🇳" },
+  { code: "fa", label: "فارسی", flag: "🇮🇷" },
+  { code: "it", label: "Italiano", flag: "🇮🇹" },
+  { code: "nl", label: "Nederlands", flag: "🇳🇱" },
+  { code: "ko", label: "한국어", flag: "🇰🇷" },
+  { code: "ms", label: "Bahasa Melayu", flag: "🇲🇾" },
 ];
 
 export const RTL_LOCALES = ["ur", "ar", "fa"];

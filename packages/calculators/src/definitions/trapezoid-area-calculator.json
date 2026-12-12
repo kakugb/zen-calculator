@@ -1,1 +1,106 @@
-{"id":"trapezoid-area","slug":"trapezoid-area-calculator","title":"Trapezoid Area Calculator","description":"Calculate the area of a trapezoid from its two parallel sides and height.","category":"Math","keywords":["trapezoid area","area of trapezoid"],"inputs":[{"id":"base1","label":"First base","type":"number","default":6,"min":0,"max":1000000,"unit":"units"},{"id":"base2","label":"Second base","type":"number","default":10,"min":0,"max":1000000,"unit":"units"},{"id":"height","label":"Height","type":"number","default":4,"min":0,"max":1000000,"unit":"units"}],"calculation":{"type":"formula","expression":"(base1 + base2) / 2 * height","outputs":[{"id":"area","label":"Area","decimals":2,"unit":"sq units"}]},"formulaText":"Area = (Base 1 + Base 2) / 2 x Height.","howItWorks":"A trapezoid's area is the average of its two parallel sides times the height between them."}
+{
+  "id": "trapezoid-area",
+  "slug": "trapezoid-area-calculator",
+  "title": "Trapezoid Area Calculator",
+  "description": "Calculate the area of a trapezoid from its two parallel sides and height.",
+  "category": "Math",
+  "keywords": [
+    "trapezoid area",
+    "area of trapezoid"
+  ],
+  "inputs": [
+    {
+      "id": "base1",
+      "label": "First base",
+      "type": "number",
+      "default": 6,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    },
+    {
+      "id": "base2",
+      "label": "Second base",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "(base1 + base2) / 2 * height",
+    "outputs": [
+      {
+        "id": "area",
+        "label": "Area",
+        "decimals": 2,
+        "unit": "sq units"
+      }
+    ]
+  },
+  "formulaText": "Area = (Base 1 + Base 2) / 2 x Height.",
+  "howItWorks": "A trapezoid's area is the average of its two parallel sides times the height between them.",
+  "content": {
+    "intro": [
+      "A trapezoid is a four-sided shape with one pair of parallel sides, called the bases. It shows up in table tops, garden plots, roof sections, and cross-sections of channels and ditches, where one side is wider than the other and a rectangle formula simply will not fit.",
+      "This calculator finds the area of a trapezoid from its two parallel sides and the height between them. Enter the two bases and the height, and it returns the area in square units, to two decimal places. Once you see that the area is just the average width times the height, trapezoids become as easy as rectangles."
+    ],
+    "howToUse": [
+      "Step 1: Enter the first base, the length of one of the parallel sides.",
+      "Step 2: Enter the second base, the length of the other parallel side.",
+      "Step 3: Enter the height, the perpendicular distance between the two bases.",
+      "Step 4: Read the area, given in square units.",
+      "Step 5: Check the answer by averaging: the result must equal the average base times the height, and it should fall between the areas of the two rectangles built on each base."
+    ],
+    "formula": [
+      "The area equals the average of the two bases times the height. Add the two bases together, divide by 2 to get their average, then multiply by the height. For bases of 6 and 10 with a height of 4, the average base is 8, and 8 times 4 is 32 square units.",
+      "The rule makes sense if you think of the trapezoid as a rectangle with the average width: the wide end and the narrow end balance each other out. When the two bases are equal, the shape is a rectangle, and the formula gives the familiar length times width."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Bases 6 and 10, height 4",
+        "text": "Find the area of a trapezoid with bases 6 and 10 and height 4. Add the bases to get 16, divide by 2 to get an average base of 8, then multiply by the height of 4, which gives 32. The area is 32 square units. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Bases 4 and 8, height 5",
+        "text": "Find the area of a trapezoid with bases 4 and 8 and height 5. Add the bases to get 12, divide by 2 to get an average base of 6, then multiply by the height of 5, which gives 30. The area is 30 square units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Bases 5 and 7, height 3",
+        "text": "Find the area of a trapezoid with bases 5 and 7 and height 3. Add the bases to get 12, divide by 2 to get an average base of 6, then multiply by the height of 3, which gives 18. The area is 18 square units. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which sides are the bases?",
+        "answer": "The bases are the two parallel sides of the trapezoid. Their lengths can differ, and the order does not matter, since they are added together. The height is measured at right angles between them, not along a sloping leg, which is worth remembering."
+      },
+      {
+        "question": "What if the two bases are equal?",
+        "answer": "Then the shape is a parallelogram, or a rectangle if the angles are right angles, and the formula still works. The average of two equal bases is just that length, so the area becomes base times height, as expected, which is worth remembering."
+      },
+      {
+        "question": "Is the height the same as a sloping side?",
+        "answer": "No. The height is the perpendicular distance between the two bases, which is the shortest distance between them. A sloping leg is longer than the height, so using it would overstate the area. Always measure straight across at right angles to get the true height."
+      },
+      {
+        "question": "Where are trapezoids used in real life?",
+        "answer": "Trapezoids appear in table tops, bridge cross-sections, drainage channels, and fields that narrow at one end. Their area tells you how much material, paint, or seed is needed for a shape that is wider at one end than the other."
+      }
+    ],
+    "tips": [
+      "Identify the parallel sides first, since they are the only two lengths that go into the average. Measure the height straight across between them at right angles, never along a sloping edge. As a check, the answer should sit between the areas of two rectangles built on each base with the same height."
+    ]
+  }
+}

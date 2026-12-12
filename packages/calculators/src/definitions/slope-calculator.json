@@ -1,1 +1,128 @@
-{"calculation":{"expression":"(y2 - y1) / (x2 - x1)","outputs":[{"decimals":2,"id":"slope","label":"Slope (m)"},{"decimals":2,"expression":"y1 - slope * x1","id":"intercept","label":"Y-intercept (b)"},{"decimals":2,"expression":"sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2))","id":"distance","label":"Distance between points"}],"type":"formula"},"category":"Math","description":"Calculate the slope of a line from two points, plus the y-intercept and the line equation.","formulaText":"Slope m = (y2 - y1) / (x2 - x1); line: y = mx + b.","howItWorks":"Slope is rise over run — how much y changes for each step in x. The y-intercept is where the line crosses the y-axis.","id":"slope","inputs":[{"default":1,"id":"x1","label":"x1","max":1000000,"min":-1000000,"type":"number","unit":""},{"default":2,"id":"y1","label":"y1","max":1000000,"min":-1000000,"type":"number","unit":""},{"default":4,"id":"x2","label":"x2","max":1000000,"min":-1000000,"type":"number","unit":""},{"default":8,"id":"y2","label":"y2","max":1000000,"min":-1000000,"type":"number","unit":""}],"keywords":["slope","gradient","line slope","rise over run"],"slug":"slope-calculator","title":"Slope Calculator"}
+{
+  "calculation": {
+    "expression": "(y2 - y1) / (x2 - x1)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "slope",
+        "label": "Slope (m)"
+      },
+      {
+        "decimals": 2,
+        "expression": "y1 - slope * x1",
+        "id": "intercept",
+        "label": "Y-intercept (b)"
+      },
+      {
+        "decimals": 2,
+        "expression": "sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2))",
+        "id": "distance",
+        "label": "Distance between points"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Calculate the slope of a line from two points, plus the y-intercept and the line equation.",
+  "formulaText": "Slope m = (y2 - y1) / (x2 - x1); line: y = mx + b.",
+  "howItWorks": "Slope is rise over run — how much y changes for each step in x. The y-intercept is where the line crosses the y-axis.",
+  "id": "slope",
+  "inputs": [
+    {
+      "default": 1,
+      "id": "x1",
+      "label": "x1",
+      "max": 1000000,
+      "min": -1000000,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 2,
+      "id": "y1",
+      "label": "y1",
+      "max": 1000000,
+      "min": -1000000,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 4,
+      "id": "x2",
+      "label": "x2",
+      "max": 1000000,
+      "min": -1000000,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 8,
+      "id": "y2",
+      "label": "y2",
+      "max": 1000000,
+      "min": -1000000,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "slope",
+    "gradient",
+    "line slope",
+    "rise over run"
+  ],
+  "slug": "slope-calculator",
+  "title": "Slope Calculator",
+  "content": {
+    "intro": [
+      "The slope of a line measures how steep it is: how much it rises for each step it runs. A slope of 2 means the line climbs 2 units for every 1 unit it moves right, while a slope of zero means the line is flat. Slope is the core idea of straight-line graphs, and it appears in road gradients, roof pitches, and rates of change.",
+      "This calculator finds the slope between two points, the y-intercept where the line crosses the vertical axis, and the distance between the points. Enter the two points and it gives all three, plus everything needed to write the equation of the line."
+    ],
+    "howToUse": [
+      "Step 1: Enter the first point, x1 and y1, for example 1 and 2.",
+      "Step 2: Enter the second point, x2 and y2, for example 4 and 8.",
+      "Step 3: Read the slope, labelled m, which is the rise divided by the run.",
+      "Step 4: Read the y-intercept, labelled b, and the distance between the two points underneath.",
+      "Step 5: Check the line equation by putting each point into y equals mx plus b: both points should satisfy it, and the slope should match the direction of the line on a graph."
+    ],
+    "formula": [
+      "Slope is rise over run: subtract the y values and divide by the difference in the x values. For points (1, 2) and (4, 8), the rise is 8 minus 2, which is 6, and the run is 4 minus 1, which is 3, so the slope is 6 divided by 3, which is 2. The line climbs two units for each unit across.",
+      "The y-intercept comes from the line equation y equals m times x plus b. Rearranged, b equals y1 minus m times x1. For the same points, b is 2 minus 2 times 1, which is 0, so the line passes through the origin and its equation is y equals 2x."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Points (1, 2) and (4, 8)",
+        "text": "Find the slope between (1, 2) and (4, 8). The rise is 8 minus 2, which is 6, and the run is 4 minus 1, which is 3, so the slope is 6 divided by 3, which is 2. The intercept is 2 minus 2 times 1, which is 0, and the distance is the square root of 45, which is 6.71. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Points (0, 0) and (3, 4)",
+        "text": "Find the slope between (0, 0) and (3, 4). The rise is 4 minus 0, which is 4, and the run is 3 minus 0, which is 3, so the slope is 4 divided by 3, which is 1.33. The intercept is 0 minus 1.33 times 0, which is 0, and the distance is 5, the classic 3-4-5 triangle. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Points (2, 3) and (6, 11)",
+        "text": "Find the slope between (2, 3) and (6, 11). The rise is 11 minus 3, which is 8, and the run is 6 minus 2, which is 4, so the slope is 8 divided by 4, which is 2. The intercept is 3 minus 2 times 2, which is minus 1, and the distance is the square root of 80, which is 8.94. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does a negative slope mean?",
+        "answer": "A negative slope means the line falls as it moves to the right: y decreases while x increases. For example, a slope of minus 2 means the line drops 2 units for every 1 unit it moves right. A positive slope climbs instead."
+      },
+      {
+        "question": "What is the slope of a vertical line?",
+        "answer": "A vertical line has an undefined slope, because the run, the change in x, is zero, and dividing by zero has no answer. A horizontal line has a slope of zero, because the rise is zero while the run is not."
+      },
+      {
+        "question": "What is the y-intercept?",
+        "answer": "The y-intercept is the value of y where the line crosses the y-axis, where x equals zero. In the equation y equals mx plus b, the intercept is b. Knowing m and b lets you draw the whole line, which is worth remembering."
+      },
+      {
+        "question": "How is slope used outside maths class?",
+        "answer": "Road signs give gradients as slopes, roofers quote pitch as rise over run, and economists use slope as a rate of change, such as cost per extra unit. Any steady rate, like speed or price per kilogram, is a slope."
+      }
+    ],
+    "tips": [
+      "Always subtract in the same order for y and for x, or the sign of the slope will flip. If the two points share the same x value, the line is vertical and the slope is undefined, so check for that before calculating. A quick sketch of the points usually helps."
+    ]
+  }
+}

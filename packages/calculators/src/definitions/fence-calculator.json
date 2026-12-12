@@ -1,1 +1,104 @@
-{"id":"fence","slug":"fence-calculator","title":"Fence Calculator","description":"Estimate fence panels and posts needed for a straight run of fencing.","category":"Construction","keywords":["fence calculator","fence panels","fence posts"],"inputs":[{"id":"length","label":"Fence length","type":"number","default":30,"min":0,"max":1000000,"unit":"m"},{"id":"panelLength","label":"Panel length","type":"number","default":1.8,"min":0.1,"max":100,"unit":"m"}],"calculation":{"type":"formula","expression":"ceil(length / panelLength)","outputs":[{"id":"panels","label":"Panels needed","decimals":0,"unit":"panels"},{"id":"posts","label":"Posts needed","decimals":0,"unit":"posts","expression":"panels + 1"}]},"formulaText":"Panels = ceil(Length / Panel length). Posts = Panels + 1.","howItWorks":"Each panel needs a post at both ends, so a run of panels always needs one more post than panels."}
+{
+  "id": "fence",
+  "slug": "fence-calculator",
+  "title": "Fence Calculator",
+  "description": "Estimate fence panels and posts needed for a straight run of fencing.",
+  "category": "Construction",
+  "keywords": [
+    "fence calculator",
+    "fence panels",
+    "fence posts"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Fence length",
+      "type": "number",
+      "default": 30,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "panelLength",
+      "label": "Panel length",
+      "type": "number",
+      "default": 1.8,
+      "min": 0.1,
+      "max": 100,
+      "unit": "m"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "ceil(length / panelLength)",
+    "outputs": [
+      {
+        "id": "panels",
+        "label": "Panels needed",
+        "decimals": 0,
+        "unit": "panels"
+      },
+      {
+        "id": "posts",
+        "label": "Posts needed",
+        "decimals": 0,
+        "unit": "posts",
+        "expression": "panels + 1"
+      }
+    ]
+  },
+  "formulaText": "Panels = ceil(Length / Panel length). Posts = Panels + 1.",
+  "howItWorks": "Each panel needs a post at both ends, so a run of panels always needs one more post than panels.",
+  "content": {
+    "intro": [
+      "A fence is a line of panels held up by posts, so planning one means counting both. Panels come in fixed lengths, and every run needs a post at each end, which is easy to forget when you are standing in the timber yard. A fence calculator works out the panels and posts from a single measurement: the length of the run.",
+      "This calculator divides your fence length by the panel length and rounds up, then adds one post for the extra end. It is ideal for a straight garden boundary, a side return or a dog run, and it gives you a clear shopping list before you order."
+    ],
+    "howToUse": [
+      "Step 1: Measure the total length of the fence run in metres, from the start post to the end post, following the ground.",
+      "Step 2: Enter the panel length in metres. Common panel lengths are 1.8 metres, about 6 feet, and 2 metres, but check your supplier.",
+      "Step 3: Read the number of panels needed, rounded up, and the number of posts, which is always one more than the panels.",
+      "Step 4: If your boundary turns a corner, calculate each straight run separately, since each run needs its own end post."
+    ],
+    "formula": [
+      "The formula is: Panels = ceil(length / panel length). Dividing the run by the panel length tells you how many full panels fit, and rounding up covers the leftover distance, because a partial panel still has to be bought and cut. For a 30 metre run with 1.8 metre panels, that is 30 / 1.8 = 16.67, rounded up to 17 panels.",
+      "Posts follow a simple rule: Posts = panels + 1. Each panel needs a post at both ends, and neighbouring panels share the post between them, so a run of 17 panels needs 18 posts. The last panel is usually cut to fit the remaining gap, so measure carefully and keep the offcut."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 30 m fence with 1.8 m panels",
+        "text": "A straight fence run of 30 metres uses panels 1.8 metres long. Dividing gives 30 / 1.8 = 16.67, rounded up to 17 panels. The posts needed are 17 + 1 = 18 posts. The final panel is cut to fit the last 1.2 metres of the run."
+      },
+      {
+        "title": "Example 2 \u2014 A 50 m boundary with 2 m panels",
+        "text": "A 50 metre boundary uses panels 2 metres long. Dividing gives 50 / 2 = 25 panels exactly, with no cutting needed. The posts are 25 + 1 = 26 posts. An exact fit like this is worth planning for, because it saves cutting and waste."
+      },
+      {
+        "title": "Example 3 \u2014 A short 12 m side return with 1.8 m panels",
+        "text": "A side return of 12 metres with 1.8 metre panels needs 12 / 1.8 = 6.67, rounded up to 7 panels. The posts are 7 + 1 = 8 posts. The seventh panel is cut down to 1.2 metres to finish the run neatly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do I need one more post than panels?",
+        "answer": "Every panel needs a post at each end, and panels share the posts between them. A run of 5 panels has 6 posts: one at the start, one between each pair, and one at the end."
+      },
+      {
+        "question": "What if my fence turns a corner?",
+        "answer": "Calculate each straight run separately. Each run needs its own panels and its own end post, and the corner itself usually needs a sturdier corner post shared by both runs."
+      },
+      {
+        "question": "What is a standard fence panel length?",
+        "answer": "The most common panel length is 1.8 metres, about 6 feet, but 2 metre and 1.5 metre panels are also sold. Always check the actual panel size, because it varies by supplier and country."
+      },
+      {
+        "question": "Does the calculator include gates?",
+        "answer": "No. A gate replaces one or more panels and needs its own gate posts and hinges. Measure the fence runs on each side of the gate separately and add the gate as its own item."
+      }
+    ],
+    "tips": [
+      "Set posts in concrete and let them set fully before hanging panels, or the fence will lean in the first strong wind. Check the boundary line with your neighbour before you dig, and remember that the finished side of a panel usually faces outward by local custom."
+    ]
+  }
+}

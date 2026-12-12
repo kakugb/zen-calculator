@@ -1,1 +1,104 @@
-{"id":"cylinder-volume","slug":"cylinder-volume-calculator","title":"Cylinder Volume Calculator","description":"Calculate the volume and surface area of a cylinder from its radius and height.","category":"Math","keywords":["cylinder volume","volume of cylinder"],"inputs":[{"id":"radius","label":"Radius","type":"number","default":2,"min":0,"max":1000000,"unit":"units"},{"id":"height","label":"Height","type":"number","default":5,"min":0,"max":1000000,"unit":"units"}],"calculation":{"type":"formula","expression":"3.14159265358979 * pow(radius, 2) * height","outputs":[{"id":"volume","label":"Volume","decimals":2,"unit":"cubic units"},{"id":"surfaceArea","label":"Surface area","decimals":2,"unit":"sq units","expression":"2 * 3.14159265358979 * radius * (radius + height)"}]},"formulaText":"Volume = pi x r^2 x height. Surface area = 2 x pi x r x (r + height).","howItWorks":"A cylinder's volume is its circular base area times its height. The surface area adds the two circular ends to the curved side."}
+{
+  "id": "cylinder-volume",
+  "slug": "cylinder-volume-calculator",
+  "title": "Cylinder Volume Calculator",
+  "description": "Calculate the volume and surface area of a cylinder from its radius and height.",
+  "category": "Math",
+  "keywords": [
+    "cylinder volume",
+    "volume of cylinder"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Radius",
+      "type": "number",
+      "default": 2,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "3.14159265358979 * pow(radius, 2) * height",
+    "outputs": [
+      {
+        "id": "volume",
+        "label": "Volume",
+        "decimals": 2,
+        "unit": "cubic units"
+      },
+      {
+        "id": "surfaceArea",
+        "label": "Surface area",
+        "decimals": 2,
+        "unit": "sq units",
+        "expression": "2 * 3.14159265358979 * radius * (radius + height)"
+      }
+    ]
+  },
+  "formulaText": "Volume = pi x r^2 x height. Surface area = 2 x pi x r x (r + height).",
+  "howItWorks": "A cylinder's volume is its circular base area times its height. The surface area adds the two circular ends to the curved side.",
+  "content": {
+    "intro": [
+      "A cylinder is the shape of cans, pipes, tanks, and drums: two circular ends joined by a curved side. Its volume is the amount it can hold, and its surface area is the amount of material needed to make it. Both come from just two measurements, the radius of the circular base and the height.",
+      "This calculator finds the volume and the surface area of a cylinder from its radius and height. Enter the two values and it returns the volume in cubic units and the surface area in square units, each to two decimal places. Tanks, pipes, and cans are cylinders, so this calculation sits behind countless plumbing, cooking, and engineering jobs."
+    ],
+    "howToUse": [
+      "Step 1: Enter the radius of the circular base of the cylinder.",
+      "Step 2: Enter the height, the distance between the two circular ends.",
+      "Step 3: Read the volume, given in cubic units.",
+      "Step 4: Read the surface area underneath, given in square units.",
+      "Step 5: Check the volume by picturing the base: it is the circle area times the height, so a taller cylinder with the same base must hold proportionally more, and doubling the radius quadruples the volume."
+    ],
+    "formula": [
+      "The volume equals pi times the radius squared times the height, written V equals pi r squared h. That is simply the area of the circular base times the height, as if stacking discs. For a radius of 2 and a height of 5, the base area is pi times 4, which is 12.57, and times 5 gives 62.83 cubic units.",
+      "The surface area equals 2 times pi times the radius times the radius plus the height. That covers the two circular ends plus the curved side, which unrolls into a rectangle. For the same cylinder, that is 2 times pi times 2 times 7, which is 87.96 square units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Radius 2, height 5",
+        "text": "Find the volume and surface area of a cylinder with radius 2 and height 5. The volume is pi times 4 times 5, which is 62.83 cubic units. The surface area is 2 times pi times 2 times 7, which is 87.96 square units. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Radius 3, height 10",
+        "text": "Find the volume and surface area of a cylinder with radius 3 and height 10. The volume is pi times 9 times 10, which is 282.74 cubic units. The surface area is 2 times pi times 3 times 13, which is 245.04 square units. This tall tank holds about 282.74 cubic units. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Radius 1, height 4",
+        "text": "Find the volume and surface area of a cylinder with radius 1 and height 4. The volume is pi times 1 times 4, which is 12.57 cubic units. The surface area is 2 times pi times 1 times 5, which is 31.42 square units. A pipe this size holds 12.57 cubic units per 4 units of length. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the volume of a cylinder in litres?",
+        "answer": "One litre is 1000 cubic centimetres, so divide a volume in cubic centimetres by 1000 to get litres. A cylinder with a volume of 62.83 cubic centimetres holds 0.06283 litres, while one of 62,830 cubic centimetres holds 62.83 litres, which is worth remembering."
+      },
+      {
+        "question": "Does the surface area include the ends?",
+        "answer": "Yes. The surface area given here is the total surface area, including both circular ends and the curved side. If you need an open-top tank, subtract one circular end, pi times the radius squared, from the total, which is worth remembering."
+      },
+      {
+        "question": "How do I find the height if I know the volume?",
+        "answer": "Divide the volume by the base area, pi times the radius squared. If a cylinder has a volume of 62.83 cubic units and a radius of 2, the base area is 12.57, and 62.83 divided by 12.57 is 5, so the height is 5."
+      },
+      {
+        "question": "Why is the base area pi r squared?",
+        "answer": "Because the base is a circle, and the area of a circle is pi times the radius squared. Stacking that circular area up through the height gives the volume, which is why the cylinder formula is just the circle area times the height."
+      }
+    ],
+    "tips": [
+      "Measure the radius, not the diameter, and halve the diameter if that is all you have. Keep radius and height in the same units, or the volume will be wrong. For tanks and pipes, convert the volume into litres by dividing cubic centimetres by 1000, and remember that one cubic metre holds 1000 litres."
+    ]
+  }
+}

@@ -1,1 +1,93 @@
-{"id":"variance","slug":"variance-calculator","title":"Variance Calculator","description":"Calculate the population and sample variance of a list of numbers.","category":"Statistics","keywords":["variance","population variance","sample variance"],"inputs":[{"id":"values","label":"Numbers (comma separated)","type":"list","default":"2, 4, 4, 4, 5, 5, 7, 9","placeholder":"2, 4, 4, 4, 5, 5, 7, 9"}],"calculation":{"type":"formula","expression":"pow(stdev(values), 2)","outputs":[{"id":"population","label":"Population variance","decimals":2},{"id":"sample","label":"Sample variance","decimals":2,"unit":"","expression":"pow(stdev_sample(values), 2)"}]},"formulaText":"Variance = average of squared differences from the mean.","howItWorks":"Variance is the square of the standard deviation. Population variance divides by the count; sample variance divides by count minus one."}
+{
+  "id": "variance",
+  "slug": "variance-calculator",
+  "title": "Variance Calculator",
+  "description": "Calculate the population and sample variance of a list of numbers.",
+  "category": "Statistics",
+  "keywords": [
+    "variance",
+    "population variance",
+    "sample variance"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Numbers (comma separated)",
+      "type": "list",
+      "default": "2, 4, 4, 4, 5, 5, 7, 9",
+      "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "pow(stdev(values), 2)",
+    "outputs": [
+      {
+        "id": "population",
+        "label": "Population variance",
+        "decimals": 2
+      },
+      {
+        "id": "sample",
+        "label": "Sample variance",
+        "decimals": 2,
+        "unit": "",
+        "expression": "pow(stdev_sample(values), 2)"
+      }
+    ]
+  },
+  "formulaText": "Variance = average of squared differences from the mean.",
+  "howItWorks": "Variance is the square of the standard deviation. Population variance divides by the count; sample variance divides by count minus one.",
+  "content": {
+    "intro": [
+      "Variance measures how spread out a set of numbers is, and this Variance Calculator finds both the population and sample variance from any list. It is the square of the standard deviation, and it is the quantity statisticians actually work with when comparing spread.",
+      "While standard deviation is easier to interpret because it uses the original units, variance is easier to work with mathematically. It appears in finance, quality control and science whenever the consistency of measurements matters. It also underlies many advanced methods, from comparing two groups in an experiment to measuring risk in a portfolio of investments. It also appears in finance, where it helps describe how much investment returns vary from year to year."
+    ],
+    "howToUse": [
+      "Step 1: Enter your numbers separated by commas, for example 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Step 2: Read the population variance, which treats your list as the whole dataset.",
+      "Step 3: Read the sample variance, which treats your list as a sample of something larger.",
+      "Step 4: Take the square root of the variance if you want the standard deviation in the original units.",
+      "Step 5: Take the square root of your variance to get the standard deviation in the original units for comparison."
+    ],
+    "formula": [
+      "Variance is the average of the squared differences from the mean. For 2, 4, 4, 4, 5, 5, 7, 9, the mean is 5. The squared differences are 9, 1, 1, 1, 0, 0, 4 and 16, which sum to 32. Dividing by 8 gives a population variance of 4.00.",
+      "The sample variance divides by 7 instead of 8, giving 32 divided by 7, which is 4.57. Squaring removes the sign of each difference, so values above and below the mean both add to the spread instead of cancelling out."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "This dataset has a mean of 5. The squared differences from the mean sum to 32. Dividing by 8 gives a population variance of 4.00, and dividing by 7 gives a sample variance of 4.57. The square roots are the standard deviations, 2.00 and 2.14. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — 10, 20, 30, 40, 50",
+        "text": "These five numbers have a mean of 30. The squared differences are 400, 100, 0, 100 and 400, summing to 1,000. Dividing by 5 gives a population variance of 200.00, and dividing by 4 gives a sample variance of 250.00. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — 1, 2, 3, 4, 5",
+        "text": "These five numbers have a mean of 3. The squared differences are 4, 1, 0, 1 and 4, summing to 10. Dividing by 5 gives a population variance of 2.00, and dividing by 4 gives a sample variance of 2.50. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between variance and standard deviation?",
+        "answer": "Variance is the average squared distance from the mean, while standard deviation is its square root. Variance uses squared units, such as square centimetres, which are hard to picture, so standard deviation is usually reported, but variance is the quantity used in most formulas."
+      },
+      {
+        "question": "Should I use population or sample variance?",
+        "answer": "Use population variance when your numbers are the complete set you care about, and sample variance when they are a sample from a larger group. Sample variance divides by one less than the count, which corrects the tendency of samples to underestimate spread."
+      },
+      {
+        "question": "Can variance be negative?",
+        "answer": "No. Variance is an average of squared numbers, and squares are never negative. A variance of zero means every value is identical, and any difference between values makes the variance positive. If every value is identical, each squared difference is zero, so the sum is zero and the variance is zero as well."
+      },
+      {
+        "question": "Why is variance measured in squared units?",
+        "answer": "Because each difference from the mean is squared before averaging. If your data is in metres, the variance is in square metres. Taking the square root gives the standard deviation back in plain metres."
+      }
+    ],
+    "tips": [
+      "If the variance looks surprisingly large, check for an outlier: one extreme value can dominate the squared differences and inflate the result. Compare variance only between datasets in the same units; for different scales, use the coefficient of variation instead, which divides the spread by the mean. When two datasets have very different means, compare their variances only after scaling, or switch to the coefficient of variation instead."
+    ]
+  }
+}

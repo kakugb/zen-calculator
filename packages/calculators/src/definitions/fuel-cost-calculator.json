@@ -1,1 +1,121 @@
-{"calculation":{"expression":"distance / mpg","outputs":[{"decimals":2,"id":"gallons","label":"Fuel needed","unit":"gallons"},{"decimals":2,"expression":"gallons * price","id":"cost","label":"Trip cost","unit":"$"},{"decimals":2,"expression":"price / mpg","id":"costPerMile","label":"Cost per mile","unit":"$"}],"type":"formula"},"category":"Everyday Life","description":"Estimate the fuel you need and what a trip will cost, from distance, fuel efficiency and fuel price.","formulaText":"Gallons = distance / mpg; cost = gallons x price per gallon.","howItWorks":"Divide the trip distance by your vehicle's miles per gallon to get the fuel needed, then multiply by the price per gallon for the total cost.","id":"fuel-cost","inputs":[{"default":300,"id":"distance","label":"Trip distance","max":1000000,"min":0,"type":"number","unit":"miles"},{"default":30,"id":"mpg","label":"Fuel efficiency","max":1000,"min":1,"type":"number","unit":"mpg"},{"default":3.5,"id":"price","label":"Fuel price","max":100,"min":0,"type":"number","unit":"$/gallon"}],"keywords":["fuel cost","gas cost","trip cost","mpg"],"slug":"fuel-cost-calculator","title":"Fuel Cost Calculator"}
+{
+  "calculation": {
+    "expression": "distance / mpg",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "gallons",
+        "label": "Fuel needed",
+        "unit": "gallons"
+      },
+      {
+        "decimals": 2,
+        "expression": "gallons * price",
+        "id": "cost",
+        "label": "Trip cost",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "price / mpg",
+        "id": "costPerMile",
+        "label": "Cost per mile",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Everyday Life",
+  "description": "Estimate the fuel you need and what a trip will cost, from distance, fuel efficiency and fuel price.",
+  "formulaText": "Gallons = distance / mpg; cost = gallons x price per gallon.",
+  "howItWorks": "Divide the trip distance by your vehicle's miles per gallon to get the fuel needed, then multiply by the price per gallon for the total cost.",
+  "id": "fuel-cost",
+  "inputs": [
+    {
+      "default": 300,
+      "id": "distance",
+      "label": "Trip distance",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "miles"
+    },
+    {
+      "default": 30,
+      "id": "mpg",
+      "label": "Fuel efficiency",
+      "max": 1000,
+      "min": 1,
+      "type": "number",
+      "unit": "mpg"
+    },
+    {
+      "default": 3.5,
+      "id": "price",
+      "label": "Fuel price",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "$/gallon"
+    }
+  ],
+  "keywords": [
+    "fuel cost",
+    "gas cost",
+    "trip cost",
+    "mpg"
+  ],
+  "slug": "fuel-cost-calculator",
+  "title": "Fuel Cost Calculator",
+  "content": {
+    "intro": [
+      "Fuel is often the biggest cost of a road trip, and it is hard to guess from the distance alone. A car that does 30 miles per gallon costs half as much to run as one that does 15, and a small change in the fuel price adds up over hundreds of miles. A fuel cost calculator turns your trip into a clear number of gallons, a total cost and a cost per mile.",
+      "This calculator divides your trip distance by your vehicle's fuel efficiency to find the fuel needed, then multiplies by the price per gallon. It is useful for budgeting a holiday drive, comparing two cars, or deciding whether driving beats flying for a weekend away."
+    ],
+    "howToUse": [
+      "Step 1: Enter the trip distance in miles. For a return journey, double the one-way distance or enter the full round trip.",
+      "Step 2: Enter your vehicle's fuel efficiency in miles per gallon. You can find it in the handbook, or work it out from a full tank and the miles driven.",
+      "Step 3: Enter the current fuel price per gallon in dollars.",
+      "Step 4: Read the gallons needed, the total trip cost, and the cost per mile, which is handy for comparing cars."
+    ],
+    "formula": [
+      "The first formula is: Gallons = distance / miles per gallon. A 300 mile trip in a car doing 30 miles per gallon needs 300 / 30 = 10 gallons of fuel. The total cost is then: Cost = gallons x price per gallon, so at $3.50 per gallon that trip costs 10 x $3.50 = $35.",
+      "The cost per mile is: Cost per mile = price per gallon / miles per gallon. At $3.50 per gallon and 30 miles per gallon, that is $3.50 / 30 = $0.12 per mile, rounded to two decimal places. This figure is the fairest way to compare cars, because it ignores the length of any one trip."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 300 mile trip at 30 mpg and $3.50 per gallon",
+        "text": "A 300 mile trip in a car doing 30 miles per gallon needs 300 / 30 = 10 gallons of fuel. At $3.50 per gallon, the trip costs 10 x $3.50 = $35. The cost per mile is $3.50 / 30 = $0.12 per mile, so a 100 mile drive in the same car costs about $12."
+      },
+      {
+        "title": "Example 2 \u2014 A 450 mile trip at 25 mpg and $4.00 per gallon",
+        "text": "A 450 mile trip in a car doing 25 miles per gallon needs 450 / 25 = 18 gallons. At $4.00 per gallon, the total cost is 18 x $4.00 = $72. The cost per mile is $4.00 / 25 = $0.16, so every extra 100 miles adds about $16 to the trip."
+      },
+      {
+        "title": "Example 3 \u2014 A 120 mile trip at 40 mpg and $3.50 per gallon",
+        "text": "A short 120 mile trip in an efficient car doing 40 miles per gallon needs 120 / 40 = 3 gallons of fuel. At $3.50 per gallon, that costs 3 x $3.50 = $10.50. The cost per mile is $3.50 / 40 = $0.09, roughly half the cost of the car in the previous example."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is miles per gallon?",
+        "answer": "Miles per gallon, or mpg, is how far a car travels on one gallon of fuel. A car doing 30 mpg travels 30 miles per gallon, so higher mpg means cheaper driving."
+      },
+      {
+        "question": "How do I find my car's mpg?",
+        "answer": "Fill the tank, reset the trip meter, drive normally, then fill up again. Divide the miles driven by the gallons used. Many modern cars also show an average mpg on the dashboard."
+      },
+      {
+        "question": "Does the calculator include tolls and parking?",
+        "answer": "No, it only covers fuel. Add tolls, parking, food and any overnight stays separately to get the full cost of the trip."
+      },
+      {
+        "question": "Why is my real fuel cost higher than the estimate?",
+        "answer": "Official mpg figures are measured in ideal conditions. City driving, air conditioning, heavy loads, roof boxes and aggressive acceleration all use more fuel than the handbook figure."
+      }
+    ],
+    "tips": [
+      "Check the fuel price along your route before you leave, because prices can vary by a dollar per gallon between towns. Driving steadily at motorway speed, keeping tyres inflated and removing a roof box when you do not need it can all cut your cost per mile noticeably."
+    ]
+  }
+}

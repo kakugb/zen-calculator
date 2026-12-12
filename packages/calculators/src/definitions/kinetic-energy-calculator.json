@@ -1,1 +1,97 @@
-{"id":"kinetic-energy","slug":"kinetic-energy-calculator","title":"Kinetic Energy Calculator","description":"Calculate the kinetic energy of a moving object from its mass and velocity.","category":"Physics","keywords":["kinetic energy","energy of motion"],"inputs":[{"id":"mass","label":"Mass","type":"number","default":2,"min":0,"max":1000000,"unit":"kg"},{"id":"velocity","label":"Velocity","type":"number","default":3,"min":0,"max":1000000,"unit":"m/s"}],"calculation":{"type":"formula","expression":"0.5 * mass * pow(velocity, 2)","outputs":[{"id":"energy","label":"Kinetic energy","decimals":2,"unit":"J"}]},"formulaText":"KE = 1/2 x mass x velocity^2.","howItWorks":"Energy of motion grows with the square of speed: doubling the speed quadruples the kinetic energy, while doubling the mass only doubles it."}
+{
+  "id": "kinetic-energy",
+  "slug": "kinetic-energy-calculator",
+  "title": "Kinetic Energy Calculator",
+  "description": "Calculate the kinetic energy of a moving object from its mass and velocity.",
+  "category": "Physics",
+  "keywords": [
+    "kinetic energy",
+    "energy of motion"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Mass",
+      "type": "number",
+      "default": 2,
+      "min": 0,
+      "max": 1000000,
+      "unit": "kg"
+    },
+    {
+      "id": "velocity",
+      "label": "Velocity",
+      "type": "number",
+      "default": 3,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m/s"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "0.5 * mass * pow(velocity, 2)",
+    "outputs": [
+      {
+        "id": "energy",
+        "label": "Kinetic energy",
+        "decimals": 2,
+        "unit": "J"
+      }
+    ]
+  },
+  "formulaText": "KE = 1/2 x mass x velocity^2.",
+  "howItWorks": "Energy of motion grows with the square of speed: doubling the speed quadruples the kinetic energy, while doubling the mass only doubles it.",
+  "content": {
+    "intro": [
+      "Kinetic energy is the energy an object has because it is moving, and this Kinetic Energy Calculator finds it from the object's mass and velocity. A rolling ball, a moving car and a thrown stone all carry kinetic energy, and the faster they move, the more they carry.",
+      "The result matters in road safety, sport and engineering: it explains why a small increase in speed makes a crash far more violent, and why stopping a heavy vehicle takes so much braking effort. The energy is measured in joules, the standard unit of energy. It is also a useful teaching tool, because changing one input at a time shows clearly which factor matters more."
+    ],
+    "howToUse": [
+      "Step 1: Enter the mass of the object in kilograms.",
+      "Step 2: Enter its velocity in metres per second.",
+      "Step 3: Read the kinetic energy in joules. Try doubling the velocity to see the energy quadruple.",
+      "Step 4: Compare different objects, such as a light fast ball and a heavy slow one, to see which carries more energy.",
+      "Step 5: Try doubling the velocity while keeping the mass fixed, and watch the energy multiply by four. Try it with a much heavier object as well to see the difference mass makes."
+    ],
+    "formula": [
+      "Kinetic energy equals one half times mass times velocity squared: KE = 1/2 × m × v². The squared velocity is the key point. Double the speed and the energy multiplies by four; triple it and the energy multiplies by nine. Doubling the mass, by contrast, only doubles the energy.",
+      "Take a 10 kg object moving at 4 m/s: half of 10 is 5, 4 squared is 16, and 5 times 16 is 80 joules. A 1,500 kg car at 20 m/s carries 300,000 joules, which shows how quickly the numbers grow for real vehicles."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A 10 kg object at 4 m/s",
+        "text": "A 10 kg object moves at 4 m/s. Its kinetic energy is 0.5 times 10 times 4 squared. Four squared is 16, so the result is 5 times 16, which is 80 joules. This is a modest amount of energy, similar to a firmly thrown ball. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 2 — A 1,500 kg car at 20 m/s",
+        "text": "A 1,500 kg car travels at 20 m/s, about 72 km/h. Its kinetic energy is 0.5 times 1,500 times 400, which is 300,000 joules. If the car doubled its speed to 40 m/s, the energy would quadruple to 1,200,000 joules, which is why speed matters so much in crashes. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 3 — Doubling speed quadruples energy",
+        "text": "A 2 kg ball at 3 m/s has 0.5 times 2 times 9, which is 9 joules. At 6 m/s the same ball has 0.5 times 2 times 36, which is 36 joules. Doubling the speed multiplied the energy by four, from 9 to 36 joules. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is velocity squared in the formula?",
+        "answer": "Because work done to accelerate an object grows with the square of the speed. Pushing an object twice as fast takes four times the work, since both the force distance and the speed increase. The squared term captures that physics exactly."
+      },
+      {
+        "question": "What is a joule?",
+        "answer": "A joule is the standard unit of energy. One joule is the work done by a force of one newton moving something one metre. A 100-watt bulb uses 100 joules every second, so 300,000 joules could run it for 50 minutes."
+      },
+      {
+        "question": "Does a heavy slow object have more energy than a light fast one?",
+        "answer": "It depends on the numbers. Energy grows linearly with mass but with the square of speed, so speed usually wins. A 10 kg object at 10 m/s has 500 joules, while a 100 kg object at 2 m/s has only 200 joules."
+      },
+      {
+        "question": "Can kinetic energy be negative?",
+        "answer": "No. Mass is positive and velocity is squared, so the result is always zero or positive. An object at rest has zero kinetic energy, and any motion gives it a positive value. At rest the velocity is zero, so the squared term is zero and the whole result is zero as well."
+      }
+    ],
+    "tips": [
+      "Use this calculator to understand speed limits: a car at 100 km/h carries far more than twice the energy of one at 50 km/h, because energy rises with the square of speed. In sport, the same idea explains why a fast tennis serve is so much harder to return than a slow one, even when the ball weighs the same."
+    ]
+  }
+}

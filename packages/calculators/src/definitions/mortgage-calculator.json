@@ -1,1 +1,119 @@
-{"calculation":{"expression":"principal * (rate / 1200) * pow(1 + rate / 1200, years * 12) / (pow(1 + rate / 1200, years * 12) - 1)","outputs":[{"decimals":2,"id":"monthlyPayment","label":"Monthly payment","unit":"$"},{"decimals":2,"expression":"monthlyPayment * years * 12 - principal","id":"totalInterest","label":"Total interest","unit":"$"},{"decimals":2,"expression":"monthlyPayment * years * 12","id":"totalCost","label":"Total cost","unit":"$"}],"type":"formula"},"category":"Finance","description":"Estimate your monthly mortgage payment, total interest and total cost for a home loan.","formulaText":"M = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly rate and n the number of payments.","howItWorks":"Your monthly mortgage payment covers interest plus principal. This estimate excludes taxes, insurance and fees — your lender's quote will add those on top.","id":"mortgage","inputs":[{"default":300000,"id":"principal","label":"Home price / loan amount","max":100000000,"min":0,"type":"number","unit":"$"},{"default":6.5,"id":"rate","label":"Annual interest rate","max":100,"min":0,"type":"number","unit":"%"},{"default":30,"id":"years","label":"Loan term","max":50,"min":1,"type":"number","unit":"years"}],"keywords":["mortgage","home loan","monthly mortgage payment","house loan"],"popular":true,"slug":"mortgage-calculator","title":"Mortgage Calculator"}
+{
+  "calculation": {
+    "expression": "principal * (rate / 1200) * pow(1 + rate / 1200, years * 12) / (pow(1 + rate / 1200, years * 12) - 1)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "monthlyPayment",
+        "label": "Monthly payment",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "monthlyPayment * years * 12 - principal",
+        "id": "totalInterest",
+        "label": "Total interest",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "monthlyPayment * years * 12",
+        "id": "totalCost",
+        "label": "Total cost",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Estimate your monthly mortgage payment, total interest and total cost for a home loan.",
+  "formulaText": "M = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly rate and n the number of payments.",
+  "howItWorks": "Your monthly mortgage payment covers interest plus principal. This estimate excludes taxes, insurance and fees \u2014 your lender's quote will add those on top.",
+  "id": "mortgage",
+  "inputs": [
+    {
+      "default": 300000,
+      "id": "principal",
+      "label": "Home price / loan amount",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 6.5,
+      "id": "rate",
+      "label": "Annual interest rate",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    },
+    {
+      "default": 30,
+      "id": "years",
+      "label": "Loan term",
+      "max": 50,
+      "min": 1,
+      "type": "number",
+      "unit": "years"
+    }
+  ],
+  "keywords": [
+    "mortgage",
+    "home loan",
+    "monthly mortgage payment",
+    "house loan"
+  ],
+  "popular": true,
+  "slug": "mortgage-calculator",
+  "title": "Mortgage Calculator",
+  "content": {
+    "intro": [
+      "A mortgage is usually the largest loan most people ever take, and the monthly payment is the number that shapes your household budget for decades. Before you make an offer on a home, you need to know what that payment will be at the interest rate and term your lender offers.",
+      "This calculator estimates your monthly mortgage payment from the loan amount, the annual interest rate, and the loan term in years. It also shows the total interest you will pay and the total cost of the loan, so you can see how much a home really costs beyond its price tag."
+    ],
+    "howToUse": [
+      "Step 1: Enter the home price or loan amount, for example $300,000.",
+      "Step 2: Enter the annual interest rate offered by the lender, such as 6.5%.",
+      "Step 3: Enter the loan term in years, commonly 30 years or 15 years.",
+      "Step 4: Read your monthly payment, total interest, and total cost. and compare them with your monthly budget.",
+      "Step 5: Try a 15-year term or a lower rate to see how much interest you could save. over the life of the loan."
+    ],
+    "formula": [
+      "The mortgage payment formula is M = P x r x (1+r) to the power of n, divided by (1+r) to the power of n minus 1. Here P is the loan amount, r is the monthly interest rate, which is the annual rate divided by 12 and by 100, and n is the total number of monthly payments.",
+      "Each monthly payment covers the interest on the remaining balance plus a slice of the principal. Early payments are mostly interest, while later ones mostly repay the principal. A shorter term raises the monthly payment but cuts the total interest dramatically."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A $300,000 mortgage at 6.5% for 30 years",
+        "text": "You borrow $300,000 at 6.5% annual interest for 30 years. The monthly rate is 0.5417%, and there are 360 payments. The formula gives a monthly payment of $1,896.20. Over 30 years you pay $682,632.00 in total, of which $382,632.00 is interest, more than the price of the home itself."
+      },
+      {
+        "title": "Example 2 \u2014 A $200,000 mortgage at 5% for 20 years",
+        "text": "You borrow $200,000 at 5% annual interest for 20 years, which means 240 monthly payments. The monthly payment is $1,319.91, and the total interest is $116,778.40. The shorter term and lower rate keep the total cost far below the 30-year example, even though the monthly payment is only about $576 less."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the monthly payment include taxes and insurance?",
+        "answer": "No. This calculator covers principal and interest only. Most lenders also collect property tax, homeowners insurance, and sometimes mortgage insurance, which can add several hundred dollars to the real monthly payment. Those extras are collected by the lender and paid on your behalf."
+      },
+      {
+        "question": "Is a 15-year mortgage better than a 30-year one?",
+        "answer": "A 15-year mortgage has a higher monthly payment but far less total interest, and usually a lower rate. A 30-year mortgage is easier on the monthly budget but costs much more overall. Choose based on what your income can safely support."
+      },
+      {
+        "question": "How much does a 1% rate change matter?",
+        "answer": "A lot. On a $300,000 loan over 30 years, each 1% of rate adds roughly $190 to the monthly payment and tens of thousands to the total interest. Shopping around for a lower rate is one of the best ways to save."
+      },
+      {
+        "question": "What is a down payment, and how does it affect the mortgage?",
+        "answer": "A down payment is the cash you pay upfront, so the mortgage covers only the rest of the price. A larger down payment means a smaller loan, a lower monthly payment, and less interest overall. It also means a smaller monthly payment and less interest over the life of the loan."
+      }
+    ],
+    "tips": [
+      "Get pre-approved before house hunting so you know your real budget, and keep the mortgage payment, taxes, and insurance below about 28% of your gross monthly income. Even one extra payment per year can shave years off a 30-year loan. A fixed rate locks your payment in, while a variable rate can rise or fall over time."
+    ]
+  }
+}

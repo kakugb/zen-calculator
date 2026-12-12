@@ -1,1 +1,97 @@
-{"id":"power","slug":"power-calculator","title":"Power Calculator","description":"Calculate power from work done and time taken.","category":"Physics","keywords":["power calculator","watts"],"inputs":[{"id":"work","label":"Work","type":"number","default":100,"min":0,"max":1000000000,"unit":"J"},{"id":"time","label":"Time","type":"number","default":5,"min":0,"max":1000000,"unit":"s"}],"calculation":{"type":"formula","expression":"work / time","outputs":[{"id":"power","label":"Power","decimals":2,"unit":"W"}]},"formulaText":"Power = Work / Time.","howItWorks":"Power is how fast work is done. Doing 100 joules of work in 5 seconds takes 20 watts; doing it in 1 second takes 100 watts."}
+{
+  "id": "power",
+  "slug": "power-calculator",
+  "title": "Power Calculator",
+  "description": "Calculate power from work done and time taken.",
+  "category": "Physics",
+  "keywords": [
+    "power calculator",
+    "watts"
+  ],
+  "inputs": [
+    {
+      "id": "work",
+      "label": "Work",
+      "type": "number",
+      "default": 100,
+      "min": 0,
+      "max": 1000000000,
+      "unit": "J"
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "s"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "work / time",
+    "outputs": [
+      {
+        "id": "power",
+        "label": "Power",
+        "decimals": 2,
+        "unit": "W"
+      }
+    ]
+  },
+  "formulaText": "Power = Work / Time.",
+  "howItWorks": "Power is how fast work is done. Doing 100 joules of work in 5 seconds takes 20 watts; doing it in 1 second takes 100 watts.",
+  "content": {
+    "intro": [
+      "Power is how fast work is done, and this Power Calculator finds it by dividing the work done by the time taken. Two people can do the same job, but the one who finishes faster delivers more power.",
+      "Power is measured in watts, the unit you see on every light bulb and appliance. It matters for choosing motors, understanding electricity bills, and comparing athletes: a sprinter and a marathon runner may do similar total work, but the sprinter's power output is far higher. It also explains why two machines doing the same job can have very different power ratings when one finishes much sooner."
+    ],
+    "howToUse": [
+      "Step 1: Enter the work done in joules.",
+      "Step 2: Enter the time taken in seconds.",
+      "Step 3: Read the power in watts. Doing the same work in half the time doubles the power.",
+      "Step 4: To compare with appliances, remember that 1,000 watts is one kilowatt, the unit on electricity bills.",
+      "Step 5: Try halving the time while keeping the work fixed, and watch the power exactly double. Then compare the result with a familiar appliance, such as a 60-watt bulb, to judge its size."
+    ],
+    "formula": [
+      "Power equals work divided by time: P = W / t. Doing 100 joules of work in 5 seconds takes 100 divided by 5, which is 20 watts. Doing the same 100 joules in 1 second takes 100 watts, five times as much power.",
+      "One watt is one joule per second. That simple definition links the three quantities: if you know any two of power, work and time, you can find the third. The calculator handles the division, so you only need the work and the time. The same relationship works backwards too: multiply power by time to find the total work done."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 100 J of work in 5 seconds",
+        "text": "Doing 100 joules of work in 5 seconds takes 100 divided by 5, which is 20 watts of power. This is the calculator's default example. A small LED bulb uses about this much power, so the effort is modest. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      },
+      {
+        "title": "Example 2 — 500 J of work in 10 seconds",
+        "text": "Doing 500 joules of work in 10 seconds takes 500 divided by 10, which is 50 watts. The same 500 joules done in 5 seconds would need 100 watts, showing that speed, not just total work, decides the power. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 3 — 1,000 J of work in 4 seconds",
+        "text": "Doing 1,000 joules of work in 4 seconds takes 1,000 divided by 4, which is 250 watts. That is about the power of a strong cyclist sprinting, and roughly a quarter of a kilowatt. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between power and energy?",
+        "answer": "Energy is the total amount of work done, measured in joules. Power is how quickly that energy is used, measured in watts. A 100-watt bulb left on for an hour uses far more energy than a 1,000-watt kettle run for one minute."
+      },
+      {
+        "question": "What is a watt?",
+        "answer": "A watt is one joule per second. A 60-watt bulb uses 60 joules every second it is on. One thousand watts is a kilowatt, and electricity is usually billed in kilowatt-hours, which is power multiplied by time."
+      },
+      {
+        "question": "Can power be zero?",
+        "answer": "Yes, when no work is done or the time is infinitely long. Holding a weight still does no work, so the power is zero. Power only appears when work is actually being done over time. If the work is zero, the numerator is zero, so the power is zero no matter how much time passes."
+      },
+      {
+        "question": "How do athletes use power?",
+        "answer": "Cyclists and rowers measure power in watts to track training, because it shows effort directly. A cyclist holding 250 watts is working much harder than one holding 150 watts, whatever their speed on a particular road."
+      }
+    ],
+    "tips": [
+      "When buying appliances, watts tell you the running cost: a 2,000-watt heater uses twice the electricity per hour of a 1,000-watt one. For exercise, power is a fairer measure than speed alone, because it accounts for hills, wind and body weight that speed ignores. For a workout, divide the work you did by the seconds it took to get your average power in watts, a fair way to compare sessions."
+    ]
+  }
+}

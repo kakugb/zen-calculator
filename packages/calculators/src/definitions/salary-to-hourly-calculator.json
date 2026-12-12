@@ -1,1 +1,118 @@
-{"calculation":{"expression":"salary / (hoursPerWeek * weeksPerYear)","outputs":[{"decimals":2,"id":"hourly","label":"Hourly wage","unit":"$/hour"},{"decimals":2,"expression":"hourly * hoursPerWeek","id":"weekly","label":"Weekly pay","unit":"$"},{"decimals":2,"expression":"salary / 12","id":"monthly","label":"Monthly pay","unit":"$"}],"type":"formula"},"category":"Finance","description":"Convert your annual salary into an hourly wage, and see your weekly and monthly pay.","formulaText":"Hourly wage = annual salary / (hours per week x weeks per year).","howItWorks":"Dividing your yearly salary by the total hours you work gives your true hourly rate. Reduce the weeks per year if you take unpaid time off.","id":"salary-hourly","inputs":[{"default":60000,"id":"salary","label":"Annual salary","max":100000000,"min":0,"type":"number","unit":"$"},{"default":40,"id":"hoursPerWeek","label":"Hours per week","max":168,"min":1,"type":"number","unit":"hours"},{"default":52,"id":"weeksPerYear","label":"Weeks worked per year","max":52,"min":1,"type":"number","unit":"weeks"}],"keywords":["salary to hourly","hourly wage","annual salary","pay converter"],"slug":"salary-to-hourly-calculator","title":"Salary to Hourly Calculator"}
+{
+  "calculation": {
+    "expression": "salary / (hoursPerWeek * weeksPerYear)",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "hourly",
+        "label": "Hourly wage",
+        "unit": "$/hour"
+      },
+      {
+        "decimals": 2,
+        "expression": "hourly * hoursPerWeek",
+        "id": "weekly",
+        "label": "Weekly pay",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "salary / 12",
+        "id": "monthly",
+        "label": "Monthly pay",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Convert your annual salary into an hourly wage, and see your weekly and monthly pay.",
+  "formulaText": "Hourly wage = annual salary / (hours per week x weeks per year).",
+  "howItWorks": "Dividing your yearly salary by the total hours you work gives your true hourly rate. Reduce the weeks per year if you take unpaid time off.",
+  "id": "salary-hourly",
+  "inputs": [
+    {
+      "default": 60000,
+      "id": "salary",
+      "label": "Annual salary",
+      "max": 100000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 40,
+      "id": "hoursPerWeek",
+      "label": "Hours per week",
+      "max": 168,
+      "min": 1,
+      "type": "number",
+      "unit": "hours"
+    },
+    {
+      "default": 52,
+      "id": "weeksPerYear",
+      "label": "Weeks worked per year",
+      "max": 52,
+      "min": 1,
+      "type": "number",
+      "unit": "weeks"
+    }
+  ],
+  "keywords": [
+    "salary to hourly",
+    "hourly wage",
+    "annual salary",
+    "pay converter"
+  ],
+  "slug": "salary-to-hourly-calculator",
+  "title": "Salary to Hourly Calculator",
+  "content": {
+    "intro": [
+      "Job offers and freelance gigs are often quoted in different units: one pays an annual salary, another an hourly rate. Comparing them in your head is harder than it looks, especially when the hours per week and weeks worked per year are not the same.",
+      "This calculator converts an annual salary into an hourly wage, and also shows the equivalent weekly and monthly pay. It is useful when you are weighing a job offer, setting a freelance rate, or checking whether a raise is really as good as it sounds. It also helps you spot when an hourly job actually pays more than a salaried one."
+    ],
+    "howToUse": [
+      "Step 1: Enter your annual salary, for example $60,000.",
+      "Step 2: Enter how many hours you work per week, usually 40 for a full-time job.",
+      "Step 3: Enter how many weeks per year you actually work, such as 50 if you take two weeks of unpaid leave.",
+      "Step 4: Read your hourly wage, plus your weekly and monthly pay. for the hours you entered.",
+      "Step 5: Compare the hourly rate with other offers or with freelance rates to see which deal is better."
+    ],
+    "formula": [
+      "The hourly wage equals the annual salary divided by the total hours worked in a year, which is hours per week multiplied by weeks per year. For the standard full-time pattern of 40 hours a week for 52 weeks, that is 2,080 hours a year, so a $60,000 salary works out to about $28.85 per hour.",
+      "Weekly pay is the hourly wage times the hours per week, and monthly pay is the annual salary divided by 12. If you take unpaid time off, reduce the weeks per year, because the same salary spread over fewer working hours means a higher true hourly rate."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $60,000 salary at 40 hours a week",
+        "text": "Your salary is $60,000, you work 40 hours a week, and you work 52 weeks a year. The total is 2,080 hours, so your hourly wage is $60,000 divided by 2,080, which is $28.85 per hour. Your weekly pay is $1,153.85 and your monthly pay is $5,000.00. That is the rate to compare with hourly job offers."
+      },
+      {
+        "title": "Example 2 — A $45,000 salary with 2 weeks off",
+        "text": "Your salary is $45,000, you work 35 hours a week, and you work 50 weeks a year, taking two weeks of unpaid leave. Your total working hours are 1,750, so your hourly wage is $45,000 divided by 1,750, which is $25.71 per hour. The unpaid leave raises your hourly rate, because the same pay covers fewer hours."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the hourly rate the same as what a freelancer should charge?",
+        "answer": "Not quite. Employees get paid holidays, sick leave, and benefits, while freelancers pay their own taxes, insurance, and downtime. Freelancers often charge 1.5 to 2 times the equivalent employee hourly rate to cover those costs. That premium covers the benefits and security that employees receive."
+      },
+      {
+        "question": "Should I use gross or net salary?",
+        "answer": "Use gross salary, the amount before tax, because that is how salaries are normally quoted and compared. If you want your take-home hourly rate, enter your after-tax annual pay instead. Your take-home pay is lower, but gross pay is the standard basis for comparison."
+      },
+      {
+        "question": "What if I work overtime regularly?",
+        "answer": "This calculator assumes a fixed number of hours per week. If you regularly work extra hours, include them in the hours per week, or use the overtime pay calculator to work out what the extra hours are worth. Overtime hours are usually paid at a higher rate, which changes the maths."
+      },
+      {
+        "question": "Why does my monthly pay not equal four weeks of pay?",
+        "answer": "Because a month is longer than four weeks. There are 52 weeks in a year, so the average month has about 4.33 weeks. Monthly pay is the annual salary divided by 12, which is more accurate than four weekly payments."
+      }
+    ],
+    "tips": [
+      "When comparing a salary offer with an hourly job, convert both to the same unit and include benefits like paid leave, health insurance, and retirement contributions. A higher hourly rate can still be the worse deal once those are counted. A salary that looks generous can be less attractive once long unpaid hours are counted."
+    ]
+  }
+}

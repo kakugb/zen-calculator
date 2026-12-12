@@ -1,1 +1,112 @@
-{"calculation":{"expression":"length * width","outputs":[{"decimals":2,"id":"sqft","label":"Area","unit":"sq ft"},{"decimals":2,"expression":"sqft * 0.092903","id":"sqm","label":"Area","unit":"sq m"},{"decimals":2,"expression":"sqft / 9","id":"sqyd","label":"Area","unit":"sq yd"}],"type":"formula"},"category":"Construction","description":"Calculate the square footage of a room or area from its length and width.","formulaText":"Area = length x width.","howItWorks":"Multiply length by width in the same units. A 12 ft by 10 ft room is 120 square feet.","id":"square-footage","inputs":[{"default":12,"id":"length","label":"Length","max":100000,"min":0,"type":"number","unit":"ft"},{"default":10,"id":"width","label":"Width","max":100000,"min":0,"type":"number","unit":"ft"}],"keywords":["square footage","sq ft","room area","floor area"],"slug":"square-footage-calculator","title":"Square Footage Calculator"}
+{
+  "calculation": {
+    "expression": "length * width",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "sqft",
+        "label": "Area",
+        "unit": "sq ft"
+      },
+      {
+        "decimals": 2,
+        "expression": "sqft * 0.092903",
+        "id": "sqm",
+        "label": "Area",
+        "unit": "sq m"
+      },
+      {
+        "decimals": 2,
+        "expression": "sqft / 9",
+        "id": "sqyd",
+        "label": "Area",
+        "unit": "sq yd"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Construction",
+  "description": "Calculate the square footage of a room or area from its length and width.",
+  "formulaText": "Area = length x width.",
+  "howItWorks": "Multiply length by width in the same units. A 12 ft by 10 ft room is 120 square feet.",
+  "id": "square-footage",
+  "inputs": [
+    {
+      "default": 12,
+      "id": "length",
+      "label": "Length",
+      "max": 100000,
+      "min": 0,
+      "type": "number",
+      "unit": "ft"
+    },
+    {
+      "default": 10,
+      "id": "width",
+      "label": "Width",
+      "max": 100000,
+      "min": 0,
+      "type": "number",
+      "unit": "ft"
+    }
+  ],
+  "keywords": [
+    "square footage",
+    "sq ft",
+    "room area",
+    "floor area"
+  ],
+  "slug": "square-footage-calculator",
+  "title": "Square Footage Calculator",
+  "content": {
+    "intro": [
+      "Square footage is the area of a floor, a room or a piece of land, measured in square feet. It is one of the most useful numbers in any home project: it decides how much flooring, paint, carpet or tile you need to buy, and it is how estate agents describe the size of a home. A room that is 12 feet long and 10 feet wide covers 120 square feet, and knowing that figure before you shop saves money and wasted trips to the store.",
+      "This calculator turns two measurements, length and width, into an area in square feet, and also shows the same area in square metres and square yards. That makes it handy whether you are reading a floor plan, comparing a property listing from another country, or ordering materials priced in metric units. All you need is a tape measure and a minute."
+    ],
+    "howToUse": [
+      "Step 1: Measure the length of the room in feet, from one wall to the opposite wall, using a tape measure. For an L-shaped room, split it into two rectangles and measure each part separately.",
+      "Step 2: Measure the width the same way, keeping both measurements in feet so the units match.",
+      "Step 3: Enter the length and width in the calculator. The area appears instantly in square feet.",
+      "Step 4: Check the square-metre and square-yard results as well if your materials, plans or property listing use metric or imperial units."
+    ],
+    "formula": [
+      "The area of a rectangle is its length multiplied by its width. If both sides are measured in feet, the result is in square feet: Area = length x width. A room 12 feet long and 10 feet wide therefore covers 12 x 10 = 120 square feet. The same rule works for a garden, a patio or a plot of land, as long as the shape is roughly rectangular.",
+      "To change units, multiply square feet by 0.092903 to get square metres, or divide by 9 to get square yards, because one square yard equals nine square feet. For an irregular room, divide the floor into rectangles, work out each area separately, and add the results together for the total."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A bedroom 12 ft by 10 ft",
+        "text": "A bedroom measures 12 feet long and 10 feet wide. Multiplying 12 x 10 gives 120 square feet. In metric units that is 120 x 0.092903 = 11.15 square metres, and in square yards it is 120 / 9 = 13.33 square yards. If you are buying carpet sold by the square yard, you need about 13.33 square yards before waste."
+      },
+      {
+        "title": "Example 2 \u2014 A living room 20 ft by 15 ft",
+        "text": "A living room is 20 feet long and 15 feet wide. Its area is 20 x 15 = 300 square feet. That converts to 300 x 0.092903 = 27.87 square metres, or 300 / 9 = 33.33 square yards. A flooring quote of $6 per square foot would therefore come to 300 x $6 = $1,800 for the room."
+      },
+      {
+        "title": "Example 3 \u2014 A small study 8.5 ft by 9 ft",
+        "text": "A study measures 8.5 feet by 9 feet. The area is 8.5 x 9 = 76.5 square feet, which is 76.5 x 0.092903 = 7.11 square metres and 76.5 / 9 = 8.50 square yards. Even half-foot measurements work the same way, so measure to the nearest inch and convert inches to decimals of a foot."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is square footage?",
+        "answer": "Square footage is the area of a surface measured in square feet. For a rectangle it is length times width. A room 12 feet by 10 feet has 120 square feet of floor area."
+      },
+      {
+        "question": "How do I measure an L-shaped room?",
+        "answer": "Split the room into two rectangles, measure each one, work out each area, and add them together. For example, two parts of 80 and 60 square feet give a total of 140 square feet."
+      },
+      {
+        "question": "How many square feet are in a square yard?",
+        "answer": "There are 9 square feet in one square yard, because a yard is 3 feet and 3 x 3 = 9. Divide square feet by 9 to get square yards."
+      },
+      {
+        "question": "What is the difference between square feet and linear feet?",
+        "answer": "A linear foot is a length of one foot, while a square foot is an area one foot by one foot. Flooring and paint are priced by square footage; trim and skirting are priced by linear feet."
+      }
+    ],
+    "tips": [
+      "Measure every wall twice before ordering, and write the numbers down as you go. For flooring, carpet or tile, add 5 to 10 percent extra on top of the measured area for cuts and waste. Always measure in the same unit throughout, and convert inches to decimals of a foot by dividing by 12."
+    ]
+  }
+}

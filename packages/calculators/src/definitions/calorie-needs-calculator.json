@@ -1,1 +1,162 @@
-{"calculation":{"expression":"if(gender == 'male', 10 * weight + 6.25 * height - 5 * age + 5, 10 * weight + 6.25 * height - 5 * age - 161) * activity","outputs":[{"decimals":0,"id":"tdee","label":"Daily calories to maintain weight","unit":"cal/day"},{"decimals":0,"expression":"tdee - 500","id":"loseWeight","label":"To lose ~0.5 kg/week","unit":"cal/day"},{"decimals":0,"expression":"tdee + 500","id":"gainWeight","label":"To gain ~0.5 kg/week","unit":"cal/day"}],"type":"formula"},"category":"Health","description":"Estimate your total daily calorie needs (TDEE) from your BMR and activity level — for maintaining, losing or gaining weight.","formulaText":"TDEE = BMR (Mifflin-St Jeor) x activity factor.","howItWorks":"First your BMR is calculated, then multiplied by an activity factor. Eating about 500 calories less per day typically leads to around 0.5 kg of weight loss per week.","id":"calorie-needs","inputs":[{"default":"male","id":"gender","label":"Gender","options":[{"label":"Male","value":"male"},{"label":"Female","value":"female"}],"type":"select"},{"default":70,"id":"weight","label":"Weight","max":500,"min":1,"type":"number","unit":"kg"},{"default":175,"id":"height","label":"Height","max":300,"min":50,"type":"number","unit":"cm"},{"default":30,"id":"age","label":"Age","max":120,"min":1,"type":"number","unit":"years"},{"default":1.55,"id":"activity","label":"Activity level","options":[{"label":"Sedentary (little or no exercise)","value":1.2},{"label":"Lightly active (1–3 days/week)","value":1.375},{"label":"Moderately active (3–5 days/week)","value":1.55},{"label":"Very active (6–7 days/week)","value":1.725},{"label":"Extra active (physical job + training)","value":1.9}],"type":"select"}],"keywords":["calorie needs","tdee","daily calories","maintenance calories"],"popular":true,"slug":"calorie-needs-calculator","title":"Calorie Needs Calculator"}
+{
+  "calculation": {
+    "expression": "if(gender == 'male', 10 * weight + 6.25 * height - 5 * age + 5, 10 * weight + 6.25 * height - 5 * age - 161) * activity",
+    "outputs": [
+      {
+        "decimals": 0,
+        "id": "tdee",
+        "label": "Daily calories to maintain weight",
+        "unit": "cal/day"
+      },
+      {
+        "decimals": 0,
+        "expression": "tdee - 500",
+        "id": "loseWeight",
+        "label": "To lose ~0.5 kg/week",
+        "unit": "cal/day"
+      },
+      {
+        "decimals": 0,
+        "expression": "tdee + 500",
+        "id": "gainWeight",
+        "label": "To gain ~0.5 kg/week",
+        "unit": "cal/day"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Health",
+  "description": "Estimate your total daily calorie needs (TDEE) from your BMR and activity level \u2014 for maintaining, losing or gaining weight.",
+  "formulaText": "TDEE = BMR (Mifflin-St Jeor) x activity factor.",
+  "howItWorks": "First your BMR is calculated, then multiplied by an activity factor. Eating about 500 calories less per day typically leads to around 0.5 kg of weight loss per week.",
+  "id": "calorie-needs",
+  "inputs": [
+    {
+      "default": "male",
+      "id": "gender",
+      "label": "Gender",
+      "options": [
+        {
+          "label": "Male",
+          "value": "male"
+        },
+        {
+          "label": "Female",
+          "value": "female"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": 70,
+      "id": "weight",
+      "label": "Weight",
+      "max": 500,
+      "min": 1,
+      "type": "number",
+      "unit": "kg"
+    },
+    {
+      "default": 175,
+      "id": "height",
+      "label": "Height",
+      "max": 300,
+      "min": 50,
+      "type": "number",
+      "unit": "cm"
+    },
+    {
+      "default": 30,
+      "id": "age",
+      "label": "Age",
+      "max": 120,
+      "min": 1,
+      "type": "number",
+      "unit": "years"
+    },
+    {
+      "default": 1.55,
+      "id": "activity",
+      "label": "Activity level",
+      "options": [
+        {
+          "label": "Sedentary (little or no exercise)",
+          "value": 1.2
+        },
+        {
+          "label": "Lightly active (1\u20133 days/week)",
+          "value": 1.375
+        },
+        {
+          "label": "Moderately active (3\u20135 days/week)",
+          "value": 1.55
+        },
+        {
+          "label": "Very active (6\u20137 days/week)",
+          "value": 1.725
+        },
+        {
+          "label": "Extra active (physical job + training)",
+          "value": 1.9
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "calorie needs",
+    "tdee",
+    "daily calories",
+    "maintenance calories"
+  ],
+  "popular": true,
+  "slug": "calorie-needs-calculator",
+  "title": "Calorie Needs Calculator",
+  "content": {
+    "intro": [
+      "Your total daily calorie needs \u2014 often called TDEE, for total daily energy expenditure \u2014 is the number of calories you burn in a typical day, including everything from breathing and digesting food to walking, working and exercising. Eat this amount and your weight stays roughly stable; eat less and you lose weight; eat more and you gain.",
+      "This calculator first works out your basal metabolic rate with the Mifflin-St Jeor equation, then multiplies it by an activity factor. It also shows what eating 500 calories less or more per day would look like, which is the classic rule of thumb for changing weight by about half a kilogram per week."
+    ],
+    "howToUse": [
+      "Step 1: Select your gender and enter your weight in kilograms, your height in centimetres and your age in years.",
+      "Step 2: Choose the activity level that best matches your typical week, from sedentary to extra active.",
+      "Step 3: Read your maintenance calories \u2014 the amount that should keep your weight steady.",
+      "Step 4: Check the two extra figures: about 500 calories less per day to lose roughly 0.5 kg a week, or 500 more to gain at a similar rate."
+    ],
+    "formula": [
+      "The calculation has two stages. First, BMR is worked out with the Mifflin-St Jeor equation: for men, 10 x weight + 6.25 x height - 5 x age + 5; for women, the same terms with -161 instead of +5. Then BMR is multiplied by an activity factor: 1.2 for sedentary, 1.375 for lightly active, 1.55 for moderately active, 1.725 for very active and 1.9 for extra active.",
+      "The 500-calorie adjustment comes from the fact that a kilogram of body fat stores roughly 7,700 calories, so a daily deficit of 500 calories adds up to about 3,500 calories a week \u2014 close to half a kilogram. In practice the body adapts, so real results vary and the figure is a guide, not a guarantee."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A moderately active man",
+        "text": "A 30-year-old man weighing 70 kg and 175 cm tall has a BMR of 10 x 70 + 6.25 x 175 - 5 x 30 + 5 = 1,649 calories. Moderately active means multiplying by 1.55, giving 2,556 calories a day to maintain weight. To lose about 0.5 kg a week he would aim for 2,056, and to gain, 3,056."
+      },
+      {
+        "title": "Example 2 \u2014 A sedentary woman",
+        "text": "A 25-year-old woman weighing 60 kg and 165 cm tall has a BMR of 10 x 60 + 6.25 x 165 - 5 x 25 - 161 = 1,345 calories. Sedentary means multiplying by 1.2, giving 1,614 calories a day to maintain weight, or about 1,114 calories a day for a 500-calorie deficit."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does TDEE stand for?",
+        "answer": "TDEE stands for total daily energy expenditure \u2014 all the calories you burn in a day, including your resting metabolism, digestion, walking and exercise. It is the single most useful number for planning weight loss, maintenance or gain."
+      },
+      {
+        "question": "How do I pick my activity level honestly?",
+        "answer": "Be realistic rather than optimistic. A desk job with three gym sessions a week is lightly active, not very active. If you are unsure, pick the lower level and adjust after two or three weeks based on whether your weight is actually moving."
+      },
+      {
+        "question": "Is a 500-calorie deficit safe?",
+        "answer": "For most healthy adults, yes, and it is the standard recommendation for losing about 0.5 kg a week. Larger deficits can work short term but are harder to sustain and may leave you tired or hungry. If you have a medical condition, check with a doctor first."
+      },
+      {
+        "question": "Why am I not losing weight at my calculated calories?",
+        "answer": "Formulas are estimates, and real calorie needs vary by several hundred calories between people. Food labels and portion sizes are also easy to underestimate. Track your intake carefully for two weeks, and if nothing changes, reduce your target by 100 to 200 calories and try again."
+      }
+    ],
+    "tips": [
+      "Use your maintenance figure as a starting point, then let the scales be the judge. Weigh yourself a few times a week under the same conditions, and adjust your calories up or down by 100 to 200 at a time until your weight moves at the pace you want."
+    ]
+  }
+}

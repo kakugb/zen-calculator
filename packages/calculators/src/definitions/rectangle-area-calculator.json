@@ -1,1 +1,105 @@
-{"id":"rectangle-area","slug":"rectangle-area-calculator","title":"Rectangle Area Calculator","description":"Calculate the area and perimeter of a rectangle from its length and width.","category":"Math","keywords":["rectangle area","area of rectangle","rectangle perimeter"],"inputs":[{"id":"length","label":"Length","type":"number","default":5,"min":0,"max":1000000,"unit":"units"},{"id":"width","label":"Width","type":"number","default":4,"min":0,"max":1000000,"unit":"units"}],"calculation":{"type":"formula","expression":"length * width","outputs":[{"id":"area","label":"Area","decimals":2,"unit":"sq units"},{"id":"perimeter","label":"Perimeter","decimals":2,"unit":"units","expression":"2 * (length + width)"}]},"formulaText":"Area = Length x Width. Perimeter = 2 x (Length + Width).","howItWorks":"Area measures the surface covered by the rectangle; perimeter is the distance around its edge. Both come straight from the length and width."}
+{
+  "id": "rectangle-area",
+  "slug": "rectangle-area-calculator",
+  "title": "Rectangle Area Calculator",
+  "description": "Calculate the area and perimeter of a rectangle from its length and width.",
+  "category": "Math",
+  "keywords": [
+    "rectangle area",
+    "area of rectangle",
+    "rectangle perimeter"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Length",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    },
+    {
+      "id": "width",
+      "label": "Width",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "units"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "length * width",
+    "outputs": [
+      {
+        "id": "area",
+        "label": "Area",
+        "decimals": 2,
+        "unit": "sq units"
+      },
+      {
+        "id": "perimeter",
+        "label": "Perimeter",
+        "decimals": 2,
+        "unit": "units",
+        "expression": "2 * (length + width)"
+      }
+    ]
+  },
+  "formulaText": "Area = Length x Width. Perimeter = 2 x (Length + Width).",
+  "howItWorks": "Area measures the surface covered by the rectangle; perimeter is the distance around its edge. Both come straight from the length and width.",
+  "content": {
+    "intro": [
+      "A rectangle is the shape of most rooms, fields, screens, and sheets of paper, so its area is one of the most used measurements in everyday life. Area tells you how much surface the rectangle covers, which decides how much paint, flooring, turf, or fabric you need, and how much the job will cost.",
+      "This calculator finds the area and the perimeter of a rectangle from its length and width. Enter the two sides and it returns the area in square units and the perimeter, the distance around the edge, in ordinary units. Flooring, paint, and fabric are all sold by area, so this is one of the most practical calculations you will ever use."
+    ],
+    "howToUse": [
+      "Step 1: Enter the length, the longer side of the rectangle.",
+      "Step 2: Enter the width, the shorter side of the rectangle.",
+      "Step 3: Read the area, given in square units.",
+      "Step 4: Read the perimeter underneath, which is the total distance around the rectangle.",
+      "Step 5: Check the area by estimating: a 5 by 4 rectangle should cover about 20 unit squares, and if the length doubles while the width stays the same, the area should exactly double too."
+    ],
+    "formula": [
+      "The area equals length times width. A rectangle 5 units long and 4 units wide covers 5 times 4, which is 20 square units. You can picture it as 5 columns of 4 unit squares, or 20 unit squares in total, which is exactly what multiplication counts.",
+      "The perimeter equals twice the length plus the width, written as 2 times (length plus width). For the same rectangle, that is 2 times 9, which is 18 units. Perimeter is a length, so it is measured in ordinary units, not square units."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - A 5 by 4 rectangle",
+        "text": "Find the area and perimeter of a rectangle 5 units long and 4 units wide. The area is 5 times 4, which is 20 square units. The perimeter is 2 times (5 plus 4), which is 2 times 9, which is 18 units. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - A 10 by 3 room",
+        "text": "Find the area and perimeter of a room 10 metres long and 3 metres wide. The area is 10 times 3, which is 30 square metres, so you need 30 square metres of flooring. The perimeter is 2 times (10 plus 3), which is 26 metres of skirting board. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - A square 7 by 7",
+        "text": "Find the area and perimeter of a square with sides of 7. A square is a special rectangle, so the area is 7 times 7, which is 49 square units. The perimeter is 2 times (7 plus 7), which is 28 units. All four sides are equal, so the perimeter is also 4 times 7. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What units is the area measured in?",
+        "answer": "Area is measured in square units matching the side lengths. If the sides are in metres, the area is in square metres; if they are in centimetres, the area is in square centimetres. Perimeter stays in the original length units."
+      },
+      {
+        "question": "Is a square a rectangle?",
+        "answer": "Yes. A square is a rectangle with all four sides equal, so the same formulas apply. Its area is the side squared, and its perimeter is four times the side. A rectangle need not be a square, but every square is a rectangle."
+      },
+      {
+        "question": "Can two rectangles have the same area but different perimeters?",
+        "answer": "Yes. A 4 by 4 square has area 16 and perimeter 16, while a 2 by 8 rectangle also has area 16 but a perimeter of 20. Long thin shapes have more perimeter for the same area, which matters when buying edging or fencing."
+      },
+      {
+        "question": "How do I find the width if I know the area and length?",
+        "answer": "Divide the area by the length. If a rectangle has an area of 20 square units and a length of 5, the width is 20 divided by 5, which is 4. The same rearrangement works the other way round, which is worth remembering."
+      }
+    ],
+    "tips": [
+      "Measure both sides in the same units before you start, and convert if needed: 1 metre is 100 centimetres. For flooring or paint, add about 10 percent extra to the area for cutting and waste. Remember that area is in square units and perimeter is in plain units, so never mix the two numbers up."
+    ]
+  }
+}

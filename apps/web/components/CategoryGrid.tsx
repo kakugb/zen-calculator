@@ -5,6 +5,17 @@ import { useTranslation } from "react-i18next";
 import type { Category } from "@zen-calculator/calculators";
 import { categoryToSlug } from "@/lib/categories";
 
+/** Soft tint per category, all inside the sage family. */
+const TINTS: Record<Category, string> = {
+  Finance: "bg-sage-100 text-sage-700",
+  Health: "bg-emerald-100 text-emerald-800",
+  Math: "bg-teal-100 text-teal-800",
+  Physics: "bg-sky-100 text-sky-800",
+  Construction: "bg-amber-100 text-amber-800",
+  Statistics: "bg-violet-100 text-violet-800",
+  "Everyday Life": "bg-rose-100 text-rose-800",
+};
+
 export default function CategoryGrid({
   categories,
   counts,
@@ -20,13 +31,25 @@ export default function CategoryGrid({
         <Link
           key={category}
           href={`/category/${categoryToSlug(category)}`}
-          className="group rounded-2xl border border-sage-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sage-400 hover:shadow-md"
+          className="group relative overflow-hidden rounded-3xl border border-sage-200/70 bg-white p-5 shadow-card transition hover:-translate-y-1 hover:border-sage-300 hover:shadow-lift"
         >
-          <span className="block text-base font-semibold text-ink group-hover:text-sage-700">
+          <span
+            className={`flex h-11 w-11 items-center justify-center rounded-2xl text-lg font-extrabold ${TINTS[category]}`}
+            aria-hidden="true"
+          >
+            {category.charAt(0)}
+          </span>
+          <span className="mt-4 block text-base font-bold text-ink group-hover:text-sage-700">
             {t(`categories.${category}`)}
           </span>
           <span className="mt-1 block text-sm text-ink/50">
             {counts[category] ?? 0} {t("misc.calculators")}
+          </span>
+          <span
+            className="absolute right-4 top-4 flex h-7 w-7 items-center justify-center rounded-full bg-sage-100 text-sage-700 opacity-0 transition group-hover:opacity-100"
+            aria-hidden="true"
+          >
+            →
           </span>
         </Link>
       ))}

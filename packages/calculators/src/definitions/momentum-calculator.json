@@ -1,1 +1,97 @@
-{"id":"momentum","slug":"momentum-calculator","title":"Momentum Calculator","description":"Calculate the momentum of a moving object from its mass and velocity.","category":"Physics","keywords":["momentum","linear momentum"],"inputs":[{"id":"mass","label":"Mass","type":"number","default":4,"min":0,"max":1000000,"unit":"kg"},{"id":"velocity","label":"Velocity","type":"number","default":3,"min":0,"max":1000000,"unit":"m/s"}],"calculation":{"type":"formula","expression":"mass * velocity","outputs":[{"id":"momentum","label":"Momentum","decimals":2,"unit":"kg m/s"}]},"formulaText":"Momentum = Mass x Velocity.","howItWorks":"Momentum measures how hard it is to stop a moving object. A heavy slow object can have the same momentum as a light fast one."}
+{
+  "id": "momentum",
+  "slug": "momentum-calculator",
+  "title": "Momentum Calculator",
+  "description": "Calculate the momentum of a moving object from its mass and velocity.",
+  "category": "Physics",
+  "keywords": [
+    "momentum",
+    "linear momentum"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Mass",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "kg"
+    },
+    {
+      "id": "velocity",
+      "label": "Velocity",
+      "type": "number",
+      "default": 3,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m/s"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "mass * velocity",
+    "outputs": [
+      {
+        "id": "momentum",
+        "label": "Momentum",
+        "decimals": 2,
+        "unit": "kg m/s"
+      }
+    ]
+  },
+  "formulaText": "Momentum = Mass x Velocity.",
+  "howItWorks": "Momentum measures how hard it is to stop a moving object. A heavy slow object can have the same momentum as a light fast one.",
+  "content": {
+    "intro": [
+      "Momentum measures how hard it is to stop a moving object, and this Momentum Calculator finds it by multiplying mass by velocity. A heavy truck rolling slowly and a light bullet flying fast can both carry large momentum, for opposite reasons.",
+      "Momentum matters in collisions, sport and transport safety. It is conserved in collisions, which is why crash investigators and engineers study it so closely. The unit is kilogram metres per second, written kg m/s. It is also central to vehicle safety design, since crumple zones and airbags work by spreading the change in momentum over more time. Airbags and crumple zones work the same way, by stretching the stopping time out."
+    ],
+    "howToUse": [
+      "Step 1: Enter the mass of the object in kilograms.",
+      "Step 2: Enter its velocity in metres per second.",
+      "Step 3: Read the momentum in kg m/s. Compare objects to see which would be harder to stop.",
+      "Step 4: Remember that momentum has a direction, like velocity, so opposite directions give opposite signs.",
+      "Step 5: Try a heavy slow object and a light fast one side by side to see how their momenta compare. Record both results and note which object would be harder to bring to a stop."
+    ],
+    "formula": [
+      "Momentum equals mass times velocity: p = m × v. A 4 kg object moving at 3 m/s has 4 times 3, which is 12 kg m/s of momentum. Unlike kinetic energy, there is no squaring, so doubling either the mass or the velocity exactly doubles the momentum.",
+      "That simple proportion leads to a useful insight: a heavy slow object can match a light fast one. A 100 kg object at 2 m/s and a 10 kg object at 20 m/s both have 200 kg m/s of momentum, and both are equally hard to stop."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A 2 kg ball at 5 m/s",
+        "text": "A 2 kg ball moves at 5 m/s. Its momentum is 2 times 5, which is 10 kg m/s. Catching it means removing that momentum, which is why a fast ball stings your hands more than a slow one. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 2 — An 80 kg runner at 6 m/s",
+        "text": "An 80 kg runner moves at 6 m/s. The momentum is 80 times 6, which is 480 kg m/s. Stopping in one second would need a force of 480 newtons, which is why sprinters lean into their stops. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 3 — A 1,500 kg car at 20 m/s",
+        "text": "A 1,500 kg car travels at 20 m/s, about 72 km/h. Its momentum is 1,500 times 20, which is 30,000 kg m/s. That huge momentum is why car crashes are so destructive and why brakes must be powerful. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between momentum and kinetic energy?",
+        "answer": "Both depend on mass and velocity, but momentum is mass times velocity while kinetic energy is half the mass times velocity squared. Momentum is a vector with direction and is conserved in collisions; kinetic energy is a scalar and can turn into heat and sound."
+      },
+      {
+        "question": "What does conservation of momentum mean?",
+        "answer": "In a closed system with no outside forces, the total momentum before a collision equals the total after it. That is why a moving ball can set a still ball moving: momentum passes from one to the other without disappearing."
+      },
+      {
+        "question": "Why is momentum a vector?",
+        "answer": "Because velocity has a direction, and momentum inherits it. Two objects moving towards each other have momenta in opposite directions, which partly cancel. That direction matters in every collision calculation. The direction matters because two momenta heading towards each other partly cancel, while two heading the same way add together."
+      },
+      {
+        "question": "Can momentum be zero?",
+        "answer": "Yes, when the object is at rest, because its velocity is zero. The total momentum of a system can also be zero if equal momenta in opposite directions cancel each other out. A system at rest has no motion at all, so every velocity is zero and the total momentum is zero."
+      }
+    ],
+    "tips": [
+      "Use momentum to think about safety: doubling a vehicle's speed doubles its momentum, so the brakes must work twice as hard to stop it in the same distance. In sport, a heavier player and a faster lighter player can be equally hard to tackle when their momenta match. In a collision, the total momentum before impact equals the total after, which is how investigators reconstruct what happened from the wreckage."
+    ]
+  }
+}

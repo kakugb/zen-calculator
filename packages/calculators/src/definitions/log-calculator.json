@@ -1,1 +1,98 @@
-{"calculation":{"expression":"ln(number) / ln(base)","outputs":[{"decimals":4,"id":"result","label":"Logarithm"}],"type":"formula"},"category":"Math","description":"Calculate the logarithm of a number with any base — base 10, natural log, or a base of your choice.","formulaText":"log_b(x) = ln(x) / ln(b).","howItWorks":"A logarithm answers the question: to what power must the base be raised to get this number? log10(100) = 2 because 10^2 = 100.","id":"log","inputs":[{"default":100,"id":"number","label":"Number","max":1000000000000,"min":0,"type":"number","unit":""},{"default":10,"id":"base","label":"Base","max":1000000,"min":0,"type":"number","unit":""}],"keywords":["log","logarithm","ln","natural log"],"slug":"log-calculator","title":"Log Calculator (Logarithm)"}
+{
+  "calculation": {
+    "expression": "ln(number) / ln(base)",
+    "outputs": [
+      {
+        "decimals": 4,
+        "id": "result",
+        "label": "Logarithm"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Calculate the logarithm of a number with any base — base 10, natural log, or a base of your choice.",
+  "formulaText": "log_b(x) = ln(x) / ln(b).",
+  "howItWorks": "A logarithm answers the question: to what power must the base be raised to get this number? log10(100) = 2 because 10^2 = 100.",
+  "id": "log",
+  "inputs": [
+    {
+      "default": 100,
+      "id": "number",
+      "label": "Number",
+      "max": 1000000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": 10,
+      "id": "base",
+      "label": "Base",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "log",
+    "logarithm",
+    "ln",
+    "natural log"
+  ],
+  "slug": "log-calculator",
+  "title": "Log Calculator (Logarithm)",
+  "content": {
+    "intro": [
+      "A logarithm answers a simple question: to what power must a base be raised to get this number? The logarithm of 100 with base 10 is 2, because 10 to the power of 2 is 100. Logarithms turn multiplication into addition, which is why they power the Richter scale, decibels, pH, and compound growth.",
+      "This calculator finds the logarithm of any positive number with any base. Use base 10 for common logarithms, base e for natural logarithms, or base 2 for computing, and it returns the answer to four decimal places. Because logarithms compress huge ranges into small numbers, they are the natural language of scales that span many orders of magnitude."
+    ],
+    "howToUse": [
+      "Step 1: Enter the number you want the logarithm of, for example 100.",
+      "Step 2: Enter the base, such as 10 for a common logarithm or 2 for a binary logarithm.",
+      "Step 3: Read the result, shown to four decimal places.",
+      "Step 4: Check it by raising the base to that power: the answer should return your original number.",
+      "Step 5: Verify the result by raising the base to the answer: if log base 10 of 100 is 2, then 10 to the power of 2 must return 100, and any mismatch means a value was entered wrongly."
+    ],
+    "formula": [
+      "The logarithm is defined by reversing a power. If base b raised to the power y equals x, then the logarithm of x with base b is y. The calculator uses the change-of-base rule: log base b of x equals the natural log of x divided by the natural log of b. That lets any base be worked out from natural logarithms.",
+      "For base 10, the answer is easy to estimate: log base 10 of 1000 is 3, because 10 cubed is 1000, and log base 10 of 10 is 1. The natural logarithm, written ln, uses base e, about 2.71828, and the natural log of 10 is about 2.3026."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - Log base ten of one hundred",
+        "text": "Find log base 10 of 100. We need the power that turns 10 into 100. Since 10 squared is 10 times 10, which is 100, the power is 2. So log base 10 of 100 is 2. This is the default example in the calculator. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - Log base two of thirty-two",
+        "text": "Find log base 2 of 32. We need the power that turns 2 into 32. Multiplying 2 by itself five times gives 2, 4, 8, 16, and 32, so the power is 5. Therefore log base 2 of 32 is 5, a result used constantly in computing. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - Natural log of ten",
+        "text": "Find the natural logarithm of 10, which is log base e of 10. Using the change-of-base rule, ln of 10 divided by ln of e is about 2.3026 divided by 1, which is 2.3026. Checking, e to the power of 2.3026 is about 10. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between log and ln?",
+        "answer": "Log usually means base 10, while ln means the natural logarithm with base e, about 2.71828. They differ only by a constant factor: ln of x equals log base 10 of x times about 2.3026. This calculator handles both through the base you choose."
+      },
+      {
+        "question": "Can I take the log of zero or a negative number?",
+        "answer": "No, not with real numbers. Logarithms are only defined for positive numbers, because no real power of a positive base can give zero or a negative result. The calculator requires a number greater than zero. The base itself is always positive, so no power of it can reach zero."
+      },
+      {
+        "question": "What is log base ten of one thousand?",
+        "answer": "It is 3, because 10 to the power of 3 is 1000. In general, log base 10 counts the zeros: log base 10 of 10 is 1, of 100 is 2, of 1000 is 3, and of one million is 6."
+      },
+      {
+        "question": "Why are logarithms used for earthquakes and sound?",
+        "answer": "Because those quantities span an enormous range, and a logarithm compresses them into manageable numbers. Each whole step on the Richter scale means about 32 times more energy, and each 10 decibels means ten times more sound intensity, which is worth remembering."
+      }
+    ],
+    "tips": [
+      "To check a logarithm, raise the base to the answer and confirm you get the original number back. Remember that log of 1 is always 0, whatever the base, because any number to the power of 0 is 1. When in doubt, use base 10 for everyday scales and base e for growth, calculus, and science."
+    ]
+  }
+}

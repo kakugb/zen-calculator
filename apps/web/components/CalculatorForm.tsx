@@ -24,6 +24,9 @@ function formatNumber(value: number, decimals?: number): string {
   });
 }
 
+const INPUT_CLASS =
+  "w-full rounded-2xl border border-sage-200 bg-white px-4 py-3 text-[15px] text-ink shadow-sm outline-none transition placeholder:text-ink/40 focus:border-sage-400 focus:shadow-glow";
+
 /**
  * Renders a calculator's inputs from its definition and evaluates live as
  * the user types. Works for formula calculators, unit converters and the
@@ -55,6 +58,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
         ];
 
   const hasResults = Object.keys(result.values).length > 0;
+  const [primary, ...secondary] = outputs;
 
   const setValue = (id: string, value: string) =>
     setValues((prev) => ({ ...prev, [id]: value }));
@@ -62,9 +66,9 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
   const reset = () => setValues(defaultValues(def));
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
+    <div className="grid items-start gap-6 lg:grid-cols-5">
       <form
-        className="rounded-2xl border border-sage-200 bg-white p-6 shadow-sm"
+        className="rounded-3xl border border-sage-200/70 bg-white p-6 shadow-card sm:p-7 lg:col-span-3"
         onSubmit={(e) => e.preventDefault()}
       >
         <div className="space-y-5">
@@ -72,12 +76,12 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
             <div key={input.id}>
               <label
                 htmlFor={`input-${input.id}`}
-                className="mb-1.5 block text-sm font-semibold text-ink"
+                className="mb-1.5 block text-sm font-bold text-ink"
               >
                 {input.label}
                 {input.unit ? (
-                  <span className="ml-1 font-normal text-ink/50">
-                    ({input.unit})
+                  <span className="ml-1.5 rounded-full bg-sage-100 px-2 py-0.5 text-xs font-semibold text-sage-700">
+                    {input.unit}
                   </span>
                 ) : null}
               </label>
@@ -93,7 +97,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
                   value={values[input.id] ?? ""}
                   onChange={(e) => setValue(input.id, e.target.value)}
                   placeholder={input.placeholder}
-                  className="w-full rounded-xl border border-sage-200 bg-cream px-4 py-2.5 text-ink outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200"
+                  className={INPUT_CLASS}
                 />
               )}
 
@@ -102,7 +106,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
                   id={`input-${input.id}`}
                   value={values[input.id] ?? ""}
                   onChange={(e) => setValue(input.id, e.target.value)}
-                  className="w-full cursor-pointer rounded-xl border border-sage-200 bg-cream px-4 py-2.5 text-ink outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200"
+                  className={`${INPUT_CLASS} cursor-pointer`}
                 >
                   {(input.options ?? []).map((opt) => (
                     <option key={String(opt.value)} value={String(opt.value)}>
@@ -119,7 +123,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
                   value={values[input.id] ?? ""}
                   onChange={(e) => setValue(input.id, e.target.value)}
                   placeholder={input.placeholder}
-                  className="w-full rounded-xl border border-sage-200 bg-cream px-4 py-2.5 text-ink outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200"
+                  className={INPUT_CLASS}
                 />
               )}
 
@@ -129,24 +133,24 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
                   type="date"
                   value={values[input.id] ?? ""}
                   onChange={(e) => setValue(input.id, e.target.value)}
-                  className="w-full rounded-xl border border-sage-200 bg-cream px-4 py-2.5 text-ink outline-none focus:border-sage-500 focus:ring-2 focus:ring-sage-200"
+                  className={INPUT_CLASS}
                 />
               )}
             </div>
           ))}
         </div>
 
-        <div className="mt-6 flex gap-3">
+        <div className="mt-7 flex gap-3">
           <button
             type="submit"
-            className="rounded-full bg-sage-500 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-sage-600"
+            className="rounded-full bg-gradient-to-r from-sage-600 to-sage-800 px-7 py-3 text-sm font-bold text-white shadow-card transition hover:-translate-y-0.5 hover:shadow-lift"
           >
             {t("buttons.calculate")}
           </button>
           <button
             type="button"
             onClick={reset}
-            className="rounded-full border border-sage-300 bg-white px-6 py-2.5 text-sm font-semibold text-sage-700 transition hover:bg-sage-100"
+            className="rounded-full border border-sage-300 bg-white px-7 py-3 text-sm font-bold text-sage-700 transition hover:bg-sage-50"
           >
             {t("buttons.clear")}
           </button>
@@ -154,44 +158,73 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
       </form>
 
       <div
-        className="rounded-2xl border border-sage-200 bg-sage-100 p-6 shadow-sm"
+        className="overflow-hidden rounded-3xl bg-gradient-to-br from-sage-700 via-sage-800 to-sage-950 p-6 text-white shadow-lift sm:p-7 lg:col-span-2 lg:sticky lg:top-24"
         aria-live="polite"
       >
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-sage-700">
-          {t("sections.results")}
-        </h2>
+        <div className="flex items-center justify-between gap-3">
+          <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-sage-200">
+            {t("sections.results")}
+          </h2>
+          <span className="flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sage-100">
+            <span className="live-dot relative h-2 w-2 rounded-full bg-sage-300" />
+            {t("misc.live")}
+          </span>
+        </div>
 
         {result.error ? (
-          <p className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+          <p className="mt-5 rounded-2xl border border-red-300/40 bg-red-500/20 px-4 py-3 text-sm text-red-100">
             {result.error}
           </p>
-        ) : hasResults ? (
-          <dl className="mt-4 space-y-4">
-            {outputs.map((output) => {
-              const raw = result.values[output.id];
-              if (raw === undefined) return null;
-              return (
-                <div
-                  key={output.id}
-                  className="rounded-xl bg-white px-4 py-3 shadow-sm"
-                >
-                  <dt className="text-sm text-ink/60">{output.label}</dt>
-                  <dd className="mt-0.5 text-2xl font-bold text-ink">
-                    {typeof raw === "number"
-                      ? formatNumber(raw, output.decimals)
-                      : raw}
-                    {output.unit ? (
-                      <span className="ml-1.5 text-base font-medium text-ink/50">
-                        {output.unit}
-                      </span>
-                    ) : null}
-                  </dd>
-                </div>
-              );
-            })}
-          </dl>
+        ) : hasResults && primary ? (
+          <div className="mt-5">
+            <div className="rounded-2xl bg-white/[0.08] p-5 ring-1 ring-white/10">
+              <p className="text-sm font-medium text-sage-200">{primary.label}</p>
+              <p className="mt-1.5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+                {typeof result.values[primary.id] === "number"
+                  ? formatNumber(
+                      result.values[primary.id] as number,
+                      primary.decimals,
+                    )
+                  : result.values[primary.id]}
+                {primary.unit ? (
+                  <span className="ml-2 text-xl font-semibold text-sage-200">
+                    {primary.unit}
+                  </span>
+                ) : null}
+              </p>
+            </div>
+
+            {secondary.length > 0 && (
+              <dl className="mt-4 grid gap-3 sm:grid-cols-2">
+                {secondary.map((output) => {
+                  const raw = result.values[output.id];
+                  if (raw === undefined) return null;
+                  return (
+                    <div
+                      key={output.id}
+                      className="rounded-2xl bg-white/[0.08] px-4 py-3.5 ring-1 ring-white/10"
+                    >
+                      <dt className="text-xs font-medium text-sage-200">
+                        {output.label}
+                      </dt>
+                      <dd className="mt-1 text-xl font-bold text-white">
+                        {typeof raw === "number"
+                          ? formatNumber(raw, output.decimals)
+                          : raw}
+                        {output.unit ? (
+                          <span className="ml-1.5 text-sm font-semibold text-sage-200">
+                            {output.unit}
+                          </span>
+                        ) : null}
+                      </dd>
+                    </div>
+                  );
+                })}
+              </dl>
+            )}
+          </div>
         ) : (
-          <p className="mt-4 text-sm leading-relaxed text-ink/60">
+          <p className="mt-5 text-sm leading-relaxed text-sage-100/80">
             {t("misc.enterValues")}
           </p>
         )}

@@ -1,1 +1,113 @@
-{"id":"flooring","slug":"flooring-calculator","title":"Flooring Calculator","description":"Calculate flooring material and how many boxes you need, including a waste allowance.","category":"Construction","keywords":["flooring calculator","laminate flooring","floor boxes"],"inputs":[{"id":"area","label":"Floor area","type":"number","default":200,"min":0,"max":100000000,"unit":"sq ft"},{"id":"waste","label":"Waste allowance","type":"number","default":10,"min":0,"max":100,"unit":"%"},{"id":"boxCoverage","label":"Coverage per box","type":"number","default":20,"min":0.1,"max":1000000,"unit":"sq ft"}],"calculation":{"type":"formula","expression":"ceil(area * (100 + waste) / 100 / boxCoverage)","outputs":[{"id":"boxes","label":"Boxes needed","decimals":0,"unit":"boxes"},{"id":"totalArea","label":"Total material needed","decimals":2,"unit":"sq ft","expression":"area * (100 + waste) / 100"}]},"formulaText":"Boxes = ceil(Floor area x (1 + waste %) / Coverage per box).","howItWorks":"Always buy extra flooring for cuts around edges and doorways \u2014 10% waste is a common rule of thumb, and boxes are rounded up."}
+{
+  "id": "flooring",
+  "slug": "flooring-calculator",
+  "title": "Flooring Calculator",
+  "description": "Calculate flooring material and how many boxes you need, including a waste allowance.",
+  "category": "Construction",
+  "keywords": [
+    "flooring calculator",
+    "laminate flooring",
+    "floor boxes"
+  ],
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Floor area",
+      "type": "number",
+      "default": 200,
+      "min": 0,
+      "max": 100000000,
+      "unit": "sq ft"
+    },
+    {
+      "id": "waste",
+      "label": "Waste allowance",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "unit": "%"
+    },
+    {
+      "id": "boxCoverage",
+      "label": "Coverage per box",
+      "type": "number",
+      "default": 20,
+      "min": 0.1,
+      "max": 1000000,
+      "unit": "sq ft"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "ceil(area * (100 + waste) / 100 / boxCoverage)",
+    "outputs": [
+      {
+        "id": "boxes",
+        "label": "Boxes needed",
+        "decimals": 0,
+        "unit": "boxes"
+      },
+      {
+        "id": "totalArea",
+        "label": "Total material needed",
+        "decimals": 2,
+        "unit": "sq ft",
+        "expression": "area * (100 + waste) / 100"
+      }
+    ]
+  },
+  "formulaText": "Boxes = ceil(Floor area x (1 + waste %) / Coverage per box).",
+  "howItWorks": "Always buy extra flooring for cuts around edges and doorways \u2014 10% waste is a common rule of thumb, and boxes are rounded up.",
+  "content": {
+    "intro": [
+      "Flooring is sold by the box, and each box covers a fixed area, so the question is always how many boxes your floor needs. Order too few and you run out before the last row, possibly from a batch that has sold out. Order too many and you have paid for boxes that stay sealed in the garage. A flooring calculator turns your floor area into an exact box count.",
+      "This calculator takes your floor area, adds a waste allowance for cuts around edges and doorways, and divides by the coverage of one box. The result tells you how many boxes to buy and the total material area, so you can compare quotes and check the delivery against your order."
+    ],
+    "howToUse": [
+      "Step 1: Measure the floor area in square feet. Multiply length by width for a rectangular room, or split an odd shape into rectangles and add the areas.",
+      "Step 2: Enter the waste allowance. Ten percent is standard for a straight plank layout, and 15 percent is safer for diagonal or herringbone patterns.",
+      "Step 3: Enter the coverage per box from the product label, often around 20 square feet per box.",
+      "Step 4: Buy the number of boxes shown. Boxes are rounded up, because you cannot buy part of a box."
+    ],
+    "formula": [
+      "The formula is: Boxes = ceil(floor area x (1 + waste %) / coverage per box). First the floor area is increased by the waste allowance, because cutting planks to fit around walls and doorways always uses extra material. Then that total is divided by the coverage of one box, and the result is rounded up to the next whole box.",
+      "For example, a 200 square foot floor with 10 percent waste needs 200 x 1.10 = 220 square feet of material. If one box covers 20 square feet, that is 220 / 20 = 11 boxes exactly. The total material figure is useful for comparing prices, since flooring is often priced per square foot as well as per box."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 200 sq ft room, 10% waste, 20 sq ft per box",
+        "text": "A room of 200 square feet with 10 percent waste needs 200 x 1.10 = 220 square feet of flooring. Each box covers 20 square feet, so 220 / 20 = 11 boxes. You should buy 11 boxes, and keep any offcuts for future repairs."
+      },
+      {
+        "title": "Example 2 \u2014 A 350 sq ft room, 15% waste, 25 sq ft per box",
+        "text": "A larger room of 350 square feet with a diagonal layout needs 15 percent waste, giving 350 x 1.15 = 402.5 square feet of material. With 25 square feet per box, that is 402.5 / 25 = 16.1 boxes, rounded up to 17 boxes."
+      },
+      {
+        "title": "Example 3 \u2014 A 120 sq ft bedroom, 10% waste, 15 sq ft per box",
+        "text": "A bedroom of 120 square feet with 10 percent waste needs 120 x 1.10 = 132 square feet of material. Each box covers 15 square feet, so 132 / 15 = 8.8 boxes, rounded up to 9 boxes. The spare planks are handy if one gets damaged later."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much waste should I allow for flooring?",
+        "answer": "Allow 10 percent for straight plank or tile layouts. For diagonal, herringbone or rooms with many doorways and corners, allow 15 percent, because far more boards need cutting."
+      },
+      {
+        "question": "What is the coverage per box?",
+        "answer": "It is the floor area one sealed box covers, printed on the box or product page. Laminate and vinyl boxes often cover 15 to 25 square feet, but always check your exact product."
+      },
+      {
+        "question": "Why are boxes rounded up?",
+        "answer": "Flooring is sold in whole boxes, so 8.8 boxes means you must buy 9. The extra boards are not wasted: keep them for repairs, since the same shade may not be available later."
+      },
+      {
+        "question": "Should I measure the whole room or subtract furniture?",
+        "answer": "Measure the whole floor, including under furniture and appliances. Flooring goes wall to wall, and wardrobes or kitchen units may move one day, exposing the floor beneath."
+      }
+    ],
+    "tips": [
+      "Acclimatise the boxes in the room for at least 48 hours before fitting, so the boards adjust to the room's temperature and humidity and do not shrink or expand later. Open several boxes at once and mix the planks, because shades can vary slightly between boxes."
+    ]
+  }
+}

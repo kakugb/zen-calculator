@@ -1,1 +1,88 @@
-{"calculation":{"expression":"sqrt(number)","outputs":[{"decimals":4,"id":"result","label":"Square root"}],"type":"formula"},"category":"Math","description":"Find the square root of any positive number.","formulaText":"sqrt(x) is the number that multiplied by itself gives x.","howItWorks":"The square root of a number is the value that, multiplied by itself, equals the original number. For example, sqrt(144) = 12 because 12 x 12 = 144.","id":"square-root","inputs":[{"default":144,"id":"number","label":"Number","max":1000000000000,"min":0,"type":"number","unit":""}],"keywords":["square root","sqrt","root"],"slug":"square-root-calculator","title":"Square Root Calculator"}
+{
+  "calculation": {
+    "expression": "sqrt(number)",
+    "outputs": [
+      {
+        "decimals": 4,
+        "id": "result",
+        "label": "Square root"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Math",
+  "description": "Find the square root of any positive number.",
+  "formulaText": "sqrt(x) is the number that multiplied by itself gives x.",
+  "howItWorks": "The square root of a number is the value that, multiplied by itself, equals the original number. For example, sqrt(144) = 12 because 12 x 12 = 144.",
+  "id": "square-root",
+  "inputs": [
+    {
+      "default": 144,
+      "id": "number",
+      "label": "Number",
+      "max": 1000000000000,
+      "min": 0,
+      "type": "number",
+      "unit": ""
+    }
+  ],
+  "keywords": [
+    "square root",
+    "sqrt",
+    "root"
+  ],
+  "slug": "square-root-calculator",
+  "title": "Square Root Calculator",
+  "content": {
+    "intro": [
+      "The square root of a number is the value that, multiplied by itself, gives that number back. The square root of 144 is 12, because 12 times 12 equals 144. Square roots appear in geometry, statistics, physics, and engineering, wherever an area or a squared quantity needs to be turned back into a length.",
+      "This calculator finds the square root of any positive number instantly, including numbers that are not perfect squares. For those, it gives a decimal answer rounded to four places, which is precise enough for almost every homework, DIY, or engineering task. From finding the side of a square garden to working with the Pythagorean theorem, square roots quietly power a surprising amount of everyday maths."
+    ],
+    "howToUse": [
+      "Step 1: Enter the number you want the square root of, for example 144.",
+      "Step 2: Check the result, shown to four decimal places.",
+      "Step 3: For a whole-number check, multiply the answer by itself to confirm it returns your original number.",
+      "Step 4: Try another value, such as 2, to see how non-perfect squares give decimal answers.",
+      "Step 5: Estimate before trusting the answer: the square root of 144 must be near 12, and the square root of 200 must sit between 14 and 15, since 14 squared is 196 and 15 squared is 225."
+    ],
+    "formula": [
+      "There is no short pencil-and-paper formula for most square roots, which is why a calculator is so useful. The idea is simple though: find a number, call it x, such that x times x equals the number you started with. That number x is the square root. For 144, the answer is 12, because 12 times 12 is 144.",
+      "Some numbers have exact whole-number roots, called perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, and 144. Most other numbers, like 2 or 3, have roots that go on forever as decimals, so we round them. The square root of 2 is about 1.4142."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 - A perfect square",
+        "text": "Find the square root of 144. We need a number that multiplied by itself gives 144. Trying 12 gives 12 times 12, which is 144, so the square root of 144 is 12. This is a perfect square, so the answer is exact with no decimal part. Working backwards from the answer returns the starting numbers."
+      },
+      {
+        "title": "Example 2 - A number that is not a perfect square",
+        "text": "Find the square root of 2. No whole number multiplied by itself gives 2, so the answer is a decimal. The calculator gives 1.4142, and checking it, 1.4142 times 1.4142 is about 2.0000. Rounded to four decimal places, the square root of 2 is 1.4142. The calculator gives the same result in a single step."
+      },
+      {
+        "title": "Example 3 - A larger perfect square",
+        "text": "Find the square root of 81. We need a number that multiplied by itself gives 81. Trying 9 gives 9 times 9, which is 81, so the square root of 81 is 9. In area terms, a square with area 81 has sides of length 9. Try the same method with your own numbers to practise."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the square root of a negative number?",
+        "answer": "There is no real-number square root of a negative number, because any real number multiplied by itself is positive or zero. In advanced maths, the answer uses imaginary numbers, but this calculator works with zero and positive numbers only, which is worth remembering."
+      },
+      {
+        "question": "What is the square root of 1?",
+        "answer": "The square root of 1 is 1, because 1 times 1 equals 1. Similarly, the square root of 0 is 0. These are the smallest perfect squares and useful checks when testing a calculator. One is the only positive number equal to its own square root."
+      },
+      {
+        "question": "Why is the square root of 2 not exact?",
+        "answer": "The square root of 2 is irrational, meaning its decimal digits go on forever without repeating. We can only write it approximately, such as 1.4142 to four decimal places, which is accurate enough for nearly all practical work, which is worth remembering."
+      },
+      {
+        "question": "How is a square root used in real life?",
+        "answer": "Square roots turn areas back into side lengths, so a square garden with an area of 144 square metres has sides of 12 metres. They also appear in the Pythagorean theorem, in statistics, and in formulas for speed, distance, and energy."
+      }
+    ],
+    "tips": [
+      "Memorise the perfect squares up to 144, since they appear constantly in exams and DIY maths. When a root is not exact, keep at least four decimal places during a calculation and round only at the end, so small errors do not grow. Square roots undo squaring, just as division undoes multiplication."
+    ]
+  }
+}

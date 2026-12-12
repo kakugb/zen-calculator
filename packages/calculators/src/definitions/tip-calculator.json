@@ -1,1 +1,118 @@
-{"calculation":{"expression":"bill * tipPercent / 100","outputs":[{"decimals":2,"id":"tipAmount","label":"Tip amount","unit":"$"},{"decimals":2,"expression":"bill + tipAmount","id":"total","label":"Total with tip","unit":"$"},{"decimals":2,"expression":"total / people","id":"perPerson","label":"Each person pays","unit":"$"}],"type":"formula"},"category":"Finance","description":"Quickly work out a tip and split the bill between friends at a restaurant.","formulaText":"Tip = bill x tip % / 100","howItWorks":"A 15–20% tip is customary in many places for good service. The per-person amount divides the total including tip.","id":"tip","inputs":[{"default":50,"id":"bill","label":"Bill amount","max":1000000,"min":0,"type":"number","unit":"$"},{"default":15,"id":"tipPercent","label":"Tip percentage","max":100,"min":0,"type":"number","unit":"%"},{"default":1,"id":"people","label":"Split between","max":100,"min":1,"type":"number","unit":"people"}],"keywords":["tip","tip calculator","split bill","restaurant tip"],"slug":"tip-calculator","title":"Tip Calculator"}
+{
+  "calculation": {
+    "expression": "bill * tipPercent / 100",
+    "outputs": [
+      {
+        "decimals": 2,
+        "id": "tipAmount",
+        "label": "Tip amount",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "bill + tipAmount",
+        "id": "total",
+        "label": "Total with tip",
+        "unit": "$"
+      },
+      {
+        "decimals": 2,
+        "expression": "total / people",
+        "id": "perPerson",
+        "label": "Each person pays",
+        "unit": "$"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Finance",
+  "description": "Quickly work out a tip and split the bill between friends at a restaurant.",
+  "formulaText": "Tip = bill x tip % / 100",
+  "howItWorks": "A 15–20% tip is customary in many places for good service. The per-person amount divides the total including tip.",
+  "id": "tip",
+  "inputs": [
+    {
+      "default": 50,
+      "id": "bill",
+      "label": "Bill amount",
+      "max": 1000000,
+      "min": 0,
+      "type": "number",
+      "unit": "$"
+    },
+    {
+      "default": 15,
+      "id": "tipPercent",
+      "label": "Tip percentage",
+      "max": 100,
+      "min": 0,
+      "type": "number",
+      "unit": "%"
+    },
+    {
+      "default": 1,
+      "id": "people",
+      "label": "Split between",
+      "max": 100,
+      "min": 1,
+      "type": "number",
+      "unit": "people"
+    }
+  ],
+  "keywords": [
+    "tip",
+    "tip calculator",
+    "split bill",
+    "restaurant tip"
+  ],
+  "slug": "tip-calculator",
+  "title": "Tip Calculator",
+  "content": {
+    "intro": [
+      "Working out a tip at the table should be quick, not a maths puzzle. Whether you want to reward good service, split the bill fairly between friends, or check that a suggested tip on the card machine is reasonable, a small percentage calculation is all it takes. Getting it right matters, because a fair tip rewards good service and keeps the bill simple.",
+      "This calculator works out the tip from your bill and the percentage you choose, adds it to the total, and splits the whole amount between the people at the table. It takes seconds, and it avoids the awkward moment of everyone guessing what they owe."
+    ],
+    "howToUse": [
+      "Step 1: Enter the bill amount before tax, for example $120.",
+      "Step 2: Enter the tip percentage you want to leave, such as 20% for good service.",
+      "Step 3: Enter how many people are splitting the bill, including yourself.",
+      "Step 4: Read the tip amount, the total with tip, and what each person pays. then check it against the bill before paying.",
+      "Step 5: Adjust the tip percentage up or down if the service was especially good or disappointing at the table."
+    ],
+    "formula": [
+      "The tip is the bill multiplied by the tip percentage and divided by 100. A 20% tip on a $120 bill is $120 x 20 / 100, which is $24. The total is the bill plus the tip, so $120 plus $24 is $144.",
+      "To split the bill, divide the total by the number of people. With four people sharing that $144 total, each person pays $36.00. If one person orders much more than the others, you may want to split by what each person ordered instead. Rounding the tip up to the nearest dollar is a simple way to be generous."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — A $120 bill with a 20% tip, split 4 ways",
+        "text": "The bill is $120 and you want to leave a 20% tip. The tip is $120 x 20 / 100, which is $24.00. The total with tip is $144.00. Split between four people, each person pays $36.00. If the service was outstanding, a 25% tip would be $30.00, making the total $150.00."
+      },
+      {
+        "title": "Example 2 — An $80 bill with an 18% tip, split 2 ways",
+        "text": "The bill is $80 and you choose an 18% tip. The tip is $80 x 18 / 100, which is $14.40. The total is $94.40, and split between two people each pays $47.20. Rounding the tip up to $15.00 would make the total an even $95.00, which is a simple way to be a little generous."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much should I tip at a restaurant?",
+        "answer": "In the United States, 15 to 20% is customary for good table service, with 20% or more for excellent service. In many other countries tipping is smaller or not expected at all, so check local customs when you travel. Tipping customs vary widely, so a little research before you travel pays off."
+      },
+      {
+        "question": "Should I tip on the total before or after tax?",
+        "answer": "Most people tip on the pre-tax amount, which is the usual convention in the United States. Tipping on the after-tax total gives a slightly larger tip, which is fine if you want to be generous. Either way is acceptable, and the difference is only a small amount."
+      },
+      {
+        "question": "What if the bill already includes a service charge?",
+        "answer": "Check the bill first. If a service charge or gratuity is already added, that is the tip, and you do not need to add more unless the service was exceptional and you want to leave extra. If you are unsure, ask the server whether the charge covers the tip."
+      },
+      {
+        "question": "How do I split a bill when people ordered different things?",
+        "answer": "The simplest fair method is to split the food each person ordered, then split the tip and tax evenly. This calculator divides the whole total equally, which works best when everyone ordered roughly the same amount. For large groups, some restaurants add the tip automatically, so check the bill."
+      }
+    ],
+    "tips": [
+      "A quick way to estimate a 20% tip is to move the decimal point one place left for 10%, then double it. On a $120 bill, 10% is $12, so 20% is $24. Always double-check the suggested tip on a card machine, since some preset percentages are higher than you might expect."
+    ]
+  }
+}

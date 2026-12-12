@@ -1,1 +1,105 @@
-{"id":"wallpaper","slug":"wallpaper-calculator","title":"Wallpaper Calculator","description":"Estimate how many rolls of wallpaper you need for a wall.","category":"Construction","keywords":["wallpaper calculator","wallpaper rolls"],"inputs":[{"id":"wallLength","label":"Wall length","type":"number","default":5,"min":0,"max":1000000,"unit":"m"},{"id":"wallHeight","label":"Wall height","type":"number","default":4,"min":0,"max":1000000,"unit":"m"},{"id":"rollCoverage","label":"Coverage per roll","type":"number","default":5,"min":0.1,"max":1000000,"unit":"m^2"}],"calculation":{"type":"formula","expression":"ceil(wallLength * wallHeight / rollCoverage)","outputs":[{"id":"rolls","label":"Rolls needed","decimals":0,"unit":"rolls"}]},"formulaText":"Rolls = ceil(Wall area / Coverage per roll).","howItWorks":"Divide the wall area by the area one roll covers and round up. Patterned paper usually needs an extra roll for pattern matching."}
+{
+  "id": "wallpaper",
+  "slug": "wallpaper-calculator",
+  "title": "Wallpaper Calculator",
+  "description": "Estimate how many rolls of wallpaper you need for a wall.",
+  "category": "Construction",
+  "keywords": [
+    "wallpaper calculator",
+    "wallpaper rolls"
+  ],
+  "inputs": [
+    {
+      "id": "wallLength",
+      "label": "Wall length",
+      "type": "number",
+      "default": 5,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "wallHeight",
+      "label": "Wall height",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 1000000,
+      "unit": "m"
+    },
+    {
+      "id": "rollCoverage",
+      "label": "Coverage per roll",
+      "type": "number",
+      "default": 5,
+      "min": 0.1,
+      "max": 1000000,
+      "unit": "m^2"
+    }
+  ],
+  "calculation": {
+    "type": "formula",
+    "expression": "ceil(wallLength * wallHeight / rollCoverage)",
+    "outputs": [
+      {
+        "id": "rolls",
+        "label": "Rolls needed",
+        "decimals": 0,
+        "unit": "rolls"
+      }
+    ]
+  },
+  "formulaText": "Rolls = ceil(Wall area / Coverage per roll).",
+  "howItWorks": "Divide the wall area by the area one roll covers and round up. Patterned paper usually needs an extra roll for pattern matching.",
+  "content": {
+    "intro": [
+      "Wallpaper is sold by the roll, and each roll covers a fixed area, so the question is always how many rolls your wall needs. Buy too few and you risk the next batch being a slightly different shade; buy too many and you have paid for rolls that stay in the cupboard. A wallpaper calculator gives you the roll count from your wall size and the roll coverage.",
+      "This calculator divides the wall area by the coverage of one roll and rounds up. It works for a single feature wall or a whole room, and it is a quick check before you order, especially when the wallpaper is expensive or on a limited print run."
+    ],
+    "howToUse": [
+      "Step 1: Measure the wall length in metres, from one end to the other.",
+      "Step 2: Measure the wall height in metres, from floor to ceiling.",
+      "Step 3: Enter the coverage per roll from the product label, often around 5 square metres per roll.",
+      "Step 4: Buy the number of rolls shown. If your paper has a large pattern, add one extra roll for pattern matching."
+    ],
+    "formula": [
+      "The formula is: Rolls = ceil(wall area / coverage per roll). The wall area is length times height, and the coverage is the area one roll covers, printed on the label. A wall 5 metres long and 4 metres high has an area of 20 square metres, and with 5 square metres per roll that is 20 / 5 = 4 rolls exactly.",
+      "The result is always rounded up, because you cannot buy part of a roll. A wall needing 3.6 rolls therefore needs 4 rolls. Patterned wallpaper needs more, because each strip must be cut so the pattern lines up, which wastes the end of many strips."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 \u2014 A 5 m by 4 m wall, 5 sq m per roll",
+        "text": "A wall 5 metres long and 4 metres high has an area of 5 x 4 = 20 square metres. One roll covers 5 square metres, so 20 / 5 = 4 rolls exactly. With a plain paper, 4 rolls is enough, but a patterned paper would still deserve a spare roll."
+      },
+      {
+        "title": "Example 2 \u2014 A 6 m by 3 m wall, 5 sq m per roll",
+        "text": "A wall 6 metres long and 3 metres high has an area of 6 x 3 = 18 square metres. Dividing by 5 gives 18 / 5 = 3.6, rounded up to 4 rolls. The leftover part-roll is useful for a small patch or a narrow strip beside a door."
+      },
+      {
+        "title": "Example 3 \u2014 A 4 m by 2.5 m wall, 5 sq m per roll",
+        "text": "A smaller wall 4 metres by 2.5 metres has an area of 4 x 2.5 = 10 square metres. That needs 10 / 5 = 2 rolls exactly. For such a small job, buying one extra roll is cheap insurance against a bad cut."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does one roll of wallpaper cover?",
+        "answer": "A standard roll covers about 5 square metres, though this varies by brand and roll size. Always check the label, because wide or long rolls can cover much more."
+      },
+      {
+        "question": "Why does patterned wallpaper need extra rolls?",
+        "answer": "Each strip must be cut so the pattern lines up with the strip beside it, which wastes part of every strip. A large pattern repeat can waste 20 to 30 percent more paper than a plain design."
+      },
+      {
+        "question": "Should I subtract windows and doors?",
+        "answer": "For a rough count you can leave them in, since the extra paper covers pattern matching and mistakes. For an exact order on a large room, subtract the area of big openings first."
+      },
+      {
+        "question": "What if my wall is not a rectangle?",
+        "answer": "Split it into rectangles, such as the main wall and the gable above it, work out each area, and add them together. Then divide the total by the coverage per roll as usual."
+      }
+    ],
+    "tips": [
+      "Buy all your rolls at once and check that every roll has the same batch number, because the colour can vary slightly between batches. Keep one spare roll after the job, since the same design may be out of print when you need to repair a damaged strip."
+    ]
+  }
+}

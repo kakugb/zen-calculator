@@ -1,1 +1,121 @@
-{"calculation":{"type":"temperature"},"category":"Physics","description":"Convert temperatures between Celsius, Fahrenheit and Kelvin instantly.","formulaText":"°F = °C x 9/5 + 32; K = °C + 273.15.","howItWorks":"All conversions go through Celsius first: Fahrenheit subtracts 32 and multiplies by 5/9, Kelvin subtracts 273.15.","id":"temperature","inputs":[{"default":25,"id":"value","label":"Temperature","max":1000000,"min":-1000000,"type":"number","unit":""},{"default":"C","id":"fromUnit","label":"From","options":[{"label":"Celsius (°C)","value":"C"},{"label":"Fahrenheit (°F)","value":"F"},{"label":"Kelvin (K)","value":"K"}],"type":"select"},{"default":"F","id":"toUnit","label":"To","options":[{"label":"Celsius (°C)","value":"C"},{"label":"Fahrenheit (°F)","value":"F"},{"label":"Kelvin (K)","value":"K"}],"type":"select"}],"keywords":["temperature converter","celsius to fahrenheit","fahrenheit to celsius","kelvin"],"slug":"temperature-converter","title":"Temperature Converter"}
+{
+  "calculation": {
+    "type": "temperature"
+  },
+  "category": "Physics",
+  "description": "Convert temperatures between Celsius, Fahrenheit and Kelvin instantly.",
+  "formulaText": "°F = °C x 9/5 + 32; K = °C + 273.15.",
+  "howItWorks": "All conversions go through Celsius first: Fahrenheit subtracts 32 and multiplies by 5/9, Kelvin subtracts 273.15.",
+  "id": "temperature",
+  "inputs": [
+    {
+      "default": 25,
+      "id": "value",
+      "label": "Temperature",
+      "max": 1000000,
+      "min": -1000000,
+      "type": "number",
+      "unit": ""
+    },
+    {
+      "default": "C",
+      "id": "fromUnit",
+      "label": "From",
+      "options": [
+        {
+          "label": "Celsius (°C)",
+          "value": "C"
+        },
+        {
+          "label": "Fahrenheit (°F)",
+          "value": "F"
+        },
+        {
+          "label": "Kelvin (K)",
+          "value": "K"
+        }
+      ],
+      "type": "select"
+    },
+    {
+      "default": "F",
+      "id": "toUnit",
+      "label": "To",
+      "options": [
+        {
+          "label": "Celsius (°C)",
+          "value": "C"
+        },
+        {
+          "label": "Fahrenheit (°F)",
+          "value": "F"
+        },
+        {
+          "label": "Kelvin (K)",
+          "value": "K"
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "temperature converter",
+    "celsius to fahrenheit",
+    "fahrenheit to celsius",
+    "kelvin"
+  ],
+  "slug": "temperature-converter",
+  "title": "Temperature Converter",
+  "content": {
+    "intro": [
+      "Temperature is measured on three scales, and this Temperature Converter moves instantly between Celsius, Fahrenheit and Kelvin. It is essential when following a recipe from another country, reading a weather forecast abroad, or doing science homework that mixes units.",
+      "Celsius is the everyday scale in most of the world, Fahrenheit is still used in the United States, and Kelvin is the scale of science, starting at absolute zero. Converting by hand is easy to get wrong, because Fahrenheit needs both a multiplication and an added 32. It is also useful in the kitchen, the laboratory and the workshop, wherever a temperature in one scale must be read in another."
+    ],
+    "howToUse": [
+      "Step 1: Enter the temperature value you want to convert, for example 25.",
+      "Step 2: Choose the scale it is currently in: Celsius, Fahrenheit or Kelvin.",
+      "Step 3: Choose the scale you want to convert to.",
+      "Step 4: Read the converted temperature. Check that the result makes sense: water freezes at 0 °C, 32 °F and 273.15 K.",
+      "Step 5: Try a familiar reference point, such as the boiling point of water, to confirm the conversion looks right. Try freezing and boiling points too, since they are easy to recognise."
+    ],
+    "formula": [
+      "All conversions go through Celsius. To get Fahrenheit from Celsius, multiply by 9/5 and add 32, so 25 °C becomes 77 °F. To get Kelvin from Celsius, add 273.15, so 25 °C is 298.15 K. Going the other way, subtract 32 from Fahrenheit and multiply by 5/9 to reach Celsius.",
+      "Kelvin has no negative values, because 0 K is absolute zero, the coldest possible temperature. That is why Kelvin is used in physics: it starts at a true zero, while 0 °C and 0 °F are just convenient reference points."
+    ],
+    "examples": [
+      {
+        "title": "Example 1 — 25 °C to Fahrenheit and Kelvin",
+        "text": "A warm day of 25 °C converts to Fahrenheit as 25 times 9/5 plus 32, which is 77 °F. In Kelvin it is 25 plus 273.15, which is 298.15 K. These are the three ways of writing the same pleasant room-temperature day. Notice how each step follows directly from the formula, with no extra information needed to reach the answer."
+      },
+      {
+        "title": "Example 2 — 100 °C, the boiling point of water",
+        "text": "Water boils at 100 °C at sea level. In Fahrenheit that is 100 times 9/5 plus 32, which is 212 °F, and in Kelvin it is 100 plus 273.15, which is 373.15 K. These are the most famous reference points on the three scales. The same steps work for any values you enter, so try your own numbers next and check the result by hand."
+      },
+      {
+        "title": "Example 3 — 32 °F and −40 °C",
+        "text": "Freezing point is 32 °F, which is 0 °C and 273.15 K. The scales meet at −40 °C, which equals −40 °F: check it with −40 times 9/5 plus 32, which is −40. In Kelvin, −40 °C is 233.15 K. This example is easy to check by hand, which makes it a good test that you are using the formula correctly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Fahrenheit conversion not just a multiplication?",
+        "answer": "Because the two scales start at different points. Fahrenheit sets freezing at 32 °F while Celsius sets it at 0 °C, so you must add or subtract 32 as well as scaling by 9/5. Forgetting the 32 is the most common conversion mistake."
+      },
+      {
+        "question": "What is absolute zero?",
+        "answer": "Absolute zero is 0 K, equal to −273.15 °C and −459.67 °F. It is the lowest temperature physically possible, where molecular motion is at its minimum. Nothing can be colder, which is why Kelvin never goes negative."
+      },
+      {
+        "question": "At what temperature are Celsius and Fahrenheit equal?",
+        "answer": "At −40 degrees. Minus 40 °C equals minus 40 °F, the only point where the two scales agree. Below that, Fahrenheit numbers are lower than Celsius; above it, Fahrenheit numbers are higher."
+      },
+      {
+        "question": "When should I use Kelvin?",
+        "answer": "Use Kelvin in science, especially in gas laws and thermodynamics, because its zero is a true zero and ratios work properly. In everyday life, Celsius is standard outside the United States, and Fahrenheit is used mainly in the US."
+      }
+    ],
+    "tips": [
+      "Memorise a few anchors: 0 °C is 32 °F, 20 °C is 68 °F, 37 °C (body temperature) is 98.6 °F, and 100 °C is 212 °F. With those four, you can sanity-check any conversion instantly. For cooking, convert the oven temperature before you start, not halfway through the recipe."
+    ]
+  }
+}

@@ -143,7 +143,36 @@ numbers, e.g. `2, 4, 4, 5`), `date` (`YYYY-MM-DD`).
 ```bash
 npm run build --workspace=@zen-calculator/calculators
 npm run test --workspace=@zen-calculator/calculators   # smoke tests incl. a full sweep of all definitions
+node packages/calculators/scripts/content-check.js     # long-form content coverage + word counts
 ```
+
+## Long-form content (one article per calculator)
+
+Every calculator carries a `content` object in its JSON definition — a
+~600-800 word article rendered on the calculator page below the calculator:
+
+```jsonc
+"content": {
+  "intro": ["What the calculator does and why it matters (2-3 paragraphs)."],
+  "howToUse": ["Step 1 — enter …", "Step 2 — …", "Step 3 — …"],
+  "formula": ["The formula explained in plain words (1-2 paragraphs)."],
+  "examples": [
+    { "title": "Example 1 — …", "text": "Worked example with real numbers and the final result." }
+  ],
+  "faqs": [
+    { "question": "…?", "answer": "…" }
+  ],
+  "tips": ["Common uses / practical advice (1 paragraph)."]
+}
+```
+
+Rules: `examples` must be 2-3, `faqs` 3-5, total word count 500-900
+(target 600-800). **Every number in a worked example must be verified
+against the definition's formula** (compute it independently, e.g. with
+Python) before the content is merged — never invent results. The schema
+lives in `packages/calculators/src/types.ts` (`CalculatorContent`) and is
+rendered by `apps/web/components/CalculatorContent.tsx`. Content is English;
+section headings use i18n with English fallback.
 
 ## Batch 1 — the first 40 calculators
 
