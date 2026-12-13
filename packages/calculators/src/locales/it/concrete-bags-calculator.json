@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Ti servono 2 metri cubi di calcestruzzo e un sacco copre 0.025 metri cubi, con uno scarto del 10%. Il volume corretto è 2 × 110 / 100, cioè 2.2 metri cubi. I sacchi sono 2.2 diviso 0.025, cioè 88. Compra 88 sacchi.",
+        "title": "Esempio 1 — Volume 2 m³, copertura 0,025 m³ per sacco, scarto 10%"
+      },
+      {
+        "text": "Ti servono 1.5 metri cubi di calcestruzzo e un sacco copre 0.04 metri cubi, con uno scarto del 10%. Il volume corretto è 1.5 × 110 / 100, cioè 1.65 metri cubi. I sacchi sono 1.65 diviso 0.04, cioè 41.25, arrotondato per eccesso a 42 sacchi.",
+        "title": "Esempio 2 — Volume 1,5 m³, copertura 0,04 m³ per sacco, scarto 10%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Volume corretto = volume × (100 + scarto%) / 100. Sacchi = ceil(volume corretto / copertura per sacco). Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Volume di calcestruzzo necessario nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Volume per sacco con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Margine di scarto nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "i sacchi di calcestruzzo è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola quanti sacchi di miscela di calcestruzzo ti servono per un progetto, compreso un margine di scarto, dal volume e dalla copertura di un sacco.",
+  "formulaText": "Volume corretto = volume × (100 + scarto%) / 100. Sacchi = ceil(volume corretto / copertura per sacco).",
+  "howItWorks": "Il calcolatore aggiunge il margine di scarto al volume netto, poi divide per quanto calcestruzzo fa un sacco e arrotonda per eccesso, perché non puoi comprare parte di un sacco.",
+  "inputs": [
+    {
+      "id": "volume",
+      "label": "Volume di calcestruzzo necessario"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Volume per sacco"
+    },
+    {
+      "id": "waste",
+      "label": "Margine di scarto"
+    }
+  ],
+  "keywords": [
+    "sacchi calcestruzzo",
+    "calcolatore calcestruzzo",
+    "miscela calcestruzzo",
+    "volume calcestruzzo",
+    "scarto"
+  ],
+  "outputs": [
+    {
+      "id": "adjustedVolume",
+      "label": "Volume con scarto"
+    },
+    {
+      "id": "bags",
+      "label": "Sacchi necessari"
+    }
+  ],
+  "title": "Calcolatore dei sacchi di calcestruzzo"
+}

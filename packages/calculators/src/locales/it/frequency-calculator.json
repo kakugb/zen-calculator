@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un'onda viaggia a 340 metri al secondo con lunghezza d'onda 0.77 metri. La frequenza è 340 diviso 0.77, cioè 441.56 hertz. Il periodo è 1 diviso 441.56, cioè 0.0023 secondi. È vicina alla nota La a 440 Hz.",
+        "title": "Esempio 1 — Velocità 340 m/s, lunghezza d'onda 0,77 m"
+      },
+      {
+        "text": "Un'onda viaggia a 300 metri al secondo con lunghezza d'onda 1.5 metri. La frequenza è 300 diviso 1.5, cioè 200.00 hertz. Il periodo è 1 diviso 200, cioè 0.0050 secondi. Raddoppiare la lunghezza d'onda dimezza la frequenza a parità di velocità.",
+        "title": "Esempio 2 — Velocità 300 m/s, lunghezza d'onda 1,5 m"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Usa le unità indicate accanto a ogni campo, per esempio metri al secondo per la velocità e secondi per il tempo. La formula non converte le unità da sola, quindi se i tuoi dati sono in altre unità, convertili prima di inserirli.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Il risultato vale per il modello ideale descritto dalla formula. Nella realtà possono intervenire attrito, resistenza dell'aria e altri effetti che la formula non considera, quindi il valore reale può essere leggermente diverso.",
+        "question": "Il risultato vale anche nella realtà?"
+      },
+      {
+        "answer": "Alcune formule elevano i valori al quadrato o li dividono, quindi un piccolo errore in un dato può diventare un errore grande nel risultato. Misura con cura i valori più sensibili e controlla due volte i numeri che inserisci.",
+        "question": "Perché il risultato cambia tanto con piccoli cambiamenti?"
+      },
+      {
+        "answer": "Sì, è fatto anche per quello: mostra il risultato e la formula, così puoi confrontarlo con il tuo calcolo e capire dove hai sbagliato. Prova prima a risolvere il problema da solo, poi usa il calcolatore per verificare.",
+        "question": "Posso usare questo calcolatore per i compiti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Frequenza = velocità dell'onda / lunghezza d'onda, dove la velocità è in m/s e la lunghezza d'onda in metri. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le grandezze vanno inserite nelle unità indicate, per esempio metri al secondo per la velocità e secondi per il tempo, perché la formula non converte le unità da sola. I risultati seguono le leggi fisiche standard e valgono nelle condizioni ideali descritte dalla formula. Se lavori con unità diverse, convertile prima di inserire i valori."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Velocità dell'onda nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Lunghezza d'onda con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la frequenza è una grandezza che descrive come funziona il mondo fisico intorno a noi, ma il calcolo a mano richiede attenzione alle unità e alle potenze. Questo strumento applica la formula per te: inserisci i valori e ottieni subito il risultato. È utile per i compiti, per i laboratori e per chiunque voglia capire meglio un fenomeno con numeri concreti.",
+      "Il calcolatore mostra il risultato principale e i valori collegati, usando le unità standard della fisica, come metri, secondi e newton. I risultati sono esatti per il modello usato, ma nella realtà possono intervenire attriti, resistenze e altri effetti che la formula non considera. Per questo i valori vanno letti come stime precise del modello, non come misure dirette."
+    ],
+    "tips": [
+      "Scrivi sempre le unità accanto ai numeri: ti aiutano a capire se la formula è stata applicata bene.",
+      "Controlla l'ordine di grandezza del risultato: se sembra assurdo, ricontrolla i dati inseriti.",
+      "Prova a cambiare un valore alla volta per vedere quale dato influisce di più sul risultato."
+    ]
+  },
+  "description": "Calcola la frequenza di un'onda dalla sua velocità e lunghezza d'onda, più il periodo dell'onda.",
+  "formulaText": "Frequenza = velocità dell'onda / lunghezza d'onda, dove la velocità è in m/s e la lunghezza d'onda in metri.",
+  "howItWorks": "La frequenza conta quanti cicli d'onda passano da un punto ogni secondo. Data la velocità dell'onda e la lunghezza di un'onda, questo calcolatore trova quante onde entrano in ogni secondo di viaggio.",
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Velocità dell'onda"
+    },
+    {
+      "id": "wavelength",
+      "label": "Lunghezza d'onda"
+    }
+  ],
+  "keywords": [
+    "frequenza",
+    "calcolatore frequenza",
+    "lunghezza d'onda",
+    "onde",
+    "fisica"
+  ],
+  "outputs": [
+    {
+      "id": "frequency",
+      "label": "Frequenza"
+    },
+    {
+      "id": "period",
+      "label": "Periodo"
+    }
+  ],
+  "title": "Calcolatore della frequenza"
+}

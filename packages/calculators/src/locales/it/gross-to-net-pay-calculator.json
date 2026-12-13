@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "La tua retribuzione lorda mensile è $5,000, l'aliquota è 15% e le altre trattenute sono $200. L'imposta è $750 e le trattenute totali sono $950. La retribuzione netta è $4,050, cioè l'81% della retribuzione lorda. Se l'affitto è $1,200, restano $2,850 per tutto il resto dopo la casa.",
+        "title": "Esempio 1 — Una retribuzione lorda mensile di $5.000"
+      },
+      {
+        "text": "La tua retribuzione lorda mensile è $3,200, l'aliquota è 20% e le altre trattenute sono $150. L'imposta è $640 e le trattenute totali sono $790. La retribuzione netta è $2,410. Anche se l'aliquota è più alta che nel primo esempio, la retribuzione lorda più bassa fa sì che l'imposta in dollari sia minore.",
+        "title": "Esempio 2 — Una retribuzione lorda mensile di $3.200"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Imposta = retribuzione lorda × imposta % / 100. Retribuzione netta = retribuzione lorda − imposta − altre trattenute. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Retribuzione lorda nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Aliquota fiscale con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Altre trattenute nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il passaggio da lordo a netto è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Calcola la retribuzione netta dalla retribuzione lorda sottraendo imposte e altre trattenute.",
+  "formulaText": "Imposta = retribuzione lorda × imposta % / 100. Retribuzione netta = retribuzione lorda − imposta − altre trattenute.",
+  "howItWorks": "L'imposta si calcola come percentuale della retribuzione lorda, poi si somma alle altre trattenute come la pensione o l'assicurazione. Sottraendo tutte le trattenute dalla retribuzione lorda si ottiene la retribuzione netta, cioè l'importo che ricevi davvero.",
+  "inputs": [
+    {
+      "id": "gross",
+      "label": "Retribuzione lorda"
+    },
+    {
+      "id": "taxPercent",
+      "label": "Aliquota fiscale"
+    },
+    {
+      "id": "deductions",
+      "label": "Altre trattenute"
+    }
+  ],
+  "keywords": [
+    "lordo netto",
+    "calcolatore stipendio",
+    "retribuzione netta",
+    "trattenute",
+    "stipendio mensile"
+  ],
+  "outputs": [
+    {
+      "id": "taxAmount",
+      "label": "Importo dell'imposta"
+    },
+    {
+      "id": "totalDeductions",
+      "label": "Trattenute totali"
+    },
+    {
+      "id": "netPay",
+      "label": "Retribuzione netta"
+    }
+  ],
+  "title": "Calcolatore da lordo a netto"
+}

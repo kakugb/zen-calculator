@@ -1,0 +1,96 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een steekproef heeft een gemiddelde van 5.00 en een steekproefstandaarddeviatie van 2.14, met een aantal van 8. De standaardfout is 2.14 gedeeld door 2.83, dat is 0.76. Bij 95% betrouwbaarheid is z 1.96, dus de foutmarge is 1.96 × 0.76, dat is 1.48. Het betrouwbaarheidsinterval loopt van 3.52 tot 6.48.",
+        "title": "Voorbeeld 1 — Gemiddelde 5,00 bij 95% betrouwbaarheid"
+      },
+      {
+        "text": "Een steekproef heeft een gemiddelde van 30.00 en een steekproefstandaarddeviatie van 15.81, met een aantal van 5. De standaardfout is 15.81 gedeeld door 2.24, dat is 7.07. Bij 95% betrouwbaarheid is z 1.96, dus de foutmarge is 1.96 × 7.07, dat is 13.86. Het betrouwbaarheidsinterval loopt van 16.14 tot 43.86: erg breed, omdat de steekproef klein is.",
+        "title": "Voorbeeld 2 — Gemiddelde 30,00 bij 95% betrouwbaarheid"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hoe meer gegevens u heeft, hoe stabieler het resultaat: met weinig waarden kan één uitschieter alles veranderen. Voor een gemiddelde zijn een stuk of tien waarden een goed startpunt, terwijl foutmarges en intervallen grotere steekproeven vragen.",
+        "question": "Hoeveel gegevens heb ik nodig?"
+      },
+      {
+        "answer": "Controleer eerst of het geen typefouten of meetfouten zijn. Als het echte maar extreme waarden zijn, overweeg dan of u ze houdt of weglaat, en leg de keuze uit: gegevens verbergen zonder reden vertekent het resultaat.",
+        "question": "Wat doe ik met uitschieters?"
+      },
+      {
+        "answer": "Het gemiddelde telt alle waarden op en deelt door het aantal, terwijl de mediaan de middelste waarde is van de gesorteerde lijst. Bij sterk verspreide gegevens beschrijft de mediaan het typische geval beter, omdat extreme waarden hem niet meetrekken.",
+        "question": "Wat is het verschil tussen gemiddelde en mediaan?"
+      },
+      {
+        "answer": "Het resultaat is exact voor de ingevoerde gegevens, maar de betrouwbaarheid hangt af van hoe de gegevens zijn verzameld. Een kleine of niet-representatieve steekproef geeft precieze maar misleidende cijfers: de kwaliteit van de gegevens telt even zwaar als de berekening.",
+        "question": "Is het resultaat betrouwbaar?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Foutmarge = z × s / √(n), waarbij z 1.645 is voor 90%, 1.96 voor 95% en 2.576 voor 99% betrouwbaarheid. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Getallen voert u in, gescheiden door komma's, zonder eenheden en zonder tekst, want de calculator leest ze als een lijst met waarden. Het gemiddelde krijgt u door de som te delen door het aantal, terwijl de standaardfout en de foutmarge ook afhangen van hoeveel waarden er zijn en hoe verspreid ze liggen. Met weinig gegevens zijn de resultaten minder stabiel, dus verzamel meer waarnemingen als dat kan."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Getallen (gescheiden door komma's) in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Betrouwbaarheidsniveau zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de foutmarge is een berekening die een lijst met getallen omzet in een duidelijk antwoord, maar handmatig doen is traag en foutgevoelig. Deze tool verwerkt uw gegevens in enkele seconden en toont het resultaat samen met de ondersteunende waarden. Het is handig voor huiswerk, enquêtes, onderzoek en iedereen die wil begrijpen wat de verzamelde cijfers echt zeggen.",
+      "De calculator toont het hoofdresultaat samen met de ondersteunende waarden, zoals het aantal en het gemiddelde, zodat u kunt controleren of de gegevens correct zijn gelezen. De resultaten hangen volledig af van de ingevoerde getallen: één verkeerde waarde of een ontbrekend gegeven kan alles veranderen. Controleer de lijst voordat u op het resultaat vertrouwt, zeker als er veel gegevens zijn."
+    ],
+    "tips": [
+      "Controleer de lijst met gegevens voordat u rekent: één ontbrekende of verkeerde waarde verandert alles.",
+      "Verzamel bij weinig gegevens eerst wat extra waarnemingen voordat u conclusies trekt.",
+      "Vermeld altijd ook het aantal samen met het resultaat: het zegt hoe solide het getal is."
+    ]
+  },
+  "description": "Bereken de foutmarge voor een steekproefgemiddelde bij 90%, 95% of 99% betrouwbaarheid, met de standaardfout.",
+  "formulaText": "Foutmarge = z × s / √(n), waarbij z 1.645 is voor 90%, 1.96 voor 95% en 2.576 voor 99% betrouwbaarheid.",
+  "howItWorks": "De foutmarge is de standaardfout vermenigvuldigd met een z-waarde die wordt gekozen op basis van het betrouwbaarheidsniveau. Tel hem op bij en trek hem af van het steekproefgemiddelde om het betrouwbaarheidsinterval voor het werkelijke populatiegemiddelde te krijgen.",
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Getallen (gescheiden door komma's)"
+    },
+    {
+      "id": "confidence",
+      "label": "Betrouwbaarheidsniveau",
+      "options": [
+        {
+          "label": "90%",
+          "value": 1.645
+        },
+        {
+          "label": "95%",
+          "value": 1.96
+        },
+        {
+          "label": "99%",
+          "value": 2.576
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "foutmarge",
+    "statistiek-calculator",
+    "betrouwbaarheidsinterval",
+    "standaardfout",
+    "enquête"
+  ],
+  "outputs": [
+    {
+      "id": "moe",
+      "label": "Foutmarge"
+    },
+    {
+      "id": "standardError",
+      "label": "Standaardfout"
+    }
+  ],
+  "title": "Foutmarge-calculator"
+}

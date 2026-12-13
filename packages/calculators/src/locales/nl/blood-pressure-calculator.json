@@ -1,0 +1,108 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Uw bloeddruk is 130/85. Uw systolische druk is 130 mmHg en uw polsdruk is 130 min 85, dat is 45 mmHg. Uw categorie is Verhoogd, omdat een systolische waarde van 130 in het bereik tot 130 valt. Dit is een goed moment om uw dieet, beweging en zoutinname te verbeteren voordat hij verder stijgt.",
+        "title": "Voorbeeld 1 — Een meting van 130/85"
+      },
+      {
+        "text": "Uw bloeddruk is 118/76. Uw systolische druk is 118 mmHg en uw polsdruk is 118 min 76, dat is 42 mmHg. Uw categorie is Normaal, omdat een systolische waarde van 118 op of onder 120 ligt. Regelmatig bewegen en een evenwichtig dieet aanhouden helpt om hem in dit bereik te houden.",
+        "title": "Voorbeeld 2 — Een meting van 118/76"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Nee. Het resultaat is een schatting op basis van een standaardformule en kent uw geschiedenis, medicijnen of andere aandoeningen niet. Gebruik het als een signaal om in de gaten te houden en praat met een arts als de waarde buiten de norm valt of u zorgen baart.",
+        "question": "Is het resultaat een diagnose?"
+      },
+      {
+        "answer": "Dat hangt van de waarde af: sommige controleert u om de paar maanden, andere na een verandering in uw gewoonten. Eén meting telt minder dan de trend in de tijd, dus meet onder dezelfde omstandigheden en volg de ontwikkeling in plaats van één getal na te jagen.",
+        "question": "Hoe vaak moet ik deze waarde controleren?"
+      },
+      {
+        "answer": "Raak niet in paniek door één waarde, maar zie het als een aanleiding: kijk naar gewoonten zoals voeding, beweging en slaap, en vraag professioneel advies als de waarde buiten de norm blijft. Kleine, constante veranderingen zijn meer waard dan plotselinge inspanningen.",
+        "question": "Wat moet ik doen als het resultaat buiten de norm valt?"
+      },
+      {
+        "answer": "De bereiken zijn standaarden en gelden voor de meeste volwassenen, maar ze zijn mogelijk niet van toepassing op kinderen, zwangere vrouwen, sporters of mensen met bepaalde aandoeningen. In die gevallen moeten de grenzen met hulp van een professional worden geïnterpreteerd.",
+        "question": "Gelden de bereiken voor iedereen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Polsdruk = systolische druk − diastolische druk. De categorie is gebaseerd op de systolische waarde: tot 120 is Normaal, tot 130 is Verhoogd, tot 140 is hypertensie stadium 1, tot 180 is hypertensie stadium 2 en boven 180 is een hypertensieve crisis. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden, bijvoorbeeld kilogram voor het gewicht en centimeter voor de lengte, want de formule rekent eenheden niet zelf om. De grenzen van de bereiken zijn de standaarden die in de gezondheidszorg worden gebruikt en kunnen per bron iets verschillen. Een resultaat vlak bij een grens interpreteert u voorzichtig en controleert u zo nodig met een nieuwe meting."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Systolische druk (bovenste getal) in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Diastolische druk (onderste getal) zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de bloeddruk is een getal dat veel zegt over uw lichaam en uw gewoonten, maar op zichzelf vertelt het niet het hele verhaal. Deze tool berekent het in enkele seconden uit de waarden die u invoert, zodat u kunt zien waar u staat en wat u zou kunnen verbeteren. Gebruik het als een startpunt om goed voor uzelf te zorgen, niet als een definitief oordeel over uw gezondheid.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, het bereik waarin u valt, zodat u het in één oogopslag kunt interpreteren. Onthoud dat deze tools standaardformules gebruiken en uw persoonlijke geschiedenis niet kennen: een resultaat buiten de norm is een uitnodiging om verder te kijken, geen diagnose. Bij twijfel over uw gezondheid praat u met een arts."
+    ],
+    "tips": [
+      "Meet altijd onder dezelfde omstandigheden, bijvoorbeeld 's ochtends, zodat de resultaten vergelijkbaar blijven in de tijd.",
+      "Volg de ontwikkeling over weken of maanden in plaats van u vast te bijten in één waarde: de trend telt meer dan het getal van vandaag.",
+      "Combineer dit getal met andere signalen, zoals hoe u zich voelt en hoeveel u beweegt, voor een completer beeld."
+    ]
+  },
+  "description": "Controleer uw bloeddrukcategorie op basis van uw systolische en diastolische waarden en bekijk ook uw polsdruk.",
+  "formulaText": "Polsdruk = systolische druk − diastolische druk. De categorie is gebaseerd op de systolische waarde: tot 120 is Normaal, tot 130 is Verhoogd, tot 140 is hypertensie stadium 1, tot 180 is hypertensie stadium 2 en boven 180 is een hypertensieve crisis.",
+  "howItWorks": "Bloeddruk wordt geschreven als twee getallen, zoals 130/85. Het bovenste getal, systolisch, is de druk als uw hart klopt; het onderste getal, diastolisch, is de druk tussen de slagen. Deze calculator toont uw polsdruk, het verschil tussen de twee getallen, en plaatst uw meting in een standaardcategorie.",
+  "inputs": [
+    {
+      "id": "systolic",
+      "label": "Systolische druk (bovenste getal)"
+    },
+    {
+      "id": "diastolic",
+      "label": "Diastolische druk (onderste getal)"
+    }
+  ],
+  "keywords": [
+    "bloeddruk",
+    "bloeddruk-calculator",
+    "hypertensie",
+    "systolisch",
+    "diastolisch"
+  ],
+  "outputs": [
+    {
+      "id": "systolicValue",
+      "label": "Systolische druk"
+    },
+    {
+      "id": "pulsePressure",
+      "label": "Polsdruk"
+    },
+    {
+      "bands": [
+        {
+          "label": "Normaal",
+          "max": 120
+        },
+        {
+          "label": "Verhoogd",
+          "max": 130
+        },
+        {
+          "label": "Hypertensie stadium 1",
+          "max": 140
+        },
+        {
+          "label": "Hypertensie stadium 2",
+          "max": 180
+        },
+        {
+          "label": "Hypertensieve crisis",
+          "max": null
+        }
+      ],
+      "id": "category",
+      "label": "Categorie"
+    }
+  ],
+  "title": "Bloeddrukcategorie-calculator"
+}

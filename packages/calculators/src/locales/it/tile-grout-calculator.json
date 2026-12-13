@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "L'area piastrellata è 30 metri quadrati e un sacco copre 10 metri quadrati. I sacchi sono 30 diviso 10, cioè 3. Il peso totale è 3 × 5, cioè 15 chilogrammi. Tre sacchi bastano per l'intera area.",
+        "title": "Esempio 1 — Area 30 m², copertura 10 m² per sacco, sacco 5 kg"
+      },
+      {
+        "text": "L'area piastrellata è 45 metri quadrati e un sacco copre 12 metri quadrati. I sacchi sono 45 diviso 12, cioè 3.75, arrotondati per eccesso a 4. Il peso totale è 4 × 5, cioè 20 chilogrammi. Il quarto sacco è quasi pieno.",
+        "title": "Esempio 2 — Area 45 m², copertura 12 m² per sacco, sacco 5 kg"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Sacchi = ceil(area piastrellata / copertura per sacco). Peso totale = sacchi × peso per sacco. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Area piastrellata nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Copertura per sacco con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Peso per sacco nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "lo stucco per piastrelle è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola quanti sacchi di stucco per piastrelle ti servono e il loro peso totale, dall'area piastrellata, dalla copertura di un sacco e dal peso del sacco.",
+  "formulaText": "Sacchi = ceil(area piastrellata / copertura per sacco). Peso totale = sacchi × peso per sacco.",
+  "howItWorks": "Il calcolatore divide l'area piastrellata per l'area coperta da un sacco di stucco, arrotonda per eccesso a un sacco intero e moltiplica per il peso del sacco per il peso totale da trasportare e miscelare.",
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Area piastrellata"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Copertura per sacco"
+    },
+    {
+      "id": "bagWeight",
+      "label": "Peso per sacco"
+    }
+  ],
+  "keywords": [
+    "stucco piastrelle",
+    "calcolatore stucco",
+    "sacchi stucco",
+    "area piastrellata",
+    "fughe"
+  ],
+  "outputs": [
+    {
+      "id": "bags",
+      "label": "Sacchi di stucco necessari"
+    },
+    {
+      "id": "totalWeight",
+      "label": "Peso totale dello stucco"
+    }
+  ],
+  "title": "Calcolatore dello stucco per piastrelle"
+}

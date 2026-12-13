@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "L'aiuola misura 5 per 4 metri con uno spessore di pacciame di 5 centimetri. Il volume è 5 × 4 × 5 diviso 100, cioè 1 metro cubo. I sacchi sono 1 diviso 0.05, cioè 20 sacchi da 50 litri. Venti sacchi coprono l'intera aiuola.",
+        "title": "Esempio 1 — Aiuola 5 × 4 m, spessore 5 cm"
+      },
+      {
+        "text": "L'aiuola misura 6 per 3 metri con uno spessore di pacciame di 8 centimetri. Il volume è 6 × 3 × 8 diviso 100, cioè 1.44 metri cubi. I sacchi sono 1.44 diviso 0.05, cioè 28.8, arrotondati per eccesso a 29 sacchi da 50 litri.",
+        "title": "Esempio 2 — Aiuola 6 × 3 m, spessore 8 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Volume = lunghezza × larghezza × spessore / 100, con lo spessore in cm. Sacchi = ceil(volume / 0.05), poiché un sacco da 50 L contiene 0.05 m³. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Lunghezza dell'aiuola nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Larghezza dell'aiuola con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Spessore del pacciame nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il pacciame è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola quanto pacciame ti serve in metri cubi e quanti sacchi da 50 litri sono, dalle dimensioni dell'aiuola e dallo spessore del pacciame.",
+  "formulaText": "Volume = lunghezza × larghezza × spessore / 100, con lo spessore in cm. Sacchi = ceil(volume / 0.05), poiché un sacco da 50 L contiene 0.05 m³.",
+  "howItWorks": "Il calcolatore moltiplica l'area dell'aiuola per lo spessore del pacciame per ottenere il volume in metri cubi, poi divide per 0.05 metri cubi per sacco da 50 litri e arrotonda per eccesso.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lunghezza dell'aiuola"
+    },
+    {
+      "id": "width",
+      "label": "Larghezza dell'aiuola"
+    },
+    {
+      "id": "depth",
+      "label": "Spessore del pacciame"
+    }
+  ],
+  "keywords": [
+    "calcolatore pacciame",
+    "pacciame",
+    "sacchi pacciame",
+    "aiuola",
+    "metri cubi"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume di pacciame"
+    },
+    {
+      "id": "bags",
+      "label": "Sacchi necessari (sacchi da 50 L)"
+    }
+  ],
+  "title": "Calcolatore del pacciame"
+}

@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Una forza di 50 newton agisce a 0.4 metri dal fulcro. La coppia è 50 × 0.4, cioè 20.00 newton-metri. In libbre-piede è 20 × 0.737562, cioè 14.75 lb-ft. È la coppia di una chiave inglese corta con una spinta decisa.",
+        "title": "Esempio 1 — Forza 50 N a 0,4 m dal fulcro"
+      },
+      {
+        "text": "Una forza di 120 newton agisce a 0.25 metri dal fulcro. La coppia è 120 × 0.25, cioè 30.00 newton-metri. In libbre-piede è 30 × 0.737562, cioè 22.13 lb-ft. Raddoppiare la distanza a 0.5 metri raddoppierebbe la coppia a 60 newton-metri.",
+        "title": "Esempio 2 — Forza 120 N a 0,25 m dal fulcro"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Usa le unità indicate accanto a ogni campo, per esempio metri al secondo per la velocità e secondi per il tempo. La formula non converte le unità da sola, quindi se i tuoi dati sono in altre unità, convertili prima di inserirli.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Il risultato vale per il modello ideale descritto dalla formula. Nella realtà possono intervenire attrito, resistenza dell'aria e altri effetti che la formula non considera, quindi il valore reale può essere leggermente diverso.",
+        "question": "Il risultato vale anche nella realtà?"
+      },
+      {
+        "answer": "Alcune formule elevano i valori al quadrato o li dividono, quindi un piccolo errore in un dato può diventare un errore grande nel risultato. Misura con cura i valori più sensibili e controlla due volte i numeri che inserisci.",
+        "question": "Perché il risultato cambia tanto con piccoli cambiamenti?"
+      },
+      {
+        "answer": "Sì, è fatto anche per quello: mostra il risultato e la formula, così puoi confrontarlo con il tuo calcolo e capire dove hai sbagliato. Prova prima a risolvere il problema da solo, poi usa il calcolatore per verificare.",
+        "question": "Posso usare questo calcolatore per i compiti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Coppia = forza × distanza, dove la forza è in newton e la distanza è il braccio di leva in metri. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le grandezze vanno inserite nelle unità indicate, per esempio metri al secondo per la velocità e secondi per il tempo, perché la formula non converte le unità da sola. I risultati seguono le leggi fisiche standard e valgono nelle condizioni ideali descritte dalla formula. Se lavori con unità diverse, convertile prima di inserire i valori."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Forza nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Distanza dal fulcro con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la coppia è una grandezza che descrive come funziona il mondo fisico intorno a noi, ma il calcolo a mano richiede attenzione alle unità e alle potenze. Questo strumento applica la formula per te: inserisci i valori e ottieni subito il risultato. È utile per i compiti, per i laboratori e per chiunque voglia capire meglio un fenomeno con numeri concreti.",
+      "Il calcolatore mostra il risultato principale e i valori collegati, usando le unità standard della fisica, come metri, secondi e newton. I risultati sono esatti per il modello usato, ma nella realtà possono intervenire attriti, resistenze e altri effetti che la formula non considera. Per questo i valori vanno letti come stime precise del modello, non come misure dirette."
+    ],
+    "tips": [
+      "Scrivi sempre le unità accanto ai numeri: ti aiutano a capire se la formula è stata applicata bene.",
+      "Controlla l'ordine di grandezza del risultato: se sembra assurdo, ricontrolla i dati inseriti.",
+      "Prova a cambiare un valore alla volta per vedere quale dato influisce di più sul risultato."
+    ]
+  },
+  "description": "Calcola la coppia da forza e distanza del braccio di leva, in newton-metri e libbre-piede.",
+  "formulaText": "Coppia = forza × distanza, dove la forza è in newton e la distanza è il braccio di leva in metri.",
+  "howItWorks": "La coppia è l'effetto rotatorio di una forza. Spingere una chiave inglese lontano dal bullone lo gira molto più facilmente che spingere vicino al bullone, perché il braccio di leva più lungo moltiplica la stessa forza in più coppia.",
+  "inputs": [
+    {
+      "id": "force",
+      "label": "Forza"
+    },
+    {
+      "id": "distance",
+      "label": "Distanza dal fulcro"
+    }
+  ],
+  "keywords": [
+    "coppia",
+    "calcolatore coppia",
+    "momento torcente",
+    "forza leva",
+    "newton metri"
+  ],
+  "outputs": [
+    {
+      "id": "torque",
+      "label": "Coppia"
+    },
+    {
+      "id": "torqueLbFt",
+      "label": "Coppia in libbre-piede"
+    }
+  ],
+  "title": "Calcolatore della coppia"
+}

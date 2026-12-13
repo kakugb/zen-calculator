@@ -1,0 +1,91 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "U heeft 10 planken van 2 inch dik, 6 inch breed en 8 voet lang. De board feet per plank zijn 2 × 6 × 8 gedeeld door 12, dat is 8. Voor 10 planken is dat 80 board feet. De kubieke voet zijn 80 gedeeld door 12, dat is 6.67.",
+        "title": "Voorbeeld 1 — 10 planken van 2 × 6 inch, 8 voet"
+      },
+      {
+        "text": "U heeft 20 planken van 1 inch dik, 4 inch breed en 10 voet lang. De board feet per plank zijn 1 × 4 × 10 gedeeld door 12, dat is 3.33. Voor 20 planken is dat 66.67 board feet. De kubieke voet zijn 66.67 gedeeld door 12, dat is 5.56.",
+        "title": "Voorbeeld 2 — 20 planken van 1 × 4 inch, 10 voet"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, bijna altijd: zaagsneden, breuk en onverwachte zaken horen bij elk project. Een marge van 5-10% is een goede vuistregel voor de meeste klussen, terwijl 10-15% beter is voor onregelmatige vormen of als het uw eerste keer is.",
+        "question": "Moet ik een marge voor afval toevoegen?"
+      },
+      {
+        "answer": "Omdat materiaal per stuk wordt gekocht: een halve zak of een halve plank kunt u niet kopen. De calculator rondt altijd naar boven af, zodat u niet bijna klaar bent en dan materiaal tekortkomt.",
+        "question": "Waarom wordt het resultaat naar boven afgerond?"
+      },
+      {
+        "answer": "Een meetfout werkt door in de hele berekening, vooral bij oppervlakten en volumes. Meet twee keer, op verschillende plekken, en gebruik de grootste maat als u twijfelt: liever een klein overschot dan te weinig materiaal.",
+        "question": "Wat gebeurt er als mijn maten verkeerd zijn?"
+      },
+      {
+        "answer": "Nee, het is een nuttige schatting om te plannen en te bestellen, maar voor grote of dragende projecten heeft u een professional nodig. De calculator helpt u goed voorbereid aan te komen, met duidelijke cijfers en precieze vragen.",
+        "question": "Vervangt deze berekening een professional?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Board feet = dikte (inch) × breedte (inch) × lengte (voet) / 12 × aantal planken. Kubieke voet = board feet / 12. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden en met dezelfde eenheid voor lengte en breedte, anders kloppen de oppervlakte of het volume niet. Totalen worden naar boven afgerond als het materiaal per stuk wordt gekocht, zoals zakken, planken of pallets, want een halve zak kunt u niet kopen. De afvalmarge dekt zaagsneden en breuk, maar geen meetfouten."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Dikte in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Breedte zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Lengte in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Voer Aantal planken in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 5: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de board feet van het hout is een berekening die het verschil maakt tussen het juiste materiaal kopen en geld of tijd verspillen. Deze tool schat voor u de benodigde hoeveelheden, inclusief een marge voor zaagverlies en fouten. Voer de maten van uw project in en u ziet meteen hoeveel zakken, planken of pallets u nodig heeft, zodat u met zekerheid kunt bestellen.",
+      "De calculator toont de belangrijkste hoeveelheden en de ondersteunende waarden, zoals de oppervlakte of het volume van het project. De resultaten bevatten al de afvalmarge die u heeft gekozen, maar elke bouwplaats is anders: meet twee keer, bestel met een kleine extra hoeveelheid en houd rekening met zaagsneden, breuk en onverwachte zaken. Voor grote projecten vergelijkt u de schatting met een professional."
+    ],
+    "tips": [
+      "Meet twee keer en koop één keer: een meetfout kost meer dan de afvalmarge.",
+      "Bestel een kleine hoeveelheid extra materiaal voor zaagsneden en breuk, zeker als het uw eerste keer is dat u dit werk doet.",
+      "Bewaar bruikbare restjes: ze komen vaak van pas bij reparaties of kleine aanvullingen."
+    ]
+  },
+  "description": "Bereken de board feet en kubieke voet hout op basis van dikte, breedte, lengte en aantal planken, voor het prijzen en bestellen van hout.",
+  "formulaText": "Board feet = dikte (inch) × breedte (inch) × lengte (voet) / 12 × aantal planken. Kubieke voet = board feet / 12.",
+  "howItWorks": "De calculator vermenigvuldigt dikte met breedte met lengte, deelt door 12 om naar board feet om te rekenen, vermenigvuldigt met het aantal planken en deelt opnieuw door 12 voor kubieke voet.",
+  "inputs": [
+    {
+      "id": "thickness",
+      "label": "Dikte"
+    },
+    {
+      "id": "width",
+      "label": "Breedte"
+    },
+    {
+      "id": "length",
+      "label": "Lengte"
+    },
+    {
+      "id": "count",
+      "label": "Aantal planken"
+    }
+  ],
+  "keywords": [
+    "board feet",
+    "hout-calculator",
+    "hout",
+    "planken",
+    "kubieke voet"
+  ],
+  "outputs": [
+    {
+      "id": "boardFeet",
+      "label": "Plankvoeten"
+    },
+    {
+      "id": "cubicFeet",
+      "label": "Kubieke voet"
+    }
+  ],
+  "title": "Board-feet-calculator voor hout"
+}

@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Guadagni $25 all'ora e lavori 40 ore a settimana. La retribuzione settimanale è $1,000 e in 52 settimane lo stipendio annuo è $52,000. Lo stipendio mensile è $4,333.33. Questa è la cifra da confrontare con un'offerta di circa $52,000 all'anno, tenendo presente che i ruoli stipendiati possono includere ferie pagate e altri benefit.",
+        "title": "Esempio 1 — $25 all'ora, 40 ore a settimana"
+      },
+      {
+        "text": "Guadagni $18.50 all'ora e lavori 35 ore a settimana. La retribuzione settimanale è $647.50 e lo stipendio annuo è $33,670. Lo stipendio mensile è $2,805.83. Se passassi a una settimana di 40 ore alla stessa tariffa, lo stipendio annuo salirebbe a $38,480, il che mostra quanto vale ogni ora in più a settimana in un anno.",
+        "title": "Esempio 2 — $18,50 all'ora, 35 ore a settimana"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Stipendio annuo = tariffa oraria × ore settimanali × 52 settimane. Stipendio mensile = stipendio annuo / 12. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Tariffa oraria nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Ore settimanali con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la conversione da tariffa oraria a stipendio è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Converti la tua tariffa oraria in stipendio annuo, stipendio mensile e retribuzione settimanale in pochi secondi.",
+  "formulaText": "Stipendio annuo = tariffa oraria × ore settimanali × 52 settimane. Stipendio mensile = stipendio annuo / 12.",
+  "howItWorks": "Un anno ha 52 settimane, quindi moltiplicare la tariffa oraria per le ore lavorate ogni settimana e poi per 52 dà il totale annuo. Dividendo per 12 si ottiene l'equivalente mensile.",
+  "inputs": [
+    {
+      "id": "hourlyRate",
+      "label": "Tariffa oraria"
+    },
+    {
+      "id": "hoursPerWeek",
+      "label": "Ore settimanali"
+    }
+  ],
+  "keywords": [
+    "tariffa oraria",
+    "calcolatore stipendio",
+    "stipendio annuo",
+    "retribuzione settimanale",
+    "lavoro orario"
+  ],
+  "outputs": [
+    {
+      "id": "annualSalary",
+      "label": "Stipendio annuo"
+    },
+    {
+      "id": "monthlySalary",
+      "label": "Stipendio mensile"
+    },
+    {
+      "id": "weeklyPay",
+      "label": "Retribuzione settimanale"
+    }
+  ],
+  "title": "Calcolatore da tariffa oraria a stipendio"
+}

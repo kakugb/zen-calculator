@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il prato misura 10 per 8 metri, cioè 80 metri quadrati. Un pallet copre 50 metri quadrati. I pallet sono 80 diviso 50, cioè 1.6, arrotondati per eccesso a 2. Due pallet coprono l'intero prato con un piccolo avanzo.",
+        "title": "Esempio 1 — Prato 10 × 8 m, pallet da 50 m²"
+      },
+      {
+        "text": "Il prato misura 12 per 9 metri, cioè 108 metri quadrati. Un pallet copre 40 metri quadrati. I pallet sono 108 diviso 40, cioè 2.7, arrotondati per eccesso a 3. Tre pallet coprono 120 metri quadrati, quindi restano 12 metri quadrati di avanzo.",
+        "title": "Esempio 2 — Prato 12 × 9 m, pallet da 40 m²"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Pallet = ceil(lunghezza × larghezza / copertura per pallet). Area del prato = lunghezza × larghezza. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Lunghezza del prato nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Larghezza del prato con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Copertura per pallet nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "le zolle di prato è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola quanti pallet di zolle (rotoli di erba) ti servono per un nuovo prato, da lunghezza e larghezza dell'area e dalla copertura di un pallet.",
+  "formulaText": "Pallet = ceil(lunghezza × larghezza / copertura per pallet). Area del prato = lunghezza × larghezza.",
+  "howItWorks": "Il calcolatore calcola l'area del prato, la divide per l'area coperta da un pallet e arrotonda per eccesso a un pallet intero, poiché le zolle si vendono a pallet.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lunghezza del prato"
+    },
+    {
+      "id": "width",
+      "label": "Larghezza del prato"
+    },
+    {
+      "id": "palletCoverage",
+      "label": "Copertura per pallet"
+    }
+  ],
+  "keywords": [
+    "calcolatore zolle",
+    "prato zolle",
+    "pallet zolle",
+    "erba prato",
+    "area prato"
+  ],
+  "outputs": [
+    {
+      "id": "pallets",
+      "label": "Pallet di zolle necessari"
+    },
+    {
+      "id": "area",
+      "label": "Area del prato"
+    }
+  ],
+  "title": "Calcolatore delle zolle di prato"
+}

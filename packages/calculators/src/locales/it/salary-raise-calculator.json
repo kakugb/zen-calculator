@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il tuo stipendio attuale è $60,000 e il datore di lavoro ti offre un aumento del 5%. L'aumento vale $3,000 all'anno, portando il nuovo stipendio annuo a $63,000. La tua nuova retribuzione mensile lorda è $5,250, cioè $250 in più al mese rispetto a prima. In un anno quei $250 in più al mese sommano esattamente $3,000.",
+        "title": "Esempio 1 — Un aumento del 5% su uno stipendio di $60.000"
+      },
+      {
+        "text": "Il tuo stipendio attuale è $48,000 e negozi un aumento del 7.5%. L'aumento vale $3,600 all'anno, portando il nuovo stipendio annuo a $51,600. La tua nuova retribuzione mensile lorda è $4,300, cioè $300 in più al mese. Anche se la percentuale è più alta che nel primo esempio, l'aumento in dollari è solo di poco maggiore perché lo stipendio di partenza è più basso.",
+        "title": "Esempio 2 — Un aumento del 7,5% su uno stipendio di $48.000"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Aumento = stipendio attuale × aumento % / 100. Nuovo stipendio = stipendio attuale + aumento. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Stipendio annuo attuale nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Percentuale di aumento con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'aumento salariale è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Calcola il tuo aumento in dollari, il nuovo stipendio annuo e la nuova retribuzione mensile.",
+  "formulaText": "Aumento = stipendio attuale × aumento % / 100. Nuovo stipendio = stipendio attuale + aumento.",
+  "howItWorks": "Un aumento percentuale si applica allo stipendio annuo attuale. Il calcolatore trasforma la percentuale in un importo in dollari, lo somma allo stipendio e divide il risultato per 12 per mostrare la nuova retribuzione mensile.",
+  "inputs": [
+    {
+      "id": "salary",
+      "label": "Stipendio annuo attuale"
+    },
+    {
+      "id": "raisePercent",
+      "label": "Percentuale di aumento"
+    }
+  ],
+  "keywords": [
+    "aumento salariale",
+    "calcolatore stipendio",
+    "aumento percentuale",
+    "nuovo stipendio",
+    "stipendio mensile"
+  ],
+  "outputs": [
+    {
+      "id": "raiseAmount",
+      "label": "Importo dell'aumento"
+    },
+    {
+      "id": "newSalary",
+      "label": "Nuovo stipendio annuo"
+    },
+    {
+      "id": "newMonthly",
+      "label": "Nuova retribuzione mensile"
+    }
+  ],
+  "title": "Calcolatore di aumento salariale"
+}

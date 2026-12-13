@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Het gazon meet 10 bij 8 meter, dat is 80 vierkante meter. Eén pallet dekt 50 vierkante meter. Het aantal pallets is 80 gedeeld door 50, dat is 1.6, naar boven afgerond op 2. Twee pallets bedekken het hele gazon met een klein overschot.",
+        "title": "Voorbeeld 1 — Gazon 10 × 8 m, pallet van 50 m²"
+      },
+      {
+        "text": "Het gazon meet 12 bij 9 meter, dat is 108 vierkante meter. Eén pallet dekt 40 vierkante meter. Het aantal pallets is 108 gedeeld door 40, dat is 2.7, naar boven afgerond op 3. Drie pallets bedekken 120 vierkante meter, dus er blijft 12 vierkante meter over.",
+        "title": "Voorbeeld 2 — Gazon 12 × 9 m, pallet van 40 m²"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, bijna altijd: zaagsneden, breuk en onverwachte zaken horen bij elk project. Een marge van 5-10% is een goede vuistregel voor de meeste klussen, terwijl 10-15% beter is voor onregelmatige vormen of als het uw eerste keer is.",
+        "question": "Moet ik een marge voor afval toevoegen?"
+      },
+      {
+        "answer": "Omdat materiaal per stuk wordt gekocht: een halve zak of een halve plank kunt u niet kopen. De calculator rondt altijd naar boven af, zodat u niet bijna klaar bent en dan materiaal tekortkomt.",
+        "question": "Waarom wordt het resultaat naar boven afgerond?"
+      },
+      {
+        "answer": "Een meetfout werkt door in de hele berekening, vooral bij oppervlakten en volumes. Meet twee keer, op verschillende plekken, en gebruik de grootste maat als u twijfelt: liever een klein overschot dan te weinig materiaal.",
+        "question": "Wat gebeurt er als mijn maten verkeerd zijn?"
+      },
+      {
+        "answer": "Nee, het is een nuttige schatting om te plannen en te bestellen, maar voor grote of dragende projecten heeft u een professional nodig. De calculator helpt u goed voorbereid aan te komen, met duidelijke cijfers en precieze vragen.",
+        "question": "Vervangt deze berekening een professional?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Pallets = ceil(lengte × breedte / dekking per pallet). Gazonoppervlakte = lengte × breedte. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden en met dezelfde eenheid voor lengte en breedte, anders kloppen de oppervlakte of het volume niet. Totalen worden naar boven afgerond als het materiaal per stuk wordt gekocht, zoals zakken, planken of pallets, want een halve zak kunt u niet kopen. De afvalmarge dekt zaagsneden en breuk, maar geen meetfouten."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Lengte van het gazon in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Breedte van het gazon zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Dekking per pallet in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de graszoden is een berekening die het verschil maakt tussen het juiste materiaal kopen en geld of tijd verspillen. Deze tool schat voor u de benodigde hoeveelheden, inclusief een marge voor zaagverlies en fouten. Voer de maten van uw project in en u ziet meteen hoeveel zakken, planken of pallets u nodig heeft, zodat u met zekerheid kunt bestellen.",
+      "De calculator toont de belangrijkste hoeveelheden en de ondersteunende waarden, zoals de oppervlakte of het volume van het project. De resultaten bevatten al de afvalmarge die u heeft gekozen, maar elke bouwplaats is anders: meet twee keer, bestel met een kleine extra hoeveelheid en houd rekening met zaagsneden, breuk en onverwachte zaken. Voor grote projecten vergelijkt u de schatting met een professional."
+    ],
+    "tips": [
+      "Meet twee keer en koop één keer: een meetfout kost meer dan de afvalmarge.",
+      "Bestel een kleine hoeveelheid extra materiaal voor zaagsneden en breuk, zeker als het uw eerste keer is dat u dit werk doet.",
+      "Bewaar bruikbare restjes: ze komen vaak van pas bij reparaties of kleine aanvullingen."
+    ]
+  },
+  "description": "Bereken hoeveel pallets graszoden (grasrollen) u nodig heeft voor een nieuw gazon, op basis van de lengte en breedte van het gebied en de dekking van één pallet.",
+  "formulaText": "Pallets = ceil(lengte × breedte / dekking per pallet). Gazonoppervlakte = lengte × breedte.",
+  "howItWorks": "De calculator berekent de gazonoppervlakte, deelt deze door de oppervlakte die één pallet dekt en rondt naar boven af op een hele pallet, omdat graszoden per pallet worden verkocht.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lengte van het gazon"
+    },
+    {
+      "id": "width",
+      "label": "Breedte van het gazon"
+    },
+    {
+      "id": "palletCoverage",
+      "label": "Dekking per pallet"
+    }
+  ],
+  "keywords": [
+    "graszoden-calculator",
+    "graszoden",
+    "pallets graszoden",
+    "gazon",
+    "gazonoppervlakte"
+  ],
+  "outputs": [
+    {
+      "id": "pallets",
+      "label": "Benodigde pallets graszoden"
+    },
+    {
+      "id": "area",
+      "label": "Oppervlakte van het gazon"
+    }
+  ],
+  "title": "Graszoden-calculator"
+}

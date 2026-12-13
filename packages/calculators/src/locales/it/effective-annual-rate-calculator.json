@@ -1,0 +1,104 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un conto di risparmio offre un tasso nominale dell'8% con capitalizzazione mensile. Il tasso annuo effettivo è 8.30%, perché gli interessi di ogni mese maturano interessi nei mesi successivi. Un investimento di $10,000 cresce di $830.00 in un anno, fino a $10,830.00. Lo 0.30% in più rispetto al tasso nominale è l'interesse maturato sugli interessi.",
+        "title": "Esempio 1 — Tasso nominale 8%, capitalizzazione mensile"
+      },
+      {
+        "text": "Un'obbligazione offre un tasso nominale del 6% con capitalizzazione trimestrale. Il tasso annuo effettivo è 6.14%, da (1 + 0.06 / 4)^4 − 1. Un investimento di $10,000 cresce di $614.00 in un anno, fino a $10,614.00. La capitalizzazione trimestrale aggiunge 0.14% rispetto al tasso nominale, meno di quanto aggiungerebbe quella mensile, perché gli interessi vengono aggiunti al saldo solo quattro volte l'anno.",
+        "title": "Esempio 2 — Tasso nominale 6%, capitalizzazione trimestrale"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: TAE = (1 + tasso nominale / n)^n − 1, dove n è il numero di periodi di capitalizzazione all'anno. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Tasso nominale annuo nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Frequenza di capitalizzazione con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il tasso annuo effettivo è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Converti un tasso di interesse nominale nel vero tasso annuo effettivo, mostrando come la frequenza di capitalizzazione cambia il rendimento.",
+  "formulaText": "TAE = (1 + tasso nominale / n)^n − 1, dove n è il numero di periodi di capitalizzazione all'anno.",
+  "howItWorks": "Un tasso nominale ignora la capitalizzazione, ma gli interessi maturati durante l'anno maturano a loro volta interessi. Il tasso annuo effettivo conta anche quegli interessi sugli interessi, quindi è il vero tasso annuo che guadagni o paghi.",
+  "inputs": [
+    {
+      "id": "nominalRate",
+      "label": "Tasso nominale annuo"
+    },
+    {
+      "id": "compoundsPerYear",
+      "label": "Frequenza di capitalizzazione",
+      "options": [
+        {
+          "label": "Annuale",
+          "value": 1
+        },
+        {
+          "label": "Semestrale",
+          "value": 2
+        },
+        {
+          "label": "Trimestrale",
+          "value": 4
+        },
+        {
+          "label": "Mensile",
+          "value": 12
+        },
+        {
+          "label": "Giornaliera",
+          "value": 365
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "tasso annuo effettivo",
+    "tasso nominale",
+    "capitalizzazione",
+    "tasso reale",
+    "interesse composto"
+  ],
+  "outputs": [
+    {
+      "id": "ear",
+      "label": "Tasso annuo effettivo"
+    },
+    {
+      "id": "growthOn10000",
+      "label": "Crescita di $10.000 in un anno"
+    }
+  ],
+  "title": "Calcolatore del tasso annuo effettivo"
+}

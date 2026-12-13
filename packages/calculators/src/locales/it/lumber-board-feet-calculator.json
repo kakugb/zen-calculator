@@ -1,0 +1,91 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Hai 10 tavole spesse 2 pollici, larghe 6 pollici e lunghe 8 piedi. I piedi tavola per tavola sono 2 × 6 × 8 diviso 12, cioè 8. Per 10 tavole sono 80 piedi tavola. I piedi cubi sono 80 diviso 12, cioè 6.67.",
+        "title": "Esempio 1 — 10 tavole da 2 × 6 pollici, 8 piedi"
+      },
+      {
+        "text": "Hai 20 tavole spesse 1 pollice, larghe 4 pollici e lunghe 10 piedi. I piedi tavola per tavola sono 1 × 4 × 10 diviso 12, cioè 3.33. Per 20 tavole sono 66.67 piedi tavola. I piedi cubi sono 66.67 diviso 12, cioè 5.56.",
+        "title": "Esempio 2 — 20 tavole da 1 × 4 pollici, 10 piedi"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Piedi tavola = spessore (pollici) × larghezza (pollici) × lunghezza (piedi) / 12 × numero di tavole. Piedi cubi = piedi tavola / 12. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Spessore nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Larghezza con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Lunghezza nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Inserisci Numero di tavole nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 5: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "i piedi tavola di legname è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola i piedi tavola e i piedi cubi di legname da spessore, larghezza, lunghezza e numero di tavole, per prezzare e ordinare il legno.",
+  "formulaText": "Piedi tavola = spessore (pollici) × larghezza (pollici) × lunghezza (piedi) / 12 × numero di tavole. Piedi cubi = piedi tavola / 12.",
+  "howItWorks": "Il calcolatore moltiplica lo spessore per la larghezza per la lunghezza, divide per 12 per convertire in piedi tavola, moltiplica per il numero di tavole e divide di nuovo per 12 per i piedi cubi.",
+  "inputs": [
+    {
+      "id": "thickness",
+      "label": "Spessore"
+    },
+    {
+      "id": "width",
+      "label": "Larghezza"
+    },
+    {
+      "id": "length",
+      "label": "Lunghezza"
+    },
+    {
+      "id": "count",
+      "label": "Numero di tavole"
+    }
+  ],
+  "keywords": [
+    "piedi tavola",
+    "calcolatore legname",
+    "legno",
+    "tavole",
+    "piedi cubi"
+  ],
+  "outputs": [
+    {
+      "id": "boardFeet",
+      "label": "Piedi tavola"
+    },
+    {
+      "id": "cubicFeet",
+      "label": "Piedi cubi"
+    }
+  ],
+  "title": "Calcolatore dei piedi tavola di legname"
+}

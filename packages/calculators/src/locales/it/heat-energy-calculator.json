@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Riscaldi 2 chilogrammi di acqua di 10 gradi Celsius. Il calore specifico dell'acqua è 4,186 J/kg°C. L'energia è 2 × 4,186 × 10, cioè 83,720.00 joule. In kilojoule è 83,720 diviso 1,000, cioè 83.72 kJ. L'acqua trattiene molto calore.",
+        "title": "Esempio 1 — Riscaldare 2 kg di acqua di 10°C"
+      },
+      {
+        "text": "Riscaldi 0.5 chilogrammi di alluminio di 50 gradi Celsius. Il calore specifico dell'alluminio è 900 J/kg°C. L'energia è 0.5 × 900 × 50, cioè 22,500.00 joule. In kilojoule è 22.50 kJ. Il metallo si riscalda con molta meno energia dell'acqua.",
+        "title": "Esempio 2 — Riscaldare 0,5 kg di alluminio di 50°C"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Usa le unità indicate accanto a ogni campo, per esempio metri al secondo per la velocità e secondi per il tempo. La formula non converte le unità da sola, quindi se i tuoi dati sono in altre unità, convertili prima di inserirli.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Il risultato vale per il modello ideale descritto dalla formula. Nella realtà possono intervenire attrito, resistenza dell'aria e altri effetti che la formula non considera, quindi il valore reale può essere leggermente diverso.",
+        "question": "Il risultato vale anche nella realtà?"
+      },
+      {
+        "answer": "Alcune formule elevano i valori al quadrato o li dividono, quindi un piccolo errore in un dato può diventare un errore grande nel risultato. Misura con cura i valori più sensibili e controlla due volte i numeri che inserisci.",
+        "question": "Perché il risultato cambia tanto con piccoli cambiamenti?"
+      },
+      {
+        "answer": "Sì, è fatto anche per quello: mostra il risultato e la formula, così puoi confrontarlo con il tuo calcolo e capire dove hai sbagliato. Prova prima a risolvere il problema da solo, poi usa il calcolatore per verificare.",
+        "question": "Posso usare questo calcolatore per i compiti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Energia termica Q = m × c × ΔT, dove m è la massa in kg, c è il calore specifico in J/kg°C e ΔT è la variazione di temperatura. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le grandezze vanno inserite nelle unità indicate, per esempio metri al secondo per la velocità e secondi per il tempo, perché la formula non converte le unità da sola. I risultati seguono le leggi fisiche standard e valgono nelle condizioni ideali descritte dalla formula. Se lavori con unità diverse, convertile prima di inserire i valori."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Massa nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Calore specifico con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Variazione di temperatura nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'energia termica è una grandezza che descrive come funziona il mondo fisico intorno a noi, ma il calcolo a mano richiede attenzione alle unità e alle potenze. Questo strumento applica la formula per te: inserisci i valori e ottieni subito il risultato. È utile per i compiti, per i laboratori e per chiunque voglia capire meglio un fenomeno con numeri concreti.",
+      "Il calcolatore mostra il risultato principale e i valori collegati, usando le unità standard della fisica, come metri, secondi e newton. I risultati sono esatti per il modello usato, ma nella realtà possono intervenire attriti, resistenze e altri effetti che la formula non considera. Per questo i valori vanno letti come stime precise del modello, non come misure dirette."
+    ],
+    "tips": [
+      "Scrivi sempre le unità accanto ai numeri: ti aiutano a capire se la formula è stata applicata bene.",
+      "Controlla l'ordine di grandezza del risultato: se sembra assurdo, ricontrolla i dati inseriti.",
+      "Prova a cambiare un valore alla volta per vedere quale dato influisce di più sul risultato."
+    ]
+  },
+  "description": "Calcola l'energia termica necessaria per cambiare la temperatura di una sostanza, in joule e kilojoule.",
+  "formulaText": "Energia termica Q = m × c × ΔT, dove m è la massa in kg, c è il calore specifico in J/kg°C e ΔT è la variazione di temperatura.",
+  "howItWorks": "Riscaldare una sostanza richiede energia e la quantità dipende da quanta ce n'è, di cosa è fatta e di quanto deve salire la temperatura. L'acqua richiede molta più energia del metallo per lo stesso aumento di temperatura.",
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "specificHeat",
+      "label": "Calore specifico"
+    },
+    {
+      "id": "tempChange",
+      "label": "Variazione di temperatura"
+    }
+  ],
+  "keywords": [
+    "energia termica",
+    "calore",
+    "calore specifico",
+    "temperatura",
+    "joule"
+  ],
+  "outputs": [
+    {
+      "id": "energy",
+      "label": "Energia termica"
+    },
+    {
+      "id": "energyKj",
+      "label": "Energia termica in kilojoule"
+    }
+  ],
+  "title": "Calcolatore dell'energia termica"
+}

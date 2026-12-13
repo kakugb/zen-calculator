@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een gebeurtenis komt 12 keer voor op 50 waarnemingen. Het aandeel is 12 gedeeld door 50, dat is 0.24. De relatieve frequentie is 0.24 × 100, dat is 24.00%. De andere gebeurtenissen samen vormen de resterende 76%.",
+        "title": "Voorbeeld 1 — Frequentie 12 van 50 waarnemingen"
+      },
+      {
+        "text": "Een gebeurtenis komt 18 keer voor op 40 waarnemingen. Het aandeel is 18 gedeeld door 40, dat is 0.45. De relatieve frequentie is 0.45 × 100, dat is 45.00%. Bijna de helft van de waarnemingen is deze gebeurtenis.",
+        "title": "Voorbeeld 2 — Frequentie 18 van 40 waarnemingen"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hoe meer gegevens u heeft, hoe stabieler het resultaat: met weinig waarden kan één uitschieter alles veranderen. Voor een gemiddelde zijn een stuk of tien waarden een goed startpunt, terwijl foutmarges en intervallen grotere steekproeven vragen.",
+        "question": "Hoeveel gegevens heb ik nodig?"
+      },
+      {
+        "answer": "Controleer eerst of het geen typefouten of meetfouten zijn. Als het echte maar extreme waarden zijn, overweeg dan of u ze houdt of weglaat, en leg de keuze uit: gegevens verbergen zonder reden vertekent het resultaat.",
+        "question": "Wat doe ik met uitschieters?"
+      },
+      {
+        "answer": "Het gemiddelde telt alle waarden op en deelt door het aantal, terwijl de mediaan de middelste waarde is van de gesorteerde lijst. Bij sterk verspreide gegevens beschrijft de mediaan het typische geval beter, omdat extreme waarden hem niet meetrekken.",
+        "question": "Wat is het verschil tussen gemiddelde en mediaan?"
+      },
+      {
+        "answer": "Het resultaat is exact voor de ingevoerde gegevens, maar de betrouwbaarheid hangt af van hoe de gegevens zijn verzameld. Een kleine of niet-representatieve steekproef geeft precieze maar misleidende cijfers: de kwaliteit van de gegevens telt even zwaar als de berekening.",
+        "question": "Is het resultaat betrouwbaar?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Relatieve frequentie = frequentie / totaal × 100. Aandeel = frequentie / totaal. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Getallen voert u in, gescheiden door komma's, zonder eenheden en zonder tekst, want de calculator leest ze als een lijst met waarden. Het gemiddelde krijgt u door de som te delen door het aantal, terwijl de standaardfout en de foutmarge ook afhangen van hoeveel waarden er zijn en hoe verspreid ze liggen. Met weinig gegevens zijn de resultaten minder stabiel, dus verzamel meer waarnemingen als dat kan."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Frequentie in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Totaal aantal waarnemingen zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de relatieve frequentie is een berekening die een lijst met getallen omzet in een duidelijk antwoord, maar handmatig doen is traag en foutgevoelig. Deze tool verwerkt uw gegevens in enkele seconden en toont het resultaat samen met de ondersteunende waarden. Het is handig voor huiswerk, enquêtes, onderzoek en iedereen die wil begrijpen wat de verzamelde cijfers echt zeggen.",
+      "De calculator toont het hoofdresultaat samen met de ondersteunende waarden, zoals het aantal en het gemiddelde, zodat u kunt controleren of de gegevens correct zijn gelezen. De resultaten hangen volledig af van de ingevoerde getallen: één verkeerde waarde of een ontbrekend gegeven kan alles veranderen. Controleer de lijst voordat u op het resultaat vertrouwt, zeker als er veel gegevens zijn."
+    ],
+    "tips": [
+      "Controleer de lijst met gegevens voordat u rekent: één ontbrekende of verkeerde waarde verandert alles.",
+      "Verzamel bij weinig gegevens eerst wat extra waarnemingen voordat u conclusies trekt.",
+      "Vermeld altijd ook het aantal samen met het resultaat: het zegt hoe solide het getal is."
+    ]
+  },
+  "description": "Vind de relatieve frequentie van een gebeurtenis als percentage en als aandeel, op basis van de frequentie en het totaal.",
+  "formulaText": "Relatieve frequentie = frequentie / totaal × 100. Aandeel = frequentie / totaal.",
+  "howItWorks": "Relatieve frequentie is hoe vaak iets gebeurt, uitgedrukt als aandeel van alle waarnemingen. Deel de frequentie door het totaal om het aandeel te krijgen en vermenigvuldig met 100 om het percentage te krijgen.",
+  "inputs": [
+    {
+      "id": "frequency",
+      "label": "Frequentie"
+    },
+    {
+      "id": "total",
+      "label": "Totaal aantal waarnemingen"
+    }
+  ],
+  "keywords": [
+    "relatieve frequentie",
+    "frequentie-calculator",
+    "aandeel",
+    "percentage",
+    "statistiek"
+  ],
+  "outputs": [
+    {
+      "id": "relativeFrequency",
+      "label": "Relatieve frequentie"
+    },
+    {
+      "id": "proportion",
+      "label": "Aandeel"
+    }
+  ],
+  "title": "Relatieve-frequentie-calculator"
+}

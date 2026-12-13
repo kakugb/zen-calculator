@@ -1,0 +1,78 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een ellips heeft een halve lange as van 5 en een halve korte as van 3. De oppervlakte is π × 5 × 3, dat is 15 × 3.14159, wat 47.12 geeft. Als de maten in centimeters zijn, is de oppervlakte 47.12 vierkante centimeter.",
+        "title": "Voorbeeld 1 — Halve assen 5 en 3"
+      },
+      {
+        "text": "Een ellips heeft een halve lange as van 10 en een halve korte as van 4. De oppervlakte is π × 10 × 4, dat is 40 × 3.14159, wat 125.66 geeft. Het verdubbelen van de halve lange as verdubbelt de oppervlakte, omdat de oppervlakte evenredig groeit met beide halve assen.",
+        "title": "Voorbeeld 2 — Halve assen 10 en 4"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "U kunt elke eenheid gebruiken, zolang het voor alle maten dezelfde is: centimeter, meter, inch of een andere. Het resultaat wordt uitgedrukt in vierkante eenheden voor oppervlakten en kubieke eenheden voor volumes, passend bij de eenheid die u heeft gekozen.",
+        "question": "Welke eenheden moet ik gebruiken?"
+      },
+      {
+        "answer": "Ja, voor het gebruikte geometrische model: de formule is exact en de calculator gebruikt pi met vijf decimalen. In de werkelijkheid hebben metingen altijd een kleine fout, dus het resultaat is zo nauwkeurig als de maten die u invoert.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Voor veel figuren verandert het verwisselen van twee maten het resultaat niet, omdat de formule ze met elkaar vermenigvuldigt. Voor andere, zoals driehoeken met verschillende zijden, maakt de volgorde niet uit maar de waarden wel: voer elke maat altijd in het juiste veld in.",
+        "question": "Wat gebeurt er als ik twee maten verwissel?"
+      },
+      {
+        "answer": "Om materialen te schatten, oppervlakten om te schilderen, volumes om te vullen en nog veel meer. Zelfs een kleine meetfout kan het resultaat veranderen, dus meet zorgvuldig en rond naar boven af als u iets moet kopen.",
+        "question": "Waar is deze berekening in het echte leven voor nodig?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: A = π × a × b, waarbij a de halve lange as is en b de halve korte as. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Alle maten moeten dezelfde eenheid gebruiken, bijvoorbeeld centimeter, anders heeft het resultaat geen betekenis. Een oppervlakte wordt uitgedrukt in vierkante eenheden en een volume in kubieke eenheden, passend bij de gekozen eenheid. Voor figuren met hoeken voert u de hoek in graden in, zoals aangegeven, en de gebruikte waarde van pi is 3,14159."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Halve lange as (a) in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Halve korte as (b) zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de oppervlakte van de ellips is een berekening die op school, op het werk en in alledaagse projecten terugkomt, maar de formule is niet altijd eenvoudig te onthouden. Deze tool past de formule voor u toe: voer de maten in en u krijgt meteen het resultaat, met de juiste eenheden. Het is een snelle manier om een huiswerkopgave te controleren, een project voor te bereiden of een maat te verifiëren voordat u gaat zagen of bouwen.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, ook de bijbehorende waarden, zoals de omtrek of de oppervlakte van de basis. Alle resultaten gebruiken dezelfde eenheden als die u heeft ingevoerd, dus als u in centimeters meet, krijgt u vierkante of kubieke centimeters. Controleer altijd of de maten consistent zijn voordat u het resultaat in een echt project gebruikt."
+    ],
+    "tips": [
+      "Teken de figuur op papier met de maten erbij: de vorm zien helpt om te beoordelen of de getallen kloppen.",
+      "Controleer of alle maten dezelfde eenheid gebruiken voordat u rekent: dat is de meest gemaakte fout.",
+      "Als u materiaal moet kopen, rond het resultaat naar boven af en voeg een kleine marge toe."
+    ]
+  },
+  "description": "Bereken de oppervlakte van een ellips op basis van de halve lange en halve korte as met de formule A = π × a × b.",
+  "formulaText": "A = π × a × b, waarbij a de halve lange as is en b de halve korte as.",
+  "howItWorks": "De oppervlakte van een ellips is pi keer het product van de twee halve assen. Voer de langste en kortste straal van het middelpunt tot de rand in en de calculator geeft de oppervlakte in vierkante eenheden terug.",
+  "inputs": [
+    {
+      "id": "a",
+      "label": "Halve lange as (a)"
+    },
+    {
+      "id": "b",
+      "label": "Halve korte as (b)"
+    }
+  ],
+  "keywords": [
+    "ellipsoppervlakte",
+    "ellips-calculator",
+    "halve assen",
+    "ellips",
+    "oppervlakte geometrie"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Oppervlakte"
+    }
+  ],
+  "title": "Ellipsoppervlakte-calculator"
+}

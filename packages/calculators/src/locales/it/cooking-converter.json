@@ -1,0 +1,136 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Una ricetta chiede 3 tazze di latte. Prima passa ai millilitri: 3 × 236.588, cioè 709.764 millilitri. Arrotondato, sono circa 710 millilitri. Tre tazze sono poco più di due terzi di litro.",
+        "title": "Esempio 1 — 3 tazze in millilitri"
+      },
+      {
+        "text": "Una ricetta chiede 2 cucchiai di olio. Prima passa ai millilitri: 2 × 14.7868, cioè 29.5736 millilitri. Poi dividi per 4.92892, cioè 6 cucchiaini. Due cucchiai sono esattamente 6 cucchiaini.",
+        "title": "Esempio 2 — 2 cucchiai in cucchiaini"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, i fattori usati sono quelli standard e il calcolo è esatto. L'unica approssimazione è l'arrotondamento finale, fatto per rendere il risultato leggibile: per l'uso quotidiano è più che sufficiente.",
+        "question": "La conversione è esatta?"
+      },
+      {
+        "answer": "Perché storicamente ogni paese ha sviluppato i propri sistemi: il sistema metrico è decimale e usato quasi ovunque, mentre quello imperiale sopravvive negli Stati Uniti e nel Regno Unito. I convertitori servono proprio a passare dall'uno all'altro senza errori.",
+        "question": "Perché esistono unità diverse per la stessa cosa?"
+      },
+      {
+        "answer": "Per la cucina e l'uso quotidiano arrotonda a uno o due decimali: la differenza è trascurabile. Per lavori tecnici o scientifici, conserva più decimali e arrotonda solo alla fine del calcolo.",
+        "question": "Cosa faccio se il risultato ha troppi decimali?"
+      },
+      {
+        "answer": "Sì, basta scambiare le unità di partenza e di arrivo. Il calcolatore usa lo stesso fattore in entrambe le direzioni, quindi il risultato è coerente in un senso e nell'altro.",
+        "question": "Posso convertire in entrambe le direzioni?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Converti tramite i millilitri: moltiplica per il fattore dell'unità di partenza, dividi per il fattore dell'unità di arrivo. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "La conversione passa per un'unità di base, come i secondi per il tempo o i millilitri per i volumi, e poi divide per il fattore dell'unità di arrivo. I fattori usati sono quelli standard, per esempio 60 secondi in un minuto e 1000 millilitri in un litro. I risultati sono arrotondati in modo sensato per l'uso quotidiano, senza decimali inutili."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Valore nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Da con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi A nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la conversione in cucina è un'operazione che serve ogni giorno, in cucina, a scuola o al lavoro, ma ricordare tutti i fattori di conversione è quasi impossibile. Questo strumento converte per te in un istante: inserisci il valore, scegli le unità e leggi il risultato. Niente tabelle da cercare e niente calcoli a mente, solo la risposta giusta quando ti serve.",
+      "Il calcolatore mostra il valore convertito e, quando utile, anche il fattore usato, così puoi verificare il calcolo a colpo d'occhio. Le conversioni usano i fattori standard più comuni, con un arrotondamento sensato per l'uso quotidiano. Per ricette, dosi o misure tecniche, controlla sempre il risultato con la bilancia o lo strumento giusto prima di procedere."
+    ],
+    "tips": [
+      "Per le ricette, pesa gli ingredienti quando puoi: il peso è più preciso del volume.",
+      "Arrotonda solo alla fine del calcolo, non nei passaggi intermedi, per non accumulare errori.",
+      "Se converti spesso le stesse unità, segna il fattore da qualche parte: ti farà risparmiare tempo."
+    ]
+  },
+  "description": "Converti le misure di cucina tra millilitri, cucchiaini, cucchiai, tazze, once fluide e litri.",
+  "formulaText": "Converti tramite i millilitri: moltiplica per il fattore dell'unità di partenza, dividi per il fattore dell'unità di arrivo.",
+  "howItWorks": "Ogni volume di cucina viene convertito prima in millilitri. Per esempio, 1 tazza = 236.588 millilitri, quindi le tazze vengono moltiplicate per 236.588 e poi divise per 4.92892 per ottenere i cucchiaini.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Valore"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Da",
+      "options": [
+        {
+          "label": "Millilitri",
+          "value": "ml"
+        },
+        {
+          "label": "Cucchiaini",
+          "value": "tsp"
+        },
+        {
+          "label": "Cucchiai",
+          "value": "tbsp"
+        },
+        {
+          "label": "Tazze",
+          "value": "cup"
+        },
+        {
+          "label": "Once fluide",
+          "value": "floz"
+        },
+        {
+          "label": "Litri",
+          "value": "L"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "A",
+      "options": [
+        {
+          "label": "Millilitri",
+          "value": "ml"
+        },
+        {
+          "label": "Cucchiaini",
+          "value": "tsp"
+        },
+        {
+          "label": "Cucchiai",
+          "value": "tbsp"
+        },
+        {
+          "label": "Tazze",
+          "value": "cup"
+        },
+        {
+          "label": "Once fluide",
+          "value": "floz"
+        },
+        {
+          "label": "Litri",
+          "value": "L"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "convertitore cucina",
+    "tazze millilitri",
+    "cucchiai",
+    "ricette",
+    "misure cucina"
+  ],
+  "title": "Convertitore di cucina",
+  "units": {
+    "L": "Litri",
+    "cup": "Tazze",
+    "floz": "Once fluide",
+    "ml": "Millilitri",
+    "tbsp": "Cucchiai",
+    "tsp": "Cucchiaini"
+  }
+}

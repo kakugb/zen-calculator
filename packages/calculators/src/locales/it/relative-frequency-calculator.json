@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un evento si verifica 12 volte su 50 osservazioni. La proporzione è 12 diviso 50, cioè 0.24. La frequenza relativa è 0.24 × 100, cioè 24.00%. Gli altri eventi insieme rappresentano il 76% restante.",
+        "title": "Esempio 1 — Frequenza 12 su 50 osservazioni"
+      },
+      {
+        "text": "Un evento si verifica 18 volte su 40 osservazioni. La proporzione è 18 diviso 40, cioè 0.45. La frequenza relativa è 0.45 × 100, cioè 45.00%. Quasi la metà delle osservazioni è questo evento.",
+        "title": "Esempio 2 — Frequenza 18 su 40 osservazioni"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Più dati hai, più il risultato è stabile: con pochi valori un singolo dato anomalo può cambiare tutto. Per una media, almeno una decina di valori è un buon punto di partenza, mentre per margini di errore e intervalli servono campioni più grandi.",
+        "question": "Quanti dati mi servono?"
+      },
+      {
+        "answer": "Prima controlla che non siano errori di battitura o di misura. Se sono valori reali ma estremi, valuta se tenerli o escluderli, e spiega la scelta: nascondere dati senza motivo distorce il risultato.",
+        "question": "Cosa faccio con i valori anomali?"
+      },
+      {
+        "answer": "La media somma tutti i valori e divide per il conteggio, mentre la mediana è il valore centrale della lista ordinata. Con dati molto sparsi la mediana descrive meglio il caso tipico, perché non viene trascinata dai valori estremi.",
+        "question": "Qual è la differenza tra media e mediana?"
+      },
+      {
+        "answer": "Il risultato è esatto per i dati inseriti, ma la sua affidabilità dipende da come i dati sono stati raccolti. Un campione piccolo o non rappresentativo dà numeri precisi ma fuorvianti: conta la qualità dei dati quanto il calcolo.",
+        "question": "Il risultato è affidabile?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Frequenza relativa = frequenza / totale × 100. Proporzione = frequenza / totale. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "I numeri vanno inseriti separati da virgole, senza unità e senza testo, perché il calcolatore li legge come una lista di valori. La media si ottiene dividendo la somma per il conteggio, mentre l'errore standard e il margine di errore dipendono anche da quanti valori ci sono e da quanto sono sparsi. Con pochi dati i risultati sono meno stabili, quindi raccogli più osservazioni quando puoi."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Frequenza nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Numero totale di osservazioni con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la frequenza relativa è un calcolo che trasforma una lista di numeri in una risposta chiara, ma farlo a mano è lento e soggetto a errori. Questo strumento elabora i tuoi dati in pochi secondi e mostra il risultato insieme ai valori di supporto. È utile per compiti, sondaggi, ricerche e per chiunque voglia capire cosa dicono davvero i numeri raccolti.",
+      "Il calcolatore mostra il risultato principale insieme ai valori di supporto, come il conteggio e la media, così puoi controllare che i dati siano stati letti correttamente. I risultati dipendono interamente dai numeri inseriti: un solo valore sbagliato o un dato mancante può cambiare tutto. Controlla la lista prima di fidarti del risultato, soprattutto se i dati sono molti."
+    ],
+    "tips": [
+      "Controlla la lista dei dati prima di calcolare: un valore mancante o sbagliato cambia tutto.",
+      "Con pochi dati, raccogli qualche osservazione in più prima di trarre conclusioni.",
+      "Riporta sempre anche il conteggio insieme al risultato: dice quanto è solido il numero."
+    ]
+  },
+  "description": "Trova la frequenza relativa di un evento come percentuale e come proporzione, dalla sua frequenza e dal totale.",
+  "formulaText": "Frequenza relativa = frequenza / totale × 100. Proporzione = frequenza / totale.",
+  "howItWorks": "La frequenza relativa è quanto spesso accade qualcosa, espressa come quota di tutte le osservazioni. Dividi la frequenza per il totale per ottenere la proporzione, poi moltiplica per 100 per ottenere la percentuale.",
+  "inputs": [
+    {
+      "id": "frequency",
+      "label": "Frequenza"
+    },
+    {
+      "id": "total",
+      "label": "Numero totale di osservazioni"
+    }
+  ],
+  "keywords": [
+    "frequenza relativa",
+    "calcolatore frequenza",
+    "proporzione",
+    "percentuale",
+    "statistica"
+  ],
+  "outputs": [
+    {
+      "id": "relativeFrequency",
+      "label": "Frequenza relativa"
+    },
+    {
+      "id": "proportion",
+      "label": "Proporzione"
+    }
+  ],
+  "title": "Calcolatore della frequenza relativa"
+}

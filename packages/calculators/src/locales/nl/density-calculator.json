@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een voorwerp heeft een massa van 500 gram en een volume van 250 kubieke centimeter. De dichtheid is 500 gedeeld door 250, dat is 2.00 gram per kubieke centimeter. Het volume in liters is 250 gedeeld door 1,000, dat is 0.25 liter. Een dichtheid van 2.00 is typisch voor veel mineralen.",
+        "title": "Voorbeeld 1 — Massa 500 g, volume 250 cm³"
+      },
+      {
+        "text": "Een voorwerp heeft een massa van 780 gram en een volume van 100 kubieke centimeter. De dichtheid is 780 gedeeld door 100, dat is 7.80 gram per kubieke centimeter, dicht bij de dichtheid van staal van ongeveer 7.85. Het volume in liters is 100 gedeeld door 1,000, dat is 0.10 liter.",
+        "title": "Voorbeeld 2 — Massa 780 g, volume 100 cm³"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gebruik de eenheden die naast elk veld staan, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd. De formule rekent eenheden niet zelf om, dus als uw gegevens in andere eenheden zijn, rekent u die eerst om.",
+        "question": "Welke eenheden moet ik gebruiken?"
+      },
+      {
+        "answer": "Het resultaat geldt voor het ideale model dat de formule beschrijft. In de werkelijkheid kunnen wrijving, luchtweerstand en andere effecten meespelen die de formule niet meeneemt, dus de werkelijke waarde kan iets afwijken.",
+        "question": "Geldt het resultaat ook in de werkelijkheid?"
+      },
+      {
+        "answer": "Sommige formules kwadrateren waarden of delen ze, dus een kleine fout in een gegeven kan een grote fout in het resultaat worden. Meet de gevoeligste waarden zorgvuldig en controleer de ingevoerde getallen twee keer.",
+        "question": "Waarom verandert het resultaat zo sterk bij kleine wijzigingen?"
+      },
+      {
+        "answer": "Ja, hij is daar ook voor bedoeld: hij toont het resultaat en de formule, zodat u het met uw eigen berekening kunt vergelijken en kunt zien waar u fout zat. Probeer het probleem eerst zelf op te lossen en gebruik de calculator daarna om te controleren.",
+        "question": "Kan ik deze calculator gebruiken voor huiswerk?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Dichtheid = massa / volume, waarbij de massa in gram is en het volume in kubieke centimeter. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Grootheden voert u in met de aangegeven eenheden, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd, want de formule rekent eenheden niet zelf om. De resultaten volgen de standaard natuurkundige wetten en gelden onder de ideale omstandigheden die de formule beschrijft. Als u met andere eenheden werkt, rekent u die eerst om."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Massa in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Volume (cm³) zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de dichtheid is een grootheid die beschrijft hoe de fysieke wereld om ons heen werkt, maar handmatig rekenen vraagt aandacht voor eenheden en machten. Deze tool past de formule voor u toe: voer de waarden in en u krijgt meteen het resultaat. Het is handig voor huiswerk, practica en iedereen die een verschijnsel beter wil begrijpen met concrete cijfers.",
+      "De calculator toont het hoofdresultaat en de bijbehorende waarden, met de standaardeenheden van de natuurkunde, zoals meters, seconden en newton. De resultaten zijn exact voor het gebruikte model, maar in de werkelijkheid kunnen wrijving, weerstand en andere effecten meespelen die de formule niet meeneemt. Lees de waarden daarom als nauwkeurige schattingen van het model, niet als directe metingen."
+    ],
+    "tips": [
+      "Schrijf altijd de eenheden naast de getallen: ze helpen u te zien of de formule goed is toegepast.",
+      "Controleer de orde van grootte van het resultaat: als het absurd lijkt, controleer dan de ingevoerde gegevens opnieuw.",
+      "Probeer één waarde tegelijk te wijzigen om te zien welk gegeven het resultaat het meest beïnvloedt."
+    ]
+  },
+  "description": "Bereken de dichtheid van een materiaal op basis van massa en volume en reken het volume om naar liters.",
+  "formulaText": "Dichtheid = massa / volume, waarbij de massa in gram is en het volume in kubieke centimeter.",
+  "howItWorks": "Dichtheid vertelt hoeveel massa er in een bepaald volume zit. Twee voorwerpen kunnen dezelfde grootte hebben maar een heel andere dichtheid: een stalen blok is veel dichter dan een houten blok van dezelfde grootte.",
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "volume",
+      "label": "Volume (cm³)"
+    }
+  ],
+  "keywords": [
+    "dichtheid",
+    "dichtheid-calculator",
+    "massa volume",
+    "materiaal",
+    "natuurkunde"
+  ],
+  "outputs": [
+    {
+      "id": "density",
+      "label": "Dichtheid"
+    },
+    {
+      "id": "volumeLiters",
+      "label": "Volume in liter"
+    }
+  ],
+  "title": "Dichtheid-calculator"
+}

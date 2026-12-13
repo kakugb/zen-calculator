@@ -1,0 +1,88 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Porti una taglia USA 10. La taglia UE è 10 + 33, cioè 43.0. Se compri scarpe europee, cerca la taglia 43. Le taglie possono variare leggermente tra marche, quindi controlla la tabella del produttore.",
+        "title": "Esempio 1 — Taglia USA 10 in UE"
+      },
+      {
+        "text": "Porti una taglia USA 8. La taglia UK è 8 − 0.5, cioè 7.5. Se compri scarpe britanniche, cerca la taglia 7.5. Le taglie UK sono circa mezza taglia sotto quelle USA.",
+        "title": "Esempio 2 — Taglia USA 8 in UK"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, i fattori usati sono quelli standard e il calcolo è esatto. L'unica approssimazione è l'arrotondamento finale, fatto per rendere il risultato leggibile: per l'uso quotidiano è più che sufficiente.",
+        "question": "La conversione è esatta?"
+      },
+      {
+        "answer": "Perché storicamente ogni paese ha sviluppato i propri sistemi: il sistema metrico è decimale e usato quasi ovunque, mentre quello imperiale sopravvive negli Stati Uniti e nel Regno Unito. I convertitori servono proprio a passare dall'uno all'altro senza errori.",
+        "question": "Perché esistono unità diverse per la stessa cosa?"
+      },
+      {
+        "answer": "Per la cucina e l'uso quotidiano arrotonda a uno o due decimali: la differenza è trascurabile. Per lavori tecnici o scientifici, conserva più decimali e arrotonda solo alla fine del calcolo.",
+        "question": "Cosa faccio se il risultato ha troppi decimali?"
+      },
+      {
+        "answer": "Sì, basta scambiare le unità di partenza e di arrivo. Il calcolatore usa lo stesso fattore in entrambe le direzioni, quindi il risultato è coerente in un senso e nell'altro.",
+        "question": "Posso convertire in entrambe le direzioni?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Taglia UE = taglia USA + 33. Taglia UK = taglia USA − 0.5. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "La conversione passa per un'unità di base, come i secondi per il tempo o i millilitri per i volumi, e poi divide per il fattore dell'unità di arrivo. I fattori usati sono quelli standard, per esempio 60 secondi in un minuto e 1000 millilitri in un litro. I risultati sono arrotondati in modo sensato per l'uso quotidiano, senza decimali inutili."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Numero di scarpa USA nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Converti in con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la conversione dei numeri di scarpa è un'operazione che serve ogni giorno, in cucina, a scuola o al lavoro, ma ricordare tutti i fattori di conversione è quasi impossibile. Questo strumento converte per te in un istante: inserisci il valore, scegli le unità e leggi il risultato. Niente tabelle da cercare e niente calcoli a mente, solo la risposta giusta quando ti serve.",
+      "Il calcolatore mostra il valore convertito e, quando utile, anche il fattore usato, così puoi verificare il calcolo a colpo d'occhio. Le conversioni usano i fattori standard più comuni, con un arrotondamento sensato per l'uso quotidiano. Per ricette, dosi o misure tecniche, controlla sempre il risultato con la bilancia o lo strumento giusto prima di procedere."
+    ],
+    "tips": [
+      "Per le ricette, pesa gli ingredienti quando puoi: il peso è più preciso del volume.",
+      "Arrotonda solo alla fine del calcolo, non nei passaggi intermedi, per non accumulare errori.",
+      "Se converti spesso le stesse unità, segna il fattore da qualche parte: ti farà risparmiare tempo."
+    ]
+  },
+  "description": "Converti un numero di scarpa USA in taglia UE o UK all'istante.",
+  "formulaText": "Taglia UE = taglia USA + 33. Taglia UK = taglia USA − 0.5.",
+  "howItWorks": "I numeri di scarpa differiscono per paese: le taglie UE sono circa 33 più alte di quelle USA, mentre le taglie UK sono circa mezza taglia più basse. Questo convertitore applica l'approssimazione standard per entrambi i sistemi.",
+  "inputs": [
+    {
+      "id": "usSize",
+      "label": "Numero di scarpa USA"
+    },
+    {
+      "id": "target",
+      "label": "Converti in",
+      "options": [
+        {
+          "label": "UE",
+          "value": "eu"
+        },
+        {
+          "label": "UK",
+          "value": "uk"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "convertitore scarpe",
+    "numero scarpa",
+    "taglia ue",
+    "taglia uk",
+    "scarpe usa"
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Numero convertito"
+    }
+  ],
+  "title": "Convertitore di numeri di scarpa"
+}

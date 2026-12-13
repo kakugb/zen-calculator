@@ -1,0 +1,100 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Uw taille is 85 cm en uw lengte is 175 cm. Uw taille-lengteverhouding is 85 gedeeld door 175, dat is 0.49. Dat valt in de categorie Gezond, omdat het boven 0.4 en op of onder 0.5 ligt. Uw taille is net onder de helft van uw lengte, wat het doel is om na te streven.",
+        "title": "Voorbeeld 1 — Taille 85 cm, lengte 175 cm"
+      },
+      {
+        "text": "Uw taille is 95 cm en uw lengte is 170 cm. Uw taille-lengteverhouding is 95 gedeeld door 170, dat is 0.56. Dat valt in de categorie Verhoogd risico, omdat het boven 0.5 en op of onder 0.6 ligt. Een paar centimeter van uw taille verliezen zou de verhouding terugbrengen naar het gezonde bereik.",
+        "title": "Voorbeeld 2 — Taille 95 cm, lengte 170 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Nee. Het resultaat is een schatting op basis van een standaardformule en kent uw geschiedenis, medicijnen of andere aandoeningen niet. Gebruik het als een signaal om in de gaten te houden en praat met een arts als de waarde buiten de norm valt of u zorgen baart.",
+        "question": "Is het resultaat een diagnose?"
+      },
+      {
+        "answer": "Dat hangt van de waarde af: sommige controleert u om de paar maanden, andere na een verandering in uw gewoonten. Eén meting telt minder dan de trend in de tijd, dus meet onder dezelfde omstandigheden en volg de ontwikkeling in plaats van één getal na te jagen.",
+        "question": "Hoe vaak moet ik deze waarde controleren?"
+      },
+      {
+        "answer": "Raak niet in paniek door één waarde, maar zie het als een aanleiding: kijk naar gewoonten zoals voeding, beweging en slaap, en vraag professioneel advies als de waarde buiten de norm blijft. Kleine, constante veranderingen zijn meer waard dan plotselinge inspanningen.",
+        "question": "Wat moet ik doen als het resultaat buiten de norm valt?"
+      },
+      {
+        "answer": "De bereiken zijn standaarden en gelden voor de meeste volwassenen, maar ze zijn mogelijk niet van toepassing op kinderen, zwangere vrouwen, sporters of mensen met bepaalde aandoeningen. In die gevallen moeten de grenzen met hulp van een professional worden geïnterpreteerd.",
+        "question": "Gelden de bereiken voor iedereen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Taille-lengteverhouding = tailleomtrek / lengte. Beide metingen moeten dezelfde eenheid gebruiken. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden, bijvoorbeeld kilogram voor het gewicht en centimeter voor de lengte, want de formule rekent eenheden niet zelf om. De grenzen van de bereiken zijn de standaarden die in de gezondheidszorg worden gebruikt en kunnen per bron iets verschillen. Een resultaat vlak bij een grens interpreteert u voorzichtig en controleert u zo nodig met een nieuwe meting."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Tailleomtrek in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Lengte zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de taille-lengteverhouding is een getal dat veel zegt over uw lichaam en uw gewoonten, maar op zichzelf vertelt het niet het hele verhaal. Deze tool berekent het in enkele seconden uit de waarden die u invoert, zodat u kunt zien waar u staat en wat u zou kunnen verbeteren. Gebruik het als een startpunt om goed voor uzelf te zorgen, niet als een definitief oordeel over uw gezondheid.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, het bereik waarin u valt, zodat u het in één oogopslag kunt interpreteren. Onthoud dat deze tools standaardformules gebruiken en uw persoonlijke geschiedenis niet kennen: een resultaat buiten de norm is een uitnodiging om verder te kijken, geen diagnose. Bij twijfel over uw gezondheid praat u met een arts."
+    ],
+    "tips": [
+      "Meet altijd onder dezelfde omstandigheden, bijvoorbeeld 's ochtends, zodat de resultaten vergelijkbaar blijven in de tijd.",
+      "Volg de ontwikkeling over weken of maanden in plaats van u vast te bijten in één waarde: de trend telt meer dan het getal van vandaag.",
+      "Combineer dit getal met andere signalen, zoals hoe u zich voelt en hoeveel u beweegt, voor een completer beeld."
+    ]
+  },
+  "description": "Controleer uw taille-lengteverhouding, een eenvoudige maat voor buikvet en gezondheidsrisico die voor veel mensen beter werkt dan de BMI.",
+  "formulaText": "Taille-lengteverhouding = tailleomtrek / lengte. Beide metingen moeten dezelfde eenheid gebruiken.",
+  "howItWorks": "Uw taille-lengteverhouding vergelijkt uw tailleomtrek met uw lengte. Een eenvoudige regel is om uw taille onder de helft van uw lengte te houden. Buikvet is sterker verbonden met hartziekten en diabetes dan vet elders, dus deze verhouding is vaak nuttiger dan de BMI.",
+  "inputs": [
+    {
+      "id": "waist",
+      "label": "Tailleomtrek"
+    },
+    {
+      "id": "height",
+      "label": "Lengte"
+    }
+  ],
+  "keywords": [
+    "taille-lengteverhouding",
+    "taille-calculator",
+    "buikvet",
+    "gezondheidsrisico",
+    "tailleomtrek"
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Taille-lengteverhouding"
+    },
+    {
+      "bands": [
+        {
+          "label": "Laag",
+          "max": 0.4
+        },
+        {
+          "label": "Gezond",
+          "max": 0.5
+        },
+        {
+          "label": "Verhoogd risico",
+          "max": 0.6
+        },
+        {
+          "label": "Hoog risico",
+          "max": null
+        }
+      ],
+      "id": "category",
+      "label": "Categorie"
+    }
+  ],
+  "title": "Taille-lengteverhouding-calculator"
+}

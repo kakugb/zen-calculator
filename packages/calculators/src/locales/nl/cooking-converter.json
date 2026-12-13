@@ -1,0 +1,136 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een recept vraagt om 3 koppen melk. Ga eerst naar milliliters: 3 × 236.588, dat is 709.764 milliliter. Afgerond is dat ongeveer 710 milliliter. Drie koppen zijn iets meer dan twee derde liter.",
+        "title": "Voorbeeld 1 — 3 koppen naar milliliters"
+      },
+      {
+        "text": "Een recept vraagt om 2 eetlepels olie. Ga eerst naar milliliters: 2 × 14.7868, dat is 29.5736 milliliter. Deel vervolgens door 4.92892, dat is 6 theelepels. Twee eetlepels zijn precies 6 theelepels.",
+        "title": "Voorbeeld 2 — 2 eetlepels naar theelepels"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, de gebruikte factoren zijn de standaarden en de berekening is exact. De enige benadering is de uiteindelijke afronding, bedoeld om het resultaat leesbaar te maken: voor dagelijks gebruik is dat ruim voldoende.",
+        "question": "Is de omrekening exact?"
+      },
+      {
+        "answer": "Omdat elk land historisch zijn eigen systemen heeft ontwikkeld: het metrieke stelsel is decimaal en wordt bijna overal gebruikt, terwijl het imperiale stelsel in de Verenigde Staten en het Verenigd Koninkrijk voortleeft. Omrekenaars dienen juist om zonder fouten van het ene naar het andere systeem over te stappen.",
+        "question": "Waarom bestaan er verschillende eenheden voor hetzelfde?"
+      },
+      {
+        "answer": "Rond voor de keuken en dagelijks gebruik af op één of twee decimalen: het verschil is verwaarloosbaar. Voor technisch of wetenschappelijk werk bewaart u meer decimalen en rondt u pas aan het einde van de berekening af.",
+        "question": "Wat doe ik als het resultaat te veel decimalen heeft?"
+      },
+      {
+        "answer": "Ja, verwissel gewoon de begin- en doeleenheid. De calculator gebruikt in beide richtingen dezelfde factor, dus het resultaat is in beide richtingen consistent.",
+        "question": "Kan ik in beide richtingen omrekenen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Reken om via milliliters: vermenigvuldig met de factor van de broneenheid en deel door de factor van de doeleenheid. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "De omrekening gaat via een basiseenheid, zoals seconden voor tijd of milliliters voor volumes, en deelt daarna door de factor van de doeleenheid. De gebruikte factoren zijn de standaarden, bijvoorbeeld 60 seconden in een minuut en 1000 milliliter in een liter. De resultaten worden verstandig afgerond voor dagelijks gebruik, zonder onnodige decimalen."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Waarde in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Van zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Naar in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de omrekening in de keuken is een handeling die u elke dag nodig heeft, in de keuken, op school of op het werk, maar alle omrekenfactoren onthouden is bijna onmogelijk. Deze tool rekent in een oogwenk voor u om: voer de waarde in, kies de eenheden en lees het resultaat af. Geen tabellen om op te zoeken en geen hoofdrekenen, gewoon het juiste antwoord wanneer u het nodig heeft.",
+      "De calculator toont de omgezette waarde en, waar nuttig, ook de gebruikte factor, zodat u de berekening in één oogopslag kunt verifiëren. De omrekeningen gebruiken de meest gangbare standaardfactoren, met een verstandige afronding voor dagelijks gebruik. Voor recepten, doseringen of technische maten controleert u het resultaat altijd met een weegschaal of het juiste gereedschap voordat u verdergaat."
+    ],
+    "tips": [
+      "Weeg ingrediënten voor recepten als dat kan: gewicht is nauwkeuriger dan volume.",
+      "Rond pas aan het einde van de berekening af, niet in de tussenstappen, om geen fouten op te stapelen.",
+      "Als u dezelfde eenheden vaak omrekent, noteer de factor ergens: het bespaart u tijd."
+    ]
+  },
+  "description": "Reken kookmaten om tussen milliliters, theelepels, eetlepels, koppen, fluid ounces en liters.",
+  "formulaText": "Reken om via milliliters: vermenigvuldig met de factor van de broneenheid en deel door de factor van de doeleenheid.",
+  "howItWorks": "Elk kookvolume wordt eerst omgerekend naar milliliters. Bijvoorbeeld: 1 kop = 236.588 milliliter, dus koppen worden vermenigvuldigd met 236.588 en vervolgens gedeeld door 4.92892 om theelepels te krijgen.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Waarde"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Van",
+      "options": [
+        {
+          "label": "Milliliters",
+          "value": "ml"
+        },
+        {
+          "label": "Theelepels",
+          "value": "tsp"
+        },
+        {
+          "label": "Eetlepels",
+          "value": "tbsp"
+        },
+        {
+          "label": "Kopjes",
+          "value": "cup"
+        },
+        {
+          "label": "Vloeibare ounces",
+          "value": "floz"
+        },
+        {
+          "label": "Liters",
+          "value": "L"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Naar",
+      "options": [
+        {
+          "label": "Milliliters",
+          "value": "ml"
+        },
+        {
+          "label": "Theelepels",
+          "value": "tsp"
+        },
+        {
+          "label": "Eetlepels",
+          "value": "tbsp"
+        },
+        {
+          "label": "Kopjes",
+          "value": "cup"
+        },
+        {
+          "label": "Vloeibare ounces",
+          "value": "floz"
+        },
+        {
+          "label": "Liters",
+          "value": "L"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "kookconverter",
+    "koppen milliliters",
+    "eetlepels",
+    "recepten",
+    "kookmaten"
+  ],
+  "title": "Kookconverter",
+  "units": {
+    "L": "Liters",
+    "cup": "Kopjes",
+    "floz": "Vloeibare ounces",
+    "ml": "Milliliters",
+    "tbsp": "Eetlepels",
+    "tsp": "Theelepels"
+  }
+}

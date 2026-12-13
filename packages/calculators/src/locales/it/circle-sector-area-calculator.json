@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un settore ha raggio 6 e angolo al centro 90 gradi. La frazione è 90 diviso 360, cioè 0.25. L'area è 0.25 × π × 36, cioè 28.27. La lunghezza dell'arco è 0.25 × 2 × π × 6, cioè 9.42. Un angolo di 90 gradi è esattamente un quarto di cerchio.",
+        "title": "Esempio 1 — Raggio 6, angolo 90°"
+      },
+      {
+        "text": "Un settore ha raggio 10 e angolo al centro 120 gradi. La frazione è 120 diviso 360, cioè 0.3333. L'area è 0.3333 × π × 100, cioè 104.72. La lunghezza dell'arco è 0.3333 × 2 × π × 10, cioè 20.94. Un angolo di 120 gradi è esattamente un terzo di cerchio.",
+        "title": "Esempio 2 — Raggio 10, angolo 120°"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Puoi usare qualsiasi unità, purché sia la stessa per tutte le misure: centimetri, metri, pollici o altro. Il risultato sarà espresso in unità quadrate per le aree e cubiche per i volumi, coerenti con l'unità che hai scelto.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Sì, per il modello geometrico usato: la formula è esatta e il calcolatore usa pi greco con cinque decimali. Nella realtà le misure hanno sempre un piccolo errore, quindi il risultato è preciso quanto le misure che inserisci.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Per molte figure scambiare due misure non cambia il risultato, perché la formula le moltiplica tra loro. Per altre, come i triangoli con i lati diversi, l'ordine non conta ma i valori sì: inserisci sempre ogni misura nel campo giusto.",
+        "question": "Cosa succede se scambio due misure?"
+      },
+      {
+        "answer": "Serve per stimare materiali, superfici da dipingere, volumi da riempire e molto altro. Anche un piccolo errore di misura può cambiare il risultato, quindi misura con cura e arrotonda per eccesso quando devi comprare qualcosa.",
+        "question": "A cosa serve questo calcolo nella vita reale?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: A = (angolo / 360) × π × r² e L = (angolo / 360) × 2 × π × r, dove l'angolo è in gradi. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure devono usare tutte la stessa unità, per esempio centimetri, altrimenti il risultato non ha senso. L'area si esprime in unità quadrate e il volume in unità cubiche, coerenti con l'unità scelta. Per figure con angoli, l'angolo va inserito in gradi, come indicato, e il valore di pi greco usato è 3,14159."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Raggio nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Angolo al centro con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'area del settore circolare è un calcolo che torna utile a scuola, al lavoro e nei progetti di tutti i giorni, ma la formula non è sempre immediata da ricordare. Questo strumento applica la formula per te: inserisci le misure e ottieni subito il risultato, con le unità giuste. È un modo rapido per controllare un compito, preparare un progetto o verificare una misura prima di tagliare o costruire.",
+      "Il calcolatore mostra il risultato principale e, quando utile, anche i valori collegati, come il perimetro o l'area di base. Tutti i risultati usano le stesse unità che hai inserito, quindi se misuri in centimetri ottieni centimetri quadrati o cubi. Controlla sempre che le misure siano coerenti prima di usare il risultato in un progetto reale."
+    ],
+    "tips": [
+      "Disegna la figura su un foglio con le misure: vedere la forma aiuta a capire se i numeri hanno senso.",
+      "Controlla che tutte le misure usino la stessa unità prima di calcolare: è l'errore più comune.",
+      "Se devi comprare materiale, arrotonda il risultato per eccesso e aggiungi un piccolo margine."
+    ]
+  },
+  "description": "Calcola l'area e la lunghezza dell'arco di un settore circolare dal raggio e dall'angolo al centro in gradi.",
+  "formulaText": "A = (angolo / 360) × π × r² e L = (angolo / 360) × 2 × π × r, dove l'angolo è in gradi.",
+  "howItWorks": "Un settore è una frazione di un cerchio intero, pari al suo angolo al centro diviso per 360. La stessa frazione dell'area del cerchio è l'area del settore e la stessa frazione della circonferenza è la lunghezza dell'arco.",
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Raggio"
+    },
+    {
+      "id": "angle",
+      "label": "Angolo al centro"
+    }
+  ],
+  "keywords": [
+    "settore circolare",
+    "calcolatore settore",
+    "lunghezza arco",
+    "angolo al centro",
+    "cerchio"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Area del settore"
+    },
+    {
+      "id": "arcLength",
+      "label": "Lunghezza dell'arco"
+    }
+  ],
+  "title": "Calcolatore dell'area del settore circolare"
+}

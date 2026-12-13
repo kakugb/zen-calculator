@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een golf reist met 340 meter per seconde met een golflengte van 0.77 meter. De frequentie is 340 gedeeld door 0.77, dat is 441.56 hertz. De periode is 1 gedeeld door 441.56, dat is 0.0023 seconden. Dit ligt dicht bij de toon A van 440 Hz.",
+        "title": "Voorbeeld 1 — Snelheid 340 m/s, golflengte 0,77 m"
+      },
+      {
+        "text": "Een golf reist met 300 meter per seconde met een golflengte van 1.5 meter. De frequentie is 300 gedeeld door 1.5, dat is 200.00 hertz. De periode is 1 gedeeld door 200, dat is 0.0050 seconden. Het verdubbelen van de golflengte halveert de frequentie bij dezelfde snelheid.",
+        "title": "Voorbeeld 2 — Snelheid 300 m/s, golflengte 1,5 m"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gebruik de eenheden die naast elk veld staan, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd. De formule rekent eenheden niet zelf om, dus als uw gegevens in andere eenheden zijn, rekent u die eerst om.",
+        "question": "Welke eenheden moet ik gebruiken?"
+      },
+      {
+        "answer": "Het resultaat geldt voor het ideale model dat de formule beschrijft. In de werkelijkheid kunnen wrijving, luchtweerstand en andere effecten meespelen die de formule niet meeneemt, dus de werkelijke waarde kan iets afwijken.",
+        "question": "Geldt het resultaat ook in de werkelijkheid?"
+      },
+      {
+        "answer": "Sommige formules kwadrateren waarden of delen ze, dus een kleine fout in een gegeven kan een grote fout in het resultaat worden. Meet de gevoeligste waarden zorgvuldig en controleer de ingevoerde getallen twee keer.",
+        "question": "Waarom verandert het resultaat zo sterk bij kleine wijzigingen?"
+      },
+      {
+        "answer": "Ja, hij is daar ook voor bedoeld: hij toont het resultaat en de formule, zodat u het met uw eigen berekening kunt vergelijken en kunt zien waar u fout zat. Probeer het probleem eerst zelf op te lossen en gebruik de calculator daarna om te controleren.",
+        "question": "Kan ik deze calculator gebruiken voor huiswerk?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Frequentie = golfsnelheid / golflengte, waarbij de snelheid in m/s is en de golflengte in meter. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Grootheden voert u in met de aangegeven eenheden, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd, want de formule rekent eenheden niet zelf om. De resultaten volgen de standaard natuurkundige wetten en gelden onder de ideale omstandigheden die de formule beschrijft. Als u met andere eenheden werkt, rekent u die eerst om."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Golfsnelheid in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Golflengte zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de frequentie is een grootheid die beschrijft hoe de fysieke wereld om ons heen werkt, maar handmatig rekenen vraagt aandacht voor eenheden en machten. Deze tool past de formule voor u toe: voer de waarden in en u krijgt meteen het resultaat. Het is handig voor huiswerk, practica en iedereen die een verschijnsel beter wil begrijpen met concrete cijfers.",
+      "De calculator toont het hoofdresultaat en de bijbehorende waarden, met de standaardeenheden van de natuurkunde, zoals meters, seconden en newton. De resultaten zijn exact voor het gebruikte model, maar in de werkelijkheid kunnen wrijving, weerstand en andere effecten meespelen die de formule niet meeneemt. Lees de waarden daarom als nauwkeurige schattingen van het model, niet als directe metingen."
+    ],
+    "tips": [
+      "Schrijf altijd de eenheden naast de getallen: ze helpen u te zien of de formule goed is toegepast.",
+      "Controleer de orde van grootte van het resultaat: als het absurd lijkt, controleer dan de ingevoerde gegevens opnieuw.",
+      "Probeer één waarde tegelijk te wijzigen om te zien welk gegeven het resultaat het meest beïnvloedt."
+    ]
+  },
+  "description": "Bereken de frequentie van een golf op basis van snelheid en golflengte, plus de golfperiode.",
+  "formulaText": "Frequentie = golfsnelheid / golflengte, waarbij de snelheid in m/s is en de golflengte in meter.",
+  "howItWorks": "Frequentie telt hoeveel golfcycli er elke seconde een punt passeren. Met de golfsnelheid en de lengte van één golf vindt deze calculator hoeveel golven er in elke seconde reizen passen.",
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Golfsnelheid"
+    },
+    {
+      "id": "wavelength",
+      "label": "Golflengte"
+    }
+  ],
+  "keywords": [
+    "frequentie",
+    "frequentie-calculator",
+    "golflengte",
+    "golven",
+    "natuurkunde"
+  ],
+  "outputs": [
+    {
+      "id": "frequency",
+      "label": "Frequentie"
+    },
+    {
+      "id": "period",
+      "label": "Periode"
+    }
+  ],
+  "title": "Frequentie-calculator"
+}

@@ -1,0 +1,100 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "La tua vita è 85 cm e la tua altezza è 175 cm. Il rapporto vita-altezza è 85 diviso 175, cioè 0.49. È nella fascia Sano, perché è sopra 0.4 e pari o inferiore a 0.5. La tua vita è appena sotto la metà della tua altezza, che è l'obiettivo da raggiungere.",
+        "title": "Esempio 1 — Vita 85 cm, altezza 175 cm"
+      },
+      {
+        "text": "La tua vita è 95 cm e la tua altezza è 170 cm. Il rapporto vita-altezza è 95 diviso 170, cioè 0.56. È nella fascia Rischio aumentato, perché è sopra 0.5 e pari o inferiore a 0.6. Perdere qualche centimetro di vita riporterebbe il rapporto verso l'intervallo sano.",
+        "title": "Esempio 2 — Vita 95 cm, altezza 170 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "No. Il risultato è una stima basata su una formula standard e non conosce la tua storia, i tuoi farmaci o altre condizioni. Usalo come un segnale da tenere d'occhio e, se il valore è fuori dalla norma o ti preoccupa, parlane con un medico.",
+        "question": "Il risultato è una diagnosi?"
+      },
+      {
+        "answer": "Dipende dal valore: alcuni si controllano ogni pochi mesi, altri dopo un cambiamento di abitudini. Una singola misura conta meno dell'andamento nel tempo, quindi misura nelle stesse condizioni e segui il trend invece di inseguire un singolo numero.",
+        "question": "Quanto spesso dovrei controllare questo valore?"
+      },
+      {
+        "answer": "Non allarmarti per un singolo valore, ma prendilo come uno spunto: rivedi abitudini come alimentazione, movimento e sonno, e se il valore resta fuori dalla norma, chiedi un parere professionale. Piccoli cambiamenti costanti valgono più di sforzi improvvisi.",
+        "question": "Cosa devo fare se il risultato è fuori dalla norma?"
+      },
+      {
+        "answer": "Le fasce sono standard e valgono per la maggior parte degli adulti, ma possono non applicarsi a bambini, donne in gravidanza, atleti o persone con condizioni particolari. In quei casi i limiti vanno interpretati con l'aiuto di un professionista.",
+        "question": "Le fasce valgono per tutti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Rapporto vita-altezza = circonferenza vita / altezza. Entrambe le misure devono usare la stessa unità. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate, per esempio chilogrammi per il peso e centimetri per l'altezza, perché la formula non converte le unità da sola. I limiti delle fasce sono quelli standard usati in ambito sanitario e possono variare leggermente tra le fonti. Un risultato vicino a un limite va interpretato con prudenza e, se serve, ricontrollato con una nuova misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Circonferenza vita nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Altezza con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il rapporto vita-altezza è un numero che dice molto sul tuo corpo e sulle tue abitudini, ma da solo non racconta tutta la storia. Questo strumento lo calcola per te in pochi secondi dai valori che inserisci, così puoi vedere dove ti trovi e cosa potresti migliorare. Usalo come un punto di partenza per prenderti cura di te, non come un giudizio definitivo sulla tua salute.",
+      "Il calcolatore mostra il risultato principale e, quando utile, la fascia in cui rientri, così puoi interpretarlo a colpo d'occhio. Ricorda che questi strumenti usano formule standard e non conoscono la tua storia personale: un risultato fuori dalla norma è un invito ad approfondire, non una diagnosi. Per dubbi sulla salute, parlane con un medico."
+    ],
+    "tips": [
+      "Misura sempre nelle stesse condizioni, per esempio al mattino, per rendere i risultati confrontabili nel tempo.",
+      "Segui l'andamento per settimane o mesi invece di fissarti su un singolo valore: il trend conta più del numero di oggi.",
+      "Abbina questo numero ad altri segnali, come come ti senti e quanto ti muovi, per un quadro più completo."
+    ]
+  },
+  "description": "Controlla il tuo rapporto vita-altezza, una semplice misura del grasso addominale e del rischio per la salute che per molti funziona meglio del BMI.",
+  "formulaText": "Rapporto vita-altezza = circonferenza vita / altezza. Entrambe le misure devono usare la stessa unità.",
+  "howItWorks": "Il rapporto vita-altezza confronta la circonferenza della vita con l'altezza. Una regola semplice è tenere la vita a meno della metà dell'altezza. Il grasso addominale è più strettamente legato a malattie cardiache e diabete rispetto al grasso altrove, quindi questo rapporto è spesso più utile del BMI.",
+  "inputs": [
+    {
+      "id": "waist",
+      "label": "Circonferenza vita"
+    },
+    {
+      "id": "height",
+      "label": "Altezza"
+    }
+  ],
+  "keywords": [
+    "rapporto vita altezza",
+    "calcolatore vita",
+    "grasso addominale",
+    "rischio salute",
+    "circonferenza vita"
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Rapporto vita-altezza"
+    },
+    {
+      "bands": [
+        {
+          "label": "Basso",
+          "max": 0.4
+        },
+        {
+          "label": "Sano",
+          "max": 0.5
+        },
+        {
+          "label": "Rischio aumentato",
+          "max": 0.6
+        },
+        {
+          "label": "Rischio alto",
+          "max": null
+        }
+      ],
+      "id": "category",
+      "label": "Categoria"
+    }
+  ],
+  "title": "Calcolatore del rapporto vita-altezza"
+}

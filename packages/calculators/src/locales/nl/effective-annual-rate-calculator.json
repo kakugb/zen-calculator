@@ -1,0 +1,104 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een spaarrekening biedt een nominale rente van 8% met maandelijkse rente. De effectieve jaarrente is 8.30%, omdat de rente van elke maand in de volgende maanden rente oplevert. Een belegging van $10,000 groeit in één jaar met $830.00, tot $10,830.00. De extra 0.30% boven de nominale rente is de rente die op rente wordt verdiend.",
+        "title": "Voorbeeld 1 — Nominale rente 8%, maandelijkse rente"
+      },
+      {
+        "text": "Een obligatie biedt een nominale rente van 6% met driemaandelijkse rente. De effectieve jaarrente is 6.14%, uit (1 + 0.06 / 4)^4 − 1. Een belegging van $10,000 groeit in één jaar met $614.00, tot $10,614.00. Driemaandelijkse rente voegt 0.14% toe boven de nominale rente, minder dan maandelijkse rente zou toevoegen, omdat de rente maar vier keer per jaar aan het saldo wordt toegevoegd.",
+        "title": "Voorbeeld 2 — Nominale rente 6%, driemaandelijkse rente"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Het resultaat is exact voor de waarden die u invoert en de gebruikte formule, maar het blijft een schatting: werkelijke tarieven, kosten, belastingen en marktomstandigheden kunnen het uiteindelijke getal veranderen. Gebruik het om te plannen en te vergelijken, en controleer de werkelijke voorwaarden voordat u iets ondertekent.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Ja, als startpunt. U krijgt een duidelijk beeld van de cijfers en u kunt betere vragen stellen aan een bank, een adviseur of uw werkgever. Voor grote bedragen vergelijkt u het resultaat altijd met een echte offerte of met een professional.",
+        "question": "Kan ik deze calculator gebruiken voor belangrijke beslissingen?"
+      },
+      {
+        "answer": "Het resultaat wordt meteen bijgewerkt en u kunt zien hoe elk gegeven het totaal beïnvloedt. Probeer één waarde tegelijk te wijzigen: zo ziet u snel of het bijvoorbeeld loont om de looptijd te verlengen, het bedrag te verhogen of een beter tarief te zoeken.",
+        "question": "Wat gebeurt er als ik een waarde wijzig?"
+      },
+      {
+        "answer": "De resultaten worden afgerond op twee decimalen, zoals gebruikelijk bij geld, om leesbaar te blijven. De afronding verandert de beslissing niet, maar als u cijfers tot op de cent nodig heeft, gebruikt u de weergegeven waarden en rekent u de laatste stap met een rekenmachine na.",
+        "question": "Waarom zijn de resultaten afgerond?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: EJR = (1 + nominale rente / n)^n − 1, waarbij n het aantal renteperioden per jaar is. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Percentages voert u in als getallen, bijvoorbeeld 5 voor 5%, en geldbedragen in de valuta die u gebruikt, want de calculator rekent geen valuta om. Rentetarieven zijn jaarlijks, tenzij anders aangegeven, en worden door 12 gedeeld als het maandtarief nodig is. Rond pas aan het einde af: tussentijds afronden verandert het totaal."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Nominale jaarrente in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Renteperiode zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de effectieve jaarrente is een keuze die jarenlang invloed heeft op uw geld, en toch zijn de cijfers erachter niet altijd eenvoudig uit het hoofd te berekenen. Deze tool doet het werk voor u: voer een paar waarden in en u krijgt meteen een duidelijk resultaat, zonder spreadsheets en zonder ingewikkelde formules. Of u nu plant, opties vergelijkt of een getal controleert, een resultaat in enkele seconden helpt u met meer zekerheid te beslissen.",
+      "De calculator toont de belangrijkste resultaten en de detailwaarden, zodat u niet alleen het eindgetal ziet, maar ook hoe u eraan komt. De resultaten zijn schattingen op basis van de waarden die u invoert: hoe nauwkeuriger de gegevens, hoe betrouwbaarder het resultaat. Voor belangrijke beslissingen, zoals een lening of een belegging, vergelijkt u het resultaat altijd met een professional of met de werkelijke voorwaarden."
+    ],
+    "tips": [
+      "Vergelijk altijd minstens twee of drie scenario's voordat u beslist: een kleine verandering in het tarief of de looptijd kan in de loop der tijd veel waard zijn.",
+      "Noteer de resultaten met de datum, zodat u ze over een paar maanden kunt vergelijken en kunt zien of de voorwaarden zijn verbeterd.",
+      "Als een getal u verrast, controleer dan de ingevoerde gegevens: een maandtarief dat voor een jaartarief wordt aangezien, is de meest gemaakte fout."
+    ]
+  },
+  "description": "Reken een nominale rente om naar de werkelijke effectieve jaarrente en zie hoe de renteperiode het rendement verandert.",
+  "formulaText": "EJR = (1 + nominale rente / n)^n − 1, waarbij n het aantal renteperioden per jaar is.",
+  "howItWorks": "Een nominale rente negeert de rente-op-rente, maar rente die tijdens het jaar wordt verdiend, levert zelf ook rente op. De effectieve jaarrente telt die rente op rente mee, dus het is de werkelijke jaarrente die u verdient of betaalt.",
+  "inputs": [
+    {
+      "id": "nominalRate",
+      "label": "Nominale jaarrente"
+    },
+    {
+      "id": "compoundsPerYear",
+      "label": "Renteperiode",
+      "options": [
+        {
+          "label": "Jaarlijks",
+          "value": 1
+        },
+        {
+          "label": "Halfjaarlijks",
+          "value": 2
+        },
+        {
+          "label": "Per kwartaal",
+          "value": 4
+        },
+        {
+          "label": "Maandelijks",
+          "value": 12
+        },
+        {
+          "label": "Dagelijks",
+          "value": 365
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "effectieve jaarrente",
+    "nominale rente",
+    "renteperiode",
+    "werkelijke rente",
+    "samengestelde rente"
+  ],
+  "outputs": [
+    {
+      "id": "ear",
+      "label": "Effectieve jaarrente"
+    },
+    {
+      "id": "growthOn10000",
+      "label": "Groei van $10.000 in één jaar"
+    }
+  ],
+  "title": "Effectieve-jaarrente-calculator"
+}

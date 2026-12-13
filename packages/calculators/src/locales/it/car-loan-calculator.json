@@ -1,0 +1,95 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Compri un'auto da $30,000 con un anticipo di $5,000, quindi l'importo del prestito è $25,000. Al 7% annuo in 5 anni, la rata mensile è $495.03. In 60 mesi paghi $29,701.80 in totale, quindi il prestito costa $4,701.80 di interessi. L'auto ti costa davvero $34,701.80 contando gli interessi.",
+        "title": "Esempio 1 — Un'auto da $30.000 in 5 anni"
+      },
+      {
+        "text": "Compri un'auto da $20,000 con un anticipo di $2,000, quindi l'importo del prestito è $18,000. Al 5% annuo in 4 anni, la rata mensile è $414.53. In 48 mesi paghi $19,897.44 in totale, quindi il prestito costa $1,897.44 di interessi. Il tasso più basso e la durata più breve tengono gli interessi molto al di sotto del primo esempio.",
+        "title": "Esempio 2 — Un'auto da $20.000 in 4 anni"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Importo del prestito = prezzo dell'auto − anticipo. Rata mensile = L × r × (1+r)^n / ((1+r)^n − 1), dove r è il tasso mensile e n è il numero di mesi. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Prezzo dell'auto nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Anticipo con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Tasso di interesse annuo nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Inserisci Durata del prestito nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 5: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il prestito auto è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Calcola la rata mensile del prestito auto, l'importo da prendere in prestito e gli interessi totali da pagare.",
+  "formulaText": "Importo del prestito = prezzo dell'auto − anticipo. Rata mensile = L × r × (1+r)^n / ((1+r)^n − 1), dove r è il tasso mensile e n è il numero di mesi.",
+  "howItWorks": "L'importo del prestito è il prezzo dell'auto meno l'anticipo. La rata mensile si calcola poi con la formula standard del prestito, distribuendo l'importo preso in prestito e i suoi interessi in modo uniforme sulla durata del prestito.",
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Prezzo dell'auto"
+    },
+    {
+      "id": "downPayment",
+      "label": "Anticipo"
+    },
+    {
+      "id": "rate",
+      "label": "Tasso di interesse annuo"
+    },
+    {
+      "id": "years",
+      "label": "Durata del prestito"
+    }
+  ],
+  "keywords": [
+    "prestito auto",
+    "calcolatore auto",
+    "rata mensile",
+    "anticipo auto",
+    "interessi prestito"
+  ],
+  "outputs": [
+    {
+      "id": "loanAmount",
+      "label": "Importo del prestito"
+    },
+    {
+      "id": "emi",
+      "label": "Rata mensile"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Interessi totali"
+    }
+  ],
+  "title": "Calcolatore del prestito auto"
+}

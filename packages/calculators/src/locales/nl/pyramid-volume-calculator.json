@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een piramide heeft een basis van 6 bij 4 en een verticale hoogte van 9. De oppervlakte van de basis is 6 × 4, dat is 24. Het volume is 24 × 9 gedeeld door 3, dat is 72. De piramide neemt een derde in van het volume van de doos van 6 × 4 × 9.",
+        "title": "Voorbeeld 1 — Basis 6 × 4, hoogte 9"
+      },
+      {
+        "text": "Een piramide heeft een basis van 5 bij 5 en een verticale hoogte van 12. De oppervlakte van de basis is 5 × 5, dat is 25. Het volume is 25 × 12 gedeeld door 3, dat is 100. Een vierkante basis maakt de berekening eenvoudig, maar de regel van een derde geldt voor elke piramide.",
+        "title": "Voorbeeld 2 — Basis 5 × 5, hoogte 12"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "U kunt elke eenheid gebruiken, zolang het voor alle maten dezelfde is: centimeter, meter, inch of een andere. Het resultaat wordt uitgedrukt in vierkante eenheden voor oppervlakten en kubieke eenheden voor volumes, passend bij de eenheid die u heeft gekozen.",
+        "question": "Welke eenheden moet ik gebruiken?"
+      },
+      {
+        "answer": "Ja, voor het gebruikte geometrische model: de formule is exact en de calculator gebruikt pi met vijf decimalen. In de werkelijkheid hebben metingen altijd een kleine fout, dus het resultaat is zo nauwkeurig als de maten die u invoert.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Voor veel figuren verandert het verwisselen van twee maten het resultaat niet, omdat de formule ze met elkaar vermenigvuldigt. Voor andere, zoals driehoeken met verschillende zijden, maakt de volgorde niet uit maar de waarden wel: voer elke maat altijd in het juiste veld in.",
+        "question": "Wat gebeurt er als ik twee maten verwissel?"
+      },
+      {
+        "answer": "Om materialen te schatten, oppervlakten om te schilderen, volumes om te vullen en nog veel meer. Zelfs een kleine meetfout kan het resultaat veranderen, dus meet zorgvuldig en rond naar boven af als u iets moet kopen.",
+        "question": "Waar is deze berekening in het echte leven voor nodig?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: V = (lengte × breedte × hoogte) / 3, waarbij de hoogte de verticale hoogte is van de basis tot de top. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Alle maten moeten dezelfde eenheid gebruiken, bijvoorbeeld centimeter, anders heeft het resultaat geen betekenis. Een oppervlakte wordt uitgedrukt in vierkante eenheden en een volume in kubieke eenheden, passend bij de gekozen eenheid. Voor figuren met hoeken voert u de hoek in graden in, zoals aangegeven, en de gebruikte waarde van pi is 3,14159."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Lengte van de basis in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Breedte van de basis zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Verticale hoogte in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "het volume van de piramide is een berekening die op school, op het werk en in alledaagse projecten terugkomt, maar de formule is niet altijd eenvoudig te onthouden. Deze tool past de formule voor u toe: voer de maten in en u krijgt meteen het resultaat, met de juiste eenheden. Het is een snelle manier om een huiswerkopgave te controleren, een project voor te bereiden of een maat te verifiëren voordat u gaat zagen of bouwen.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, ook de bijbehorende waarden, zoals de omtrek of de oppervlakte van de basis. Alle resultaten gebruiken dezelfde eenheden als die u heeft ingevoerd, dus als u in centimeters meet, krijgt u vierkante of kubieke centimeters. Controleer altijd of de maten consistent zijn voordat u het resultaat in een echt project gebruikt."
+    ],
+    "tips": [
+      "Teken de figuur op papier met de maten erbij: de vorm zien helpt om te beoordelen of de getallen kloppen.",
+      "Controleer of alle maten dezelfde eenheid gebruiken voordat u rekent: dat is de meest gemaakte fout.",
+      "Als u materiaal moet kopen, rond het resultaat naar boven af en voeg een kleine marge toe."
+    ]
+  },
+  "description": "Bereken het volume van een rechthoekige piramide op basis van de basislengte, basisbreedte en verticale hoogte, plus de oppervlakte van de basis.",
+  "formulaText": "V = (lengte × breedte × hoogte) / 3, waarbij de hoogte de verticale hoogte is van de basis tot de top.",
+  "howItWorks": "Een piramide vult precies een derde van de doos met dezelfde basis en hoogte. Voer de basislengte, basisbreedte en verticale hoogte in om het volume en de oppervlakte van de basis te krijgen.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lengte van de basis"
+    },
+    {
+      "id": "width",
+      "label": "Breedte van de basis"
+    },
+    {
+      "id": "height",
+      "label": "Verticale hoogte"
+    }
+  ],
+  "keywords": [
+    "piramidevolume",
+    "piramide-calculator",
+    "oppervlakte basis",
+    "rechthoekige piramide",
+    "volume geometrie"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Inhoud"
+    },
+    {
+      "id": "baseArea",
+      "label": "Oppervlakte van de basis"
+    }
+  ],
+  "title": "Piramidevolume-calculator"
+}

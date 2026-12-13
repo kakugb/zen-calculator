@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "U kunt $1,500 per maand betalen, de rente is 6% en de looptijd is 30 jaar. De maximale lening is $250,187.42. Over 360 maanden betaalt u in totaal $540,000, waarvan $289,812.58 rente is. Als u ook een aanbetaling van $50,000 heeft, is het duurste huis dat u kunt kopen ongeveer $300,187.42.",
+        "title": "Voorbeeld 1 — $1.500 per maand gedurende 30 jaar"
+      },
+      {
+        "text": "U kunt $1,000 per maand betalen, de rente is 5% en de looptijd is 20 jaar. De maximale lening is $151,525.31. Over 240 maanden betaalt u in totaal $240,000, waarvan $88,474.69 rente is. De kortere looptijd en de lagere rente betekenen dat een veel kleiner deel van uw termijnen naar rente gaat dan in het eerste voorbeeld.",
+        "title": "Voorbeeld 2 — $1.000 per maand gedurende 20 jaar"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Het resultaat is exact voor de waarden die u invoert en de gebruikte formule, maar het blijft een schatting: werkelijke tarieven, kosten, belastingen en marktomstandigheden kunnen het uiteindelijke getal veranderen. Gebruik het om te plannen en te vergelijken, en controleer de werkelijke voorwaarden voordat u iets ondertekent.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Ja, als startpunt. U krijgt een duidelijk beeld van de cijfers en u kunt betere vragen stellen aan een bank, een adviseur of uw werkgever. Voor grote bedragen vergelijkt u het resultaat altijd met een echte offerte of met een professional.",
+        "question": "Kan ik deze calculator gebruiken voor belangrijke beslissingen?"
+      },
+      {
+        "answer": "Het resultaat wordt meteen bijgewerkt en u kunt zien hoe elk gegeven het totaal beïnvloedt. Probeer één waarde tegelijk te wijzigen: zo ziet u snel of het bijvoorbeeld loont om de looptijd te verlengen, het bedrag te verhogen of een beter tarief te zoeken.",
+        "question": "Wat gebeurt er als ik een waarde wijzig?"
+      },
+      {
+        "answer": "De resultaten worden afgerond op twee decimalen, zoals gebruikelijk bij geld, om leesbaar te blijven. De afronding verandert de beslissing niet, maar als u cijfers tot op de cent nodig heeft, gebruikt u de weergegeven waarden en rekent u de laatste stap met een rekenmachine na.",
+        "question": "Waarom zijn de resultaten afgerond?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Maximale lening = P × ((1+r)^n − 1) / (r × (1+r)^n), waarbij P de maandtermijn is, r het maandtarief en n het aantal maanden. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Percentages voert u in als getallen, bijvoorbeeld 5 voor 5%, en geldbedragen in de valuta die u gebruikt, want de calculator rekent geen valuta om. Rentetarieven zijn jaarlijks, tenzij anders aangegeven, en worden door 12 gedeeld als het maandtarief nodig is. Rond pas aan het einde af: tussentijds afronden verandert het totaal."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Maandbedrag dat u kunt betalen in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Jaarlijkse rente zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Looptijd van de lening in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de betaalbaarheid van de woning is een keuze die jarenlang invloed heeft op uw geld, en toch zijn de cijfers erachter niet altijd eenvoudig uit het hoofd te berekenen. Deze tool doet het werk voor u: voer een paar waarden in en u krijgt meteen een duidelijk resultaat, zonder spreadsheets en zonder ingewikkelde formules. Of u nu plant, opties vergelijkt of een getal controleert, een resultaat in enkele seconden helpt u met meer zekerheid te beslissen.",
+      "De calculator toont de belangrijkste resultaten en de detailwaarden, zodat u niet alleen het eindgetal ziet, maar ook hoe u eraan komt. De resultaten zijn schattingen op basis van de waarden die u invoert: hoe nauwkeuriger de gegevens, hoe betrouwbaarder het resultaat. Voor belangrijke beslissingen, zoals een lening of een belegging, vergelijkt u het resultaat altijd met een professional of met de werkelijke voorwaarden."
+    ],
+    "tips": [
+      "Vergelijk altijd minstens twee of drie scenario's voordat u beslist: een kleine verandering in het tarief of de looptijd kan in de loop der tijd veel waard zijn.",
+      "Noteer de resultaten met de datum, zodat u ze over een paar maanden kunt vergelijken en kunt zien of de voorwaarden zijn verbeterd.",
+      "Als een getal u verrast, controleer dan de ingevoerde gegevens: een maandtarief dat voor een jaartarief wordt aangezien, is de meest gemaakte fout."
+    ]
+  },
+  "description": "Vind de grootste hypotheek die u zich kunt veroorloven op basis van de maandtermijn die u kunt betalen, plus totaal betaald en rente.",
+  "formulaText": "Maximale lening = P × ((1+r)^n − 1) / (r × (1+r)^n), waarbij P de maandtermijn is, r het maandtarief en n het aantal maanden.",
+  "howItWorks": "Deze calculator werkt terug vanuit de maandtermijn die u zich kunt veroorloven. Met de rente en de looptijd vindt hij de grootste lening waarvan de maandtermijn gelijk is aan het ingevoerde bedrag.",
+  "inputs": [
+    {
+      "id": "monthlyPayment",
+      "label": "Maandbedrag dat u kunt betalen"
+    },
+    {
+      "id": "rate",
+      "label": "Jaarlijkse rente"
+    },
+    {
+      "id": "years",
+      "label": "Looptijd van de lening"
+    }
+  ],
+  "keywords": [
+    "betaalbaarheid woning",
+    "hypotheek-calculator",
+    "maximale lening",
+    "maandtermijn",
+    "huis kopen"
+  ],
+  "outputs": [
+    {
+      "id": "maxLoan",
+      "label": "Maximaal leenbedrag"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Totaal betaald over de looptijd"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Totale rente"
+    }
+  ],
+  "title": "Betaalbaarheid-woning-calculator"
+}

@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Ti servono 8 ore di sonno a notte ma ne dormi solo 6.5 per cinque notti di fila. Il debito per notte è 8 meno 6.5, cioè 1.5 ore. In cinque notti si accumula un debito totale di 7.5 ore. Con un'ora extra di sonno a notte, servirebbero circa 7.5 notti per recuperare del tutto.",
+        "title": "Esempio 1 — Cinque notti corte da 6,5 ore"
+      },
+      {
+        "text": "Ti servono 7.5 ore a notte e dormi 7 ore per tre notti. Il debito per notte è 7.5 meno 7, cioè 0.5 ore. In tre notti il debito totale è 1.5 ore, quindi circa 1.5 notti con un'ora extra di sonno lo ripagherebbero. Le piccole carenze notturne si accumulano in fretta, ma si ripagano anche in fretta.",
+        "title": "Esempio 2 — Tre notti con solo mezz'ora in meno"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "No. Il risultato è una stima basata su una formula standard e non conosce la tua storia, i tuoi farmaci o altre condizioni. Usalo come un segnale da tenere d'occhio e, se il valore è fuori dalla norma o ti preoccupa, parlane con un medico.",
+        "question": "Il risultato è una diagnosi?"
+      },
+      {
+        "answer": "Dipende dal valore: alcuni si controllano ogni pochi mesi, altri dopo un cambiamento di abitudini. Una singola misura conta meno dell'andamento nel tempo, quindi misura nelle stesse condizioni e segui il trend invece di inseguire un singolo numero.",
+        "question": "Quanto spesso dovrei controllare questo valore?"
+      },
+      {
+        "answer": "Non allarmarti per un singolo valore, ma prendilo come uno spunto: rivedi abitudini come alimentazione, movimento e sonno, e se il valore resta fuori dalla norma, chiedi un parere professionale. Piccoli cambiamenti costanti valgono più di sforzi improvvisi.",
+        "question": "Cosa devo fare se il risultato è fuori dalla norma?"
+      },
+      {
+        "answer": "Le fasce sono standard e valgono per la maggior parte degli adulti, ma possono non applicarsi a bambini, donne in gravidanza, atleti o persone con condizioni particolari. In quei casi i limiti vanno interpretati con l'aiuto di un professionista.",
+        "question": "Le fasce valgono per tutti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Debito di sonno per notte = ore di sonno necessarie − ore di sonno effettive (mai sotto zero). Debito totale = debito per notte × numero di notti corte. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate, per esempio chilogrammi per il peso e centimetri per l'altezza, perché la formula non converte le unità da sola. I limiti delle fasce sono quelli standard usati in ambito sanitario e possono variare leggermente tra le fonti. Un risultato vicino a un limite va interpretato con prudenza e, se serve, ricontrollato con una nuova misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Sonno necessario per notte nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Sonno effettivo per notte con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Numero di notti corte nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il debito di sonno è un numero che dice molto sul tuo corpo e sulle tue abitudini, ma da solo non racconta tutta la storia. Questo strumento lo calcola per te in pochi secondi dai valori che inserisci, così puoi vedere dove ti trovi e cosa potresti migliorare. Usalo come un punto di partenza per prenderti cura di te, non come un giudizio definitivo sulla tua salute.",
+      "Il calcolatore mostra il risultato principale e, quando utile, la fascia in cui rientri, così puoi interpretarlo a colpo d'occhio. Ricorda che questi strumenti usano formule standard e non conoscono la tua storia personale: un risultato fuori dalla norma è un invito ad approfondire, non una diagnosi. Per dubbi sulla salute, parlane con un medico."
+    ],
+    "tips": [
+      "Misura sempre nelle stesse condizioni, per esempio al mattino, per rendere i risultati confrontabili nel tempo.",
+      "Segui l'andamento per settimane o mesi invece di fissarti su un singolo valore: il trend conta più del numero di oggi.",
+      "Abbina questo numero ad altri segnali, come come ti senti e quanto ti muovi, per un quadro più completo."
+    ]
+  },
+  "description": "Calcola quanto debito di sonno hai accumulato con le notti corte e quante notti di sonno extra servono per ripagarlo.",
+  "formulaText": "Debito di sonno per notte = ore di sonno necessarie − ore di sonno effettive (mai sotto zero). Debito totale = debito per notte × numero di notti corte.",
+  "howItWorks": "Il debito di sonno è il totale del sonno che ti manca. Se ti servono 8 ore ma ne dormi 6.5, accumuli 1.5 ore di debito ogni notte e dopo cinque notti devi a te stesso 7.5 ore. Questo calcolatore somma tutto e mostra quante notti con un'ora extra servono per ripagarlo.",
+  "inputs": [
+    {
+      "id": "neededHours",
+      "label": "Sonno necessario per notte"
+    },
+    {
+      "id": "actualHours",
+      "label": "Sonno effettivo per notte"
+    },
+    {
+      "id": "nights",
+      "label": "Numero di notti corte"
+    }
+  ],
+  "keywords": [
+    "debito di sonno",
+    "calcolatore sonno",
+    "ore di sonno",
+    "recupero sonno",
+    "sonno insufficiente"
+  ],
+  "outputs": [
+    {
+      "id": "nightlyDebt",
+      "label": "Debito di sonno per notte"
+    },
+    {
+      "id": "totalDebt",
+      "label": "Debito di sonno totale"
+    },
+    {
+      "id": "recoveryNights",
+      "label": "Notti per recuperare (1 ora extra/notte)"
+    }
+  ],
+  "title": "Calcolatore del debito di sonno"
+}

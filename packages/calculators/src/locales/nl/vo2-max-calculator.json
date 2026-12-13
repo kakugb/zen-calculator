@@ -1,0 +1,108 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "U bent 30 jaar oud met een hartslag in rust van 62 slagen per minuut. Uw geschatte maximale hartslag is 220 min 30, dat is 190 bpm. Uw VO2 max is 15.3 keer 190 gedeeld door 62, dat is 46.9 ml/kg/min. Dat valt in de categorie Uitstekend, omdat het boven 45 en onder 55 ligt.",
+        "title": "Voorbeeld 1 — 30 jaar met een hartslag in rust van 62"
+      },
+      {
+        "text": "U bent 40 jaar oud met een hartslag in rust van 68 slagen per minuut. Uw geschatte maximale hartslag is 220 min 40, dat is 180 bpm. Uw VO2 max is 15.3 keer 180 gedeeld door 68, dat is 40.5 ml/kg/min. Dat valt in de categorie Goed, omdat het boven 38 en onder 45 ligt.",
+        "title": "Voorbeeld 2 — 40 jaar met een hartslag in rust van 68"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Nee. Het resultaat is een schatting op basis van een standaardformule en kent uw geschiedenis, medicijnen of andere aandoeningen niet. Gebruik het als een signaal om in de gaten te houden en praat met een arts als de waarde buiten de norm valt of u zorgen baart.",
+        "question": "Is het resultaat een diagnose?"
+      },
+      {
+        "answer": "Dat hangt van de waarde af: sommige controleert u om de paar maanden, andere na een verandering in uw gewoonten. Eén meting telt minder dan de trend in de tijd, dus meet onder dezelfde omstandigheden en volg de ontwikkeling in plaats van één getal na te jagen.",
+        "question": "Hoe vaak moet ik deze waarde controleren?"
+      },
+      {
+        "answer": "Raak niet in paniek door één waarde, maar zie het als een aanleiding: kijk naar gewoonten zoals voeding, beweging en slaap, en vraag professioneel advies als de waarde buiten de norm blijft. Kleine, constante veranderingen zijn meer waard dan plotselinge inspanningen.",
+        "question": "Wat moet ik doen als het resultaat buiten de norm valt?"
+      },
+      {
+        "answer": "De bereiken zijn standaarden en gelden voor de meeste volwassenen, maar ze zijn mogelijk niet van toepassing op kinderen, zwangere vrouwen, sporters of mensen met bepaalde aandoeningen. In die gevallen moeten de grenzen met hulp van een professional worden geïnterpreteerd.",
+        "question": "Gelden de bereiken voor iedereen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Maximale hartslag = 220 − leeftijd. VO2 max = 15.3 × maximale hartslag / hartslag in rust. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden, bijvoorbeeld kilogram voor het gewicht en centimeter voor de lengte, want de formule rekent eenheden niet zelf om. De grenzen van de bereiken zijn de standaarden die in de gezondheidszorg worden gebruikt en kunnen per bron iets verschillen. Een resultaat vlak bij een grens interpreteert u voorzichtig en controleert u zo nodig met een nieuwe meting."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Leeftijd in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Hartslag in rust zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de VO2 max is een getal dat veel zegt over uw lichaam en uw gewoonten, maar op zichzelf vertelt het niet het hele verhaal. Deze tool berekent het in enkele seconden uit de waarden die u invoert, zodat u kunt zien waar u staat en wat u zou kunnen verbeteren. Gebruik het als een startpunt om goed voor uzelf te zorgen, niet als een definitief oordeel over uw gezondheid.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, het bereik waarin u valt, zodat u het in één oogopslag kunt interpreteren. Onthoud dat deze tools standaardformules gebruiken en uw persoonlijke geschiedenis niet kennen: een resultaat buiten de norm is een uitnodiging om verder te kijken, geen diagnose. Bij twijfel over uw gezondheid praat u met een arts."
+    ],
+    "tips": [
+      "Meet altijd onder dezelfde omstandigheden, bijvoorbeeld 's ochtends, zodat de resultaten vergelijkbaar blijven in de tijd.",
+      "Volg de ontwikkeling over weken of maanden in plaats van u vast te bijten in één waarde: de trend telt meer dan het getal van vandaag.",
+      "Combineer dit getal met andere signalen, zoals hoe u zich voelt en hoeveel u beweegt, voor een completer beeld."
+    ]
+  },
+  "description": "Schat uw VO2 max, een belangrijke maat voor aerobe fitheid, op basis van uw leeftijd en hartslag in rust.",
+  "formulaText": "Maximale hartslag = 220 − leeftijd. VO2 max = 15.3 × maximale hartslag / hartslag in rust.",
+  "howItWorks": "VO2 max is de maximale hoeveelheid zuurstof die uw lichaam kan gebruiken tijdens intensieve inspanning en het is een van de beste afzonderlijke maten voor aerobe fitheid. Deze calculator schat het op basis van uw leeftijd en hartslag in rust, met een bekende formule die een lage hartslag in rust koppelt aan een sterk, efficiënt hart.",
+  "inputs": [
+    {
+      "id": "age",
+      "label": "Leeftijd"
+    },
+    {
+      "id": "restingHeartRate",
+      "label": "Hartslag in rust"
+    }
+  ],
+  "keywords": [
+    "vo2 max",
+    "fitness-calculator",
+    "hartslag",
+    "aerobe fitheid",
+    "uithoudingsvermogen"
+  ],
+  "outputs": [
+    {
+      "id": "maxHeartRate",
+      "label": "Geschatte maximale hartslag"
+    },
+    {
+      "id": "vo2max",
+      "label": "Geschatte VO2 max"
+    },
+    {
+      "bands": [
+        {
+          "label": "Slecht",
+          "max": 30
+        },
+        {
+          "label": "Onder het gemiddelde",
+          "max": 38
+        },
+        {
+          "label": "Goed",
+          "max": 45
+        },
+        {
+          "label": "Uitstekend",
+          "max": 55
+        },
+        {
+          "label": "Superieur",
+          "max": null
+        }
+      ],
+      "id": "fitness",
+      "label": "Fitheidsniveau"
+    }
+  ],
+  "title": "VO2-max-calculator"
+}

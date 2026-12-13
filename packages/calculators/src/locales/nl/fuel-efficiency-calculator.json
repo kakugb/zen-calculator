@@ -1,0 +1,88 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een auto rijdt 30 mijl per gallon. De liters per 100 km zijn 235.214 gedeeld door 30, dat is 7.84. Omgekeerd zijn 7.84 liter per 100 km gelijk aan 235.214 gedeeld door 7.84, dat is 30.00 MPG. Dezelfde constante werkt in beide richtingen.",
+        "title": "Voorbeeld 1 — 30 MPG naar liter per 100 km"
+      },
+      {
+        "text": "Een auto rijdt 25 mijl per gallon. De liters per 100 km zijn 235.214 gedeeld door 25, dat is 9.41. Een auto met 25 MPG verbruikt meer dan een met 30 MPG: 9.41 liter per 100 km tegen 7.84. Hoe lager de waarde in L/100km, hoe zuiniger de auto.",
+        "title": "Voorbeeld 2 — 25 MPG naar liter per 100 km"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, de gebruikte factoren zijn de standaarden en de berekening is exact. De enige benadering is de uiteindelijke afronding, bedoeld om het resultaat leesbaar te maken: voor dagelijks gebruik is dat ruim voldoende.",
+        "question": "Is de omrekening exact?"
+      },
+      {
+        "answer": "Omdat elk land historisch zijn eigen systemen heeft ontwikkeld: het metrieke stelsel is decimaal en wordt bijna overal gebruikt, terwijl het imperiale stelsel in de Verenigde Staten en het Verenigd Koninkrijk voortleeft. Omrekenaars dienen juist om zonder fouten van het ene naar het andere systeem over te stappen.",
+        "question": "Waarom bestaan er verschillende eenheden voor hetzelfde?"
+      },
+      {
+        "answer": "Rond voor de keuken en dagelijks gebruik af op één of twee decimalen: het verschil is verwaarloosbaar. Voor technisch of wetenschappelijk werk bewaart u meer decimalen en rondt u pas aan het einde van de berekening af.",
+        "question": "Wat doe ik als het resultaat te veel decimalen heeft?"
+      },
+      {
+        "answer": "Ja, verwissel gewoon de begin- en doeleenheid. De calculator gebruikt in beide richtingen dezelfde factor, dus het resultaat is in beide richtingen consistent.",
+        "question": "Kan ik in beide richtingen omrekenen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: L/100km = 235.214 / MPG en MPG = 235.214 / (L/100km). Dezelfde constante rekent in beide richtingen om. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "De omrekening gaat via een basiseenheid, zoals seconden voor tijd of milliliters voor volumes, en deelt daarna door de factor van de doeleenheid. De gebruikte factoren zijn de standaarden, bijvoorbeeld 60 seconden in een minuut en 1000 milliliter in een liter. De resultaten worden verstandig afgerond voor dagelijks gebruik, zonder onnodige decimalen."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Waarde in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Van zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "het brandstofverbruik is een handeling die u elke dag nodig heeft, in de keuken, op school of op het werk, maar alle omrekenfactoren onthouden is bijna onmogelijk. Deze tool rekent in een oogwenk voor u om: voer de waarde in, kies de eenheden en lees het resultaat af. Geen tabellen om op te zoeken en geen hoofdrekenen, gewoon het juiste antwoord wanneer u het nodig heeft.",
+      "De calculator toont de omgezette waarde en, waar nuttig, ook de gebruikte factor, zodat u de berekening in één oogopslag kunt verifiëren. De omrekeningen gebruiken de meest gangbare standaardfactoren, met een verstandige afronding voor dagelijks gebruik. Voor recepten, doseringen of technische maten controleert u het resultaat altijd met een weegschaal of het juiste gereedschap voordat u verdergaat."
+    ],
+    "tips": [
+      "Weeg ingrediënten voor recepten als dat kan: gewicht is nauwkeuriger dan volume.",
+      "Rond pas aan het einde van de berekening af, niet in de tussenstappen, om geen fouten op te stapelen.",
+      "Als u dezelfde eenheden vaak omrekent, noteer de factor ergens: het bespaart u tijd."
+    ]
+  },
+  "description": "Reken het brandstofverbruik in beide richtingen om tussen miles per gallon (MPG) en liters per 100 km.",
+  "formulaText": "L/100km = 235.214 / MPG en MPG = 235.214 / (L/100km). Dezelfde constante rekent in beide richtingen om.",
+  "howItWorks": "Miles per gallon en liters per 100 km meten hetzelfde op tegenovergestelde manieren: MPG stijgt als een auto zuiniger is, terwijl L/100km daalt. De constante 235.214 rekent elke waarde om naar de andere.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Waarde"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Van",
+      "options": [
+        {
+          "label": "Mijl per gallon (MPG)",
+          "value": "mpg"
+        },
+        {
+          "label": "Liter per 100 km",
+          "value": "l100km"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "brandstofverbruik",
+    "mpg",
+    "liter per 100 km",
+    "brandstofefficiëntie",
+    "mpg-converter"
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Omgezette waarde"
+    }
+  ],
+  "title": "Brandstofverbruik-converter"
+}

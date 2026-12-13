@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Uw bruto maandloon is $5,000, het belastingtarief is 15% en uw andere inhoudingen zijn $200. De belasting is $750 en de totale inhoudingen zijn $950. Uw nettoloon is $4,050, dat is 81% van uw brutoloon. Als uw huur $1,200 is, blijft er $2,850 over voor al het andere na de huisvesting.",
+        "title": "Voorbeeld 1 — Een brutoloon van $5.000 per maand"
+      },
+      {
+        "text": "Uw bruto maandloon is $3,200, het belastingtarief is 20% en uw andere inhoudingen zijn $150. De belasting is $640 en de totale inhoudingen zijn $790. Uw nettoloon is $2,410. Hoewel het belastingtarief hoger is dan in het eerste voorbeeld, betekent het lagere brutoloon dat de belasting in dollars lager is.",
+        "title": "Voorbeeld 2 — Een brutoloon van $3.200 per maand"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Het resultaat is exact voor de waarden die u invoert en de gebruikte formule, maar het blijft een schatting: werkelijke tarieven, kosten, belastingen en marktomstandigheden kunnen het uiteindelijke getal veranderen. Gebruik het om te plannen en te vergelijken, en controleer de werkelijke voorwaarden voordat u iets ondertekent.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Ja, als startpunt. U krijgt een duidelijk beeld van de cijfers en u kunt betere vragen stellen aan een bank, een adviseur of uw werkgever. Voor grote bedragen vergelijkt u het resultaat altijd met een echte offerte of met een professional.",
+        "question": "Kan ik deze calculator gebruiken voor belangrijke beslissingen?"
+      },
+      {
+        "answer": "Het resultaat wordt meteen bijgewerkt en u kunt zien hoe elk gegeven het totaal beïnvloedt. Probeer één waarde tegelijk te wijzigen: zo ziet u snel of het bijvoorbeeld loont om de looptijd te verlengen, het bedrag te verhogen of een beter tarief te zoeken.",
+        "question": "Wat gebeurt er als ik een waarde wijzig?"
+      },
+      {
+        "answer": "De resultaten worden afgerond op twee decimalen, zoals gebruikelijk bij geld, om leesbaar te blijven. De afronding verandert de beslissing niet, maar als u cijfers tot op de cent nodig heeft, gebruikt u de weergegeven waarden en rekent u de laatste stap met een rekenmachine na.",
+        "question": "Waarom zijn de resultaten afgerond?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Belasting = brutoloon × belasting % / 100. Nettoloon = brutoloon − belasting − overige inhoudingen. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Percentages voert u in als getallen, bijvoorbeeld 5 voor 5%, en geldbedragen in de valuta die u gebruikt, want de calculator rekent geen valuta om. Rentetarieven zijn jaarlijks, tenzij anders aangegeven, en worden door 12 gedeeld als het maandtarief nodig is. Rond pas aan het einde af: tussentijds afronden verandert het totaal."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Brutoloon in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Belastingtarief zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Overige inhoudingen in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de berekening van bruto naar netto is een keuze die jarenlang invloed heeft op uw geld, en toch zijn de cijfers erachter niet altijd eenvoudig uit het hoofd te berekenen. Deze tool doet het werk voor u: voer een paar waarden in en u krijgt meteen een duidelijk resultaat, zonder spreadsheets en zonder ingewikkelde formules. Of u nu plant, opties vergelijkt of een getal controleert, een resultaat in enkele seconden helpt u met meer zekerheid te beslissen.",
+      "De calculator toont de belangrijkste resultaten en de detailwaarden, zodat u niet alleen het eindgetal ziet, maar ook hoe u eraan komt. De resultaten zijn schattingen op basis van de waarden die u invoert: hoe nauwkeuriger de gegevens, hoe betrouwbaarder het resultaat. Voor belangrijke beslissingen, zoals een lening of een belegging, vergelijkt u het resultaat altijd met een professional of met de werkelijke voorwaarden."
+    ],
+    "tips": [
+      "Vergelijk altijd minstens twee of drie scenario's voordat u beslist: een kleine verandering in het tarief of de looptijd kan in de loop der tijd veel waard zijn.",
+      "Noteer de resultaten met de datum, zodat u ze over een paar maanden kunt vergelijken en kunt zien of de voorwaarden zijn verbeterd.",
+      "Als een getal u verrast, controleer dan de ingevoerde gegevens: een maandtarief dat voor een jaartarief wordt aangezien, is de meest gemaakte fout."
+    ]
+  },
+  "description": "Bereken uw nettoloon uit uw brutoloon door belasting en andere inhoudingen af te trekken.",
+  "formulaText": "Belasting = brutoloon × belasting % / 100. Nettoloon = brutoloon − belasting − overige inhoudingen.",
+  "howItWorks": "De belasting wordt berekend als een percentage van uw brutoloon en vervolgens opgeteld bij uw andere inhoudingen, zoals pensioen of verzekering. Als u alle inhoudingen van het brutoloon aftrekt, blijft uw nettoloon over, het bedrag dat u daadwerkelijk ontvangt.",
+  "inputs": [
+    {
+      "id": "gross",
+      "label": "Brutoloon"
+    },
+    {
+      "id": "taxPercent",
+      "label": "Belastingtarief"
+    },
+    {
+      "id": "deductions",
+      "label": "Overige inhoudingen"
+    }
+  ],
+  "keywords": [
+    "bruto netto",
+    "loon-calculator",
+    "nettoloon",
+    "inhoudingen",
+    "maandsalaris"
+  ],
+  "outputs": [
+    {
+      "id": "taxAmount",
+      "label": "Belastingbedrag"
+    },
+    {
+      "id": "totalDeductions",
+      "label": "Totale inhoudingen"
+    },
+    {
+      "id": "netPay",
+      "label": "Nettoloon"
+    }
+  ],
+  "title": "Bruto-naar-netto-calculator"
+}

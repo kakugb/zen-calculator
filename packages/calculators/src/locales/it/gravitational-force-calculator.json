@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Due masse di 1,000 chilogrammi ciascuna sono distanti 10 metri. La forza è 6.674 × 10⁻¹¹ × 1,000 × 1,000 / 100, cioè 0.0000006674 newton. In micronewton è 0.67 µN. È una forza minuscola: la gravità tra oggetti quotidiani è quasi impercettibile.",
+        "title": "Esempio 1 — Due masse da 1.000 kg a 10 m di distanza"
+      },
+      {
+        "text": "Due masse di 100 e 50 chilogrammi sono distanti 2 metri. La forza è 6.674 × 10⁻¹¹ × 100 × 50 / 4, cioè 0.0000000834 newton. In micronewton è 0.08 µN. Raddoppiare la distanza dividerebbe la forza per quattro, perché dipende da r al quadrato.",
+        "title": "Esempio 2 — Masse da 100 kg e 50 kg a 2 m di distanza"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Usa le unità indicate accanto a ogni campo, per esempio metri al secondo per la velocità e secondi per il tempo. La formula non converte le unità da sola, quindi se i tuoi dati sono in altre unità, convertili prima di inserirli.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Il risultato vale per il modello ideale descritto dalla formula. Nella realtà possono intervenire attrito, resistenza dell'aria e altri effetti che la formula non considera, quindi il valore reale può essere leggermente diverso.",
+        "question": "Il risultato vale anche nella realtà?"
+      },
+      {
+        "answer": "Alcune formule elevano i valori al quadrato o li dividono, quindi un piccolo errore in un dato può diventare un errore grande nel risultato. Misura con cura i valori più sensibili e controlla due volte i numeri che inserisci.",
+        "question": "Perché il risultato cambia tanto con piccoli cambiamenti?"
+      },
+      {
+        "answer": "Sì, è fatto anche per quello: mostra il risultato e la formula, così puoi confrontarlo con il tuo calcolo e capire dove hai sbagliato. Prova prima a risolvere il problema da solo, poi usa il calcolatore per verificare.",
+        "question": "Posso usare questo calcolatore per i compiti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: F = G × m₁ × m₂ / r², dove G è 6.674 × 10⁻¹¹ N·m²/kg² e r è la distanza tra le masse. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le grandezze vanno inserite nelle unità indicate, per esempio metri al secondo per la velocità e secondi per il tempo, perché la formula non converte le unità da sola. I risultati seguono le leggi fisiche standard e valgono nelle condizioni ideali descritte dalla formula. Se lavori con unità diverse, convertile prima di inserire i valori."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Prima massa nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Seconda massa con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Distanza tra i centri nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la forza gravitazionale è una grandezza che descrive come funziona il mondo fisico intorno a noi, ma il calcolo a mano richiede attenzione alle unità e alle potenze. Questo strumento applica la formula per te: inserisci i valori e ottieni subito il risultato. È utile per i compiti, per i laboratori e per chiunque voglia capire meglio un fenomeno con numeri concreti.",
+      "Il calcolatore mostra il risultato principale e i valori collegati, usando le unità standard della fisica, come metri, secondi e newton. I risultati sono esatti per il modello usato, ma nella realtà possono intervenire attriti, resistenze e altri effetti che la formula non considera. Per questo i valori vanno letti come stime precise del modello, non come misure dirette."
+    ],
+    "tips": [
+      "Scrivi sempre le unità accanto ai numeri: ti aiutano a capire se la formula è stata applicata bene.",
+      "Controlla l'ordine di grandezza del risultato: se sembra assurdo, ricontrolla i dati inseriti.",
+      "Prova a cambiare un valore alla volta per vedere quale dato influisce di più sul risultato."
+    ]
+  },
+  "description": "Calcola la forza gravitazionale tra due masse usando la legge di gravitazione universale di Newton.",
+  "formulaText": "F = G × m₁ × m₂ / r², dove G è 6.674 × 10⁻¹¹ N·m²/kg² e r è la distanza tra le masse.",
+  "howItWorks": "Ogni massa attrae ogni altra massa, dalle mele che cadono sulla Terra ai pianeti che orbitano attorno al Sole. La legge di gravitazione di Newton dà la dimensione esatta di quella attrazione dalle due masse e dalla distanza tra loro.",
+  "inputs": [
+    {
+      "id": "mass1",
+      "label": "Prima massa"
+    },
+    {
+      "id": "mass2",
+      "label": "Seconda massa"
+    },
+    {
+      "id": "distance",
+      "label": "Distanza tra i centri"
+    }
+  ],
+  "keywords": [
+    "forza gravitazionale",
+    "legge di newton",
+    "gravità",
+    "masse",
+    "costante gravitazionale"
+  ],
+  "outputs": [
+    {
+      "id": "force",
+      "label": "Forza gravitazionale"
+    },
+    {
+      "id": "forceMicroN",
+      "label": "Forza in micronewton"
+    }
+  ],
+  "title": "Calcolatore della forza gravitazionale"
+}

@@ -1,0 +1,88 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "U draagt Amerikaanse maat 10. De EU-maat is 10 + 33, dat is 43.0. Als u Europese schoenen koopt, zoekt u maat 43. Maten kunnen per merk iets verschillen, dus controleer de maattabel van de fabrikant.",
+        "title": "Voorbeeld 1 — Amerikaanse maat 10 naar EU"
+      },
+      {
+        "text": "U draagt Amerikaanse maat 8. De UK-maat is 8 − 0.5, dat is 7.5. Als u Britse schoenen koopt, zoekt u maat 7.5. UK-maten zijn ongeveer een halve maat lager dan Amerikaanse maten.",
+        "title": "Voorbeeld 2 — Amerikaanse maat 8 naar UK"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, de gebruikte factoren zijn de standaarden en de berekening is exact. De enige benadering is de uiteindelijke afronding, bedoeld om het resultaat leesbaar te maken: voor dagelijks gebruik is dat ruim voldoende.",
+        "question": "Is de omrekening exact?"
+      },
+      {
+        "answer": "Omdat elk land historisch zijn eigen systemen heeft ontwikkeld: het metrieke stelsel is decimaal en wordt bijna overal gebruikt, terwijl het imperiale stelsel in de Verenigde Staten en het Verenigd Koninkrijk voortleeft. Omrekenaars dienen juist om zonder fouten van het ene naar het andere systeem over te stappen.",
+        "question": "Waarom bestaan er verschillende eenheden voor hetzelfde?"
+      },
+      {
+        "answer": "Rond voor de keuken en dagelijks gebruik af op één of twee decimalen: het verschil is verwaarloosbaar. Voor technisch of wetenschappelijk werk bewaart u meer decimalen en rondt u pas aan het einde van de berekening af.",
+        "question": "Wat doe ik als het resultaat te veel decimalen heeft?"
+      },
+      {
+        "answer": "Ja, verwissel gewoon de begin- en doeleenheid. De calculator gebruikt in beide richtingen dezelfde factor, dus het resultaat is in beide richtingen consistent.",
+        "question": "Kan ik in beide richtingen omrekenen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: EU-maat = Amerikaanse maat + 33. UK-maat = Amerikaanse maat − 0.5. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "De omrekening gaat via een basiseenheid, zoals seconden voor tijd of milliliters voor volumes, en deelt daarna door de factor van de doeleenheid. De gebruikte factoren zijn de standaarden, bijvoorbeeld 60 seconden in een minuut en 1000 milliliter in een liter. De resultaten worden verstandig afgerond voor dagelijks gebruik, zonder onnodige decimalen."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Amerikaanse schoenmaat in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Converteren naar zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de omrekening van schoenmaten is een handeling die u elke dag nodig heeft, in de keuken, op school of op het werk, maar alle omrekenfactoren onthouden is bijna onmogelijk. Deze tool rekent in een oogwenk voor u om: voer de waarde in, kies de eenheden en lees het resultaat af. Geen tabellen om op te zoeken en geen hoofdrekenen, gewoon het juiste antwoord wanneer u het nodig heeft.",
+      "De calculator toont de omgezette waarde en, waar nuttig, ook de gebruikte factor, zodat u de berekening in één oogopslag kunt verifiëren. De omrekeningen gebruiken de meest gangbare standaardfactoren, met een verstandige afronding voor dagelijks gebruik. Voor recepten, doseringen of technische maten controleert u het resultaat altijd met een weegschaal of het juiste gereedschap voordat u verdergaat."
+    ],
+    "tips": [
+      "Weeg ingrediënten voor recepten als dat kan: gewicht is nauwkeuriger dan volume.",
+      "Rond pas aan het einde van de berekening af, niet in de tussenstappen, om geen fouten op te stapelen.",
+      "Als u dezelfde eenheden vaak omrekent, noteer de factor ergens: het bespaart u tijd."
+    ]
+  },
+  "description": "Reken een Amerikaanse schoenmaat direct om naar EU- of UK-maten.",
+  "formulaText": "EU-maat = Amerikaanse maat + 33. UK-maat = Amerikaanse maat − 0.5.",
+  "howItWorks": "Schoenmaten verschillen per land: EU-maten zijn ongeveer 33 hoger dan Amerikaanse maten, terwijl UK-maten ongeveer een halve maat lager zijn. Deze converter past de standaardbenadering toe voor beide systemen.",
+  "inputs": [
+    {
+      "id": "usSize",
+      "label": "Amerikaanse schoenmaat"
+    },
+    {
+      "id": "target",
+      "label": "Converteren naar",
+      "options": [
+        {
+          "label": "EU",
+          "value": "eu"
+        },
+        {
+          "label": "VK",
+          "value": "uk"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "schoenmaatconverter",
+    "schoenmaat",
+    "eu-maat",
+    "uk-maat",
+    "amerikaanse schoenmaat"
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Omgezette maat"
+    }
+  ],
+  "title": "Schoenmaatconverter"
+}

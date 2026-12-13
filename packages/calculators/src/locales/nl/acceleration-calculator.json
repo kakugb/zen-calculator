@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Een voertuig gaat van 0 naar 100 meter per seconde in 10 seconden. De versnelling is 100 min 0 gedeeld door 10, dat is 10.00 meter per seconde kwadraat. De afgelegde afstand is 0.5 × 10 × 10 × 10, dat is 500.00 meter. In 10 seconden legt het een halve kilometer af.",
+        "title": "Voorbeeld 1 — Van 0 naar 100 m/s in 10 seconden"
+      },
+      {
+        "text": "Een voertuig gaat van 20 naar 60 meter per seconde in 8 seconden. De versnelling is 60 min 20 gedeeld door 8, dat is 5.00 meter per seconde kwadraat. De afgelegde afstand is 20 × 8 plus 0.5 × 5 × 8 × 8, dat is 160 plus 160, dat is 320.00 meter.",
+        "title": "Voorbeeld 2 — Van 20 naar 60 m/s in 8 seconden"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gebruik de eenheden die naast elk veld staan, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd. De formule rekent eenheden niet zelf om, dus als uw gegevens in andere eenheden zijn, rekent u die eerst om.",
+        "question": "Welke eenheden moet ik gebruiken?"
+      },
+      {
+        "answer": "Het resultaat geldt voor het ideale model dat de formule beschrijft. In de werkelijkheid kunnen wrijving, luchtweerstand en andere effecten meespelen die de formule niet meeneemt, dus de werkelijke waarde kan iets afwijken.",
+        "question": "Geldt het resultaat ook in de werkelijkheid?"
+      },
+      {
+        "answer": "Sommige formules kwadrateren waarden of delen ze, dus een kleine fout in een gegeven kan een grote fout in het resultaat worden. Meet de gevoeligste waarden zorgvuldig en controleer de ingevoerde getallen twee keer.",
+        "question": "Waarom verandert het resultaat zo sterk bij kleine wijzigingen?"
+      },
+      {
+        "answer": "Ja, hij is daar ook voor bedoeld: hij toont het resultaat en de formule, zodat u het met uw eigen berekening kunt vergelijken en kunt zien waar u fout zat. Probeer het probleem eerst zelf op te lossen en gebruik de calculator daarna om te controleren.",
+        "question": "Kan ik deze calculator gebruiken voor huiswerk?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Versnelling = (eindsnelheid − beginsnelheid) / tijd, met snelheden in m/s en tijd in seconden. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Grootheden voert u in met de aangegeven eenheden, bijvoorbeeld meter per seconde voor de snelheid en seconden voor de tijd, want de formule rekent eenheden niet zelf om. De resultaten volgen de standaard natuurkundige wetten en gelden onder de ideale omstandigheden die de formule beschrijft. Als u met andere eenheden werkt, rekent u die eerst om."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Beginsnelheid in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Eindsnelheid zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Tijd in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de versnelling is een grootheid die beschrijft hoe de fysieke wereld om ons heen werkt, maar handmatig rekenen vraagt aandacht voor eenheden en machten. Deze tool past de formule voor u toe: voer de waarden in en u krijgt meteen het resultaat. Het is handig voor huiswerk, practica en iedereen die een verschijnsel beter wil begrijpen met concrete cijfers.",
+      "De calculator toont het hoofdresultaat en de bijbehorende waarden, met de standaardeenheden van de natuurkunde, zoals meters, seconden en newton. De resultaten zijn exact voor het gebruikte model, maar in de werkelijkheid kunnen wrijving, weerstand en andere effecten meespelen die de formule niet meeneemt. Lees de waarden daarom als nauwkeurige schattingen van het model, niet als directe metingen."
+    ],
+    "tips": [
+      "Schrijf altijd de eenheden naast de getallen: ze helpen u te zien of de formule goed is toegepast.",
+      "Controleer de orde van grootte van het resultaat: als het absurd lijkt, controleer dan de ingevoerde gegevens opnieuw.",
+      "Probeer één waarde tegelijk te wijzigen om te zien welk gegeven het resultaat het meest beïnvloedt."
+    ]
+  },
+  "description": "Bereken de versnelling uit een verandering in snelheid over tijd, plus de afstand die tijdens de versnelling wordt afgelegd.",
+  "formulaText": "Versnelling = (eindsnelheid − beginsnelheid) / tijd, met snelheden in m/s en tijd in seconden.",
+  "howItWorks": "Versnelling meet hoe snel de snelheid verandert. Een auto die optrekt, een bal die afremt en een raket die opstijgt hebben allemaal met versnelling te maken, en deze calculator vindt hem uit de begin- en eindsnelheid en de benodigde tijd.",
+  "inputs": [
+    {
+      "id": "initialVelocity",
+      "label": "Beginsnelheid"
+    },
+    {
+      "id": "finalVelocity",
+      "label": "Eindsnelheid"
+    },
+    {
+      "id": "time",
+      "label": "Tijd"
+    }
+  ],
+  "keywords": [
+    "versnelling",
+    "versnelling-calculator",
+    "snelheid",
+    "tijd",
+    "afstand"
+  ],
+  "outputs": [
+    {
+      "id": "acceleration",
+      "label": "Versnelling"
+    },
+    {
+      "id": "distance",
+      "label": "Afgelegde afstand"
+    }
+  ],
+  "title": "Versnelling-calculator"
+}

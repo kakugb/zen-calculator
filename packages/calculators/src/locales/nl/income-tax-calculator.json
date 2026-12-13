@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Uw jaarinkomen is $80,000. De eerste $50,000 worden belast tegen 10%, dat is $5,000, en de resterende $30,000 worden belast tegen 20%, dat is $6,000. Uw totale belasting is $11,000, uw effectieve tarief is 13.75% en uw inkomen na belasting is $69,000. Hoewel uw hoogste tarief 20% is, houdt u meer dan 86% van uw inkomen over.",
+        "title": "Voorbeeld 1 — Een inkomen van $80.000"
+      },
+      {
+        "text": "Uw jaarinkomen is $35,000, dat volledig in de eerste schijf valt. De belasting is 10% van $35,000, dat is $3,500. Uw effectieve tarief is 10.00% en uw inkomen na belasting is $31,500. Omdat geen deel van uw inkomen de hogere schijf bereikt, is uw effectieve tarief gelijk aan het tarief van de laagste schijf.",
+        "title": "Voorbeeld 2 — Een inkomen van $35.000"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Het resultaat is exact voor de waarden die u invoert en de gebruikte formule, maar het blijft een schatting: werkelijke tarieven, kosten, belastingen en marktomstandigheden kunnen het uiteindelijke getal veranderen. Gebruik het om te plannen en te vergelijken, en controleer de werkelijke voorwaarden voordat u iets ondertekent.",
+        "question": "Is het resultaat exact?"
+      },
+      {
+        "answer": "Ja, als startpunt. U krijgt een duidelijk beeld van de cijfers en u kunt betere vragen stellen aan een bank, een adviseur of uw werkgever. Voor grote bedragen vergelijkt u het resultaat altijd met een echte offerte of met een professional.",
+        "question": "Kan ik deze calculator gebruiken voor belangrijke beslissingen?"
+      },
+      {
+        "answer": "Het resultaat wordt meteen bijgewerkt en u kunt zien hoe elk gegeven het totaal beïnvloedt. Probeer één waarde tegelijk te wijzigen: zo ziet u snel of het bijvoorbeeld loont om de looptijd te verlengen, het bedrag te verhogen of een beter tarief te zoeken.",
+        "question": "Wat gebeurt er als ik een waarde wijzig?"
+      },
+      {
+        "answer": "De resultaten worden afgerond op twee decimalen, zoals gebruikelijk bij geld, om leesbaar te blijven. De afronding verandert de beslissing niet, maar als u cijfers tot op de cent nodig heeft, gebruikt u de weergegeven waarden en rekent u de laatste stap met een rekenmachine na.",
+        "question": "Waarom zijn de resultaten afgerond?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Belasting = 10% van het inkomen tot $50,000, plus 20% van het inkomen boven $50,000. De eerste $50,000 worden belast tegen 10% en alleen het bedrag daarboven tegen 20%. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Percentages voert u in als getallen, bijvoorbeeld 5 voor 5%, en geldbedragen in de valuta die u gebruikt, want de calculator rekent geen valuta om. Rentetarieven zijn jaarlijks, tenzij anders aangegeven, en worden door 12 gedeeld als het maandtarief nodig is. Rond pas aan het einde af: tussentijds afronden verandert het totaal."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Jaarinkomen in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 3: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de inkomstenbelasting is een keuze die jarenlang invloed heeft op uw geld, en toch zijn de cijfers erachter niet altijd eenvoudig uit het hoofd te berekenen. Deze tool doet het werk voor u: voer een paar waarden in en u krijgt meteen een duidelijk resultaat, zonder spreadsheets en zonder ingewikkelde formules. Of u nu plant, opties vergelijkt of een getal controleert, een resultaat in enkele seconden helpt u met meer zekerheid te beslissen.",
+      "De calculator toont de belangrijkste resultaten en de detailwaarden, zodat u niet alleen het eindgetal ziet, maar ook hoe u eraan komt. De resultaten zijn schattingen op basis van de waarden die u invoert: hoe nauwkeuriger de gegevens, hoe betrouwbaarder het resultaat. Voor belangrijke beslissingen, zoals een lening of een belegging, vergelijkt u het resultaat altijd met een professional of met de werkelijke voorwaarden."
+    ],
+    "tips": [
+      "Vergelijk altijd minstens twee of drie scenario's voordat u beslist: een kleine verandering in het tarief of de looptijd kan in de loop der tijd veel waard zijn.",
+      "Noteer de resultaten met de datum, zodat u ze over een paar maanden kunt vergelijken en kunt zien of de voorwaarden zijn verbeterd.",
+      "Als een getal u verrast, controleer dan de ingevoerde gegevens: een maandtarief dat voor een jaartarief wordt aangezien, is de meest gemaakte fout."
+    ]
+  },
+  "description": "Schat uw inkomstenbelasting met een eenvoudig systeem met twee schijven, plus uw effectieve tarief en uw inkomen na belasting.",
+  "formulaText": "Belasting = 10% van het inkomen tot $50,000, plus 20% van het inkomen boven $50,000. De eerste $50,000 worden belast tegen 10% en alleen het bedrag daarboven tegen 20%.",
+  "howItWorks": "Deze calculator gebruikt een vereenvoudigd belastingstelsel met twee schijven: de eerste $50,000 aan inkomen wordt belast tegen 10% en inkomen boven $50,000 tegen 20%. Uw effectieve tarief is de totale belasting gedeeld door uw totale inkomen.",
+  "inputs": [
+    {
+      "id": "income",
+      "label": "Jaarinkomen"
+    }
+  ],
+  "keywords": [
+    "inkomstenbelasting",
+    "belasting-calculator",
+    "belastingtarief",
+    "inkomen na belasting",
+    "belastingschijven"
+  ],
+  "outputs": [
+    {
+      "id": "tax",
+      "label": "Inkomstenbelasting"
+    },
+    {
+      "id": "effectiveRate",
+      "label": "Effectief belastingtarief"
+    },
+    {
+      "id": "afterTax",
+      "label": "Inkomen na belasting"
+    }
+  ],
+  "title": "Inkomstenbelasting-calculator"
+}

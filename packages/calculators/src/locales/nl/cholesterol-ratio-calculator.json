@@ -1,0 +1,96 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Uw bloedtest toont een totaal cholesterol van 200 mg/dL en een HDL van 50 mg/dL. Uw verhouding is 200 gedeeld door 50, dat is 4.0. Dat valt in de categorie Goed, omdat het boven 3.5 en op of onder 5 ligt. Uw waarden zijn redelijk, hoewel een hogere HDL de verhouding richting Ideaal zou duwen.",
+        "title": "Voorbeeld 1 — Totaal 200, HDL 50"
+      },
+      {
+        "text": "Uw bloedtest toont een totaal cholesterol van 180 mg/dL en een HDL van 60 mg/dL. Uw verhouding is 180 gedeeld door 60, dat is 3.0. Dat valt in de categorie Ideaal, omdat het op of onder 3.5 ligt. Een hoge HDL ten opzichte van uw totaal is precies wat artsen graag zien.",
+        "title": "Voorbeeld 2 — Totaal 180, HDL 60"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Nee. Het resultaat is een schatting op basis van een standaardformule en kent uw geschiedenis, medicijnen of andere aandoeningen niet. Gebruik het als een signaal om in de gaten te houden en praat met een arts als de waarde buiten de norm valt of u zorgen baart.",
+        "question": "Is het resultaat een diagnose?"
+      },
+      {
+        "answer": "Dat hangt van de waarde af: sommige controleert u om de paar maanden, andere na een verandering in uw gewoonten. Eén meting telt minder dan de trend in de tijd, dus meet onder dezelfde omstandigheden en volg de ontwikkeling in plaats van één getal na te jagen.",
+        "question": "Hoe vaak moet ik deze waarde controleren?"
+      },
+      {
+        "answer": "Raak niet in paniek door één waarde, maar zie het als een aanleiding: kijk naar gewoonten zoals voeding, beweging en slaap, en vraag professioneel advies als de waarde buiten de norm blijft. Kleine, constante veranderingen zijn meer waard dan plotselinge inspanningen.",
+        "question": "Wat moet ik doen als het resultaat buiten de norm valt?"
+      },
+      {
+        "answer": "De bereiken zijn standaarden en gelden voor de meeste volwassenen, maar ze zijn mogelijk niet van toepassing op kinderen, zwangere vrouwen, sporters of mensen met bepaalde aandoeningen. In die gevallen moeten de grenzen met hulp van een professional worden geïnterpreteerd.",
+        "question": "Gelden de bereiken voor iedereen?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Cholesterolverhouding = totaal cholesterol / HDL-cholesterol. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden, bijvoorbeeld kilogram voor het gewicht en centimeter voor de lengte, want de formule rekent eenheden niet zelf om. De grenzen van de bereiken zijn de standaarden die in de gezondheidszorg worden gebruikt en kunnen per bron iets verschillen. Een resultaat vlak bij een grens interpreteert u voorzichtig en controleert u zo nodig met een nieuwe meting."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Totaal cholesterol in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ HDL-cholesterol (goed) zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de cholesterolverhouding is een getal dat veel zegt over uw lichaam en uw gewoonten, maar op zichzelf vertelt het niet het hele verhaal. Deze tool berekent het in enkele seconden uit de waarden die u invoert, zodat u kunt zien waar u staat en wat u zou kunnen verbeteren. Gebruik het als een startpunt om goed voor uzelf te zorgen, niet als een definitief oordeel over uw gezondheid.",
+      "De calculator toont het hoofdresultaat en, waar nuttig, het bereik waarin u valt, zodat u het in één oogopslag kunt interpreteren. Onthoud dat deze tools standaardformules gebruiken en uw persoonlijke geschiedenis niet kennen: een resultaat buiten de norm is een uitnodiging om verder te kijken, geen diagnose. Bij twijfel over uw gezondheid praat u met een arts."
+    ],
+    "tips": [
+      "Meet altijd onder dezelfde omstandigheden, bijvoorbeeld 's ochtends, zodat de resultaten vergelijkbaar blijven in de tijd.",
+      "Volg de ontwikkeling over weken of maanden in plaats van u vast te bijten in één waarde: de trend telt meer dan het getal van vandaag.",
+      "Combineer dit getal met andere signalen, zoals hoe u zich voelt en hoeveel u beweegt, voor een completer beeld."
+    ]
+  },
+  "description": "Bereken uw verhouding tussen totaal cholesterol en HDL, een eenvoudige maat voor hartrisico die artsen naast uw cholesterolwaarden gebruiken.",
+  "formulaText": "Cholesterolverhouding = totaal cholesterol / HDL-cholesterol.",
+  "howItWorks": "Uw cholesterolverhouding deelt uw totale cholesterol door uw HDL, het beschermende goede cholesterol. Een lagere verhouding is beter: het betekent dat u relatief meer HDL heeft dat cholesterol afvoert. Artsen gebruiken de verhouding naast de afzonderlijke waarden om het hartrisico te beoordelen.",
+  "inputs": [
+    {
+      "id": "total",
+      "label": "Totaal cholesterol"
+    },
+    {
+      "id": "hdl",
+      "label": "HDL-cholesterol (goed)"
+    }
+  ],
+  "keywords": [
+    "cholesterolverhouding",
+    "cholesterol-calculator",
+    "hdl",
+    "hartrisico",
+    "totaal cholesterol"
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Verhouding totaal/HDL-cholesterol"
+    },
+    {
+      "bands": [
+        {
+          "label": "Ideaal",
+          "max": 3.5
+        },
+        {
+          "label": "Goed",
+          "max": 5
+        },
+        {
+          "label": "Hoog",
+          "max": null
+        }
+      ],
+      "id": "category",
+      "label": "Categorie"
+    }
+  ],
+  "title": "Cholesterolverhouding-calculator"
+}

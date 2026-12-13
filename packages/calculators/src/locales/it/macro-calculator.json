@@ -1,0 +1,95 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il tuo obiettivo è 2000 calorie con 30% proteine, 40% carboidrati e 30% grassi. Le proteine sono 2000 per 30 diviso 100 diviso 4, cioè 150.0 grammi. I carboidrati sono 2000 per 40 diviso 100 diviso 4, cioè 200.0 grammi. I grassi sono 2000 per 30 diviso 100 diviso 9, cioè 66.7 grammi.",
+        "title": "Esempio 1 — 2000 calorie con 30/40/30"
+      },
+      {
+        "text": "Il tuo obiettivo è 1800 calorie con 30% proteine, 50% carboidrati e 20% grassi. Le proteine sono 1800 per 30 diviso 100 diviso 4, cioè 135.0 grammi. I carboidrati sono 1800 per 50 diviso 100 diviso 4, cioè 225.0 grammi. I grassi sono 1800 per 20 diviso 100 diviso 9, cioè 40.0 grammi. Questa suddivisione più ricca di carboidrati si adatta all'allenamento di resistenza.",
+        "title": "Esempio 2 — 1800 calorie con 30/50/20"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "No. Il risultato è una stima basata su una formula standard e non conosce la tua storia, i tuoi farmaci o altre condizioni. Usalo come un segnale da tenere d'occhio e, se il valore è fuori dalla norma o ti preoccupa, parlane con un medico.",
+        "question": "Il risultato è una diagnosi?"
+      },
+      {
+        "answer": "Dipende dal valore: alcuni si controllano ogni pochi mesi, altri dopo un cambiamento di abitudini. Una singola misura conta meno dell'andamento nel tempo, quindi misura nelle stesse condizioni e segui il trend invece di inseguire un singolo numero.",
+        "question": "Quanto spesso dovrei controllare questo valore?"
+      },
+      {
+        "answer": "Non allarmarti per un singolo valore, ma prendilo come uno spunto: rivedi abitudini come alimentazione, movimento e sonno, e se il valore resta fuori dalla norma, chiedi un parere professionale. Piccoli cambiamenti costanti valgono più di sforzi improvvisi.",
+        "question": "Cosa devo fare se il risultato è fuori dalla norma?"
+      },
+      {
+        "answer": "Le fasce sono standard e valgono per la maggior parte degli adulti, ma possono non applicarsi a bambini, donne in gravidanza, atleti o persone con condizioni particolari. In quei casi i limiti vanno interpretati con l'aiuto di un professionista.",
+        "question": "Le fasce valgono per tutti?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Grammi di proteine = calorie × proteine % / 100 / 4. Grammi di carboidrati = calorie × carboidrati % / 100 / 4. Grammi di grassi = calorie × grassi % / 100 / 9. Proteine e carboidrati forniscono 4 calorie per grammo; i grassi ne forniscono 9. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate, per esempio chilogrammi per il peso e centimetri per l'altezza, perché la formula non converte le unità da sola. I limiti delle fasce sono quelli standard usati in ambito sanitario e possono variare leggermente tra le fonti. Un risultato vicino a un limite va interpretato con prudenza e, se serve, ricontrollato con una nuova misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Calorie giornaliere nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Proteine con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Carboidrati nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Inserisci Grassi nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 5: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "i macronutrienti è un numero che dice molto sul tuo corpo e sulle tue abitudini, ma da solo non racconta tutta la storia. Questo strumento lo calcola per te in pochi secondi dai valori che inserisci, così puoi vedere dove ti trovi e cosa potresti migliorare. Usalo come un punto di partenza per prenderti cura di te, non come un giudizio definitivo sulla tua salute.",
+      "Il calcolatore mostra il risultato principale e, quando utile, la fascia in cui rientri, così puoi interpretarlo a colpo d'occhio. Ricorda che questi strumenti usano formule standard e non conoscono la tua storia personale: un risultato fuori dalla norma è un invito ad approfondire, non una diagnosi. Per dubbi sulla salute, parlane con un medico."
+    ],
+    "tips": [
+      "Misura sempre nelle stesse condizioni, per esempio al mattino, per rendere i risultati confrontabili nel tempo.",
+      "Segui l'andamento per settimane o mesi invece di fissarti su un singolo valore: il trend conta più del numero di oggi.",
+      "Abbina questo numero ad altri segnali, come come ti senti e quanto ti muovi, per un quadro più completo."
+    ]
+  },
+  "description": "Dividi le calorie giornaliere in grammi di proteine, carboidrati e grassi in base alle percentuali che scegli.",
+  "formulaText": "Grammi di proteine = calorie × proteine % / 100 / 4. Grammi di carboidrati = calorie × carboidrati % / 100 / 4. Grammi di grassi = calorie × grassi % / 100 / 9. Proteine e carboidrati forniscono 4 calorie per grammo; i grassi ne forniscono 9.",
+  "howItWorks": "I macronutrienti sono i tre nutrienti che forniscono energia: proteine, carboidrati e grassi. Proteine e carboidrati forniscono 4 calorie per grammo, mentre i grassi ne forniscono 9. Questo calcolatore divide le calorie giornaliere in base alle percentuali scelte e converte ogni quota in grammi, come fanno le etichette alimentari e i piani pasto.",
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Calorie giornaliere"
+    },
+    {
+      "id": "proteinPercent",
+      "label": "Proteine"
+    },
+    {
+      "id": "carbPercent",
+      "label": "Carboidrati"
+    },
+    {
+      "id": "fatPercent",
+      "label": "Grassi"
+    }
+  ],
+  "keywords": [
+    "macronutrienti",
+    "calcolatore macro",
+    "proteine",
+    "carboidrati",
+    "grassi"
+  ],
+  "outputs": [
+    {
+      "id": "protein",
+      "label": "Proteine"
+    },
+    {
+      "id": "carbs",
+      "label": "Carboidrati"
+    },
+    {
+      "id": "fat",
+      "label": "Grassi"
+    }
+  ],
+  "title": "Calcolatore dei macronutrienti"
+}

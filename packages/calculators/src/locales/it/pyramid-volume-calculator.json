@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Una piramide ha base 6 per 4 e altezza verticale 9. L'area di base è 6 × 4, cioè 24. Il volume è 24 × 9 diviso 3, cioè 72. La piramide occupa un terzo del volume della scatola 6 × 4 × 9.",
+        "title": "Esempio 1 — Base 6 × 4, altezza 9"
+      },
+      {
+        "text": "Una piramide ha base 5 per 5 e altezza verticale 12. L'area di base è 5 × 5, cioè 25. Il volume è 25 × 12 diviso 3, cioè 100. Una base quadrata rende il calcolo semplice, ma la regola del terzo vale per qualsiasi piramide.",
+        "title": "Esempio 2 — Base 5 × 5, altezza 12"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Puoi usare qualsiasi unità, purché sia la stessa per tutte le misure: centimetri, metri, pollici o altro. Il risultato sarà espresso in unità quadrate per le aree e cubiche per i volumi, coerenti con l'unità che hai scelto.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Sì, per il modello geometrico usato: la formula è esatta e il calcolatore usa pi greco con cinque decimali. Nella realtà le misure hanno sempre un piccolo errore, quindi il risultato è preciso quanto le misure che inserisci.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Per molte figure scambiare due misure non cambia il risultato, perché la formula le moltiplica tra loro. Per altre, come i triangoli con i lati diversi, l'ordine non conta ma i valori sì: inserisci sempre ogni misura nel campo giusto.",
+        "question": "Cosa succede se scambio due misure?"
+      },
+      {
+        "answer": "Serve per stimare materiali, superfici da dipingere, volumi da riempire e molto altro. Anche un piccolo errore di misura può cambiare il risultato, quindi misura con cura e arrotonda per eccesso quando devi comprare qualcosa.",
+        "question": "A cosa serve questo calcolo nella vita reale?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: V = (lunghezza × larghezza × altezza) / 3, dove l'altezza è l'altezza verticale dalla base all'apice. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure devono usare tutte la stessa unità, per esempio centimetri, altrimenti il risultato non ha senso. L'area si esprime in unità quadrate e il volume in unità cubiche, coerenti con l'unità scelta. Per figure con angoli, l'angolo va inserito in gradi, come indicato, e il valore di pi greco usato è 3,14159."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Lunghezza della base nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Larghezza della base con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Altezza verticale nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il volume della piramide è un calcolo che torna utile a scuola, al lavoro e nei progetti di tutti i giorni, ma la formula non è sempre immediata da ricordare. Questo strumento applica la formula per te: inserisci le misure e ottieni subito il risultato, con le unità giuste. È un modo rapido per controllare un compito, preparare un progetto o verificare una misura prima di tagliare o costruire.",
+      "Il calcolatore mostra il risultato principale e, quando utile, anche i valori collegati, come il perimetro o l'area di base. Tutti i risultati usano le stesse unità che hai inserito, quindi se misuri in centimetri ottieni centimetri quadrati o cubi. Controlla sempre che le misure siano coerenti prima di usare il risultato in un progetto reale."
+    ],
+    "tips": [
+      "Disegna la figura su un foglio con le misure: vedere la forma aiuta a capire se i numeri hanno senso.",
+      "Controlla che tutte le misure usino la stessa unità prima di calcolare: è l'errore più comune.",
+      "Se devi comprare materiale, arrotonda il risultato per eccesso e aggiungi un piccolo margine."
+    ]
+  },
+  "description": "Calcola il volume di una piramide rettangolare da lunghezza, larghezza della base e altezza verticale, più l'area di base.",
+  "formulaText": "V = (lunghezza × larghezza × altezza) / 3, dove l'altezza è l'altezza verticale dalla base all'apice.",
+  "howItWorks": "Una piramide riempie esattamente un terzo della scatola con la stessa base e la stessa altezza. Inserisci la lunghezza della base, la larghezza della base e l'altezza verticale per ottenere il volume e l'area di base.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lunghezza della base"
+    },
+    {
+      "id": "width",
+      "label": "Larghezza della base"
+    },
+    {
+      "id": "height",
+      "label": "Altezza verticale"
+    }
+  ],
+  "keywords": [
+    "volume piramide",
+    "calcolatore piramide",
+    "area di base",
+    "piramide rettangolare",
+    "volume geometria"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume calcolato"
+    },
+    {
+      "id": "baseArea",
+      "label": "Area di base"
+    }
+  ],
+  "title": "Calcolatore del volume della piramide"
+}

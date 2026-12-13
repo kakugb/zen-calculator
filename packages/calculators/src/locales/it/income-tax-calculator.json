@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il tuo reddito annuo è $80,000. I primi $50,000 sono tassati al 10%, cioè $5,000, e i restanti $30,000 sono tassati al 20%, cioè $6,000. La tua imposta totale è $11,000, l'aliquota effettiva è 13.75% e il reddito netto è $69,000. Anche se la tua aliquota massima è 20%, trattieni più dell'86% del tuo reddito.",
+        "title": "Esempio 1 — Un reddito di $80.000"
+      },
+      {
+        "text": "Il tuo reddito annuo è $35,000, che rientra interamente nel primo scaglione. L'imposta è il 10% di $35,000, cioè $3,500. L'aliquota effettiva è 10.00% e il reddito netto è $31,500. Poiché nessuna parte del reddito raggiunge lo scaglione superiore, l'aliquota effettiva è uguale all'aliquota dello scaglione più basso.",
+        "title": "Esempio 2 — Un reddito di $35.000"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Imposta = 10% del reddito fino a $50,000, più 20% del reddito oltre $50,000. I primi $50,000 sono tassati al 10% e solo l'importo superiore è tassato al 20%. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Reddito annuo nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Prova a cambiare un valore alla volta per vedere come il risultato reagisce: è il modo più rapido per capire cosa conta di più.",
+      "Passaggio 3: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'imposta sul reddito è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Stima la tua imposta sul reddito con un semplice sistema a due scaglioni, con l'aliquota effettiva e il reddito netto.",
+  "formulaText": "Imposta = 10% del reddito fino a $50,000, più 20% del reddito oltre $50,000. I primi $50,000 sono tassati al 10% e solo l'importo superiore è tassato al 20%.",
+  "howItWorks": "Questo calcolatore usa un sistema fiscale semplificato a due scaglioni: i primi $50,000 di reddito sono tassati al 10% e il reddito oltre $50,000 è tassato al 20%. L'aliquota effettiva è l'imposta totale divisa per il reddito totale.",
+  "inputs": [
+    {
+      "id": "income",
+      "label": "Reddito annuo"
+    }
+  ],
+  "keywords": [
+    "imposta sul reddito",
+    "calcolatore tasse",
+    "aliquota fiscale",
+    "reddito netto",
+    "scaglioni fiscali"
+  ],
+  "outputs": [
+    {
+      "id": "tax",
+      "label": "Imposta sul reddito"
+    },
+    {
+      "id": "effectiveRate",
+      "label": "Aliquota fiscale effettiva"
+    },
+    {
+      "id": "afterTax",
+      "label": "Reddito netto"
+    }
+  ],
+  "title": "Calcolatore dell'imposta sul reddito"
+}

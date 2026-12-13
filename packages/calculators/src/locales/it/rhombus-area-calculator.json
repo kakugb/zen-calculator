@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un rombo ha diagonali 10 e 8 e lato 6. L'area è 10 × 8 diviso 2, cioè 40. Il perimetro è 4 × 6, cioè 24. Le diagonali si incrociano ad angolo retto e dividono il rombo in quattro triangoli uguali.",
+        "title": "Esempio 1 — Diagonali 10 e 8, lato 6"
+      },
+      {
+        "text": "Un rombo ha diagonali 12 e 6 e lato 5. L'area è 12 × 6 diviso 2, cioè 36. Il perimetro è 4 × 5, cioè 20. L'area dipende solo dalle diagonali, mentre il perimetro dipende solo dal lato.",
+        "title": "Esempio 2 — Diagonali 12 e 6, lato 5"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Puoi usare qualsiasi unità, purché sia la stessa per tutte le misure: centimetri, metri, pollici o altro. Il risultato sarà espresso in unità quadrate per le aree e cubiche per i volumi, coerenti con l'unità che hai scelto.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Sì, per il modello geometrico usato: la formula è esatta e il calcolatore usa pi greco con cinque decimali. Nella realtà le misure hanno sempre un piccolo errore, quindi il risultato è preciso quanto le misure che inserisci.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Per molte figure scambiare due misure non cambia il risultato, perché la formula le moltiplica tra loro. Per altre, come i triangoli con i lati diversi, l'ordine non conta ma i valori sì: inserisci sempre ogni misura nel campo giusto.",
+        "question": "Cosa succede se scambio due misure?"
+      },
+      {
+        "answer": "Serve per stimare materiali, superfici da dipingere, volumi da riempire e molto altro. Anche un piccolo errore di misura può cambiare il risultato, quindi misura con cura e arrotonda per eccesso quando devi comprare qualcosa.",
+        "question": "A cosa serve questo calcolo nella vita reale?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: A = (diagonale1 × diagonale2) / 2 e P = 4 × lato, dove le diagonali uniscono gli angoli opposti e si incrociano ad angolo retto. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure devono usare tutte la stessa unità, per esempio centimetri, altrimenti il risultato non ha senso. L'area si esprime in unità quadrate e il volume in unità cubiche, coerenti con l'unità scelta. Per figure con angoli, l'angolo va inserito in gradi, come indicato, e il valore di pi greco usato è 3,14159."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Diagonale 1 nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Diagonale 2 con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Lunghezza del lato nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'area del rombo è un calcolo che torna utile a scuola, al lavoro e nei progetti di tutti i giorni, ma la formula non è sempre immediata da ricordare. Questo strumento applica la formula per te: inserisci le misure e ottieni subito il risultato, con le unità giuste. È un modo rapido per controllare un compito, preparare un progetto o verificare una misura prima di tagliare o costruire.",
+      "Il calcolatore mostra il risultato principale e, quando utile, anche i valori collegati, come il perimetro o l'area di base. Tutti i risultati usano le stesse unità che hai inserito, quindi se misuri in centimetri ottieni centimetri quadrati o cubi. Controlla sempre che le misure siano coerenti prima di usare il risultato in un progetto reale."
+    ],
+    "tips": [
+      "Disegna la figura su un foglio con le misure: vedere la forma aiuta a capire se i numeri hanno senso.",
+      "Controlla che tutte le misure usino la stessa unità prima di calcolare: è l'errore più comune.",
+      "Se devi comprare materiale, arrotonda il risultato per eccesso e aggiungi un piccolo margine."
+    ]
+  },
+  "description": "Calcola l'area e il perimetro di un rombo dalle sue due diagonali e dalla lunghezza del lato.",
+  "formulaText": "A = (diagonale1 × diagonale2) / 2 e P = 4 × lato, dove le diagonali uniscono gli angoli opposti e si incrociano ad angolo retto.",
+  "howItWorks": "Le diagonali di un rombo si incrociano ad angolo retto e lo dividono in quattro triangoli rettangoli identici. La metà del prodotto delle diagonali è l'area e quattro volte il lato è il perimetro.",
+  "inputs": [
+    {
+      "id": "diagonal1",
+      "label": "Diagonale 1"
+    },
+    {
+      "id": "diagonal2",
+      "label": "Diagonale 2"
+    },
+    {
+      "id": "side",
+      "label": "Lunghezza del lato"
+    }
+  ],
+  "keywords": [
+    "area rombo",
+    "calcolatore rombo",
+    "diagonali",
+    "perimetro",
+    "geometria"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Superficie"
+    },
+    {
+      "id": "perimeter",
+      "label": "Perimetro"
+    }
+  ],
+  "title": "Calcolatore dell'area del rombo"
+}

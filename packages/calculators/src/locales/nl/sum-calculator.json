@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "De getallen zijn 2, 4, 4, 4, 5, 5, 7 en 9. De som is 2 + 4 + 4 + 4 + 5 + 5 + 7 + 9, dat is 40.00. Het aantal is 8. Het gemiddelde is 40 gedeeld door 8, dat is 5.00. De som en het gemiddelde samen beschrijven de lijst beter dan één van beide alleen.",
+        "title": "Voorbeeld 1 — Getallen 2, 4, 4, 4, 5, 5, 7, 9"
+      },
+      {
+        "text": "De getallen zijn 12, 18, 25, 30 en 45. De som is 12 + 18 + 25 + 30 + 45, dat is 130.00. Het aantal is 5. Het gemiddelde is 130 gedeeld door 5, dat is 26.00. Bij meer verspreide waarden zegt het gemiddelde alleen minder: kijk ook naar de grootste en kleinste waarde.",
+        "title": "Voorbeeld 2 — Getallen 12, 18, 25, 30, 45"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hoe meer gegevens u heeft, hoe stabieler het resultaat: met weinig waarden kan één uitschieter alles veranderen. Voor een gemiddelde zijn een stuk of tien waarden een goed startpunt, terwijl foutmarges en intervallen grotere steekproeven vragen.",
+        "question": "Hoeveel gegevens heb ik nodig?"
+      },
+      {
+        "answer": "Controleer eerst of het geen typefouten of meetfouten zijn. Als het echte maar extreme waarden zijn, overweeg dan of u ze houdt of weglaat, en leg de keuze uit: gegevens verbergen zonder reden vertekent het resultaat.",
+        "question": "Wat doe ik met uitschieters?"
+      },
+      {
+        "answer": "Het gemiddelde telt alle waarden op en deelt door het aantal, terwijl de mediaan de middelste waarde is van de gesorteerde lijst. Bij sterk verspreide gegevens beschrijft de mediaan het typische geval beter, omdat extreme waarden hem niet meetrekken.",
+        "question": "Wat is het verschil tussen gemiddelde en mediaan?"
+      },
+      {
+        "answer": "Het resultaat is exact voor de ingevoerde gegevens, maar de betrouwbaarheid hangt af van hoe de gegevens zijn verzameld. Een kleine of niet-representatieve steekproef geeft precieze maar misleidende cijfers: de kwaliteit van de gegevens telt even zwaar als de berekening.",
+        "question": "Is het resultaat betrouwbaar?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Som = x1 + x2 + ... + xn. Gemiddelde = som / aantal. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Getallen voert u in, gescheiden door komma's, zonder eenheden en zonder tekst, want de calculator leest ze als een lijst met waarden. Het gemiddelde krijgt u door de som te delen door het aantal, terwijl de standaardfout en de foutmarge ook afhangen van hoeveel waarden er zijn en hoe verspreid ze liggen. Met weinig gegevens zijn de resultaten minder stabiel, dus verzamel meer waarnemingen als dat kan."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Getallen (gescheiden door komma's) in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Probeer één waarde tegelijk te wijzigen om te zien hoe het resultaat reageert: dat is de snelste manier om te begrijpen wat het meest telt.",
+      "Stap 3: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de som is een berekening die een lijst met getallen omzet in een duidelijk antwoord, maar handmatig doen is traag en foutgevoelig. Deze tool verwerkt uw gegevens in enkele seconden en toont het resultaat samen met de ondersteunende waarden. Het is handig voor huiswerk, enquêtes, onderzoek en iedereen die wil begrijpen wat de verzamelde cijfers echt zeggen.",
+      "De calculator toont het hoofdresultaat samen met de ondersteunende waarden, zoals het aantal en het gemiddelde, zodat u kunt controleren of de gegevens correct zijn gelezen. De resultaten hangen volledig af van de ingevoerde getallen: één verkeerde waarde of een ontbrekend gegeven kan alles veranderen. Controleer de lijst voordat u op het resultaat vertrouwt, zeker als er veel gegevens zijn."
+    ],
+    "tips": [
+      "Controleer de lijst met gegevens voordat u rekent: één ontbrekende of verkeerde waarde verandert alles.",
+      "Verzamel bij weinig gegevens eerst wat extra waarnemingen voordat u conclusies trekt.",
+      "Vermeld altijd ook het aantal samen met het resultaat: het zegt hoe solide het getal is."
+    ]
+  },
+  "description": "Tel elke lijst met getallen direct op en bekijk het aantal en het gemiddelde naast het totaal.",
+  "formulaText": "Som = x1 + x2 + ... + xn. Gemiddelde = som / aantal.",
+  "howItWorks": "De som is het totaal van alle getallen die u invoert. De calculator telt ook hoeveel waarden er zijn en deelt de som door dat aantal om het gemiddelde te geven.",
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Getallen (gescheiden door komma's)"
+    }
+  ],
+  "keywords": [
+    "som",
+    "som-calculator",
+    "totaal",
+    "gemiddelde",
+    "getallenlijst"
+  ],
+  "outputs": [
+    {
+      "id": "sumValue",
+      "label": "Som"
+    },
+    {
+      "id": "count",
+      "label": "Aantal"
+    },
+    {
+      "id": "mean",
+      "label": "Gemiddelde"
+    }
+  ],
+  "title": "Som-calculator"
+}

@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Un triangolo ha lati 3, 4 e 5. Il semiperimetro è (3 + 4 + 5) / 2, cioè 6. L'area è la radice quadrata di 6 × 3 × 2 × 1, cioè la radice di 36, cioè 6. È il classico triangolo rettangolo 3-4-5.",
+        "title": "Esempio 1 — Triangolo con lati 3, 4, 5"
+      },
+      {
+        "text": "Un triangolo ha lati 5, 5 e 6. Il semiperimetro è (5 + 5 + 6) / 2, cioè 8. L'area è la radice quadrata di 8 × 3 × 3 × 2, cioè la radice di 144, cioè 12. Un triangolo isoscele con base 6 e lati uguali 5 ha altezza 4.",
+        "title": "Esempio 2 — Triangolo con lati 5, 5, 6"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Puoi usare qualsiasi unità, purché sia la stessa per tutte le misure: centimetri, metri, pollici o altro. Il risultato sarà espresso in unità quadrate per le aree e cubiche per i volumi, coerenti con l'unità che hai scelto.",
+        "question": "Quali unità devo usare?"
+      },
+      {
+        "answer": "Sì, per il modello geometrico usato: la formula è esatta e il calcolatore usa pi greco con cinque decimali. Nella realtà le misure hanno sempre un piccolo errore, quindi il risultato è preciso quanto le misure che inserisci.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Per molte figure scambiare due misure non cambia il risultato, perché la formula le moltiplica tra loro. Per altre, come i triangoli con i lati diversi, l'ordine non conta ma i valori sì: inserisci sempre ogni misura nel campo giusto.",
+        "question": "Cosa succede se scambio due misure?"
+      },
+      {
+        "answer": "Serve per stimare materiali, superfici da dipingere, volumi da riempire e molto altro. Anche un piccolo errore di misura può cambiare il risultato, quindi misura con cura e arrotonda per eccesso quando devi comprare qualcosa.",
+        "question": "A cosa serve questo calcolo nella vita reale?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: A = √(s × (s − a) × (s − b) × (s − c)), dove s = (a + b + c) / 2 è il semiperimetro. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure devono usare tutte la stessa unità, per esempio centimetri, altrimenti il risultato non ha senso. L'area si esprime in unità quadrate e il volume in unità cubiche, coerenti con l'unità scelta. Per figure con angoli, l'angolo va inserito in gradi, come indicato, e il valore di pi greco usato è 3,14159."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Lato a nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Lato b con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Lato c nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'area del triangolo di Erone è un calcolo che torna utile a scuola, al lavoro e nei progetti di tutti i giorni, ma la formula non è sempre immediata da ricordare. Questo strumento applica la formula per te: inserisci le misure e ottieni subito il risultato, con le unità giuste. È un modo rapido per controllare un compito, preparare un progetto o verificare una misura prima di tagliare o costruire.",
+      "Il calcolatore mostra il risultato principale e, quando utile, anche i valori collegati, come il perimetro o l'area di base. Tutti i risultati usano le stesse unità che hai inserito, quindi se misuri in centimetri ottieni centimetri quadrati o cubi. Controlla sempre che le misure siano coerenti prima di usare il risultato in un progetto reale."
+    ],
+    "tips": [
+      "Disegna la figura su un foglio con le misure: vedere la forma aiuta a capire se i numeri hanno senso.",
+      "Controlla che tutte le misure usino la stessa unità prima di calcolare: è l'errore più comune.",
+      "Se devi comprare materiale, arrotonda il risultato per eccesso e aggiungi un piccolo margine."
+    ]
+  },
+  "description": "Calcola l'area di qualsiasi triangolo dai suoi tre lati usando la formula di Erone, più il semiperimetro.",
+  "formulaText": "A = √(s × (s − a) × (s − b) × (s − c)), dove s = (a + b + c) / 2 è il semiperimetro.",
+  "howItWorks": "La formula di Erone trova l'area di un triangolo dai suoi tre lati soltanto. Prima calcola il semiperimetro s, metà del perimetro, poi prendi la radice quadrata di s per s meno ciascun lato.",
+  "inputs": [
+    {
+      "id": "a",
+      "label": "Lato a"
+    },
+    {
+      "id": "b",
+      "label": "Lato b"
+    },
+    {
+      "id": "c",
+      "label": "Lato c"
+    }
+  ],
+  "keywords": [
+    "formula di erone",
+    "area triangolo",
+    "semiperimetro",
+    "triangolo lati",
+    "geometria"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Superficie"
+    },
+    {
+      "id": "semiperimeter",
+      "label": "Semiperimetro"
+    }
+  ],
+  "title": "Calcolatore dell'area del triangolo di Erone"
+}

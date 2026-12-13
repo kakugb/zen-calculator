@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Het bed meet 5 bij 4 meter met een mulchdikte van 5 centimeter. Het volume is 5 × 4 × 5 gedeeld door 100, dat is 1 kubieke meter. Het aantal zakken is 1 gedeeld door 0.05, dat is 20 zakken van 50 liter. Twintig zakken bedekken het hele bed.",
+        "title": "Voorbeeld 1 — Bed 5 × 4 m, dikte 5 cm"
+      },
+      {
+        "text": "Het bed meet 6 bij 3 meter met een mulchdikte van 8 centimeter. Het volume is 6 × 3 × 8 gedeeld door 100, dat is 1.44 kubieke meter. Het aantal zakken is 1.44 gedeeld door 0.05, dat is 28.8, naar boven afgerond op 29 zakken van 50 liter.",
+        "title": "Voorbeeld 2 — Bed 6 × 3 m, dikte 8 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ja, bijna altijd: zaagsneden, breuk en onverwachte zaken horen bij elk project. Een marge van 5-10% is een goede vuistregel voor de meeste klussen, terwijl 10-15% beter is voor onregelmatige vormen of als het uw eerste keer is.",
+        "question": "Moet ik een marge voor afval toevoegen?"
+      },
+      {
+        "answer": "Omdat materiaal per stuk wordt gekocht: een halve zak of een halve plank kunt u niet kopen. De calculator rondt altijd naar boven af, zodat u niet bijna klaar bent en dan materiaal tekortkomt.",
+        "question": "Waarom wordt het resultaat naar boven afgerond?"
+      },
+      {
+        "answer": "Een meetfout werkt door in de hele berekening, vooral bij oppervlakten en volumes. Meet twee keer, op verschillende plekken, en gebruik de grootste maat als u twijfelt: liever een klein overschot dan te weinig materiaal.",
+        "question": "Wat gebeurt er als mijn maten verkeerd zijn?"
+      },
+      {
+        "answer": "Nee, het is een nuttige schatting om te plannen en te bestellen, maar voor grote of dragende projecten heeft u een professional nodig. De calculator helpt u goed voorbereid aan te komen, met duidelijke cijfers en precieze vragen.",
+        "question": "Vervangt deze berekening een professional?"
+      }
+    ],
+    "formula": [
+      "De formule die deze calculator gebruikt is: Volume = lengte × breedte × dikte / 100, met de dikte in cm. Zakken = ceil(volume / 0.05), omdat één zak van 50 l 0.05 m³ bevat. De formule wordt toegepast op de waarden die u invoert en toont het resultaat met een afronding die past bij de context, zodat het getal leesbaar blijft zonder nuttige precisie te verliezen. Als u een waarde wijzigt, wordt het resultaat meteen bijgewerkt en kunt u zien hoe elk gegeven het totaal beïnvloedt.",
+      "Maten voert u in met de aangegeven eenheden en met dezelfde eenheid voor lengte en breedte, anders kloppen de oppervlakte of het volume niet. Totalen worden naar boven afgerond als het materiaal per stuk wordt gekocht, zoals zakken, planken of pallets, want een halve zak kunt u niet kopen. De afvalmarge dekt zaagsneden en breuk, maar geen meetfouten."
+    ],
+    "howToUse": [
+      "Stap 1: Voer Lengte van het bed in het bijbehorende veld in, met de werkelijke waarde die u wilt berekenen.",
+      "Stap 2: Typ Breedte van het bed zorgvuldig in en let op de eenheid die naast het veld staat.",
+      "Stap 3: Schrijf Dikte van de mulchlaag in het daarvoor bestemde veld: het is een van de waarden die het resultaat bepalen.",
+      "Stap 4: Lees het weergegeven resultaat af: de calculator werkt de waarden meteen bij zodra u een getal wijzigt, zodat u direct verschillende scenario's kunt vergelijken."
+    ],
+    "intro": [
+      "de mulch is een berekening die het verschil maakt tussen het juiste materiaal kopen en geld of tijd verspillen. Deze tool schat voor u de benodigde hoeveelheden, inclusief een marge voor zaagverlies en fouten. Voer de maten van uw project in en u ziet meteen hoeveel zakken, planken of pallets u nodig heeft, zodat u met zekerheid kunt bestellen.",
+      "De calculator toont de belangrijkste hoeveelheden en de ondersteunende waarden, zoals de oppervlakte of het volume van het project. De resultaten bevatten al de afvalmarge die u heeft gekozen, maar elke bouwplaats is anders: meet twee keer, bestel met een kleine extra hoeveelheid en houd rekening met zaagsneden, breuk en onverwachte zaken. Voor grote projecten vergelijkt u de schatting met een professional."
+    ],
+    "tips": [
+      "Meet twee keer en koop één keer: een meetfout kost meer dan de afvalmarge.",
+      "Bestel een kleine hoeveelheid extra materiaal voor zaagsneden en breuk, zeker als het uw eerste keer is dat u dit werk doet.",
+      "Bewaar bruikbare restjes: ze komen vaak van pas bij reparaties of kleine aanvullingen."
+    ]
+  },
+  "description": "Bereken hoeveel mulch u nodig heeft in kubieke meter en hoeveel zakken van 50 liter dat zijn, op basis van de bedgrootte en de mulchdikte.",
+  "formulaText": "Volume = lengte × breedte × dikte / 100, met de dikte in cm. Zakken = ceil(volume / 0.05), omdat één zak van 50 l 0.05 m³ bevat.",
+  "howItWorks": "De calculator vermenigvuldigt de oppervlakte van het bed met de mulchdikte om het volume in kubieke meter te krijgen, deelt vervolgens door 0.05 kubieke meter per zak van 50 liter en rondt naar boven af.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lengte van het bed"
+    },
+    {
+      "id": "width",
+      "label": "Breedte van het bed"
+    },
+    {
+      "id": "depth",
+      "label": "Dikte van de mulchlaag"
+    }
+  ],
+  "keywords": [
+    "mulch-calculator",
+    "mulch",
+    "mulchzakken",
+    "plantenbed",
+    "kubieke meter"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume mulch"
+    },
+    {
+      "id": "bags",
+      "label": "Benodigde zakken (zakken van 50 l)"
+    }
+  ],
+  "title": "Mulch-calculator"
+}

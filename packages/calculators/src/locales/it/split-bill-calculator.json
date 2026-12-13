@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il conto è $120, siete in 4 e la mancia è 15%. La mancia è 120 × 15 / 100, cioè $18.00. Il totale con mancia è $138.00. A persona sono 138 diviso 4, cioè $34.50. Ognuno paga $34.50.",
+        "title": "Esempio 1 — Conto $120, 4 persone, mancia 15%"
+      },
+      {
+        "text": "Il conto è $85, siete in 3 e la mancia è 20%. La mancia è 85 × 20 / 100, cioè $17.00. Il totale con mancia è $102.00. A persona sono 102 diviso 3, cioè $34.00. Con una mancia del 20% ognuno paga $5.67 in più di mancia.",
+        "title": "Esempio 2 — Conto $85, 3 persone, mancia 20%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Mancia = totale × mancia% / 100. Totale con mancia = totale + mancia. A persona = totale con mancia / persone. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Totale del conto nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Numero di persone con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Mancia nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "la divisione del conto è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Dividi il conto del ristorante tra amici, compresa la mancia, e vedi esattamente quanto paga ciascuno.",
+  "formulaText": "Mancia = totale × mancia% / 100. Totale con mancia = totale + mancia. A persona = totale con mancia / persone.",
+  "howItWorks": "La mancia si calcola come percentuale del conto, si somma al conto per dare il totale e poi il totale si divide in parti uguali per il numero di persone.",
+  "inputs": [
+    {
+      "id": "total",
+      "label": "Totale del conto"
+    },
+    {
+      "id": "people",
+      "label": "Numero di persone"
+    },
+    {
+      "id": "tipPercent",
+      "label": "Mancia"
+    }
+  ],
+  "keywords": [
+    "dividere il conto",
+    "calcolatore conto",
+    "mancia",
+    "conto ristorante",
+    "a persona"
+  ],
+  "outputs": [
+    {
+      "id": "tip",
+      "label": "Importo della mancia"
+    },
+    {
+      "id": "totalWithTip",
+      "label": "Totale con mancia"
+    },
+    {
+      "id": "perPerson",
+      "label": "A persona"
+    }
+  ],
+  "title": "Calcolatore per dividere il conto"
+}

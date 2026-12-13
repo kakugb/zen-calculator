@@ -1,0 +1,96 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Il terrazzo misura 5 per 4 metri, cioè 20 metri quadrati. Una tavola misura 2.4 per 0.14, cioè 0.336 metri quadrati. Con uno scarto del 10% l'area diventa 22 metri quadrati. Le tavole sono 22 diviso 0.336, cioè 65.48, arrotondate per eccesso a 66.",
+        "title": "Esempio 1 — Terrazzo 5 × 4 m, tavole 2,4 × 0,14 m, scarto 10%"
+      },
+      {
+        "text": "Il terrazzo misura 6 per 3 metri, cioè 18 metri quadrati. Una tavola misura 3 per 0.15, cioè 0.45 metri quadrati. Con uno scarto del 5% l'area diventa 18.9 metri quadrati. Le tavole sono 18.9 diviso 0.45, cioè 42. Con tavole più lunghe servono meno pezzi.",
+        "title": "Esempio 2 — Terrazzo 6 × 3 m, tavole 3 × 0,15 m, scarto 5%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Sì, quasi sempre: tagli, rotture e imprevisti fanno parte di ogni progetto. Un margine del 5-10% è una buona regola per la maggior parte dei lavori, mentre per forme irregolari o prime esperienze è meglio stare sul 10-15%.",
+        "question": "Devo aggiungere un margine di scarto?"
+      },
+      {
+        "answer": "Perché i materiali si comprano in pezzi interi: non puoi comprare mezzo sacco o mezza tavola. Il calcolatore arrotonda sempre per eccesso, così non ti trovi a corto di materiale a lavoro quasi finito.",
+        "question": "Perché il risultato è arrotondato per eccesso?"
+      },
+      {
+        "answer": "Un errore di misura si propaga a tutto il calcolo, soprattutto per aree e volumi. Misura due volte, in punti diversi, e usa la misura più grande se c'è un dubbio: meglio un piccolo avanzo che un materiale insufficiente.",
+        "question": "Cosa succede se le mie misure sono sbagliate?"
+      },
+      {
+        "answer": "No, è una stima utile per pianificare e ordinare, ma per progetti grandi o strutturali serve un professionista. Il calcolatore ti aiuta ad arrivare preparato, con numeri chiari e domande precise.",
+        "question": "Questo calcolo sostituisce un professionista?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: Tavole = ceil(area terrazzo × (100 + scarto%) / 100 / (lunghezza tavola × larghezza tavola)). Area terrazzo = lunghezza × larghezza. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le misure vanno inserite nelle unità indicate e con la stessa unità per lunghezza e larghezza, altrimenti l'area o il volume risultano sbagliati. I totali vengono arrotondati per eccesso quando il materiale si compra in pezzi interi, come sacchi, tavole o pallet, perché non puoi comprare mezzo sacco. Il margine di scarto copre tagli e rotture, ma non errori di misura."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Lunghezza del terrazzo nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Larghezza del terrazzo con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Lunghezza della tavola nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Inserisci Larghezza della tavola nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 5: Digita Margine di scarto con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 6: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "il decking è un calcolo che fa la differenza tra comprare il materiale giusto e sprecare soldi o tempo. Questo strumento stima per te le quantità necessarie, compreso un margine di scarto per tagli ed errori. Inserisci le misure del tuo progetto e ottieni subito quanti sacchi, tavole o pallet ti servono, così puoi ordinare con sicurezza.",
+      "Il calcolatore mostra le quantità principali e i valori di supporto, come l'area o il volume del progetto. I risultati includono già il margine di scarto che hai scelto, ma ogni cantiere è diverso: misura due volte, ordina con un piccolo extra e tieni conto di tagli, rotture e imprevisti. Per progetti grandi, confronta la stima con un professionista."
+    ],
+    "tips": [
+      "Misura due volte e compra una volta: un errore di misura costa più del margine di scarto.",
+      "Ordina un piccolo extra di materiale per tagli e rotture, soprattutto se è la prima volta che fai quel lavoro.",
+      "Conserva gli avanzi utili: spesso tornano comodi per riparazioni o piccoli completamenti."
+    ]
+  },
+  "description": "Calcola quante tavole per terrazzo ti servono, compreso un margine di scarto per tagli e sfridi, dalle dimensioni del terrazzo e della tavola.",
+  "formulaText": "Tavole = ceil(area terrazzo × (100 + scarto%) / 100 / (lunghezza tavola × larghezza tavola)). Area terrazzo = lunghezza × larghezza.",
+  "howItWorks": "Il calcolatore calcola l'area del terrazzo, aggiunge un margine di scarto per i tagli, poi divide per l'area coperta da una tavola e arrotonda per eccesso a una tavola intera.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lunghezza del terrazzo"
+    },
+    {
+      "id": "width",
+      "label": "Larghezza del terrazzo"
+    },
+    {
+      "id": "boardLength",
+      "label": "Lunghezza della tavola"
+    },
+    {
+      "id": "boardWidth",
+      "label": "Larghezza della tavola"
+    },
+    {
+      "id": "waste",
+      "label": "Margine di scarto"
+    }
+  ],
+  "keywords": [
+    "calcolatore decking",
+    "tavole terrazzo",
+    "terrazzo legno",
+    "scarto tavole",
+    "area terrazzo"
+  ],
+  "outputs": [
+    {
+      "id": "boards",
+      "label": "Tavole per terrazzo necessarie"
+    },
+    {
+      "id": "deckArea",
+      "label": "Area del terrazzo"
+    }
+  ],
+  "title": "Calcolatore del decking"
+}

@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Investi $5.000 ogni mese per 10 anni con un rendimento annuo atteso del 12%. Il tasso mensile è 1% e i versamenti mensili sono 120. Il valore futuro è $1,161,695.38. Hai investito $600,000 in totale, quindi i tuoi guadagni sono $561,695.38, quasi quanto hai versato tu. Questo mostra come l'interesse composto trasformi un risparmio costante in vera ricchezza.",
+        "title": "Esempio 1 — $5.000 al mese per 10 anni"
+      },
+      {
+        "text": "Investi $10.000 ogni mese per 15 anni con un rendimento annuo atteso del 10%. In 180 mesi il tuo versamento totale è $1,800,000 e il valore futuro arriva a $4,179,242.66. I guadagni di $2,379,242.66 sono maggiori dell'importo investito, perché i rendimenti degli ultimi anni si costruiscono sui rendimenti degli anni precedenti.",
+        "title": "Esempio 2 — $10.000 al mese per 15 anni"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Il risultato è esatto per i valori che inserisci e per la formula usata, ma resta una stima: tassi reali, commissioni, tasse e condizioni di mercato possono cambiare il numero finale. Usalo per pianificare e confrontare, e verifica le condizioni reali prima di firmare qualsiasi cosa.",
+        "question": "Il risultato è esatto?"
+      },
+      {
+        "answer": "Sì, come punto di partenza. Ti dà un'idea chiara dei numeri in gioco e ti aiuta a fare domande migliori a una banca, a un consulente o al tuo datore di lavoro. Per somme grandi, confronta sempre il risultato con un'offerta reale o con un professionista.",
+        "question": "Posso usare questo calcolatore per decisioni importanti?"
+      },
+      {
+        "answer": "Il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale. Prova a cambiare un valore alla volta: è il modo più rapido per capire se conviene, per esempio, allungare la durata, aumentare l'importo o cercare un tasso migliore.",
+        "question": "Cosa succede se cambio un valore?"
+      },
+      {
+        "answer": "I risultati sono arrotondati a due decimali, come si fa con il denaro, per restare leggibili. L'arrotondamento non cambia le decisioni, ma se ti servono cifre esatte al centesimo, usa i valori mostrati e rifai l'ultimo passaggio con una calcolatrice.",
+        "question": "Perché i risultati sono arrotondati?"
+      }
+    ],
+    "formula": [
+      "La formula usata da questo calcolatore è: VF = P × ((1+i)^n − 1) / i × (1+i), dove P è il versamento mensile, i è il tasso mensile e n è il numero di mesi. Applica la formula ai valori che inserisci e mostra il risultato con l'arrotondamento adatto al contesto, così il numero resta leggibile senza perdere precisione utile. Se cambi un valore, il risultato si aggiorna subito e puoi vedere come ogni dato influisce sul totale.",
+      "Le percentuali vanno inserite come numeri, per esempio 5 per il 5%, e gli importi in denaro nella valuta che usi, perché il calcolatore non converte valute. I tassi di interesse sono annuali, salvo diversa indicazione, e vengono divisi per 12 quando serve il tasso mensile. Arrotonda il risultato solo alla fine: arrotondare i passaggi intermedi cambia il totale."
+    ],
+    "howToUse": [
+      "Passaggio 1: Inserisci Investimento mensile nel campo corrispondente, usando il valore reale che vuoi calcolare.",
+      "Passaggio 2: Digita Rendimento annuo atteso con attenzione, controllando l'unità indicata accanto al campo.",
+      "Passaggio 3: Scrivi Periodo di investimento nel campo apposito: è uno dei valori che determinano il risultato.",
+      "Passaggio 4: Leggi il risultato mostrato: il calcolatore aggiorna i valori appena cambi un numero, così puoi confrontare subito diverse ipotesi."
+    ],
+    "intro": [
+      "l'investimento SIP è una scelta che pesa sul tuo denaro per anni, eppure i numeri che la guidano non sono sempre facili da calcolare a mente. Questo strumento fa il lavoro per te: inserisci pochi valori e ottieni subito un risultato chiaro, senza fogli di calcolo e senza formule complicate. Che tu stia pianificando, confrontando opzioni o controllando un numero, avere il risultato in pochi secondi ti aiuta a decidere con più sicurezza.",
+      "Il calcolatore mostra i risultati principali e i valori di dettaglio, così puoi vedere non solo il numero finale ma anche come ci sei arrivato. I risultati sono stime basate sui valori che inserisci: più sono precisi i dati, più è affidabile il risultato. Per decisioni importanti, come un prestito o un investimento, confronta sempre il risultato con un professionista o con le condizioni reali offerte."
+    ],
+    "tips": [
+      "Confronta sempre almeno due o tre scenari prima di decidere: un piccolo cambiamento nel tasso o nella durata può valere molto nel tempo.",
+      "Scrivi i risultati e la data, così puoi confrontarli tra qualche mese e vedere se le condizioni sono migliorate.",
+      "Se un numero ti sorprende, controlla i dati inseriti: un tasso mensile scambiato per uno annuo è l'errore più comune."
+    ]
+  },
+  "description": "Stima quanto potrebbero crescere i tuoi investimenti SIP mensili, con il totale investito e i guadagni mostrati separatamente.",
+  "formulaText": "VF = P × ((1+i)^n − 1) / i × (1+i), dove P è il versamento mensile, i è il tasso mensile e n è il numero di mesi.",
+  "howItWorks": "Un SIP investe un importo fisso ogni mese, e ogni versamento matura interessi composti per i mesi che restano fino alla fine del periodo. Più a lungo investi, più i rendimenti stessi iniziano a generare rendimenti.",
+  "inputs": [
+    {
+      "id": "monthly",
+      "label": "Investimento mensile"
+    },
+    {
+      "id": "rate",
+      "label": "Rendimento annuo atteso"
+    },
+    {
+      "id": "years",
+      "label": "Periodo di investimento"
+    }
+  ],
+  "keywords": [
+    "sip",
+    "calcolatore sip",
+    "investimento mensile",
+    "fondo comune",
+    "rendimento sip"
+  ],
+  "outputs": [
+    {
+      "id": "futureValue",
+      "label": "Valore futuro"
+    },
+    {
+      "id": "totalInvested",
+      "label": "Totale investito"
+    },
+    {
+      "id": "gains",
+      "label": "Guadagni stimati"
+    }
+  ],
+  "title": "Calcolatore SIP"
+}
