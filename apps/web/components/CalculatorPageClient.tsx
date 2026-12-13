@@ -12,6 +12,7 @@ import CalculatorForm from "@/components/CalculatorForm";
 import CalculatorCard from "@/components/CalculatorCard";
 import CalculatorContent from "@/components/CalculatorContent";
 import { categoryToSlug } from "@/lib/categories";
+import { useLocaleLoadVersion } from "@/lib/locale-loader";
 
 export default function CalculatorPageClient({
   def,
@@ -21,16 +22,18 @@ export default function CalculatorPageClient({
   related: CalculatorDefinition[];
 }) {
   const { t, i18n } = useTranslation();
+  // Recompute when a lazy locale load lands (see lib/locale-loader.ts).
+  const localeLoadVersion = useLocaleLoadVersion();
 
   // Calculator content is locale-aware: the active language's overlay is
   // merged onto the English definition (English fallback when untranslated).
   const localized = useMemo(
     () => localizeDefinition(def, i18n.language),
-    [def, i18n.language],
+    [def, i18n.language, localeLoadVersion],
   );
   const localizedRelated = useMemo(
     () => localizeCalculators(related, i18n.language),
-    [related, i18n.language],
+    [related, i18n.language, localeLoadVersion],
   );
   const { title, description, formulaText, howItWorks, content } = localized;
 

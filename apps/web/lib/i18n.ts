@@ -1,5 +1,11 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
+import { ensureLocaleLoaded } from "@zen-calculator/calculators";
+import { registerFetchLocaleLoader } from "./locale-loader";
+
+// Calculator-content overlays are fetched on demand as static JSON
+// (see lib/locale-loader.ts); register before any language switch.
+registerFetchLocaleLoader();
 
 import ar from "../public/locales/ar/common.json";
 import bn from "../public/locales/bn/common.json";
@@ -107,13 +113,28 @@ if (!i18n.isInitialized) {
   });
 }
 
-export function changeLanguage(lng: string) {
+/**
+ * Switch language atomically: the new language's calculator-content
+ * overlays are loaded first, and only then does the UI language change,
+ * so the user never sees a flash of wrong-language content. Resolves
+ * after the switch. If the overlay fails to load, the UI still switches
+ * and calculator content falls back to English.
+ */
+export async function changeLanguage(lng: string): Promise<void> {
+  try {
+    await ensureLocaleLoaded(lng);
+  } catch (err) {
+    console.error(
+      `Failed to load calculator content for "${lng}", falling back to English content.`,
+      err,
+    );
+  }
   try {
     window.localStorage.setItem(STORAGE_KEY, lng);
   } catch {
     // ignore storage failures
   }
-  void i18n.changeLanguage(lng);
+  await i18n.changeLanguage(lng);
 }
 
 export default i18n;

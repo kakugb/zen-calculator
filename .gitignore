@@ -9,6 +9,8 @@ build/
 .next/
 out/
 *.tsbuildinfo
+# Generated locale-content JSON (built by apps/web prebuild/predev)
+apps/web/public/locale-content/
 
 # Environment / secrets
 .env

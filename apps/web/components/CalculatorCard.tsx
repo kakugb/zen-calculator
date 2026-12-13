@@ -7,13 +7,16 @@ import {
   localizeDefinition,
   type CalculatorDefinition,
 } from "@zen-calculator/calculators";
+import { useLocaleLoadVersion } from "@/lib/locale-loader";
 
 export default function CalculatorCard({ def }: { def: CalculatorDefinition }) {
   const { t, i18n } = useTranslation();
+  // Recompute when a lazy locale load lands (see lib/locale-loader.ts).
+  const localeLoadVersion = useLocaleLoadVersion();
   // Card titles/descriptions follow the active language (English fallback).
   const localized = useMemo(
     () => localizeDefinition(def, i18n.language),
-    [def, i18n.language],
+    [def, i18n.language, localeLoadVersion],
   );
   const { category, title, description, slug } = localized;
   return (

@@ -5,12 +5,18 @@ import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { searchCalculators } from "@zen-calculator/calculators";
 import { SUPPORTED_LOCALES, changeLanguage, flagSrc } from "@/lib/i18n";
+import { useLocaleLoadVersion } from "@/lib/locale-loader";
 
 export default function Header() {
   const { t, i18n } = useTranslation();
+  // Re-render (and re-search) when a lazy locale load lands.
+  useLocaleLoadVersion();
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  // True while the newly picked language's content chunk is downloading;
+  // the UI language only switches once it is ready (see changeLanguage).
+  const [switching, setSwitching] = useState(false);
   const boxRef = useRef<HTMLDivElement>(null);
   const langRef = useRef<HTMLDivElement>(null);
 
@@ -132,13 +138,14 @@ export default function Header() {
         <div className="relative order-4 shrink-0" ref={langRef}>
           <button
             type="button"
+            disabled={switching}
             onClick={() => setLangOpen((v) => !v)}
             aria-haspopup="listbox"
             aria-expanded={langOpen}
             aria-label="Choose language"
             className={`flex items-center gap-2 rounded-full border bg-white py-2 pl-3 pr-2.5 text-sm font-semibold text-ink shadow-sm transition hover:border-sage-400 hover:shadow-card ${
               langOpen ? "border-sage-400 shadow-glow" : "border-sage-200"
-            }`}
+            } ${switching ? "opacity-70" : ""}`}
           >
             <img
               src={flagSrc(currentLocale)}
@@ -147,20 +154,27 @@ export default function Header() {
               className="h-3.5 w-5 shrink-0 rounded-[3px] object-cover ring-1 ring-black/10"
             />
             <span className="hidden sm:inline">{currentLocale.label}</span>
-            <svg
-              className={`h-3.5 w-3.5 text-ink/50 transition-transform ${
-                langOpen ? "rotate-180" : ""
-              }`}
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m6 9 6 6 6-6" />
-            </svg>
+            {switching ? (
+              <span
+                className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-sage-300 border-t-sage-700"
+                aria-label="Loading language"
+              />
+            ) : (
+              <svg
+                className={`h-3.5 w-3.5 text-ink/50 transition-transform ${
+                  langOpen ? "rotate-180" : ""
+                }`}
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            )}
           </button>
 
           {langOpen && (
@@ -179,9 +193,14 @@ export default function Header() {
                     <li key={l.code} role="option" aria-selected={active}>
                       <button
                         type="button"
+                        disabled={switching}
                         onClick={() => {
-                          changeLanguage(l.code);
                           setLangOpen(false);
+                          if (switching || l.code === i18n.language) return;
+                          setSwitching(true);
+                          void changeLanguage(l.code).finally(() =>
+                            setSwitching(false),
+                          );
                         }}
                         className={`flex w-full items-center gap-3 px-4 py-2.5 text-left text-sm transition hover:bg-sage-50 ${
                           active ? "bg-sage-100/70 font-bold text-sage-800" : "text-ink"

@@ -26,7 +26,8 @@
     "dev": "next dev -p 3000",
     "lint": "next lint",
     "start": "next start",
-    "predev": "npm run build --workspace=@zen-calculator/calculators"
+    "predev": "npm run build --workspace=@zen-calculator/calculators && node scripts/build-locale-content.mjs",
+    "prebuild": "node scripts/build-locale-content.mjs"
   },
   "version": "0.1.0"
 }

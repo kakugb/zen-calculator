@@ -9,6 +9,7 @@ import {
 } from "@zen-calculator/calculators";
 import CalculatorCard from "@/components/CalculatorCard";
 import CategoryGrid from "@/components/CategoryGrid";
+import { useLocaleLoadVersion } from "@/lib/locale-loader";
 
 const QUICK_SEARCHES = ["BMI", "Loan EMI", "Mortgage", "Percentage", "Age"];
 
@@ -28,6 +29,8 @@ export default function HomeClient({
 }) {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState("");
+  // Recompute search results when a lazy locale load lands.
+  const localeLoadVersion = useLocaleLoadVersion();
 
   const counts = useMemo(() => {
     const map: Record<string, number> = {};
@@ -40,7 +43,7 @@ export default function HomeClient({
   const searching = query.trim().length > 0;
   const results = useMemo(
     () => (searching ? searchCalculators(query.trim(), i18n.language) : []),
-    [searching, query, i18n.language],
+    [searching, query, i18n.language, localeLoadVersion],
   );
 
   return (
