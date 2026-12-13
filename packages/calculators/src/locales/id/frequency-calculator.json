@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Frekuensi",
+  "description": "Hitung frekuensi gelombang dari kecepatan dan panjang gelombangnya, plus periode gelombang.",
+  "keywords": [
+    "frekuensi",
+    "frekuensi gelombang",
+    "rumus frekuensi",
+    "kalkulator hertz"
+  ],
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Kecepatan gelombang"
+    },
+    {
+      "id": "wavelength",
+      "label": "Panjang gelombang"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    },
+    {
+      "id": "period",
+      "label": "Periode"
+    }
+  ],
+  "formulaText": "Frekuensi = kecepatan gelombang / panjang gelombang, di mana kecepatan dalam m/s dan panjang gelombang dalam meter.",
+  "howItWorks": "Frekuensi menghitung berapa banyak siklus gelombang yang melewati suatu titik setiap detik. Dengan kecepatan gelombang dan panjang satu gelombang, kalkulator ini menemukan berapa banyak gelombang yang masuk ke dalam setiap detik perjalanan.",
+  "content": {
+    "intro": [
+      "Frekuensi adalah detak jantung setiap gelombang. Frekuensi memberi tahu Anda berapa banyak siklus gelombang yang melewati titik tetap setiap detik, dan itulah yang didengar telinga Anda sebagai nada, yang dipilih tuner radio sebagai stasiun, dan yang digunakan oven microwave untuk memanaskan makanan.",
+      "Kalkulator ini menemukan frekuensi dari kecepatan gelombang dan panjang gelombang. Masukkan kecepatan dalam meter per detik dan panjang gelombang dalam meter, dan kalkulator akan menghasilkan frekuensi dalam hertz, plus periodenya, yaitu waktu untuk satu siklus lengkap."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan kecepatan gelombang dalam meter per detik. Suara di udara sekitar 340 m/s, dan cahaya dalam ruang hampa sekitar 300,000,000 m/s.",
+      "Langkah 2: Masukkan panjang gelombang dalam meter, misalnya 0.77 m untuk gelombang suara.",
+      "Langkah 3: Baca frekuensi dalam hertz. Satu hertz berarti satu siklus gelombang per detik.",
+      "Langkah 4: Periksa periodenya, waktu dalam detik untuk satu siklus gelombang melewati suatu titik.",
+      "Langkah 5: Bandingkan gelombang dengan mencoba panjang gelombang yang lebih pendek untuk melihat frekuensi naik."
+    ],
+    "formula": [
+      "Persamaan gelombang adalah v = f × λ, di mana v adalah kecepatan gelombang, f adalah frekuensi, dan λ (lambda) adalah panjang gelombang. Menyusunnya kembali menghasilkan f = v / λ: frekuensi sama dengan kecepatan dibagi panjang gelombang. Periode T adalah kebalikan dari frekuensi, T = 1 / f.",
+      "Frekuensi dan panjang gelombang berbanding terbalik pada kecepatan tetap: membagi dua panjang gelombang akan menggandakan frekuensi. Itulah sebabnya senar pendek pada gitar bergetar lebih cepat dan terdengar lebih tinggi daripada senar panjang, dan mengapa cahaya biru memiliki frekuensi yang lebih tinggi daripada cahaya merah."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Gelombang suara 0.77 m di udara",
+        "text": "Suara bergerak dengan kecepatan 340 m/s di udara, dan gelombangnya sepanjang 0.77 m. Membagi 340 dengan 0.77 menghasilkan frekuensi 441.56 Hz, sangat dekat dengan 440 Hz dari nada A di atas C tengah. Periodenya adalah 1 dibagi 441.56, yaitu 0.0023 detik per siklus."
+      },
+      {
+        "title": "Contoh 2 — Gelombang 1.5 m pada 300 m/s",
+        "text": "Gelombang bergerak dengan kecepatan 300 m/s dengan panjang gelombang 1.5 m. Membagi 300 dengan 1.5 menghasilkan frekuensi 200.00 Hz, nada rendah di dekat bagian bawah jangkauan suara manusia. Periodenya adalah 1 dibagi 200, yaitu 0.0050 detik, jadi setiap siklus memakan waktu lima perseribu detik."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Frekuensi diukur dalam apa?",
+        "answer": "Frekuensi diukur dalam hertz (Hz), dinamai dari Heinrich Hertz. Satu hertz berarti satu siklus per detik, jadi 440 Hz berarti 440 siklus melewati suatu titik setiap detik. Frekuensi yang lebih tinggi sering diberikan dalam kilohertz (kHz) atau megahertz (MHz), di mana 1 kHz adalah 1,000 Hz dan 1 MHz adalah 1,000,000 Hz."
+      },
+      {
+        "question": "Apa hubungan antara frekuensi dan nada?",
+        "answer": "Untuk suara, frekuensi adalah apa yang kita dengar sebagai nada. Frekuensi yang lebih tinggi terdengar lebih tinggi nadanya, dan frekuensi yang lebih rendah terdengar lebih rendah. Menggandakan frekuensi menaikkan nada sebesar satu oktaf, itulah sebabnya A di atas C tengah pada 440 Hz terdengar satu oktaf di atas A pada 220 Hz."
+      },
+      {
+        "question": "Bisakah manusia mendengar semua frekuensi?",
+        "answer": "Tidak. Pendengaran manusia mencakup sekitar 20 Hz hingga 20,000 Hz, dan jangkauannya menyusut seiring bertambahnya usia. Suara di bawah 20 Hz disebut infrasuara, dan suara di atas 20,000 Hz disebut ultrasound. Anjing dapat mendengar frekuensi yang lebih tinggi daripada manusia, dan kelelawar menggunakan ultrasound untuk bernavigasi."
+      },
+      {
+        "question": "Apa itu periode gelombang?",
+        "answer": "Periode adalah waktu untuk satu siklus gelombang lengkap, diukur dalam detik. Periode adalah kebalikan dari frekuensi: T = 1 / f. Gelombang 100 Hz memiliki periode 0.01 detik, sementara gelombang 1,000 Hz memiliki periode hanya 0.001 detik."
+      }
+    ],
+    "tips": [
+      "Cocokkan satuan Anda sebelum menghitung: kecepatan dalam meter per detik dan panjang gelombang dalam meter menghasilkan hertz secara langsung. Jika panjang gelombang diberikan dalam sentimeter, bagilah dengan 100 terlebih dahulu. Untuk gelombang radio dan cahaya, hasil frekuensinya mungkin sangat besar, jadi ubah hertz menjadi megahertz dengan membagi satu juta."
+    ]
+  }
+}

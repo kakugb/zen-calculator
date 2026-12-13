@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Kantong Beton",
+  "description": "Hitung berapa banyak kantong campuran beton yang Anda butuhkan untuk sebuah proyek, termasuk cadangan limbah, dari volume dan cakupan satu kantong.",
+  "keywords": [
+    "kalkulator kantong beton",
+    "berapa kantong beton",
+    "kantong campuran beton",
+    "kantong semen"
+  ],
+  "inputs": [
+    {
+      "id": "volume",
+      "label": "Volume beton yang dibutuhkan"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Volume per kantong"
+    },
+    {
+      "id": "waste",
+      "label": "Cadangan limbah"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "adjustedVolume",
+      "label": "Volume termasuk limbah"
+    },
+    {
+      "id": "bags",
+      "label": "Kantong yang dibutuhkan"
+    }
+  ],
+  "formulaText": "Volume yang disesuaikan = volume × (100 + limbah%) / 100. Kantong = bulatkan ke atas (volume yang disesuaikan / cakupan per kantong).",
+  "howItWorks": "Kalkulator menambahkan cadangan limbah Anda ke volume bersih, lalu membaginya dengan berapa banyak beton yang dihasilkan satu kantong dan membulatkannya ke atas, karena Anda tidak dapat membeli sebagian kantong.",
+  "content": {
+    "intro": [
+      "Campuran beton dalam kantong adalah cara termudah untuk menuangkan pekerjaan kecil seperti tiang pagar, jalan setapak taman, dan pelat kecil, tetapi menebak jumlah kantong biasanya berakhir dengan perjalanan yang sia-sia ke toko atau pengecoran yang setengah selesai. Satu kantong campuran standar hanya menghasilkan sekitar 0.02 hingga 0.03 meter kubik beton, jadi bahkan pelat yang sederhana membutuhkan puluhan kantong.",
+      "Kalkulator ini memberi tahu Anda tepat berapa banyak kantong yang harus dibeli. Masukkan volume yang Anda butuhkan, volume yang dihasilkan satu kantong, dan cadangan limbah untuk tumpahan dan tanah yang tidak rata, dan kalkulator akan menghitung volume yang disesuaikan dan jumlah kantong, dibulatkan ke atas ke kantong utuh berikutnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Hitung volume beton bersih untuk pekerjaan Anda dalam meter kubik, misalnya panjang kali lebar kali ketebalan.",
+      "Langkah 2: Periksa label kantong untuk volume yang dihasilkan satu kantong, sering sekitar 0.025 meter kubik untuk kantong 25 kg.",
+      "Langkah 3: Tambahkan cadangan limbah, biasanya 10% untuk pelat dan 5% untuk bekisting yang rapi, untuk menutupi tumpahan dan tanah dasar yang tidak rata.",
+      "Langkah 4: Baca volume yang disesuaikan dan jumlah kantong, lalu beli sebanyak itu ditambah satu cadangan untuk keamanan.",
+      "Langkah 5: Untuk pekerjaan besar di atas sekitar 1 meter kubik, bandingkan harga kantong dengan pengiriman beton siap pakai, yang sering lebih murah."
+    ],
+    "formula": [
+      "Pertama kalkulator meningkatkan volume bersih sebesar persentase limbah. Dengan limbah 10%, pekerjaan yang membutuhkan 2 meter kubik menjadi 2 dikali 110 dibagi 100, atau 2.2 meter kubik. Cadangan ini menutupi beton yang hilang karena tumpahan, penggalian berlebih, dan tanah yang tidak sepenuhnya rata.",
+      "Kemudian kalkulator membagi volume yang disesuaikan dengan volume yang dihasilkan satu kantong dan membulatkannya ke atas ke kantong utuh berikutnya. Membulatkan ke atas penting karena kekurangan bahkan setengah kantong dapat meninggalkan sambungan dingin di pelat Anda, sementara satu kantong tambahan adalah asuransi murah dan dapat dikembalikan atau disimpan untuk perbaikan kecil."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Pelat kecil yang membutuhkan 2 meter kubik",
+        "text": "Anda membutuhkan 2 meter kubik beton, setiap kantong menghasilkan 0.025 meter kubik, dan Anda mengizinkan limbah 10%. Volume yang disesuaikan adalah 2 dikali 110 dibagi 100, yaitu 2.2 meter kubik. Membagi 2.2 dengan 0.025 menghasilkan tepat 88, jadi Anda membutuhkan 88 kantong. Membeli 89 kantong memberi Anda satu cadangan."
+      },
+      {
+        "title": "Contoh 2 — Jalan setapak taman yang membutuhkan 1.5 meter kubik",
+        "text": "Jalan setapak Anda membutuhkan 1.5 meter kubik, setiap kantong menghasilkan 0.04 meter kubik, dan Anda mengizinkan limbah 10%. Volume yang disesuaikan adalah 1.5 dikali 110 dibagi 100, yaitu 1.65 meter kubik. Membagi 1.65 dengan 0.04 menghasilkan 41.25, yang dibulatkan ke atas menjadi 42 kantong. Ke-42 kantong itu menghasilkan 1.68 meter kubik, cukup untuk menutupi pekerjaan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa banyak beton yang dihasilkan satu kantong?",
+        "answer": "Itu tergantung pada ukuran kantong dan campurannya. Kantong 25 kg campuran beton standar biasanya menghasilkan sekitar 0.012 hingga 0.015 meter kubik, sementara kantong 40 kg menghasilkan sekitar 0.02 hingga 0.025 meter kubik. Selalu periksa hasil yang tercetak pada kantong, karena merek berbeda-beda."
+      },
+      {
+        "question": "Berapa banyak limbah yang harus saya izinkan?",
+        "answer": "Izinkan 5% untuk bekisting yang rapi di tanah yang rata, 10% untuk pelat atau jalan setapak yang umum, dan 15% atau lebih untuk tanah kasar, fondasi dalam, atau pencampuran tangan, di mana tumpahan dan penggalian yang tidak rata umum terjadi. Lebih murah membeli beberapa kantong tambahan daripada berhenti di tengah pengecoran."
+      },
+      {
+        "question": "Kapan beton siap pakai lebih murah daripada kantong?",
+        "answer": "Untuk pekerjaan di atas sekitar 1 meter kubik, truk beton siap pakai biasanya lebih murah per meter kubik dan jauh lebih sedikit pekerjaan, karena Anda menghindari mencampur puluhan kantong dengan tangan. Kantong paling baik untuk pekerjaan kecil, lokasi terpencil, dan pengecoran yang tersebar selama beberapa hari."
+      },
+      {
+        "question": "Bisakah saya mengembalikan kantong yang tidak terpakai?",
+        "answer": "Banyak toko menerima pengembalian kantong yang belum dibuka dan tidak rusak, tetapi periksa kebijakannya sebelum Anda membeli. Simpan kantong cadangan tetap kering dan jauh dari tanah, karena bahkan sedikit kelembapan dapat membuat campuran di dalam kantong mengeras dan merusaknya."
+      }
+    ],
+    "tips": [
+      "Ukur bekisting Anda dengan hati-hati dan periksa kembali volumenya sebelum memesan, karena kesalahan kecil dalam ketebalan bertambah dengan cepat di area yang luas. Campur dalam jumlah kecil agar beton tetap bisa dikerjakan, dan jangan pernah menambahkan air tambahan untuk membuatnya mengalir, karena itu melemahkan beton yang sudah jadi."
+    ]
+  }
+}

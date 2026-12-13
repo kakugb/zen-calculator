@@ -1,0 +1,89 @@
+{
+  "title": "Kalkulator Gaji Kotor ke Bersih",
+  "description": "Hitung gaji yang Anda bawa pulang dari gaji kotor Anda dengan mengurangkan pajak dan potongan lainnya.",
+  "keywords": [
+    "gaji kotor ke bersih",
+    "gaji bersih",
+    "gaji yang dibawa pulang",
+    "kalkulator gaji",
+    "potongan gaji"
+  ],
+  "inputs": [
+    {
+      "id": "gross",
+      "label": "Gaji kotor"
+    },
+    {
+      "id": "taxPercent",
+      "label": "Tarif pajak"
+    },
+    {
+      "id": "deductions",
+      "label": "Potongan lainnya"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "taxAmount",
+      "label": "Jumlah pajak"
+    },
+    {
+      "id": "totalDeductions",
+      "label": "Total potongan"
+    },
+    {
+      "id": "netPay",
+      "label": "Gaji bersih"
+    }
+  ],
+  "formulaText": "Pajak = gaji kotor x persentase pajak / 100. Gaji bersih = gaji kotor - pajak - potongan lainnya.",
+  "howItWorks": "Pajak dihitung sebagai persentase dari gaji kotor Anda, lalu ditambahkan ke potongan lain Anda seperti pensiun atau asuransi. Mengurangkan semua potongan dari gaji kotor akan menghasilkan gaji bersih, jumlah yang benar-benar Anda terima.",
+  "content": {
+    "intro": [
+      "Slip gaji Anda menunjukkan angka gaji kotor, tetapi itu bukan jumlah yang masuk ke rekening bank Anda. Pajak dan potongan lainnya dipotong terlebih dahulu, dan selisih antara gaji kotor dan gaji bersih bisa sangat besar.",
+      "Kalkulator ini menghitung gaji yang Anda bawa pulang dari gaji kotor Anda. Masukkan jumlah kotor, tarif pajak, dan potongan lainnya, dan kalkulator akan menampilkan pajak, total potongan, dan gaji bersih yang benar-benar Anda terima."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan gaji kotor Anda untuk periode tersebut, misalnya $5,000 untuk sebulan.",
+      "Langkah 2: Ketik tarif pajak sebagai persentase, misalnya 15%.",
+      "Langkah 3: Masukkan potongan lainnya, misalnya $200 untuk pensiun atau asuransi.",
+      "Langkah 4: Baca jumlah pajak, total potongan, dan gaji bersih Anda secara instan.",
+      "Langkah 5: Sesuaikan tarif pajak atau potongan untuk melihat bagaimana masing-masing memengaruhi gaji yang Anda bawa pulang."
+    ],
+    "formula": [
+      "Pajak adalah gaji kotor Anda dikalikan persentase pajak dan dibagi 100. Pada gaji kotor $5,000 dengan tarif 15%, pajaknya adalah $5,000 x 15 / 100, yaitu $750. Total potongan adalah pajak ditambah potongan lainnya, jadi $750 ditambah $200 menghasilkan $950.",
+      "Gaji bersih Anda adalah gaji kotor dikurangi total potongan. Dalam contoh ini, $5,000 dikurangi $950 menghasilkan gaji bersih $4,050. Ini adalah jumlah yang Anda terima setelah semuanya dipotong, dan angka inilah yang harus digunakan saat merencanakan pengeluaran Anda."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Gaji kotor bulanan $5,000",
+        "text": "Gaji kotor bulanan Anda adalah $5,000, tarif pajaknya 15%, dan potongan lainnya adalah $200. Pajaknya adalah $750, dan total potongannya menjadi $950. Gaji bersih Anda adalah $4,050, yaitu 81% dari gaji kotor Anda. Jika sewa Anda $1,200, tersisa $2,850 untuk semua hal lain setelah perumahan."
+      },
+      {
+        "title": "Contoh 2 — Gaji kotor bulanan $3,200",
+        "text": "Gaji kotor bulanan Anda adalah $3,200, tarif pajaknya 20%, dan potongan lainnya adalah $150. Pajaknya adalah $640, dan total potongannya menjadi $790. Gaji bersih Anda adalah $2,410. Meskipun tarif pajaknya lebih tinggi daripada contoh pertama, gaji kotor yang lebih kecil berarti pajak dalam dolar lebih rendah."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara gaji kotor dan gaji bersih?",
+        "answer": "Gaji kotor adalah penghasilan Anda sebelum ada yang dipotong. Gaji bersih adalah yang benar-benar Anda terima setelah pajak dan potongan lainnya, seperti iuran pensiun dan asuransi. Gaji bersih selalu lebih rendah daripada gaji kotor."
+      },
+      {
+        "question": "Apa yang termasuk potongan lainnya?",
+        "answer": "Apa pun yang diambil dari gaji Anda selain pajak: iuran dana pensiun, premi asuransi kesehatan, iuran serikat, dan pembayaran pinjaman melalui penggajian. Jumlahkan semuanya dan masukkan totalnya sebagai potongan lainnya."
+      },
+      {
+        "question": "Mengapa gaji bersih saya berubah saat tarif pajak berubah?",
+        "answer": "Karena pajak adalah persentase dari gaji kotor Anda, tarif yang lebih tinggi mengambil bagian yang lebih besar. Kenaikan tarif pajak sebesar 5 poin pada gaji kotor $5,000 membebani $250 lebih banyak setiap bulan, yaitu $3,000 selama setahun."
+      },
+      {
+        "question": "Bisakah gaji bersih saya lebih besar daripada gaji kotor saya?",
+        "answer": "Tidak. Potongan hanya mengurangi gaji kotor, jadi gaji bersih tidak pernah bisa melebihinya. Jika slip gaji Anda menunjukkan angka bersih yang lebih tinggi daripada angka kotor, salah satu angkanya salah dan Anda harus bertanya kepada bagian penggajian Anda."
+      }
+    ],
+    "tips": [
+      "Selalu buat anggaran dari gaji bersih Anda, bukan dari gaji kotor Anda, karena hanya jumlah bersih yang sampai ke rekening Anda. Jika tarif pajak Anda berubah selama setahun, hitung ulang gaji bersih Anda agar anggaran Anda tetap akurat. Simpan slip gaji Anda, dan periksa potongannya setiap bulan agar kesalahan pajak atau asuransi dapat diketahui lebih awal."
+    ]
+  }
+}

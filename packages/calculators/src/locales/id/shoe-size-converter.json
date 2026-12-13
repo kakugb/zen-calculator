@@ -1,0 +1,86 @@
+{
+  "title": "Konverter Ukuran Sepatu",
+  "description": "Konversi ukuran sepatu AS ke ukuran EU atau Inggris secara instan.",
+  "keywords": [
+    "konverter ukuran sepatu",
+    "ukuran sepatu AS ke EU",
+    "ukuran sepatu AS ke Inggris",
+    "tabel ukuran sepatu"
+  ],
+  "inputs": [
+    {
+      "id": "usSize",
+      "label": "Ukuran sepatu AS"
+    },
+    {
+      "id": "target",
+      "label": "Konversi ke",
+      "options": [
+        {
+          "value": "eu",
+          "label": "EU"
+        },
+        {
+          "value": "uk",
+          "label": "UK"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Ukuran yang dikonversi"
+    }
+  ],
+  "formulaText": "Ukuran EU = ukuran AS + 33. Ukuran Inggris = ukuran AS − 0.5.",
+  "howItWorks": "Ukuran sepatu berbeda menurut negara: ukuran EU sekitar 33 lebih tinggi daripada ukuran AS, sementara ukuran Inggris sekitar setengah ukuran lebih rendah. Konverter ini menerapkan perkiraan standar untuk salah satu sistem target.",
+  "content": {
+    "intro": [
+      "Ukuran sepatu tidak sama di seluruh dunia, dan memesan sepatu secara daring membuat perbedaannya mustahil diabaikan. Ukuran AS 10 adalah EU 43 dan Inggris 9.5, jadi membeli nomor biasa Anda dari toko Eropa menjamin sepatu yang tidak pas. Setiap sistem tumbuh secara terpisah, dengan titik awal dan langkahnya sendiri.",
+      "Konverter ini mengubah ukuran sepatu AS menjadi ukuran EU atau Inggris secara instan. Masukkan ukuran AS Anda, pilih sistem target, dan ukuran yang dikonversi muncul. Ini adalah panduan cepat untuk belanja daring dan perjalanan, sehingga Anda dapat memesan dengan percaya diri alih-alih menebak."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan ukuran sepatu AS Anda, misalnya 10.",
+      "Langkah 2: Pilih sistem yang akan dikonversi: EU atau Inggris.",
+      "Langkah 3: Baca ukuran yang dikonversi.",
+      "Langkah 4: Periksa tabel ukuran merek itu sendiri sebelum memesan, karena ukuran sedikit berbeda antar pembuat.",
+      "Langkah 5: Jika Anda berada di antara ukuran, bulatkan ke atas, karena sepatu yang sedikit besar lebih nyaman daripada sepatu yang menjepit."
+    ],
+    "formula": [
+      "Konverter menggunakan dua aturan sederhana: ukuran EU = ukuran AS + 33, dan ukuran Inggris = ukuran AS − 0.5. Jadi AS 10 menjadi EU 43 dan Inggris 9.5. Ini adalah perkiraan standar untuk ukuran pria, yang digunakan sebagian besar tabel sebagai dasarnya.",
+      "Tabel ukuran nyata tidak sepenuhnya linear: kesenjangan antara ukuran AS dan EU sedikit bervariasi di seluruh rentang, dan ukuran wanita menggunakan offset yang berbeda. Perlakukan ukuran yang dikonversi sebagai titik awal dan konfirmasikan terhadap tabel merek, terutama untuk sepatu mahal atau jika Anda berada di ujung rentang ukuran."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — AS 10 ke EU",
+        "text": "Konversi ukuran sepatu AS 10 ke ukuran EU. Tambahkan 33 ke 10, yang menghasilkan 43.0. Jadi AS 10 adalah EU 43. Jika Anda membeli sepatu dari toko Eropa, pesan ukuran 43, dan periksa tabel merek untuk mengonfirmasi, karena beberapa merek lebih besar atau lebih kecil setengah ukuran."
+      },
+      {
+        "title": "Contoh 2 — AS 8 ke Inggris",
+        "text": "Konversi ukuran sepatu AS 8 ke ukuran Inggris. Kurangi 0.5 dari 8, yang menghasilkan 7.5. Jadi AS 8 adalah Inggris 7.5. Memesan dari toko Inggris, Anda akan meminta ukuran 7.5. Aturan yang sama menghasilkan AS 10 sebagai Inggris 9.5."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apakah AS 10 benar-benar EU 43?",
+        "answer": "Ya, menurut konversi standar: 10 ditambah 33 adalah 43. Sebagian besar tabel ukuran setuju dengan ini, meskipun beberapa merek mencantumkan AS 10 sebagai EU 43 atau 44 tergantung pada kecocokan sepatu. Jika ragu, periksa tabel merek itu sendiri."
+      },
+      {
+        "question": "Mengapa ukuran Inggris lebih kecil daripada ukuran AS?",
+        "answer": "Sistem Inggris dan AS dimulai dari titik yang berbeda dan menggunakan ukuran langkah yang sama, jadi ukuran Inggris sekitar setengah ukuran di bawah ukuran AS yang cocok untuk pria. Kesenjangan pastinya bervariasi menurut merek, dan ukuran wanita memiliki offsetnya sendiri."
+      },
+      {
+        "question": "Apakah ini berlaku untuk ukuran sepatu wanita?",
+        "answer": "Kurang lebih. Ukuran AS wanita biasanya sekitar 1.5 ukuran di atas ukuran AS pria, jadi konversi ukuran AS wanita Anda ke padanan pria terlebih dahulu, atau gunakan tabel wanita. Konverter ini menggunakan offset standar pria."
+      },
+      {
+        "question": "Bagaimana jika saya berada di antara ukuran?",
+        "answer": "Bulatkan ke atas ke ukuran berikutnya yang tersedia. Sepatu yang sedikit besar dapat diperbaiki dengan kaus kaki yang lebih tebal atau sol dalam, sementara sepatu yang terlalu kecil akan menyakitkan. Jika merek menawarkan setengah ukuran, ambil setengah ukuran yang lebih dekat."
+      }
+    ],
+    "tips": [
+      "Selalu periksa tabel ukuran merek, karena ukuran bervariasi antar pembuat lebih daripada sistem negara yang bervariasi di antara mereka sendiri. Ukur kaki Anda dalam sentimeter dan bandingkan dengan tabel saat membeli sepatu mahal, dan ingatlah bahwa kaki membengkak di siang hari, jadi ukurlah di malam hari."
+    ]
+  }
+}

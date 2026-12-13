@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Upah Per Jam ke Gaji",
+  "description": "Ubah upah per jam Anda menjadi gaji tahunan, gaji bulanan, dan upah mingguan dalam hitungan detik.",
+  "keywords": [
+    "upah per jam ke gaji",
+    "upah per jam",
+    "gaji tahunan",
+    "konverter upah",
+    "gaji per jam"
+  ],
+  "inputs": [
+    {
+      "id": "hourlyRate",
+      "label": "Upah per jam"
+    },
+    {
+      "id": "hoursPerWeek",
+      "label": "Jam kerja per minggu"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "annualSalary",
+      "label": "Gaji tahunan"
+    },
+    {
+      "id": "monthlySalary",
+      "label": "Gaji bulanan"
+    },
+    {
+      "id": "weeklyPay",
+      "label": "Upah mingguan"
+    }
+  ],
+  "formulaText": "Gaji tahunan = upah per jam x jam per minggu x 52 minggu. Gaji bulanan = gaji tahunan / 12.",
+  "howItWorks": "Setahun ada 52 minggu, jadi mengalikan upah per jam Anda dengan jam kerja setiap minggu lalu dengan 52 akan menghasilkan total tahunan. Membaginya dengan 12 akan menghasilkan jumlah bulanan yang setara.",
+  "content": {
+    "intro": [
+      "Pekerjaan per jam dan pekerjaan bergaji sulit dibandingkan secara langsung, karena satu pekerjaan menyebutkan tarif per jam dan yang lain menyebutkan total per tahun. Tarif per jam $25 terdengar sederhana, tetapi selama setahun penuh bekerja, jumlahnya bertambah menjadi gaji yang solid.",
+      "Kalkulator ini mengubah upah per jam menjadi gaji tahunan, gaji bulanan, dan angka upah mingguan. Masukkan upah per jam Anda dan jam kerja Anda setiap minggu, dan Anda dapat membandingkan penawaran per jam dengan penawaran bergaji dengan syarat yang sama."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan upah per jam Anda dalam dolar, misalnya $25.",
+      "Langkah 2: Masukkan jumlah jam kerja Anda setiap minggu, misalnya 40 untuk pekerjaan penuh waktu.",
+      "Langkah 3: Baca gaji tahunan, gaji bulanan, dan upah mingguan Anda secara instan.",
+      "Langkah 4: Ubah jam kerja untuk melihat bagaimana pekerjaan paruh waktu atau lembur mengubah total tahunan.",
+      "Langkah 5: Bandingkan angka tahunan dengan penawaran pekerjaan bergaji sebelum menerima peran baru."
+    ],
+    "formula": [
+      "Gaji tahunan adalah upah per jam Anda dikalikan jam kerja Anda setiap minggu, dikalikan 52 minggu dalam setahun. Jadi pada $25 per jam selama 40 jam seminggu, perhitungannya adalah $25 x 40 x 52, yaitu $52,000 setahun. Upah mingguan Anda hanyalah upah per jam dikalikan jam per minggu, yaitu $1,000.",
+      "Gaji bulanan adalah gaji tahunan dibagi 12, yang menghasilkan $4,333.33 pada $52,000 setahun. Ini adalah angka kotor sebelum pajak dan potongan, dan mengasumsikan Anda bekerja dengan jam yang sama setiap minggu dalam setahun, termasuk hari libur."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — $25 per jam, 40 jam seminggu",
+        "text": "Anda memperoleh $25 per jam dan bekerja 40 jam setiap minggu. Upah mingguan Anda adalah $1,000, dan selama 52 minggu gaji tahunan Anda adalah $52,000. Gaji bulanan Anda adalah $4,333.33. Ini adalah angka yang harus dibandingkan dengan penawaran bergaji sekitar $52,000 setahun, dengan mengingat bahwa peran bergaji mungkin termasuk cuti berbayar dan tunjangan lainnya."
+      },
+      {
+        "title": "Contoh 2 — $18.50 per jam, 35 jam seminggu",
+        "text": "Anda memperoleh $18.50 per jam dan bekerja 35 jam setiap minggu. Upah mingguan Anda adalah $647.50, dan gaji tahunan Anda adalah $33,670. Gaji bulanan Anda adalah $2,805.83. Jika Anda pindah ke minggu 40 jam dengan tarif yang sama, gaji tahunan Anda akan naik menjadi $38,480, yang menunjukkan berapa nilai setiap jam tambahan per minggu selama setahun."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apakah ini termasuk hari libur berbayar?",
+        "answer": "Perhitungannya mengasumsikan Anda dibayar selama 52 minggu dengan jam yang sama, yang sesuai dengan pekerjaan dengan cuti berbayar. Jika Anda mengambil cuti tanpa bayaran, kurangi minggu-minggu itu: kalikan dengan minggu yang benar-benar Anda kerjakan, bukan 52."
+      },
+      {
+        "question": "Bagaimana dengan upah lembur?",
+        "answer": "Lembur biasanya dibayar dengan tarif yang lebih tinggi, sering kali satu setengah kali, jadi tidak termasuk di sini. Hitung dulu gaji tahunan reguler Anda, lalu tambahkan lembur secara terpisah dengan tarif lembur untuk jam tambahan."
+      },
+      {
+        "question": "Bagaimana cara membandingkan pekerjaan per jam dengan pekerjaan bergaji?",
+        "answer": "Ubah tarif per jam menjadi gaji tahunan dengan kalkulator ini, lalu bandingkan totalnya. Pertimbangkan juga tunjangannya: peran bergaji sering kali mencakup cuti berbayar, jaminan kesehatan, dan kontribusi pensiun, yang mungkin tidak dimiliki tarif per jam."
+      },
+      {
+        "question": "Mengapa gaji bulanan bukan upah mingguan dikali empat?",
+        "answer": "Karena sebagian besar bulan memiliki lebih dari empat minggu. Ada 52 minggu dalam setahun, jadi rata-rata bulan memiliki sekitar 4,33 minggu. Membagi gaji tahunan dengan 12 akan memberikan angka bulanan yang benar."
+      }
+    ],
+    "tips": [
+      "Saat membandingkan penawaran, selalu bandingkan total tahunan dan tunjangan bersama-sama, bukan hanya tarif utama. Kenaikan $1 pada upah per jam Anda bernilai $2,080 setahun pada 40 jam seminggu, jadi kenaikan kecil pun penting. Jika Anda dibayar mingguan, kalikan upah mingguan Anda dengan 52 untuk memeriksa apakah angka tahunan pemberi kerja Anda cocok dengan kalkulator ini."
+    ]
+  }
+}

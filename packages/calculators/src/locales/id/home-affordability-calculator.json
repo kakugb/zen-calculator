@@ -1,0 +1,89 @@
+{
+  "title": "Kalkulator Keterjangkauan Rumah",
+  "description": "Temukan pinjaman rumah terbesar yang mampu Anda bayar dari pembayaran bulanan yang dapat Anda kelola, plus total yang dibayar dan bunga.",
+  "keywords": [
+    "keterjangkauan rumah",
+    "berapa harga rumah",
+    "keterjangkauan hipotek",
+    "pinjaman rumah maks",
+    "anggaran rumah"
+  ],
+  "inputs": [
+    {
+      "id": "monthlyPayment",
+      "label": "Pembayaran bulanan yang mampu Anda bayar"
+    },
+    {
+      "id": "rate",
+      "label": "Suku bunga tahunan"
+    },
+    {
+      "id": "years",
+      "label": "Jangka waktu pinjaman"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "maxLoan",
+      "label": "Jumlah pinjaman maksimum"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Total yang dibayar selama jangka waktu"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Total bunga"
+    }
+  ],
+  "formulaText": "Pinjaman maks = P x ((1+r)^n - 1) / (r x (1+r)^n), di mana P adalah pembayaran bulanan, r adalah suku bunga bulanan, dan n adalah jumlah bulan.",
+  "howItWorks": "Kalkulator ini bekerja mundur dari pembayaran bulanan yang mampu Anda bayar. Dengan menggunakan suku bunga dan jangka waktu pinjaman, kalkulator menemukan pinjaman terbesar yang pembayaran bulanannya sama dengan jumlah yang Anda masukkan.",
+  "content": {
+    "intro": [
+      "Berburu rumah biasanya dimulai dari harga rumah, tetapi angka yang benar-benar penting adalah pembayaran bulanan. Rumah yang mampu Anda bayar adalah rumah yang pembayaran bulanannya sesuai dengan anggaran Anda bulan demi bulan, selama puluhan tahun, tanpa mengorbankan segala hal lain dalam hidup Anda.",
+      "Kalkulator ini dimulai dari pembayaran bulanan yang mampu Anda bayar dan bekerja mundur ke pinjaman terbesar yang dapat didukung pembayaran itu. Masukkan pembayaran, suku bunga, dan jangka waktu, dan kalkulator akan menampilkan jumlah pinjaman maksimum, total yang akan Anda bayar, dan total bunga."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan pembayaran bulanan yang dapat Anda bayar dengan nyaman, misalnya $1,500.",
+      "Langkah 2: Ketik suku bunga tahunan pinjaman, misalnya 6%.",
+      "Langkah 3: Tetapkan jangka waktu pinjaman dalam tahun, gunakan 30 tahun untuk hipotek biasa.",
+      "Langkah 4: Baca jumlah pinjaman maksimum, total yang akan Anda bayar, dan total bunga.",
+      "Langkah 5: Tambahkan uang muka Anda ke jumlah pinjaman untuk mendapatkan harga rumah termahal yang mampu Anda beli."
+    ],
+    "formula": [
+      "Pinjaman maksimum dihitung dengan kebalikan dari rumus pembayaran pinjaman: Pinjaman maks = P x ((1+r)^n - 1) / (r x (1+r)^n), di mana P adalah pembayaran bulanan, r adalah suku bunga bulanan, dan n adalah jumlah bulan. Pada $1,500 sebulan, bunga 6%, dan 30 tahun, ini menghasilkan pinjaman maksimum $250,187.42.",
+      "Total yang dibayar hanyalah pembayaran bulanan dikalikan jumlah bulan, yaitu $540,000 selama 30 tahun. Total bunga adalah total yang dibayar dikurangi jumlah pinjaman, yaitu $289,812.58. Lebih dari separuh dari apa yang Anda bayar selama 30 tahun masuk ke bunga, itulah sebabnya suku bunga yang lebih rendah atau jangka waktu yang lebih pendek sangat penting."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Mampu membayar $1,500 sebulan selama 30 tahun",
+        "text": "Anda mampu membayar $1,500 sebulan, suku bunganya 6%, dan jangka waktunya 30 tahun. Pinjaman maksimumnya adalah $250,187.42. Selama 360 bulan Anda akan membayar total $540,000, di mana $289,812.58 adalah bunga. Jika Anda juga memiliki uang muka $50,000, rumah termahal yang dapat Anda beli adalah sekitar $300,187.42."
+      },
+      {
+        "title": "Contoh 2 — Mampu membayar $1,000 sebulan selama 20 tahun",
+        "text": "Anda mampu membayar $1,000 sebulan, suku bunganya 5%, dan jangka waktunya 20 tahun. Pinjaman maksimumnya adalah $151,525.31. Selama 240 bulan Anda akan membayar total $240,000, di mana $88,474.69 adalah bunga. Jangka waktu yang lebih pendek dan suku bunga yang lebih rendah berarti bagian pembayaran Anda yang masuk ke bunga jauh lebih kecil dibandingkan contoh pertama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apakah jumlah pinjaman sama dengan harga rumah yang mampu saya beli?",
+        "answer": "Tidak. Jumlah pinjaman adalah apa yang dipinjamkan bank kepada Anda. Harga rumah yang mampu Anda beli adalah jumlah pinjaman ditambah uang muka Anda, dan Anda juga harus menganggarkan pajak, asuransi, dan biaya penutupan di atasnya."
+      },
+      {
+        "question": "Berapa pembayaran bulanan yang mampu saya bayar?",
+        "answer": "Aturan umum adalah menjaga total pembayaran perumahan Anda, termasuk pajak dan asuransi, di bawah sekitar 28% dari penghasilan kotor bulanan Anda. Pada penghasilan bulanan $6,000, itu sekitar $1,680. Pemberi pinjaman menggunakan batas serupa saat mereka menyetujui pinjaman."
+      },
+      {
+        "question": "Apakah suku bunga yang lebih rendah benar-benar mengubah apa yang mampu saya beli?",
+        "answer": "Ya, sangat besar. Suku bunga 1% lebih rendah pada pembayaran bulanan yang sama dapat menaikkan pinjaman maksimum sebesar puluhan ribu dolar. Itulah sebabnya meningkatkan skor kredit Anda sebelum mengajukan dapat lebih berharga daripada menabung sedikit lebih banyak untuk uang muka."
+      },
+      {
+        "question": "Haruskah saya memilih pinjaman 15 tahun atau 30 tahun?",
+        "answer": "Pinjaman 15 tahun memiliki pembayaran bulanan yang lebih tinggi tetapi total bunga yang jauh lebih sedikit, sementara pinjaman 30 tahun memiliki pembayaran yang lebih rendah tetapi biayanya jauh lebih besar secara keseluruhan. Gunakan kalkulator ini dengan kedua jangka waktu untuk membandingkan pinjaman maksimum dan total bunga secara berdampingan."
+      }
+    ],
+    "tips": [
+      "Hitung pembayaran yang mampu Anda bayar dari anggaran Anda yang sebenarnya, bukan dari maksimum yang akan disetujui pemberi pinjaman, karena pemberi pinjaman tidak mengetahui tujuan Anda yang lain. Ingatlah bahwa biaya bulanan rumah lebih dari sekadar pembayaran pinjaman: tambahkan pajak properti, asuransi, dan perawatan. Uang muka yang lebih besar menaikkan harga rumah yang mampu Anda beli tanpa menaikkan pembayaran bulanan sama sekali."
+    ]
+  }
+}

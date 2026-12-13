@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Tekanan",
+  "description": "Hitung tekanan dari gaya dan luas, dalam pascal dan kilopascal, dengan rumus sederhana P = F / A.",
+  "keywords": [
+    "tekanan",
+    "rumus tekanan",
+    "pascal",
+    "gaya luas tekanan"
+  ],
+  "inputs": [
+    {
+      "id": "force",
+      "label": "Gaya"
+    },
+    {
+      "id": "area",
+      "label": "Luas"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "pressure",
+      "label": "Tekanan"
+    },
+    {
+      "id": "pressureKpa",
+      "label": "Tekanan dalam kilopascal"
+    }
+  ],
+  "formulaText": "Tekanan = gaya / luas, di mana gaya dalam newton dan luas dalam meter persegi.",
+  "howItWorks": "Tekanan adalah gaya yang tersebar di suatu luas. Gaya yang sama menghasilkan tekanan yang jauh lebih tinggi saat bekerja pada luas yang kecil, itulah sebabnya pisau tajam memotong dan sepatu salju yang lebar membuat Anda tidak tenggelam.",
+  "content": {
+    "intro": [
+      "Tekanan ada di mana-mana: di udara di sekitar Anda, di ban mobil Anda, di air di dasar kolam renang, dan di bawah kaki Anda pada setiap langkah. Tekanan mengukur seberapa terkonsentrasinya suatu gaya, dan bahkan gaya yang sederhana dapat menghasilkan tekanan yang sangat besar saat difokuskan pada area yang kecil.",
+      "Kalkulator ini menemukan tekanan dari dua nilai: gaya dalam newton dan luas dalam meter persegi. Kalkulator ini memberikan hasilnya dalam pascal (Pa) dan kilopascal (kPa), satuan yang paling sering digunakan untuk tekanan ban, laporan cuaca, dan pekerjaan teknik."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan gaya dalam newton, misalnya 100 N. Jika Anda mengetahui berat dalam kilogram, kalikan dengan 9.81 untuk mendapatkan newton.",
+      "Langkah 2: Masukkan luas dalam meter persegi tempat gaya bekerja, misalnya 0.5 m².",
+      "Langkah 3: Baca tekanan dalam pascal. Satu pascal adalah satu newton per meter persegi.",
+      "Langkah 4: Gunakan hasil kilopascal untuk perbandingan praktis, karena tekanan sehari-hari biasanya ribuan pascal.",
+      "Langkah 5: Coba luas yang lebih kecil dengan gaya yang sama untuk melihat seberapa tajam tekanan naik."
+    ],
+    "formula": [
+      "Tekanan didefinisikan sebagai gaya dibagi luas, ditulis sebagai P = F / A. Satuan SI tekanan adalah pascal (Pa), dinamai dari Blaise Pascal, dan satu pascal sama dengan satu newton yang bekerja pada satu meter persegi. Karena pascal adalah satuan yang kecil, kilopascal umum digunakan: 1 kPa sama dengan 1,000 Pa.",
+      "Rumus ini menunjukkan bahwa tekanan naik saat gaya bertambah atau luas berkurang. Membagi dua luas akan menggandakan tekanan untuk gaya yang sama. Inilah sebabnya tumit stiletto membuat lekukan pada lantai kayu sementara sepatu datar tidak, dan mengapa alat pemotong diasah hingga ke tepi yang halus."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Gaya 100 N pada 0.5 m²",
+        "text": "Gaya 100 N menekan luas 0.5 m². Membagi 100 dengan 0.5 menghasilkan tekanan 200.00 Pa. Mengubahnya menjadi kilopascal, 200 dibagi 1,000 adalah 0.20 kPa. Ini adalah tekanan yang lembut, jauh di bawah tekanan atmosfer sekitar 101.3 kPa."
+      },
+      {
+        "title": "Contoh 2 — Gaya 500 N pada 0.25 m²",
+        "text": "Gaya 500 N bekerja pada luas 0.25 m², mungkin seseorang yang berdiri di atas platform kecil. Membagi 500 dengan 0.25 menghasilkan 2,000.00 Pa, yaitu 2.00 kPa. Membagi dua luas lagi menjadi 0.125 m² akan menggandakan tekanan menjadi 4,000 Pa, menunjukkan betapa kuatnya luas mengendalikan tekanan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu pascal?",
+        "answer": "Pascal (Pa) adalah satuan SI tekanan, sama dengan satu newton gaya yang tersebar di satu meter persegi. Ini adalah satuan yang kecil, jadi tekanan sehari-hari biasanya diberikan dalam kilopascal (kPa) atau bar. Tekanan atmosfer standar di permukaan laut adalah sekitar 101,325 Pa, atau 101.3 kPa."
+      },
+      {
+        "question": "Mengapa pisau tajam memotong lebih baik daripada pisau tumpul?",
+        "answer": "Tepi yang tajam memiliki luas kontak yang jauh lebih kecil daripada tepi yang tumpul. Dengan gaya dorong yang sama, luas yang lebih kecil menghasilkan tekanan yang jauh lebih tinggi, yang cukup untuk memisahkan bahan. Rumus tekanan P = F / A menjelaskannya secara langsung: A yang lebih kecil berarti P yang lebih besar."
+      },
+      {
+        "question": "Apa perbedaan tekanan dengan gaya?",
+        "answer": "Gaya adalah dorongan atau tarikan yang diukur dalam newton, sedangkan tekanan adalah gaya itu dibagi luas tempat gaya bekerja, diukur dalam pascal. Gaya 500 N yang sama terasa sangat berbeda tersebar di kasur dibandingkan terkonsentrasi pada kepala peniti, karena tekanannya sangat berbeda."
+      },
+      {
+        "question": "Apa itu tekanan atmosfer?",
+        "answer": "Tekanan atmosfer adalah berat udara di atas Anda yang menekan ke bawah, sekitar 101.3 kPa di permukaan laut. Tekanan itu turun seiring ketinggian, itulah sebabnya telinga Anda berdenging di gunung atau di pesawat. Peta cuaca sering melaporkan tekanan dalam hektopascal, di mana 1 hPa sama dengan 100 Pa."
+      }
+    ],
+    "tips": [
+      "Jaga satuan tetap konsisten: gaya dalam newton dan luas dalam meter persegi menghasilkan pascal secara langsung. Jika luas Anda dalam sentimeter persegi, bagilah dengan 10,000 untuk mendapatkan meter persegi sebelum menghitung. Untuk nilai ban atau cuaca, hasil kilopascal biasanya merupakan angka yang lebih berguna."
+    ]
+  }
+}

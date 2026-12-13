@@ -1,0 +1,86 @@
+{
+  "title": "Konverter Efisiensi Bahan Bakar",
+  "description": "Konversi efisiensi bahan bakar antara mil per galon (MPG) dan liter per 100 km ke kedua arah.",
+  "keywords": [
+    "konverter efisiensi bahan bakar",
+    "mpg ke l/100km",
+    "l/100km ke mpg",
+    "konverter mil per galon"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "value": "mpg",
+          "label": "Mil per galon (MPG)"
+        },
+        {
+          "value": "l100km",
+          "label": "Liter per 100 km"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Nilai yang dikonversi"
+    }
+  ],
+  "formulaText": "L/100km = 235.214 / MPG, dan MPG = 235.214 / (L/100km). Konstanta yang sama mengonversi kedua arah.",
+  "howItWorks": "Mil per galon dan liter per 100 km mengukur hal yang sama dengan cara yang berlawanan: MPG naik saat mobil lebih efisien, sementara L/100km turun. Konstanta 235.214 mengonversi salah satu nilai menjadi yang lain.",
+  "content": {
+    "intro": [
+      "Efisiensi bahan bakar diukur dalam mil per galon di Amerika Serikat dan dalam liter per 100 kilometer di sebagian besar belahan dunia lainnya, dan kedua skala berjalan berlawanan arah. Mobil yang menempuh 30 mil per galon menggunakan sekitar 7.84 liter per 100 kilometer, tetapi menghitungnya dengan tangan berarti mengingat konstanta yang canggung dan mendapatkan arah yang benar.",
+      "Konverter ini mengubah angka efisiensi bahan bakar antara MPG dan liter per 100 km ke kedua arah. Masukkan nilainya, pilih satuan yang Anda konversi, dan angka yang dikonversi muncul seketika, sehingga Anda dapat membandingkan mobil, biaya bahan bakar, dan spesifikasi dari negara mana pun."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan nilai efisiensi bahan bakar, misalnya 30.",
+      "Langkah 2: Pilih satuan yang Anda konversi: mil per galon atau liter per 100 km.",
+      "Langkah 3: Baca nilai yang dikonversi dalam satuan lain.",
+      "Langkah 4: Ingatlah bahwa skala berjalan berlawanan arah: angka MPG yang lebih besar lebih baik, tetapi angka L/100km yang lebih kecil lebih baik.",
+      "Langkah 5: Konversi jawabannya kembali untuk memeriksanya: konstanta yang sama berlaku di kedua arah."
+    ],
+    "formula": [
+      "Konversi menggunakan konstanta 235.214: L/100km = 235.214 / MPG, dan MPG = 235.214 / (L/100km). Angka yang sama berlaku dua arah karena kedua satuan adalah kebalikan tepat satu sama lain setelah galon, mil, liter, dan kilometer diselaraskan. Konstanta berasal dari mengonversi 1 galon AS menjadi 3.78541 liter dan 1 mil menjadi 1.60934 kilometer.",
+      "Karena skalanya saling berbalikan, menggandakan MPG membagi dua liter per 100 km. Mobil yang menempuh 30 MPG menggunakan 7.84 liter per 100 km, sementara mobil yang menempuh 60 MPG hanya menggunakan 3.92 liter. Dalam istilah MPG, perbaikan kecil pada efisiensi rendah menghemat lebih banyak bahan bakar daripada perbaikan yang sama pada efisiensi tinggi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 30 MPG ke liter per 100 km",
+        "text": "Konversi 30 mil per galon ke liter per 100 km. Bagi 235.214 dengan 30, yang menghasilkan 7.84. Jadi mobil yang menempuh 30 MPG menggunakan 7.84 liter per 100 km. Mengonversi kembali, 235.214 dibagi 7.84 menghasilkan 30.00 MPG, yang mengonfirmasi jawabannya. Mobil keluarga sekitar 30 MPG adalah khas untuk hatchback bensin."
+      },
+      {
+        "title": "Contoh 2 — 25 MPG ke liter per 100 km",
+        "text": "Konversi 25 mil per galon ke liter per 100 km. Bagi 235.214 dengan 25, yang menghasilkan 9.41. Jadi mobil yang menempuh 25 MPG menggunakan 9.41 liter per 100 km, jauh lebih banyak bahan bakar daripada mobil 30 MPG di atas. Perbedaan 5 MPG bernilai sekitar 1.57 liter per 100 km, yang bertambah selama setahun berkendara."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa angka yang sama digunakan di kedua arah?",
+        "answer": "Karena MPG dan L/100km adalah kebalikan satu sama lain. Satu mengukur jarak per satuan bahan bakar dan yang lain mengukur bahan bakar per satuan jarak, jadi mengonversi kembali adalah pembagian yang sama dengan konstanta yang sama, 235.214."
+      },
+      {
+        "question": "Apakah MPG yang lebih tinggi selalu lebih baik?",
+        "answer": "Ya, dalam MPG angka yang lebih tinggi berarti mobil menempuh jarak lebih jauh pada setiap galon, sehingga menggunakan lebih sedikit bahan bakar. Dalam liter per 100 km berlaku sebaliknya: angka yang lebih rendah lebih baik, karena mobil menggunakan lebih sedikit liter untuk menempuh 100 kilometer."
+      },
+      {
+        "question": "Apakah ini menggunakan galon AS atau imperial?",
+        "answer": "Konverter ini menggunakan galon AS, yaitu 3.78541 liter, karena angka MPG dari Amerika Serikat menggunakannya. Galon imperial yang digunakan di Inggris lebih besar, 4.54609 liter, dan konstanta konversinya adalah 282.481, bukan 235.214."
+      },
+      {
+        "question": "Berapa angka efisiensi bahan bakar yang baik?",
+        "answer": "Untuk mobil bensin, 30 MPG (7.84 L/100km) masuk akal dan 40 MPG (5.88 L/100km) baik. Hibrida sering mencapai 50 MPG (4.70 L/100km) atau lebih baik. Angka terbaik bergantung pada ukuran dan jenis mobil."
+      }
+    ],
+    "tips": [
+      "Saat membandingkan mobil, konversi semuanya ke satuan yang sama terlebih dahulu, karena perbedaan 5 MPG jauh lebih penting pada 20 MPG daripada pada 50 MPG. Gunakan liter per 100 km untuk matematika biaya bahan bakar, karena biaya per 100 km hanyalah angka L/100km dikali harga per liter."
+    ]
+  }
+}

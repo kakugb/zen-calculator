@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Kenaikan Gaji",
+  "description": "Hitung kenaikan gaji Anda dalam dolar, gaji tahunan baru, dan gaji bulanan baru yang diterima.",
+  "keywords": [
+    "kenaikan gaji",
+    "naik gaji",
+    "kalkulator kenaikan gaji",
+    "kenaikan gaji",
+    "gaji baru"
+  ],
+  "inputs": [
+    {
+      "id": "salary",
+      "label": "Gaji tahunan saat ini"
+    },
+    {
+      "id": "raisePercent",
+      "label": "Persentase kenaikan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "raiseAmount",
+      "label": "Jumlah kenaikan"
+    },
+    {
+      "id": "newSalary",
+      "label": "Gaji tahunan baru"
+    },
+    {
+      "id": "newMonthly",
+      "label": "Gaji bulanan baru"
+    }
+  ],
+  "formulaText": "Kenaikan = gaji saat ini x persentase kenaikan / 100. Gaji baru = gaji saat ini + kenaikan.",
+  "howItWorks": "Kenaikan persentase diterapkan pada gaji tahunan Anda saat ini. Kalkulator mengubah persentase itu menjadi jumlah uang, menambahkannya ke gaji Anda, lalu membaginya dengan 12 untuk menunjukkan gaji bulanan baru Anda.",
+  "content": {
+    "intro": [
+      "Kenaikan gaji biasanya dinyatakan sebagai persentase, sehingga sulit membayangkan apa artinya sebenarnya bagi anggaran Anda. Kenaikan 5% terdengar kecil, tetapi pada gaji yang bagus, kenaikan itu dapat menambah ribuan dolar per tahun dan jumlah yang berguna pada setiap gaji bulanan.",
+      "Kalkulator ini mengubah kenaikan persentase menjadi angka nyata. Masukkan gaji tahunan Anda saat ini dan persentase kenaikan, dan kalkulator akan menampilkan kenaikan dalam dolar, gaji tahunan baru Anda, dan gaji bulanan baru Anda, sehingga Anda dapat melihat dengan tepat berapa nilai penawaran itu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan gaji tahunan Anda saat ini sebelum kenaikan, misalnya $60,000.",
+      "Langkah 2: Ketik kenaikan sebagai persentase, misalnya 5%.",
+      "Langkah 3: Baca jumlah kenaikan dalam dolar, gaji tahunan baru Anda, dan gaji bulanan baru Anda.",
+      "Langkah 4: Bandingkan gaji bulanan baru dengan gaji Anda saat ini untuk melihat perubahan nyata dalam anggaran Anda.",
+      "Langkah 5: Coba persentase yang berbeda untuk membandingkan penawaran atau mempersiapkan diskusi gaji."
+    ],
+    "formula": [
+      "Jumlah kenaikan adalah gaji Anda saat ini dikalikan persentase kenaikan dan dibagi 100. Jadi kenaikan 5% atas gaji $60,000 adalah $60,000 x 5 / 100, yaitu $3,000. Gaji baru Anda hanyalah gaji lama Anda ditambah kenaikan, yaitu $63,000 dalam contoh ini.",
+      "Gaji bulanan baru Anda adalah gaji tahunan baru dibagi 12. Ini adalah angka kotor sebelum pajak dan potongan lainnya, sehingga jumlah yang benar-benar masuk ke rekening bank Anda akan lebih rendah. Kalkulator menampilkan gaji bulanan kotor karena pajak dan potongan berbeda-beda untuk setiap orang."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Kenaikan 5% atas gaji $60,000",
+        "text": "Gaji Anda saat ini adalah $60,000 dan pemberi kerja Anda menawarkan kenaikan 5%. Kenaikan itu bernilai $3,000 per tahun, sehingga gaji tahunan baru Anda menjadi $63,000. Gaji bulanan kotor baru Anda adalah $5,250, yaitu $250 lebih banyak per bulan dibandingkan sebelum kenaikan. Selama setahun, tambahan $250 per bulan itu berjumlah penuh $3,000."
+      },
+      {
+        "title": "Contoh 2 — Kenaikan 7.5% atas gaji $48,000",
+        "text": "Gaji Anda saat ini adalah $48,000 dan Anda menegosiasikan kenaikan 7.5%. Kenaikan itu bernilai $3,600 per tahun, sehingga gaji tahunan baru Anda menjadi $51,600. Gaji bulanan kotor baru Anda adalah $4,300, yaitu $300 lebih banyak per bulan. Meskipun persentasenya lebih tinggi daripada contoh pertama, kenaikan dalam dolar hanya sedikit lebih besar karena gaji awalnya lebih rendah."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apakah kenaikan persentase lebih baik daripada kenaikan dolar tetap?",
+        "answer": "Tergantung pada gaji Anda. Kenaikan persentase tumbuh bersama gaji Anda, jadi pada gaji yang tinggi, persentase kecil pun dapat mengalahkan jumlah tetap. Pada gaji yang rendah, kenaikan dolar tetap mungkin lebih bernilai. Bandingkan keduanya dalam dolar sebelum Anda memutuskan."
+      },
+      {
+        "question": "Apakah kenaikan berlaku untuk bonus juga?",
+        "answer": "Biasanya hanya untuk gaji pokok Anda. Bonus sering dihitung secara terpisah, tetapi beberapa pemberi kerja mendasarkan bonus pada persentase gaji, dalam hal ini kenaikan juga menaikkan bonus Anda. Tanyakan kepada pemberi kerja Anda bagaimana kenaikan memengaruhi bonus atau upah lembur apa pun."
+      },
+      {
+        "question": "Berapa banyak kenaikan yang benar-benar akan saya bawa pulang?",
+        "answer": "Kurang dari angka kotor, karena pajak dan potongan lainnya mengambil bagian. Jika tarif pajak Anda 20%, kenaikan $3,000 menambah sekitar $2,400 pada gaji yang Anda bawa pulang selama setahun. Gunakan kalkulator gaji kotor ke bersih untuk menghitung angka pastinya."
+      },
+      {
+        "question": "Berapa kenaikan tahunan yang umum?",
+        "answer": "Di banyak industri, kenaikan tahunan yang umum adalah sekitar 3 hingga 5%, yang kurang lebih mengimbangi inflasi dan menghargai kinerja. Promosi atau pindah ke pekerjaan baru sering membawa lompatan yang lebih besar, terkadang 10% atau lebih."
+      }
+    ],
+    "tips": [
+      "Sebelum diskusi gaji, periksa berapa gaji peran serupa di daerah Anda agar Anda tahu persentase yang wajar untuk diminta. Ingatlah bahwa kenaikan bersifat majemuk: kenaikan 5% tahun ini juga menaikkan dasar untuk kenaikan tahun depan. Tanyakan juga tentang tanggal berlakunya, karena kenaikan yang dimulai tiga bulan lagi bernilai lebih sedikit selama setahun dibandingkan kenaikan yang dimulai sekarang."
+    ]
+  }
+}

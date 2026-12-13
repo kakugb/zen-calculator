@@ -1,0 +1,88 @@
+{
+  "title": "Kalkulator Board Feet Kayu",
+  "description": "Hitung board feet dan kaki kubik kayu dari ketebalan, lebar, panjang, dan jumlah papan, untuk penetapan harga dan pemesanan kayu.",
+  "keywords": [
+    "kalkulator board feet",
+    "kalkulator kayu",
+    "perhitungan board foot",
+    "kalkulator volume kayu"
+  ],
+  "inputs": [
+    {
+      "id": "thickness",
+      "label": "Ketebalan"
+    },
+    {
+      "id": "width",
+      "label": "Lebar"
+    },
+    {
+      "id": "length",
+      "label": "Panjang"
+    },
+    {
+      "id": "count",
+      "label": "Jumlah papan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "boardFeet",
+      "label": "Kaki papan (board feet)"
+    },
+    {
+      "id": "cubicFeet",
+      "label": "Kaki kubik"
+    }
+  ],
+  "formulaText": "Board feet = ketebalan (inci) × lebar (inci) × panjang (kaki) / 12 × jumlah papan. Kaki kubik = board feet / 12.",
+  "howItWorks": "Kalkulator mengalikan ketebalan dengan lebar dengan panjang, membaginya dengan 12 untuk mengubahnya menjadi board feet, mengalikannya dengan jumlah papan, dan membaginya dengan 12 lagi untuk kaki kubik.",
+  "content": {
+    "intro": [
+      "Kayu dibeli dan dijual berdasarkan board foot, bukan per potong. Board foot adalah satuan volume: sepotong kayu setebal 1 inci, selebar 12 inci, dan sepanjang 1 kaki. Karena kayu datang dalam banyak ukuran, satu-satunya cara yang adil untuk membandingkan harga adalah mengubah setiap papan menjadi board feet, yang persis dilakukan penggergajian dan tempat kayu saat menentukan harga pesanan.",
+      "Kalkulator ini mengubah papan Anda menjadi board feet dan kaki kubik. Masukkan ketebalan dan lebar dalam inci, panjang dalam kaki, dan jumlah papan, dan kalkulator akan menghitung total volume, sehingga Anda dapat memeriksa penawaran, membandingkan pemasok, atau menghitung berapa banyak kayu yang dibutuhkan sebuah proyek."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan ketebalan papan dalam inci, misalnya 2 inci untuk papan dua-kali standar.",
+      "Langkah 2: Masukkan lebar dalam inci, seperti 6 inci untuk papan dua-kali-enam.",
+      "Langkah 3: Masukkan panjang dalam kaki, misalnya 8 kaki.",
+      "Langkah 4: Masukkan berapa banyak papan yang Anda butuhkan, lalu baca total board feet dan kaki kubik.",
+      "Langkah 5: Kalikan board feet dengan harga per board foot untuk mendapatkan total biaya, dan bandingkan angka itu antar pemasok."
+    ],
+    "formula": [
+      "Satu board foot adalah 144 inci kubik kayu. Rumus ini mengalikan ketebalan dalam inci dengan lebar dalam inci dengan panjang dalam kaki, lalu membaginya dengan 12. Pembagian dengan 12 mengubah panjang dari kaki ke satuan 12 inci yang mendefinisikan board foot, sehingga hasilnya adalah volume dalam board feet untuk satu papan.",
+      "Mengalikan dengan jumlah papan menghasilkan total board feet untuk pesanan. Membagi total itu dengan 12 menghasilkan kaki kubik, karena 12 board feet menghasilkan satu kaki kubik. Kaki kubik berguna saat Anda perlu membandingkan kayu dengan bahan lain atau menghitung ruang transportasi dan penyimpanan."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Sepuluh papan 2x6, panjang 8 kaki",
+        "text": "Anda membutuhkan sepuluh papan setebal 2 inci, selebar 6 inci, dan sepanjang 8 kaki. Satu papan adalah 2 dikali 6 dikali 8 dibagi 12, yaitu 8 board feet, jadi sepuluh papan adalah 80 board feet. Membagi 80 dengan 12 menghasilkan 6.67 kaki kubik kayu secara total."
+      },
+      {
+        "title": "Contoh 2 — Dua puluh papan 1x4, panjang 10 kaki",
+        "text": "Anda membutuhkan dua puluh papan setebal 1 inci, selebar 4 inci, dan sepanjang 10 kaki. Satu papan adalah 1 dikali 4 dikali 10 dibagi 12, yaitu 3.33 board feet, jadi dua puluh papan adalah 66.67 board feet. Membagi 66.67 dengan 12 menghasilkan 5.56 kaki kubik kayu secara total."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu board foot?",
+        "answer": "Board foot adalah satuan volume yang sama dengan 144 inci kubik, volume papan setebal 1 inci, selebar 12 inci, dan sepanjang 1 kaki. Ini adalah satuan standar untuk menentukan harga kayu keras dan kayu lunak di Amerika Utara."
+      },
+      {
+        "question": "Apakah saya menggunakan dimensi nominal atau aktual?",
+        "answer": "Gunakan dimensi nominal, ukuran papan dijual, seperti 2x6, karena kayu diberi harga berdasarkan ukuran nominal. Papan nominal 2x6 sebenarnya sekitar 1.5 kali 5.5 inci setelah diserut, tetapi perdagangan tetap menghitungnya sebagai 2 kali 6 untuk board feet."
+      },
+      {
+        "question": "Berapa banyak board feet dalam satu kaki kubik?",
+        "answer": "Ada 12 board feet dalam satu kaki kubik, karena satu board foot adalah 144 inci kubik dan satu kaki kubik adalah 1,728 inci kubik. Bagi board feet dengan 12 untuk mendapatkan kaki kubik."
+      },
+      {
+        "question": "Mengapa harga kayu sangat bervariasi per board foot?",
+        "answer": "Harga per board foot bergantung pada spesies, mutu, panjang, dan apakah kayu dikeringkan dengan tanur atau digergaji kasar. Kayu keras seperti ek dan kenari jauh lebih mahal per board foot daripada kayu lunak seperti pinus, dan papan yang panjang dan bersih membawa premi atas papan yang pendek atau berknot."
+      }
+    ],
+    "tips": [
+      "Selalu dapatkan penawaran dalam harga per board foot sehingga Anda dapat membandingkan pemasok secara adil, dan periksa apakah penawaran menggunakan dimensi nominal atau aktual. Pesan sedikit tambahan, sekitar 10%, untuk menutupi limbah pemotongan dan papan apa pun yang cacat, dan simpan kayu dalam keadaan datar dan kering agar tidak melengkung sebelum digunakan."
+    ]
+  }
+}

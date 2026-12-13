@@ -1,0 +1,103 @@
+{
+  "title": "Kalkulator Suku Bunga Tahunan Efektif",
+  "description": "Ubah suku bunga nominal menjadi suku bunga tahunan efektif yang sebenarnya, menunjukkan bagaimana frekuensi pemajemukan mengubah return.",
+  "keywords": [
+    "suku bunga tahunan efektif",
+    "ear",
+    "suku bunga nominal",
+    "pemajemukan",
+    "imbal hasil tahunan"
+  ],
+  "inputs": [
+    {
+      "id": "nominalRate",
+      "label": "Suku bunga nominal tahunan"
+    },
+    {
+      "id": "compoundsPerYear",
+      "label": "Frekuensi pemajemukan",
+      "options": [
+        {
+          "value": 1,
+          "label": "Tahunan"
+        },
+        {
+          "value": 2,
+          "label": "Semesteran"
+        },
+        {
+          "value": 4,
+          "label": "Kuartalan"
+        },
+        {
+          "value": 12,
+          "label": "Bulanan"
+        },
+        {
+          "value": 365,
+          "label": "Harian"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ear",
+      "label": "Suku bunga tahunan efektif"
+    },
+    {
+      "id": "growthOn10000",
+      "label": "Pertumbuhan $10,000 dalam satu tahun"
+    }
+  ],
+  "formulaText": "EAR = (1 + suku bunga nominal / n)^n - 1, di mana n adalah jumlah periode pemajemukan per tahun.",
+  "howItWorks": "Suku bunga nominal mengabaikan pemajemukan, tetapi bunga yang diperoleh selama setahun juga menghasilkan bunga. Suku bunga tahunan efektif menghitung bunga atas bunga itu, sehingga itulah suku bunga tahunan sebenarnya yang Anda peroleh atau bayar.",
+  "content": {
+    "intro": [
+      "Dua rekening dapat menawarkan suku bunga yang sama namun tetap membayar Anda jumlah yang berbeda. Alasannya adalah pemajemukan: seberapa sering bunga ditambahkan ke saldo Anda selama setahun mengubah berapa banyak bunga yang Anda peroleh atas bunga Anda.",
+      "Kalkulator ini mengubah suku bunga nominal tahunan menjadi suku bunga tahunan efektif, yaitu suku bunga sebenarnya yang Anda peroleh atau bayar selama setahun. Pilih seberapa sering bunga dimajemukkan, dan kalkulator akan menampilkan suku bunga efektif dan berapa $10,000 akan tumbuh dalam satu tahun."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan suku bunga nominal tahunan, misalnya 8%.",
+      "Langkah 2: Pilih seberapa sering bunga dimajemukkan: tahunan, semesteran, kuartalan, bulanan, atau harian.",
+      "Langkah 3: Baca suku bunga tahunan efektif dan pertumbuhan $10,000 selama satu tahun.",
+      "Langkah 4: Ubah frekuensi pemajemukan untuk melihat bagaimana pemajemukan yang lebih sering menaikkan suku bunga efektif.",
+      "Langkah 5: Gunakan suku bunga efektif, bukan suku bunga nominal, saat membandingkan rekening, pinjaman, dan kartu kredit."
+    ],
+    "formula": [
+      "Suku bunga tahunan efektif dihitung dengan rumus EAR = (1 + suku bunga nominal / n)^n - 1, di mana n adalah jumlah periode pemajemukan per tahun. Dengan suku bunga nominal 8% yang dimajemukkan bulanan, n adalah 12, sehingga perhitungannya adalah (1 + 0.08 / 12)^12 - 1, yaitu 0.0830, atau 8.30%.",
+      "Semakin sering bunga dimajemukkan, semakin tinggi suku bunga efektif, karena bunga mulai menghasilkan bunga lebih cepat. Pemajemukan tahunan menghasilkan suku bunga efektif yang sama dengan suku bunga nominal, sementara pemajemukan harian pada 8% yang sama menghasilkan sekitar 8.33%. Perbedaannya kecil dalam satu tahun, tetapi selama bertahun-tahun dan jumlah yang besar, perbedaannya bertambah."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Suku bunga nominal 8%, dimajemukkan bulanan",
+        "text": "Rekening tabungan menawarkan suku bunga nominal 8% yang dimajemukkan bulanan. Suku bunga tahunan efektifnya adalah 8.30%, karena bunga setiap bulan menghasilkan bunga pada bulan-bulan berikutnya. Investasi $10,000 tumbuh sebesar $830.00 dalam satu tahun, menjadi $10,830.00. Tambahan 0.30% di atas suku bunga nominal adalah bunga yang diperoleh atas bunga."
+      },
+      {
+        "title": "Contoh 2 — Suku bunga nominal 6%, dimajemukkan kuartalan",
+        "text": "Obligasi menawarkan suku bunga nominal 6% yang dimajemukkan kuartalan. Suku bunga tahunan efektifnya adalah 6.14%, dari (1 + 0.06 / 4)^4 - 1. Investasi $10,000 tumbuh sebesar $614.00 dalam satu tahun, menjadi $10,614.00. Pemajemukan kuartalan menambah 0.14% di atas suku bunga nominal, yang lebih sedikit daripada yang ditambahkan pemajemukan bulanan, karena bunga hanya ditambahkan ke saldo empat kali setahun."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara suku bunga nominal dan suku bunga efektif?",
+        "answer": "Suku bunga nominal adalah suku bunga tahunan yang ditawarkan sebelum pemajemukan dihitung. Suku bunga tahunan efektif mencakup efek pemajemukan, sehingga itulah suku bunga yang benar-benar Anda peroleh atau bayar. Suku bunga efektif selalu sama atau lebih tinggi daripada suku bunga nominal."
+      },
+      {
+        "question": "Mengapa frekuensi pemajemukan penting?",
+        "answer": "Bunga yang ditambahkan ke saldo Anda mulai menghasilkan bunga sendiri. Ketika bunga ditambahkan setiap bulan, bukan sekali setahun, bunga itu memiliki lebih banyak waktu untuk menghasilkan bunga tambahan, sehingga suku bunga efektif naik. Pemajemukan harian menghasilkan sedikit lebih banyak daripada pemajemukan bulanan untuk suku bunga nominal yang sama."
+      },
+      {
+        "question": "Apakah suku bunga tahunan efektif sama dengan APY?",
+        "answer": "Ya, untuk keperluan praktis. APY, atau annual percentage yield, adalah suku bunga tahunan efektif yang dinyatakan sebagai imbal hasil pada rekening tabungan. Keduanya memberi tahu Anda apa yang sebenarnya Anda peroleh dalam setahun setelah pemajemukan."
+      },
+      {
+        "question": "Suku bunga mana yang harus saya bandingkan saat memilih pinjaman?",
+        "answer": "Bandingkan suku bunga tahunan efektif, karena suku bunga itu menunjukkan biaya tahunan sebenarnya termasuk pemajemukan. Dua pinjaman dengan suku bunga nominal yang sama dapat memiliki suku bunga efektif yang berbeda jika yang satu dimajemukkan bulanan dan yang lain dimajemukkan harian."
+      }
+    ],
+    "tips": [
+      "Selalu bandingkan rekening dan pinjaman berdasarkan suku bunga tahunan efektifnya, jangan pernah hanya berdasarkan suku bunga nominal. Saat bank menawarkan suku bunga nominal yang tinggi, periksa frekuensi pemajemukan untuk melihat seberapa besar yang benar-benar nyata. Untuk tabungan jangka panjang, perbedaan 0.3% saja pada suku bunga efektif akan tumbuh menjadi jumlah yang besar selama 20 atau 30 tahun."
+    ]
+  }
+}

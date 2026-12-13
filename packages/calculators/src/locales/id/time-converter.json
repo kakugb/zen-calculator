@@ -1,0 +1,125 @@
+{
+  "title": "Konverter Waktu",
+  "description": "Konversi antara detik, menit, jam, hari, dan minggu secara instan.",
+  "keywords": [
+    "konverter waktu",
+    "jam ke menit",
+    "menit ke detik",
+    "hari ke jam"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "value": "s",
+          "label": "Detik"
+        },
+        {
+          "value": "min",
+          "label": "Menit"
+        },
+        {
+          "value": "h",
+          "label": "Jam"
+        },
+        {
+          "value": "day",
+          "label": "Hari"
+        },
+        {
+          "value": "week",
+          "label": "Minggu"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Ke",
+      "options": [
+        {
+          "value": "s",
+          "label": "Detik"
+        },
+        {
+          "value": "min",
+          "label": "Menit"
+        },
+        {
+          "value": "h",
+          "label": "Jam"
+        },
+        {
+          "value": "day",
+          "label": "Hari"
+        },
+        {
+          "value": "week",
+          "label": "Minggu"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "day": "Hari",
+    "h": "Jam",
+    "min": "Menit",
+    "s": "Detik",
+    "week": "Minggu"
+  },
+  "formulaText": "Konversi melalui detik: kalikan dengan faktor satuan 'dari', bagi dengan faktor satuan 'ke'.",
+  "howItWorks": "Setiap satuan waktu dikonversi melalui detik terlebih dahulu. Misalnya, 1 jam = 3600 detik, jadi jam dikalikan 3600 lalu dibagi 60 untuk mendapatkan menit.",
+  "content": {
+    "intro": [
+      "Waktu diukur dalam detik, menit, jam, hari, dan minggu, dan konversi di antaranya muncul terus-menerus: mengubah panjang film dalam menit menjadi jam, shift kerja dalam jam menjadi menit, atau liburan dalam minggu menjadi hari. Faktor-faktornya sederhana, tetapi mengalikan dan membagi dengan 60, 3600, dan 86400 dengan tangan mudah salah.",
+      "Konverter ini mengubah nilai waktu apa pun antara detik, menit, jam, hari, dan minggu secara instan. Pilih satuan yang Anda miliki dan satuan yang Anda inginkan, masukkan nilainya, dan waktu yang dikonversi muncul, dihitung melalui detik sebagai basis umum."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan nilai waktu yang ingin Anda konversi, misalnya 2.",
+      "Langkah 2: Pilih satuan yang Anda konversi, seperti jam.",
+      "Langkah 3: Pilih satuan yang Anda konversi, seperti menit.",
+      "Langkah 4: Baca nilai yang dikonversi, dan tukar satuannya untuk mengonversi kembali dan memeriksa jawaban Anda.",
+      "Langkah 5: Untuk waktu campuran seperti 90 menit, konversi ke jam untuk melihatnya sebagai 1.5 jam, atau pertahankan dalam menit jika itu lebih jelas."
+    ],
+    "formula": [
+      "Setiap konversi melalui detik. Setiap satuan memiliki faktor yang menunjukkan berapa detik yang setara dengannya: satu menit adalah 60 detik, satu jam adalah 3600 detik, satu hari adalah 86400 detik, dan satu minggu adalah 604800 detik. Untuk mengonversi, kalikan nilai dengan faktor satuan dari untuk mendapatkan detik, lalu bagi dengan faktor satuan ke.",
+      "Misalnya, 2 jam adalah 2 dikali 3600, yaitu 7200 detik, dan 7200 dibagi 60 menghasilkan 120 menit. Aturan dua langkah yang sama berlaku untuk setiap pasangan satuan, jadi hanya lima faktor yang dibutuhkan untuk semua konversi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Dua jam ke menit",
+        "text": "Konversi 2 jam ke menit. Kalikan 2 dengan 3600 untuk mendapatkan 7200 detik, lalu bagi 7200 dengan 60, detik dalam satu menit, yang menghasilkan 120. Jadi 2 jam adalah 120 menit. Film dua jam karena itu berlangsung 120 menit, dan mengonversi kembali, 120 menit dibagi 60 menghasilkan 2 jam lagi."
+      },
+      {
+        "title": "Contoh 2 — Satu minggu ke hari",
+        "text": "Konversi 1 minggu ke hari. Kalikan 1 dengan 604800 untuk mendapatkan 604800 detik, lalu bagi dengan 86400, detik dalam sehari, yang menghasilkan 7. Jadi 1 minggu adalah 7 hari. Liburan dua minggu adalah 14 hari, dan rapat 90 menit adalah 1.5 jam, yang menunjukkan bagaimana metode yang sama menangani pasangan satuan apa pun."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa detik dalam sehari?",
+        "answer": "Ada 86400 detik dalam sehari: 24 jam dikali 60 menit dikali 60 detik. Seminggu memiliki 604800 detik, yaitu 7 dikali 86400. Ini adalah faktor yang digunakan konverter untuk hari dan minggu."
+      },
+      {
+        "question": "Bagaimana cara mengonversi 90 menit ke jam?",
+        "answer": "Bagi dengan 60. 90 dibagi 60 adalah 1.5, jadi 90 menit adalah 1.5 jam, atau satu setengah jam. Untuk arah sebaliknya, kalikan jam dengan 60 untuk mendapatkan menit."
+      },
+      {
+        "question": "Mengapa mengonversi melalui detik?",
+        "answer": "Menggunakan detik sebagai satu langkah tengah berarti hanya lima faktor yang dibutuhkan, bukan satu untuk setiap kemungkinan pasangan satuan. Ini juga menjaga matematika tetap konsisten: kalikan dengan faktor dari, bagi dengan faktor ke, dan jawabannya selalu benar."
+      },
+      {
+        "question": "Berapa menit dalam seminggu?",
+        "answer": "Ada 10080 menit dalam seminggu: 7 hari dikali 24 jam dikali 60 menit. Satu hari memiliki 1440 menit. Angka-angka ini berguna untuk merencanakan jadwal dan batas waktu layar."
+      }
+    ],
+    "tips": [
+      "Untuk perkiraan cepat, ingatlah bahwa satu jam adalah 60 menit, satu hari adalah 24 jam, dan satu minggu adalah 7 hari. Saat konversi menghasilkan desimal, seperti 1.5 jam, bacalah sebagai satu jam 30 menit dengan mengalikan bagian desimal dengan 60."
+    ]
+  }
+}

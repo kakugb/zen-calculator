@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Volume Balok",
+  "description": "Hitung volume dan luas permukaan balok (kotak) dari panjang, lebar, dan tingginya.",
+  "keywords": [
+    "volume balok",
+    "balok",
+    "volume kotak",
+    "volume kuboid",
+    "luas permukaan prisma"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang"
+    },
+    {
+      "id": "width",
+      "label": "Lebar"
+    },
+    {
+      "id": "height",
+      "label": "Tinggi"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume balok"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Luas permukaan"
+    }
+  ],
+  "formulaText": "V = panjang x lebar x tinggi dan A = 2 x (panjang x lebar + panjang x tinggi + lebar x tinggi).",
+  "howItWorks": "Balok adalah kotak dengan enam sisi persegi panjang. Kalikan ketiga panjang rusuk untuk volumenya, dan tambahkan ketiga luas sisi yang berbeda, digandakan, untuk luas permukaannya.",
+  "content": {
+    "intro": [
+      "Balok adalah bentuk kotak yang sudah dikenal: batu bata, buku, karton pengiriman, atau akuarium. Ini adalah salah satu bentuk paling umum dalam kehidupan sehari-hari, dan dua angka menggambarkannya untuk sebagian besar keperluan praktis. Volume memberi tahu Anda berapa banyak yang dapat ditampungnya, dan luas permukaan memberi tahu Anda berapa banyak bahan yang dibutuhkan untuk membangun atau menutupinya.",
+      "Kalkulator ini menemukan volume dan luas permukaan balok dari panjang, lebar, dan tingginya. Masukkan ketiga panjang rusuk dan kedua hasil muncul secara instan, dalam satuan kubik untuk volume dan satuan persegi untuk luas permukaan."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan panjang prisma, rusuk horizontal terpanjangnya.",
+      "Langkah 2: Masukkan lebar, rusuk horizontal lainnya.",
+      "Langkah 3: Masukkan tinggi, rusuk vertikal.",
+      "Langkah 4: Baca volume dan luas permukaan secara instan.",
+      "Langkah 5: Gunakan volume untuk kapasitas, seperti berapa banyak yang ditampung kotak atau tangki, dan luas permukaan untuk bahan, seperti kardus, kaca, atau cat."
+    ],
+    "formula": [
+      "Volume balok adalah V = panjang x lebar x tinggi. Luas permukaannya adalah A = 2 x (panjang x lebar + panjang x tinggi + lebar x tinggi). Volume mengalikan ketiga panjang rusuk, karena prisma dapat dianggap sebagai lapisan-lapisan persegi panjang yang ditumpuk hingga tinggi penuh.",
+      "Luas permukaan menjumlahkan keenam sisi. Ada dua sisi untuk setiap ukuran: atas dan bawah adalah panjang kali lebar, depan dan belakang adalah panjang kali tinggi, dan kedua ujung adalah lebar kali tinggi. Menambahkan ketiga luas sisi yang berbeda dan menggandakan jumlahnya menghitung keenam sisi tepat satu kali. Volume dalam satuan kubik dan luas permukaan dalam satuan persegi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Kotak pengiriman",
+        "text": "Kotak pengiriman memiliki panjang 4 cm, lebar 3 cm, dan tinggi 5 cm. Volumenya adalah 4 x 3 x 5 = 60 sentimeter kubik, yaitu berapa banyak yang dapat ditampungnya. Luas permukaannya adalah 2 x (4 x 3 + 4 x 5 + 3 x 5) = 2 x (12 + 20 + 15) = 2 x 47 = 94 sentimeter persegi, yaitu total luas kardus yang dibutuhkan untuk membuatnya. Volume memberi tahu Anda kapasitasnya; luas permukaan memberi tahu Anda bahannya."
+      },
+      {
+        "title": "Contoh 2 — Akuarium",
+        "text": "Akuarium memiliki panjang 6 satuan, lebar 2 satuan, dan tinggi 8 satuan. Volumenya adalah 6 x 2 x 8 = 96 satuan kubik, jadi menampung 96 satuan air. Luas permukaannya adalah 2 x (6 x 2 + 6 x 8 + 2 x 8) = 2 x (12 + 48 + 16) = 2 x 76 = 152 satuan persegi, total luas kaca. Jika tangki terbuka di bagian atas, Anda akan mengurangkan sisi atas, 6 x 2 = 12 satuan persegi, sehingga tersisa 140 satuan persegi kaca."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu balok?",
+        "answer": "Balok adalah bentuk kotak tiga dimensi dengan enam sisi persegi panjang, seperti batu bata, buku, atau kotak pengiriman. Sisi-sisi yang berlawanan adalah persegi panjang yang identik, dan semua sudutnya adalah sudut siku-siku. Kubus adalah balok khusus di mana semua rusuknya sama."
+      },
+      {
+        "question": "Mengapa rumus luas permukaan memiliki angka 2 di depan?",
+        "answer": "Luas permukaan menghitung keenam sisi: atas dan bawah, depan dan belakang, dan kedua ujung. Setiap pasangan memiliki luas yang sama, jadi rumusnya menambahkan ketiga luas sisi yang berbeda, panjang dikali lebar, panjang dikali tinggi, dan lebar dikali tinggi, lalu menggandakan totalnya."
+      },
+      {
+        "question": "Apakah ini bekerja untuk kubus?",
+        "answer": "Ya. Kubus adalah balok dengan panjang, lebar, dan tinggi yang semuanya sama. Masukkan nilai yang sama untuk ketiganya dan volumenya menjadi sisi pangkat tiga, sedangkan luas permukaannya menjadi enam kali sisi kuadrat."
+      },
+      {
+        "question": "Bagaimana jika kotak saya terbuka di bagian atas?",
+        "answer": "Jika kotak terbuka di bagian atas, kurangkan luas sisi atas, yaitu panjang dikali lebar, dari luas permukaan. Volumenya tidak berubah, karena kotak terbuka menampung jumlah yang sama dengan kotak tertutup."
+      }
+    ],
+    "tips": [
+      "Jaga ketiga pengukuran dalam satuan yang sama, atau volumenya tidak akan bermakna. Untuk masalah pengemasan, ingatlah bahwa volume adalah maksimum yang dapat ditampung kotak, tetapi bentuk barang di dalamnya dapat membuang ruang. Untuk pengecatan atau pembungkusan, luas permukaan menghitung keenam sisi, jadi kurangkan sisi atas jika kotaknya terbuka. Pemeriksaan cepat: jika ketiga rusuk sama, Anda memiliki kubus, dan luas permukaannya harus tepat enam kali kuadrat rusuk."
+    ]
+  }
+}

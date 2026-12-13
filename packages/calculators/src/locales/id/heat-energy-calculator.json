@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Energi Panas",
+  "description": "Hitung energi panas yang dibutuhkan untuk mengubah suhu suatu zat, dalam joule dan kilojoule.",
+  "keywords": [
+    "energi panas",
+    "kalor jenis",
+    "energi termal",
+    "kalkulator kapasitas panas"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "specificHeat",
+      "label": "Kapasitas kalor jenis"
+    },
+    {
+      "id": "tempChange",
+      "label": "Perubahan suhu"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "energy",
+      "label": "Energi panas"
+    },
+    {
+      "id": "energyKj",
+      "label": "Energi panas dalam kilojoule"
+    }
+  ],
+  "formulaText": "Energi panas Q = m × c × ΔT, di mana m adalah massa dalam kg, c adalah kalor jenis dalam J/kg°C, dan ΔT adalah perubahan suhu.",
+  "howItWorks": "Memanaskan suatu zat membutuhkan energi, dan jumlahnya bergantung pada seberapa banyak zat itu, terbuat dari apa, dan seberapa jauh suhunya harus naik. Air membutuhkan panas yang jauh lebih banyak daripada logam untuk kenaikan suhu yang sama.",
+  "content": {
+    "intro": [
+      "Memanaskan air untuk teh, menghangatkan rumah di musim dingin, atau melelehkan logam dalam tungku semuanya bermuara pada pertanyaan yang sama: berapa banyak energi panas yang dibutuhkan? Jawabannya bergantung pada massa, bahan, dan seberapa jauh suhu harus berubah.",
+      "Kalkulator ini menggunakan rumus energi panas Q = m × c × ΔT. Masukkan massa dalam kilogram, kapasitas kalor jenis dalam joule per kilogram per derajat Celsius, dan perubahan suhu dalam derajat Celsius, dan kalkulator akan menghasilkan energi dalam joule dan kilojoule."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan massa dalam kilogram, misalnya 2 kg air.",
+      "Langkah 2: Masukkan kapasitas kalor jenis. Air adalah 4,186 J/kg°C, aluminium sekitar 900, dan besi sekitar 450.",
+      "Langkah 3: Masukkan perubahan suhu dalam derajat Celsius, misalnya 10 °C.",
+      "Langkah 4: Baca energi panas dalam joule. Joule adalah satuan kecil, jadi jumlah besar lebih mudah dalam kilojoule.",
+      "Langkah 5: Periksa hasil kilojoule untuk memasak, pemanasan, atau perbandingan tagihan energi."
+    ],
+    "formula": [
+      "Rumus energi panas adalah Q = m × c × ΔT, di mana Q adalah energi dalam joule, m adalah massa dalam kilogram, c adalah kapasitas kalor jenis dalam J/kg°C, dan ΔT adalah perubahan suhu dalam derajat Celsius. Kapasitas kalor jenis adalah energi yang dibutuhkan untuk menaikkan satu kilogram zat sebesar satu derajat.",
+      "Air memiliki kalor jenis yang luar biasa tinggi, 4,186 J/kg°C, itulah sebabnya air digunakan dalam sistem pemanas dan mengapa iklim pesisir sejuk: air menyerap dan melepaskan sejumlah besar panas dengan hanya perubahan suhu yang kecil. Logam, dengan kalor jenis mendekati 450 hingga 900 J/kg°C, memanas dan mendingin jauh lebih cepat."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Memanaskan 2 kg air sebesar 10 °C",
+        "text": "Anda memanaskan 2 kg air sebesar 10 °C. Air memiliki kalor jenis 4,186 J/kg°C, sehingga energinya adalah 2 × 4,186 × 10, yaitu 83,720.00 J. Membaginya dengan 1,000 menghasilkan 83.72 kJ. Itu adalah energi yang digunakan ketel 1,000 W dalam sekitar 84 detik."
+      },
+      {
+        "title": "Contoh 2 — Memanaskan 0.5 kg aluminium sebesar 50 °C",
+        "text": "Anda memanaskan 0.5 kg aluminium sebesar 50 °C. Aluminium memiliki kalor jenis sekitar 900 J/kg°C, sehingga energinya adalah 0.5 × 900 × 50, yaitu 22,500.00 J, atau 22.50 kJ. Massa air yang sama yang dipanaskan dengan jumlah yang sama akan membutuhkan energi hampir lima kali lebih banyak."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu kapasitas kalor jenis?",
+        "answer": "Kapasitas kalor jenis adalah energi yang dibutuhkan untuk menaikkan suhu satu kilogram zat sebesar satu derajat Celsius, diukur dalam J/kg°C. Air memiliki nilai tinggi 4,186, sementara logam jauh lebih rendah: besi sekitar 450 dan aluminium sekitar 900, sehingga logam memanas lebih cepat daripada air."
+      },
+      {
+        "question": "Apa perbedaan antara panas dan suhu?",
+        "answer": "Suhu mengukur seberapa panas sesuatu, sedangkan panas adalah energi yang berpindah karena perbedaan suhu. Dua benda dapat berada pada suhu yang sama tetapi menyimpan jumlah energi panas yang sangat berbeda jika massa atau bahannya berbeda, sama seperti bak mandi dan cangkir yang keduanya dapat menampung air pada 40 °C."
+      },
+      {
+        "question": "Mengapa air membutuhkan waktu lama untuk memanas?",
+        "answer": "Air memiliki salah satu kapasitas kalor jenis tertinggi dari zat umum apa pun, 4,186 J/kg°C, sehingga membutuhkan banyak energi untuk setiap derajat pemanasan. Ini juga berarti air mendingin dengan lambat, itulah sebabnya botol air panas tetap hangat selama berjam-jam dan lautan memoderasi iklim."
+      },
+      {
+        "question": "Apakah rumus ini berlaku untuk meleleh atau mendidih?",
+        "answer": "Tidak. Rumus ini hanya mencakup perubahan suhu dalam satu wujud materi, padat, cair, atau gas. Meleleh dan mendidih membutuhkan panas laten tambahan pada suhu konstan, yang dihitung secara terpisah dengan rumus panas laten Q = m × L."
+      }
+    ],
+    "tips": [
+      "Gunakan kalor jenis yang benar untuk bahan Anda: 4,186 untuk air, sekitar 900 untuk aluminium, 450 untuk besi, dan 385 untuk tembaga. Perubahan suhu adalah selisih antara suhu awal dan suhu akhir, jadi memanaskan air dari 20 °C ke 80 °C berarti perubahan 60 °C. Untuk pendinginan, rumus yang sama memberikan energi yang dilepaskan."
+    ]
+  }
+}

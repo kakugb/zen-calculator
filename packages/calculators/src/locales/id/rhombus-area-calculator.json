@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Luas Belah Ketupat",
+  "description": "Hitung luas dan keliling belah ketupat dari kedua diagonal dan panjang sisinya.",
+  "keywords": [
+    "luas belah ketupat",
+    "belah ketupat",
+    "luas belah ketupat",
+    "luas wajik",
+    "keliling belah ketupat"
+  ],
+  "inputs": [
+    {
+      "id": "diagonal1",
+      "label": "Diagonal pertama"
+    },
+    {
+      "id": "diagonal2",
+      "label": "Diagonal kedua"
+    },
+    {
+      "id": "side",
+      "label": "Panjang sisi"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    },
+    {
+      "id": "perimeter",
+      "label": "Keliling"
+    }
+  ],
+  "formulaText": "A = (diagonal1 x diagonal2) / 2 dan P = 4 x sisi, di mana diagonal menghubungkan sudut yang berlawanan dan berpotongan pada sudut siku-siku.",
+  "howItWorks": "Diagonal belah ketupat berpotongan pada sudut siku-siku dan membaginya menjadi empat segitiga siku-siku yang identik. Setengah hasil kali diagonal adalah luasnya, dan empat kali sisi adalah kelilingnya.",
+  "content": {
+    "intro": [
+      "Belah ketupat adalah bentuk wajik: bangun bersisi empat dengan keempat sisi sama panjang, seperti setelan wajik pada kartu remi atau bentuk layang-layang klasik. Bentuk ini muncul pada perhiasan, ubin lantai, pola pagar, dan rambu jalan, dan luasnya adalah salah satu yang paling sederhana untuk dihitung dalam seluruh geometri, karena hanya bergantung pada kedua diagonal.",
+      "Kalkulator ini menemukan luas belah ketupat dari kedua diagonalnya, dan keliling dari panjang sisinya. Masukkan diagonal dari satu sudut ke sudut yang berlawanan, diagonal antara dua sudut lainnya, dan panjang satu sisi, dan Anda mendapatkan kedua hasil sekaligus."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan diagonal pertama, jarak antara satu pasang sudut yang berlawanan.",
+      "Langkah 2: Masukkan diagonal kedua, jarak antara pasangan sudut berlawanan lainnya.",
+      "Langkah 3: Masukkan panjang sisi, panjang salah satu tepi, yang diperlukan untuk keliling.",
+      "Langkah 4: Baca luas dan keliling secara instan.",
+      "Langkah 5: Jika Anda tidak mengetahui sisinya, ukur satu tepi secara langsung, atau hitung dari setengah diagonal dengan teorema Pythagoras."
+    ],
+    "formula": [
+      "Luas belah ketupat adalah A = (diagonal1 x diagonal2) / 2, di mana kedua diagonal adalah garis yang menghubungkan sudut yang berlawanan. Kelilingnya adalah P = 4 x sisi, karena keempat sisi belah ketupat sama panjang. Kedua rumus ini membutuhkan pengukuran yang berbeda, itulah sebabnya kalkulator menanyakan diagonal dan sisi secara terpisah.",
+      "Rumus luas bekerja karena diagonal belah ketupat berpotongan pada sudut siku-siku dan membagi bentuk menjadi empat segitiga siku-siku yang identik. Setiap segitiga memiliki kaki yang sama dengan setengah dari setiap diagonal, sehingga keempat segitiga bersama-sama memiliki luas yang sama dengan setengah hasil kali diagonal penuh. Inilah juga sebabnya rumusnya sangat sederhana dibandingkan dengan segi empat lainnya."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Layang-layang berbentuk wajik",
+        "text": "Layang-layang berbentuk wajik memiliki diagonal 10 cm dan 8 cm, dan setiap sisinya panjangnya 6 cm. Luasnya adalah setengah hasil kali diagonal: 10 x 8 / 2 = 40 sentimeter persegi. Kelilingnya adalah empat kali sisi: 4 x 6 = 24 sentimeter. Diagonal berpotongan pada sudut siku-siku di dalam layang-layang, itulah sebabnya mengalikannya dan membagi hasilnya dengan dua menghasilkan luas."
+      },
+      {
+        "title": "Contoh 2 — Ubin lantai belah ketupat",
+        "text": "Ubin lantai berbentuk belah ketupat memiliki diagonal 12 cm dan 6 cm, dengan sisi 5 cm. Luasnya adalah 12 x 6 / 2 = 36 sentimeter persegi. Kelilingnya adalah 4 x 5 = 20 sentimeter. Jika Anda perlu menutupi satu meter persegi lantai, yaitu 10,000 sentimeter persegi, Anda membutuhkan sekitar 10,000 / 36 = 278 ubin ini, sebelum memperhitungkan tambahan untuk pemotongan dan pemborosan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu belah ketupat?",
+        "answer": "Belah ketupat adalah bentuk bersisi empat dengan keempat sisi sama panjang. Sisi-sisi yang berlawanan sejajar dan sudut-sudut yang berlawanan sama, yang menjadikannya jenis jajar genjang yang istimewa. Persegi adalah belah ketupat di mana keempat sudutnya adalah sudut siku-siku."
+      },
+      {
+        "question": "Apakah diagonal belah ketupat selalu berpotongan pada sudut siku-siku?",
+        "answer": "Ya. Diagonal belah ketupat selalu berpotongan pada sudut siku-siku, dan luasnya selalu setengah hasil kali kedua diagonal, tidak peduli seberapa miring bentuknya. Ini adalah cara paling sederhana untuk menemukan luas saat Anda mengetahui diagonalnya."
+      },
+      {
+        "question": "Bisakah saya menghitung luas menggunakan alas dikali tinggi?",
+        "answer": "Ya. Belah ketupat juga merupakan jajar genjang, jadi luasnya juga alas dikali tinggi vertikal. Kedua rumus memberikan jawaban yang sama. Gunakan pasangan pengukuran mana pun yang Anda miliki: diagonal, atau satu sisi dan tinggi vertikalnya."
+      },
+      {
+        "question": "Bagaimana cara menemukan panjang sisi dari diagonal?",
+        "answer": "Diagonal belah ketupat membagi satu sama lain pada sudut siku-siku, sehingga setiap setengah diagonal dan satu sisi membentuk segitiga siku-siku. Jika diagonalnya 10 dan 8, setengah diagonalnya adalah 5 dan 4, dan sisinya adalah akar kuadrat dari 5 kuadrat ditambah 4 kuadrat, yaitu akar kuadrat dari 41, sekitar 6.40."
+      }
+    ],
+    "tips": [
+      "Diagonal belah ketupat selalu bertemu pada sudut siku-siku dan membagi satu sama lain tepat menjadi dua, jadi mengukurnya mudah: jalankan pita dari sudut ke sudut. Jika Anda mengetahui sisi dan satu diagonal, Anda dapat menemukan diagonal lainnya dengan teorema Pythagoras, karena setiap setengah diagonal dan sisi membentuk segitiga siku-siku. Ingatlah bahwa rumus luas menggunakan diagonal, bukan sisi: mengalikan sisi dengan dirinya sendiri menghasilkan luas persegi, bukan luas belah ketupat yang miring."
+    ]
+  }
+}

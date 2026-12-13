@@ -1,0 +1,81 @@
+{
+  "title": "Kalkulator Galat Baku",
+  "description": "Hitung galat baku rata-rata dari daftar angka, ditambah simpangan baku sampel dan jumlahnya.",
+  "keywords": [
+    "galat baku",
+    "galat baku rata-rata",
+    "kalkulator galat baku",
+    "simpangan baku sampel"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Angka (dipisahkan koma)",
+      "placeholder": "Contoh: 2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "se",
+      "label": "Galat baku"
+    },
+    {
+      "id": "sampleStdev",
+      "label": "Simpangan baku sampel"
+    },
+    {
+      "id": "count",
+      "label": "Jumlah data"
+    }
+  ],
+  "formulaText": "SE = s / akar(n), di mana s adalah simpangan baku sampel dan n adalah jumlah nilai.",
+  "howItWorks": "Galat baku mengukur seberapa jauh rata-rata sampel kemungkinan berada dari rata-rata populasi sebenarnya. Galat baku adalah simpangan baku sampel dibagi akar kuadrat ukuran sampel, sehingga sampel yang lebih besar menghasilkan galat baku yang lebih kecil.",
+  "content": {
+    "intro": [
+      "Galat baku memberi tahu Anda seberapa tepat rata-rata sampel. Setiap kali Anda mengambil sampel dari populasi yang lebih besar, rata-rata sampel akan sedikit berbeda dari rata-rata populasi sebenarnya, dan galat baku mengukur seberapa besar perbedaan itu kemungkinan terjadi. Galat baku yang kecil berarti rata-rata sampel adalah perkiraan yang andal; galat baku yang besar berarti rata-rata sampel bisa jadi cukup jauh meleset.",
+      "Kalkulator ini menemukan galat baku dari daftar angka apa pun. Masukkan nilai-nilai Anda dan kalkulator membagi simpangan baku sampel dengan akar kuadrat ukuran sampel, menampilkan galat baku, simpangan baku sampel, dan jumlahnya. Kalkulator ini digunakan dalam survei, eksperimen, dan pengendalian mutu, di mana pun rata-rata diperkirakan dari sampel."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan angka-angka Anda dipisahkan koma, misalnya 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Langkah 2: Periksa jumlahnya untuk memastikan setiap nilai sudah dimasukkan.",
+      "Langkah 3: Baca galat baku, yang merupakan hasil utama.",
+      "Langkah 4: Bandingkan galat baku dengan simpangan baku sampel untuk melihat seberapa besar ukuran sampel telah memperketat perkiraan.",
+      "Langkah 5: Tambahkan lebih banyak nilai ke daftar Anda dan perhatikan galat baku menyusut saat sampel bertambah."
+    ],
+    "formula": [
+      "Galat baku rata-rata adalah SE = s / akar(n), di mana s adalah simpangan baku sampel dan n adalah jumlah nilai. Simpangan baku sampel mengukur sebaran data, dan membagi dengan akar kuadrat n memperhitungkan fakta bahwa merata-ratakan banyak nilai membatalkan sebagian variasi acak.",
+      "Simpangan baku sampel menggunakan n dikurangi 1 pada penyebutnya, yang mengoreksi fakta bahwa sampel cenderung meremehkan sebaran seluruh populasi. Karena akar kuadrat n tumbuh lambat, menggandakan ketepatan perkiraan membutuhkan pengamatan empat kali lebih banyak, bukan dua kali lebih banyak."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "Kedelapan angka ini memiliki rata-rata 5.00 dan simpangan baku sampel 2.14. Akar kuadrat dari 8 adalah sekitar 2.83, jadi galat bakunya adalah 2.14 dibagi 2.83, yaitu 0.76. Itu berarti rata-rata sampel 5.00 biasanya berada dalam sekitar 0.76 dari rata-rata populasi sebenarnya. Dengan hanya delapan nilai, perkiraannya cukup kasar."
+      },
+      {
+        "title": "Contoh 2 — 10, 20, 30, 40, 50",
+        "text": "Kelima angka ini memiliki rata-rata 30.00 dan simpangan baku sampel 15.81. Akar kuadrat dari 5 adalah sekitar 2.24, jadi galat bakunya adalah 15.81 dibagi 2.24, yaitu 7.07. Sebaran datanya besar, jadi bahkan rata-rata dari lima nilai membawa galat baku sekitar 7.07. Menambahkan lebih banyak nilai di dekat 30 akan menurunkannya."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara simpangan baku dan galat baku?",
+        "answer": "Simpangan baku mengukur seberapa tersebar nilai-nilai individual, sedangkan galat baku mengukur seberapa tepat rata-rata sampel. Galat baku selalu lebih kecil, karena galat baku sama dengan simpangan baku dibagi akar kuadrat ukuran sampel."
+      },
+      {
+        "question": "Mengapa kalkulator ini menggunakan simpangan baku sampel?",
+        "answer": "Karena nilai-nilai yang Anda masukkan biasanya adalah sampel dari populasi yang lebih besar, bukan seluruh populasi. Simpangan baku sampel membagi dengan n dikurangi 1, yang memberikan perkiraan tak bias dari sebaran populasi dan karena itu galat baku yang benar."
+      },
+      {
+        "question": "Apa arti galat baku 0.76?",
+        "answer": "Artinya rata-rata sampel biasanya sekitar 0.76 dari rata-rata populasi sebenarnya. Kira-kira dua galat baku di kedua sisi rata-rata sampel memberikan interval kepercayaan 95% yang mendekati, jadi rata-rata sebenarnya mungkin berada dalam sekitar 1.52 dari rata-rata sampel."
+      },
+      {
+        "question": "Bagaimana saya bisa membuat galat baku lebih kecil?",
+        "answer": "Kumpulkan lebih banyak data. Galat baku turun mengikuti akar kuadrat ukuran sampel, jadi melipatgandakan sampel menjadi empat kali lipat akan membagi dua galat baku. Mengurangi sebaran pengukuran, misalnya dengan instrumen yang lebih tepat, juga membantu."
+      }
+    ],
+    "tips": [
+      "Jangan pernah melaporkan rata-rata tanpa galat bakunya saat data berasal dari sampel, karena rata-rata saja menyembunyikan seberapa tidak pastinya. Ingatlah bahwa galat baku hanya menyusut mengikuti akar kuadrat ukuran sampel, jadi rencanakan data empat kali lebih banyak jika Anda menginginkan ketepatan dua kali lipat."
+    ]
+  }
+}

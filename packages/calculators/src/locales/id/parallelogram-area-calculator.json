@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Luas Jajar Genjang",
+  "description": "Hitung luas dan keliling jajar genjang dari alas, tinggi vertikal, dan panjang sisi miringnya.",
+  "keywords": [
+    "luas jajar genjang",
+    "jajar genjang",
+    "luas jajar genjang",
+    "keliling jajar genjang",
+    "persegi panjang miring"
+  ],
+  "inputs": [
+    {
+      "id": "base",
+      "label": "Alas"
+    },
+    {
+      "id": "height",
+      "label": "Tinggi vertikal"
+    },
+    {
+      "id": "side",
+      "label": "Sisi miring"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    },
+    {
+      "id": "perimeter",
+      "label": "Keliling"
+    }
+  ],
+  "formulaText": "A = alas x tinggi dan P = 2 x (alas + sisi), di mana tinggi adalah jarak tegak lurus antara alas dan sisi yang berlawanan.",
+  "howItWorks": "Jajar genjang memiliki luas yang sama dengan persegi panjang dengan alas dan tinggi yang sama, karena segitiga dapat dipotong dari satu ujung dan dipindahkan ke ujung lainnya. Masukkan alas, tinggi vertikal, dan sisi untuk mendapatkan luas dan keliling.",
+  "content": {
+    "intro": [
+      "Jajar genjang adalah bentuk bersisi empat dengan kedua pasang sisi berlawanan sejajar, seperti persegi panjang yang telah didorong ke samping. Anda melihatnya pada bingkai gambar yang miring, pada atap yang miring, pada pola paving, dan pada bentuk selembar kertas yang dipegang miring. Luasnya memberi tahu Anda berapa banyak permukaan yang dicakupnya, dan kelilingnya memberi tahu Anda total panjang di sekeliling tepinya.",
+      "Kalkulator ini menemukan luas dan keliling jajar genjang dari tiga pengukuran: alas, tinggi vertikal, dan panjang sisi miring. Masukkan ketiga nilai dan hasilnya muncul secara instan, dengan perbedaan penting bahwa luas bergantung pada tinggi vertikal, bukan pada sisi miring."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan alas, panjang tepi bawah jajar genjang.",
+      "Langkah 2: Masukkan tinggi vertikal, jarak tegak lurus dari alas ke sisi yang berlawanan.",
+      "Langkah 3: Masukkan panjang sisi, panjang tepi miring, yang diperlukan untuk keliling.",
+      "Langkah 4: Baca luas dan keliling secara instan.",
+      "Langkah 5: Ingatlah bahwa luas menggunakan tinggi vertikal, bukan sisi miring, jadi periksa kembali apakah Anda memasukkan nilai yang benar di setiap kotak."
+    ],
+    "formula": [
+      "Luas jajar genjang adalah A = alas x tinggi, di mana tinggi adalah jarak vertikal dan tegak lurus antara alas dan sisi yang berlawanan. Kelilingnya adalah P = 2 x (alas + sisi), di mana sisi adalah panjang tepi miring. Ini adalah gagasan yang sama seperti untuk persegi panjang, kecuali bahwa tinggi dan sisi adalah panjang yang berbeda dalam bentuk yang miring.",
+      "Alasan rumus luas bekerja adalah Anda dapat memotong segitiga dari satu ujung jajar genjang dan memindahkannya ke ujung lainnya, mengubah bentuknya menjadi persegi panjang dengan alas dan tinggi yang sama. Persegi panjang itu memiliki luas alas dikali tinggi, jadi jajar genjang harus memiliki luas yang sama. Keliling hanya menjumlahkan keempat sisinya: dua alas dan dua sisi miring."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Bedengan taman berbentuk jajar genjang",
+        "text": "Bedengan taman berbentuk jajar genjang memiliki alas 8 meter, tinggi vertikal 5 meter, dan sisi miring 6 meter. Luasnya adalah alas dikali tinggi, 8 x 5 = 40 meter persegi. Kelilingnya adalah dua kali alas ditambah sisi, 2 x (8 + 6) = 28 meter. Jika Anda membeli pembatas untuk bedengan itu, Anda membutuhkan 28 meter, dan jika Anda membeli tanah, 40 meter persegi akan memberi tahu Anda berapa banyak tanah yang harus ditutup."
+      },
+      {
+        "title": "Contoh 2 — Rangka panel miring",
+        "text": "Rangka panel surya yang miring membentuk jajar genjang dengan alas 12 meter, tinggi vertikal 7 meter, dan sisi 9 meter. Luasnya adalah 12 x 7 = 84 meter persegi, yaitu luas yang dicakup panel saat dilihat dari atas. Kelilingnya adalah 2 x (12 + 9) = 42 meter. Perhatikan bahwa luas menggunakan tinggi vertikal 7 meter, bukan sisi miring 9 meter; menggunakan sisi akan salah menghasilkan 108 meter persegi."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara jajar genjang dan persegi panjang?",
+        "answer": "Jajar genjang adalah bentuk bersisi empat di mana sisi-sisi yang berlawanan sejajar dan sama panjang. Persegi panjang adalah kasus khusus jajar genjang di mana keempat sudutnya adalah sudut siku-siku. Setiap persegi panjang adalah jajar genjang, tetapi jajar genjang yang miring bukanlah persegi panjang."
+      },
+      {
+        "question": "Bisakah saya menggunakan panjang sisi miring untuk luas?",
+        "answer": "Tidak. Luas menggunakan tinggi vertikal, jarak tegak lurus antara alas dan sisi yang berlawanan. Sisi miring lebih panjang daripada tinggi vertikal, jadi menggunakannya akan melebih-lebihkan luas. Panjang sisi hanya diperlukan untuk keliling."
+      },
+      {
+        "question": "Apakah ini bekerja untuk belah ketupat atau persegi?",
+        "answer": "Ya. Belah ketupat adalah jajar genjang dengan keempat sisi sama, dan persegi adalah jajar genjang dengan semua sisi sama dan semua sudut siku-siku. Rumus luas dan keliling yang sama berlaku untuk keduanya."
+      },
+      {
+        "question": "Bagaimana cara menemukan tinggi jika saya mengetahui luasnya?",
+        "answer": "Luas adalah alas dikali tinggi vertikal, jadi bagilah luas dengan alas untuk mendapatkan tinggi. Sebagai contoh, jajar genjang dengan luas 40 meter persegi dan alas 8 meter memiliki tinggi vertikal 40 / 8 = 5 meter."
+      }
+    ],
+    "tips": [
+      "Kesalahan paling umum pada jajar genjang adalah menggunakan sisi miring sebagai tinggi, yang membuat luas terlalu besar. Tinggi vertikal selalu lebih pendek daripada sisi miring, dan diukur tegak lurus terhadap alas. Jika Anda mengetahui sisi dan sudut yang dibuatnya dengan alas, tinggi vertikal adalah panjang sisi dikali sinus sudut itu. Pemeriksaan cepat: luas jajar genjang selalu lebih kecil daripada luas persegi panjang dengan sisi yang sama dengan alas dan sisi miring."
+    ]
+  }
+}

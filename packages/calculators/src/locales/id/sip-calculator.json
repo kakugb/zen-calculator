@@ -1,0 +1,89 @@
+{
+  "title": "Kalkulator SIP",
+  "description": "Perkirakan seberapa besar investasi SIP bulanan Anda dapat tumbuh, dengan total investasi dan keuntungan ditampilkan secara terpisah.",
+  "keywords": [
+    "sip",
+    "kalkulator sip",
+    "reksa dana sip",
+    "investasi bulanan",
+    "return sip"
+  ],
+  "inputs": [
+    {
+      "id": "monthly",
+      "label": "Investasi bulanan"
+    },
+    {
+      "id": "rate",
+      "label": "Return tahunan yang diharapkan"
+    },
+    {
+      "id": "years",
+      "label": "Jangka waktu investasi"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "futureValue",
+      "label": "Nilai masa depan"
+    },
+    {
+      "id": "totalInvested",
+      "label": "Total yang diinvestasikan"
+    },
+    {
+      "id": "gains",
+      "label": "Perkiraan keuntungan"
+    }
+  ],
+  "formulaText": "FV = P x ((1+i)^n - 1) / i x (1+i), di mana P adalah kontribusi bulanan, i adalah suku bunga bulanan, dan n adalah jumlah bulan.",
+  "howItWorks": "SIP menginvestasikan jumlah tetap setiap bulan, dan setiap kontribusi memperoleh bunga majemuk selama bulan-bulan yang tersisa hingga akhir periode. Semakin lama Anda berinvestasi, semakin besar keuntungan itu sendiri mulai menghasilkan keuntungan.",
+  "content": {
+    "intro": [
+      "Systematic Investment Plan, atau SIP, memungkinkan Anda menginvestasikan jumlah tetap setiap bulan ke reksa dana, bukan menaruh satu jumlah besar sekaligus. Ini adalah salah satu cara paling populer untuk membangun kekayaan secara bertahap, karena kontribusi kecil yang teratur bertambah seiring waktu dan kekuatan bunga majemuk melakukan sebagian besar pekerjaan.",
+      "Kalkulator ini menunjukkan berapa nilai SIP bulanan Anda di akhir periode yang Anda pilih. Masukkan kontribusi bulanan Anda, return tahunan yang diharapkan, dan jumlah tahun, dan kalkulator akan menampilkan nilai masa depan, total jumlah yang Anda investasikan, serta keuntungan yang diperoleh uang Anda selama ini."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jumlah yang Anda rencanakan untuk diinvestasikan setiap bulan, misalnya $5,000.",
+      "Langkah 2: Ketik return tahunan yang diharapkan sebagai persentase, misalnya 12%.",
+      "Langkah 3: Tetapkan jangka waktu investasi dalam tahun, gunakan 10 tahun untuk tujuan jangka menengah atau 20 tahun untuk pensiun.",
+      "Langkah 4: Baca nilai masa depan, total yang Anda investasikan, dan keuntungan Anda secara instan.",
+      "Langkah 5: Coba jumlah bulanan yang lebih tinggi atau periode yang lebih panjang untuk melihat bagaimana bunga majemuk menghargai kesabaran."
+    ],
+    "formula": [
+      "Rumus nilai masa depan SIP menjumlahkan setiap kontribusi bulanan beserta bunga majemuk yang diperolehnya. Setiap kontribusi tumbuh pada suku bunga bulanan, yaitu return tahunan dibagi 12, selama bulan-bulan yang tersisa hingga akhir periode. Rumusnya adalah FV = P x ((1 + i)^n - 1) / i x (1 + i), di mana P adalah kontribusi bulanan, i adalah suku bunga bulanan, dan n adalah jumlah total bulan.",
+      "Faktor tambahan (1 + i) muncul karena kontribusi SIP biasanya dilakukan di awal setiap bulan, sehingga setiap pembayaran memperoleh bunga selama satu bulan tambahan. Itulah sebabnya jumlah bulanan yang sama tumbuh lebih cepat dalam SIP dibandingkan rencana di mana pembayaran dilakukan di akhir bulan."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Menginvestasikan $5,000 per bulan selama 10 tahun",
+        "text": "Anda menginvestasikan $5,000 setiap bulan selama 10 tahun dengan return tahunan yang diharapkan sebesar 12%. Suku bunga bulanannya adalah 1%, dan ada 120 kontribusi bulanan. Nilai masa depannya menjadi $1,161,695.38. Total investasi Anda adalah $600,000, sehingga keuntungan Anda adalah $561,695.38, hampir sama besar dengan jumlah yang Anda masukkan sendiri. Ini menunjukkan bagaimana bunga majemuk mengubah tabungan yang teratur menjadi kekayaan nyata."
+      },
+      {
+        "title": "Contoh 2 — Menginvestasikan $10,000 per bulan selama 15 tahun",
+        "text": "Anda menginvestasikan $10,000 setiap bulan selama 15 tahun dengan return tahunan yang diharapkan sebesar 10%. Selama 180 bulan, total kontribusi Anda adalah $1,800,000, dan nilai masa depannya mencapai $4,179,242.66. Keuntungan sebesar $2,379,242.66 lebih besar daripada jumlah yang Anda investasikan, karena return yang diperoleh di tahun-tahun berikutnya bertambah di atas return tahun-tahun sebelumnya."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu SIP?",
+        "answer": "Systematic Investment Plan adalah cara menginvestasikan jumlah tetap secara berkala, biasanya bulanan, ke dalam reksa dana. Cara ini menyebarkan investasi Anda dari waktu ke waktu, sehingga Anda membeli lebih banyak unit saat harga rendah dan lebih sedikit saat harga tinggi, yang meratakan naik turunnya pasar."
+      },
+      {
+        "question": "Apakah return SIP dijamin?",
+        "answer": "Tidak. Return bergantung pada kinerja reksa dana, dan pasar naik turun. Kalkulator menggunakan return yang Anda masukkan sebagai asumsi, jadi perlakukan hasilnya sebagai perkiraan, bukan janji. Return masa lalu tidak pernah menjamin hasil di masa depan."
+      },
+      {
+        "question": "Haruskah saya menaikkan SIP setiap tahun?",
+        "answer": "Banyak investor menaikkan kontribusi bulanan mereka sebesar 5 hingga 10% setiap tahun seiring bertambahnya penghasilan, praktik yang disebut step-up SIP. Bahkan kenaikan tahunan yang kecil dapat menambah jumlah yang besar pada nilai akhir selama 15 atau 20 tahun."
+      },
+      {
+        "question": "Apa yang terjadi jika saya menghentikan SIP lebih awal?",
+        "answer": "Anda dapat menghentikan SIP kapan saja, dan uang yang sudah Anda investasikan tetap terinvestasi dan terus tumbuh sampai Anda menariknya. Berhenti lebih awal tidak membuat Anda kehilangan apa yang sudah Anda masukkan, tetapi Anda kehilangan bunga majemuk yang akan ditambahkan oleh tahun-tahun yang tersisa."
+      }
+    ],
+    "tips": [
+      "Mulailah dengan jumlah yang dapat Anda pertahankan setiap bulan, bahkan di bulan yang sulit, karena SIP bekerja paling baik saat tidak pernah berhenti. Naikkan kontribusi saat gaji Anda naik, dan tinjau return yang diharapkan setahun sekali agar rencana Anda tetap realistis. Bahan yang paling kuat adalah waktu, jadi memulai lima tahun lebih awal sering kali mengalahkan menginvestasikan dua kali lipat lebih banyak belakangan."
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Kalkulator Kategori Tekanan Darah",
+  "description": "Periksa kategori tekanan darah Anda dari pembacaan sistolik dan diastolik Anda, dan lihat juga tekanan nadi Anda.",
+  "keywords": [
+    "tekanan darah",
+    "kategori tekanan darah",
+    "hipertensi",
+    "tekanan nadi"
+  ],
+  "inputs": [
+    {
+      "id": "systolic",
+      "label": "Tekanan sistolik (angka atas)"
+    },
+    {
+      "id": "diastolic",
+      "label": "Tekanan diastolik (angka bawah)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "systolicValue",
+      "label": "Tekanan sistolik"
+    },
+    {
+      "id": "pulsePressure",
+      "label": "Tekanan nadi"
+    },
+    {
+      "id": "category",
+      "label": "Kategori",
+      "bands": [
+        {
+          "max": 120,
+          "label": "Dalam batas normal"
+        },
+        {
+          "max": 130,
+          "label": "Meningkat"
+        },
+        {
+          "max": 140,
+          "label": "Hipertensi tahap 1"
+        },
+        {
+          "max": 180,
+          "label": "Hipertensi tahap 2"
+        },
+        {
+          "max": null,
+          "label": "Krisis hipertensi"
+        }
+      ]
+    }
+  ],
+  "formulaText": "Tekanan nadi = tekanan sistolik - tekanan diastolik. Kategorinya didasarkan pada pembacaan sistolik: hingga 120 adalah Normal, hingga 130 adalah Meningkat, hingga 140 adalah hipertensi tahap 1, hingga 180 adalah tahap 2, dan di atas 180 adalah krisis hipertensi.",
+  "howItWorks": "Tekanan darah ditulis sebagai dua angka, misalnya 130/85. Angka atas, sistolik, adalah tekanan saat jantung Anda berdetak; angka bawah, diastolik, adalah tekanan di antara detak. Kalkulator ini menunjukkan tekanan nadi Anda, selisih antara kedua angka, dan menempatkan pembacaan Anda dalam kategori standar.",
+  "content": {
+    "intro": [
+      "Tekanan darah memberi tahu Anda seberapa keras darah Anda mendorong dinding arteri Anda. Tekanan darah diukur sebagai dua angka: tekanan sistolik, saat jantung berkontraksi, dan tekanan diastolik, saat jantung rileks di antara detak. Pembacaan 130/85 berarti tekanan sistolik 130 dan tekanan diastolik 85 milimeter air raksa.",
+      "Kalkulator ini memeriksa kategori tekanan darah Anda dari kedua angka itu dan juga menunjukkan tekanan nadi Anda, selisih di antara keduanya. Tekanan darah tinggi sering kali tidak memiliki gejala, jadi memeriksa kategori Anda secara teratur adalah salah satu cara paling sederhana untuk melindungi jantung, otak, dan ginjal Anda."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan tekanan sistolik Anda, angka atas dari pembacaan Anda, misalnya 130.",
+      "Langkah 2: Masukkan tekanan diastolik Anda, angka bawah, misalnya 85.",
+      "Langkah 3: Baca nilai sistolik Anda, tekanan nadi Anda, dan kategori tekanan darah Anda.",
+      "Langkah 4: Lakukan pembacaan pada waktu yang sama setiap hari pada hari yang berbeda, karena satu pembacaan tinggi dapat disebabkan oleh stres atau aktivitas baru-baru ini.",
+      "Langkah 5: Jika kategori Anda adalah Tahap 1 atau lebih tinggi, atau pembacaan Anda di atas 180, bicaralah dengan dokter tentang apa yang harus dilakukan selanjutnya."
+    ],
+    "formula": [
+      "Tekanan nadi hanyalah tekanan sistolik dikurangi tekanan diastolik. Untuk pembacaan 130/85, tekanan nadinya adalah 130 dikurangi 85, yaitu 45 mmHg. Tekanan nadi sekitar 40 adalah hal yang umum; selisih yang jauh lebih lebar dapat menjadi tanda arteri yang kaku, terutama pada orang yang lebih tua.",
+      "Kategorinya didasarkan terutama pada angka sistolik: hingga 120 adalah Normal, hingga 130 adalah Meningkat, hingga 140 adalah hipertensi tahap 1, hingga 180 adalah hipertensi tahap 2, dan di atas 180 adalah krisis hipertensi. Dokter juga mempertimbangkan angka diastolik, sehingga pembacaan dengan angka bawah yang sangat tinggi mungkin diklasifikasikan lebih serius daripada yang disarankan oleh tingkat sistolik saja."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Pembacaan 130/85",
+        "text": "Tekanan darah Anda adalah 130/85. Tekanan sistolik Anda adalah 130 mmHg dan tekanan nadi Anda adalah 130 dikurangi 85, yaitu 45 mmHg. Kategori Anda adalah Meningkat, karena nilai sistolik 130 berada dalam tingkat hingga 130. Ini adalah waktu yang tepat untuk memperbaiki pola makan, olahraga, dan asupan garam sebelum naik lebih jauh."
+      },
+      {
+        "title": "Contoh 2 — Pembacaan 118/76",
+        "text": "Tekanan darah Anda adalah 118/76. Tekanan sistolik Anda adalah 118 mmHg dan tekanan nadi Anda adalah 118 dikurangi 76, yaitu 42 mmHg. Kategori Anda adalah Normal, karena nilai sistolik 118 berada pada atau di bawah 120. Terus berolahraga secara teratur dan menjaga pola makan yang seimbang akan membantu mempertahankannya dalam kisaran ini."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa tekanan darah normal?",
+        "answer": "Tekanan sistolik di bawah 120 dan tekanan diastolik di bawah 80 dianggap normal. Pembacaan 120 hingga 129 sistolik dengan diastolik di bawah 80 diklasifikasikan sebagai Meningkat. Satu pembacaan yang sedikit di atas normal bukanlah diagnosis, jadi dokter biasanya mengonfirmasi tekanan darah tinggi dengan beberapa pembacaan pada hari yang berbeda."
+      },
+      {
+        "question": "Apa itu tekanan nadi, dan mengapa itu penting?",
+        "answer": "Tekanan nadi adalah selisih antara angka sistolik dan diastolik Anda. Nilai yang umum adalah sekitar 40 mmHg. Tekanan nadi yang lebar, di atas sekitar 60, dapat menunjukkan arteri yang kaku dan risiko masalah jantung yang lebih tinggi, sementara tekanan yang sangat sempit dapat terjadi pada beberapa kondisi jantung. Ini adalah satu lagi petunjuk yang digunakan dokter Anda di samping dua angka utama."
+      },
+      {
+        "question": "Bisakah saya menurunkan tekanan darah saya tanpa obat?",
+        "answer": "Sering kali, ya. Menurunkan berat badan berlebih, berolahraga secara teratur, mengurangi garam, membatasi alkohol, berhenti merokok, dan makan banyak buah, sayuran, dan biji-bijian utuh semuanya dapat menurunkan tekanan darah. Perubahan ini membantu bahkan jika obat juga diperlukan, dan untuk kasus ringan, perubahan ini saja mungkin sudah cukup. Selalu ikuti saran dokter Anda daripada menghentikan obat yang diresepkan."
+      },
+      {
+        "question": "Kapan tekanan darah menjadi keadaan darurat?",
+        "answer": "Pembacaan di atas 180 sistolik atau di atas 120 diastolik adalah krisis hipertensi dan membutuhkan perhatian medis segera, terutama dengan gejala seperti nyeri dada, sakit kepala parah, perubahan penglihatan, atau sesak napas. Jangan menunggu sampai turun dengan sendirinya; cari perawatan darurat. Jika Anda tidak memiliki gejala, tetap hubungi dokter pada hari yang sama."
+      }
+    ],
+    "tips": [
+      "Ukur tekanan darah Anda dengan benar: duduk tenang selama lima menit, jaga kaki Anda rata di lantai, topang lengan Anda setinggi jantung, dan hindari kopi, olahraga, dan merokok selama 30 menit sebelumnya. Lakukan dua pembacaan dengan selang satu menit dan catat rata-ratanya. Memeriksa di rumah secara teratur memberi dokter Anda gambaran yang jauh lebih baik daripada satu pembacaan klinik."
+    ]
+  }
+}

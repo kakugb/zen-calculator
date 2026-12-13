@@ -1,0 +1,92 @@
+{
+  "title": "Kalkulator Dek",
+  "description": "Hitung berapa banyak papan dek yang Anda butuhkan untuk sebuah dek, termasuk cadangan limbah untuk pemotongan dan sisa potongan, dari ukuran dek dan ukuran papan.",
+  "keywords": [
+    "kalkulator dek",
+    "kalkulator papan dek",
+    "berapa papan dek",
+    "kalkulator bahan dek"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang dek"
+    },
+    {
+      "id": "width",
+      "label": "Lebar dek"
+    },
+    {
+      "id": "boardLength",
+      "label": "Panjang papan"
+    },
+    {
+      "id": "boardWidth",
+      "label": "Lebar papan"
+    },
+    {
+      "id": "waste",
+      "label": "Cadangan limbah"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "boards",
+      "label": "Papan dek yang dibutuhkan"
+    },
+    {
+      "id": "deckArea",
+      "label": "Luas dek"
+    }
+  ],
+  "formulaText": "Papan = bulatkan ke atas (luas dek × (100 + limbah%) / 100 / (panjang papan × lebar papan)). Luas dek = panjang × lebar.",
+  "howItWorks": "Kalkulator menghitung luas dek, menambahkan cadangan limbah untuk pemotongan, lalu membaginya dengan luas yang dicakup satu papan dan membulatkannya ke atas menjadi papan utuh.",
+  "content": {
+    "intro": [
+      "Dek baru mengubah taman, tetapi memesan papan adalah tempat sebagian besar proyek gagal. Beli terlalu sedikit dan pekerjaan terhenti sementara Anda menunggu stok tambahan; beli terlalu banyak dan kayu mahal duduk tidak terpakai. Bagian yang rumit adalah papan datang dalam panjang dan lebar tetap, dan setiap potongan meninggalkan sisa yang biasanya tidak dapat digunakan kembali.",
+      "Kalkulator ini menghitung tepat berapa banyak papan yang Anda butuhkan. Masukkan ukuran dek, ukuran papan, dan cadangan limbah untuk pemotongan, dan kalkulator memberikan jumlah papan yang dibulatkan ke atas ke papan utuh berikutnya, ditambah total luas dek."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur panjang dan lebar dek dalam meter, menggunakan dimensi luar dari dek yang sudah jadi.",
+      "Langkah 2: Masukkan panjang dan lebar papan yang Anda rencanakan untuk dibeli, misalnya 2.4 m panjang dan 0.14 m lebar.",
+      "Langkah 3: Tambahkan cadangan limbah, biasanya 10% untuk dek persegi panjang sederhana dan 15% untuk tata letak miring atau berpola.",
+      "Langkah 4: Baca jumlah papan dan luas dek, lalu pesan papan sebanyak itu.",
+      "Langkah 5: Ingatlah untuk menganggarkan secara terpisah untuk balok penyangga, tiang, sekrup, dan celah beberapa milimeter di antara papan untuk drainase."
+    ],
+    "formula": [
+      "Luas dek adalah panjang dikalikan lebar. Luas itu ditingkatkan sebesar persentase limbah, karena memotong papan agar sesuai dengan tepi dan bekerja di sekitar tiang selalu membuang sebagian kayu. Dek 20 meter persegi dengan limbah 10% membutuhkan bahan untuk 22 meter persegi.",
+      "Luas yang disesuaikan kemudian dibagi dengan luas satu papan, yaitu panjang papan dikalikan lebar papan, dan hasilnya dibulatkan ke atas ke papan utuh berikutnya. Membulatkan ke atas sangat penting: dek yang kekurangan satu papan tidak dapat diselesaikan, sementara satu papan cadangan berguna untuk perbaikan nanti."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Dek 5 m kali 4 m",
+        "text": "Dek Anda panjangnya 5 m dan lebarnya 4 m, luasnya 20 meter persegi. Papan Anda panjangnya 2.4 m dan lebarnya 0.14 m, jadi setiap papan mencakup 0.336 meter persegi. Dengan limbah 10%, Anda membutuhkan bahan untuk 22 meter persegi, dan 22 dibagi 0.336 adalah 65.48, yang dibulatkan ke atas menjadi 66 papan."
+      },
+      {
+        "title": "Contoh 2 — Dek 6 m kali 3 m dengan papan panjang",
+        "text": "Dek Anda berukuran 6 m kali 3 m, luasnya 18 meter persegi, dan papan Anda panjangnya 3 m dan lebarnya 0.15 m, mencakup 0.45 meter persegi masing-masing. Dengan limbah 5%, Anda membutuhkan bahan untuk 18.9 meter persegi, dan 18.9 dibagi 0.45 adalah tepat 42, jadi Anda membutuhkan 42 papan. Papan yang lebih panjang berarti lebih sedikit sambungan dan lebih sedikit limbah."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa banyak limbah yang harus saya izinkan untuk dek?",
+        "answer": "Izinkan 10% untuk dek persegi panjang sederhana, 15% untuk dek dengan sudut, lengkungan, atau pola diagonal, dan hingga 20% jika Anda menggunakan papan pendek atau tata letak yang rumit. Bingkai herringbone dan bingkai gambar membuang kayu paling banyak."
+      },
+      {
+        "question": "Haruskah saya menyertakan celah di antara papan?",
+        "answer": "Kalkulator ini menggunakan lebar papan penuh, yang merupakan cara standar untuk memperkirakan. Celah kecil di antara papan, biasanya 3 hingga 6 mm untuk drainase dan pemuaian, ditutupi oleh cadangan limbah, jadi tidak perlu menguranginya."
+      },
+      {
+        "question": "Berapa panjang papan yang harus saya pilih?",
+        "answer": "Pilih papan terpanjang yang sesuai dengan panjang dek Anda, karena lebih sedikit sambungan terlihat lebih baik dan membuang lebih sedikit kayu. Jika dek Anda panjangnya 5 m, dua papan 2.4 m dengan sambungan adalah hal yang umum, tetapi papan 3 m yang disusun berselang-seling di seluruh dek memberikan hasil akhir yang lebih rapi."
+      },
+      {
+        "question": "Apakah saya membutuhkan papan tambahan untuk tangga atau bingkai?",
+        "answer": "Ya. Tangga, bingkai gambar, dan papan fascia di sekitar tepi dek tidak termasuk dalam perhitungan ini. Ukur itu secara terpisah dan tambahkan ke pesanan Anda, bersama dengan balok penyangga, tiang, dan pengencang."
+      }
+    ],
+    "tips": [
+      "Pesan semua papan Anda dari batch yang sama agar warna dan seratnya cocok, dan biarkan kayu menyesuaikan diri di lokasi selama beberapa hari sebelum memasangnya. Pasang papan dengan serat mengarah ke arah yang sama, dan susun sambungan berselang-seling sehingga tidak ada dua sambungan yang sejajar pada balok penyangga yang sama."
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Kalkulator Tangga",
+  "description": "Hitung jumlah anak tangga, total bentang, dan tinggi anak tangga sebenarnya untuk tangga dari total ketinggian, tinggi anak tangga, dan kedalaman pijakan.",
+  "keywords": [
+    "kalkulator tangga",
+    "anak tangga",
+    "tinggi anak tangga",
+    "bentang tangga",
+    "berapa anak tangga"
+  ],
+  "inputs": [
+    {
+      "id": "totalRise",
+      "label": "Total ketinggian (lantai ke lantai)"
+    },
+    {
+      "id": "riserHeight",
+      "label": "Tinggi anak tangga target"
+    },
+    {
+      "id": "treadDepth",
+      "label": "Kedalaman pijakan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "steps",
+      "label": "Jumlah anak tangga"
+    },
+    {
+      "id": "totalRun",
+      "label": "Total bentang"
+    },
+    {
+      "id": "actualRiser",
+      "label": "Tinggi anak tangga sebenarnya"
+    }
+  ],
+  "formulaText": "Anak tangga = bulatkan ke atas (total ketinggian / tinggi anak tangga). Total bentang = anak tangga × kedalaman pijakan. Anak tangga sebenarnya = total ketinggian / anak tangga.",
+  "howItWorks": "Kalkulator membagi total ketinggian dengan tinggi anak tangga target Anda dan membulatkannya ke atas menjadi jumlah anak tangga yang utuh, lalu menyebarkan ketinggian secara merata ke seluruh anak tangga sehingga setiap anak tangga memiliki tinggi yang persis sama.",
+  "content": {
+    "intro": [
+      "Tangga yang nyaman dimulai dengan jumlah anak tangga yang tepat. Jika anak tangganya terlalu tinggi, tangga terasa curam dan melelahkan; jika terlalu pendek, Anda membutuhkan jauh lebih banyak anak tangga dan tangga memakan jauh lebih banyak ruang lantai. Menyeimbangkan hal ini penting untuk keselamatan, kenyamanan, dan peraturan bangunan, yang biasanya membatasi tinggi anak tangga sekitar 17 hingga 19 sentimeter.",
+      "Kalkulator ini menghitung berapa banyak anak tangga yang Anda butuhkan dari total ketinggian antar lantai dan tinggi anak tangga target Anda. Kalkulator ini juga memberikan total bentang tangga dan tinggi anak tangga sebenarnya, sehingga Anda dapat memeriksa bahwa setiap anak tangga rata dan tangga sesuai dengan ruang yang Anda miliki."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur total ketinggian, jarak vertikal dari lantai jadi di bawah ke lantai jadi di atas, misalnya 270 cm.",
+      "Langkah 2: Masukkan tinggi anak tangga target Anda, seperti 18 cm, yang merupakan ketinggian yang nyaman untuk sebagian besar rumah.",
+      "Langkah 3: Masukkan kedalaman pijakan, kedalaman horizontal setiap anak tangga, biasanya 25 cm atau lebih untuk penempatan kaki yang nyaman.",
+      "Langkah 4: Baca jumlah anak tangga, total bentang, dan tinggi anak tangga sebenarnya, lalu periksa bentang sesuai dengan ruang lantai yang tersedia.",
+      "Langkah 5: Jika bentangnya terlalu panjang, coba anak tangga yang sedikit lebih tinggi untuk mengurangi jumlah anak tangga, atau rencanakan bordes untuk membagi tangga."
+    ],
+    "formula": [
+      "Jumlah anak tangga adalah total ketinggian dibagi tinggi anak tangga target, dibulatkan ke atas ke bilangan bulat berikutnya, karena Anda tidak dapat membangun sebagian anak tangga. Membulatkan ke atas berarti tinggi anak tangga sebenarnya berakhir sedikit lebih kecil daripada target, yang lebih aman dan lebih nyaman daripada anak tangga yang terlalu tinggi.",
+      "Setelah jumlah anak tangga diketahui, total bentang hanyalah jumlah anak tangga dikalikan kedalaman pijakan, dan tinggi anak tangga sebenarnya adalah total ketinggian dibagi jumlah anak tangga. Membagi ketinggian secara merata ke semua anak tangga membuat setiap anak tangga sama persis, yang sangat penting: bahkan perbedaan kecil antara anak tangga adalah bahaya tersandung."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Tangga yang naik 270 cm",
+        "text": "Tinggi lantai ke lantai Anda adalah 270 cm, Anda menginginkan anak tangga 18 cm, dan pijakan Anda sedalam 25 cm. Membagi 270 dengan 18 menghasilkan tepat 15 anak tangga. Total bentang adalah 15 anak tangga dikali 25 cm, yaitu 375 cm, dan tinggi anak tangga sebenarnya adalah 270 dibagi 15, tepat 18 cm. Tangga ini membutuhkan ruang lantai 3.75 meter."
+      },
+      {
+        "title": "Contoh 2 — Tangga yang naik 300 cm dengan anak tangga 17 cm",
+        "text": "Total ketinggian Anda adalah 300 cm dan Anda menargetkan anak tangga 17 cm dengan pijakan 28 cm. Membagi 300 dengan 17 menghasilkan 17.65, yang dibulatkan ke atas menjadi 18 anak tangga. Total bentang adalah 18 dikali 28 cm, atau 504 cm, dan tinggi anak tangga sebenarnya adalah 300 dibagi 18, yaitu 16.67 cm. Membulatkan ke atas membuat setiap anak tangga berada di bawah target 17 cm Anda."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa tinggi anak tangga yang nyaman?",
+        "answer": "Sebagian besar peraturan bangunan dan perancang menargetkan anak tangga antara 17 dan 19 cm, dengan pijakan 25 hingga 28 cm. Aturan praktis yang umum adalah dua anak tangga ditambah satu pijakan harus berjumlah sekitar 60 hingga 65 cm, yang sesuai dengan langkah berjalan alami."
+      },
+      {
+        "question": "Mengapa jumlah anak tangga dibulatkan ke atas?",
+        "answer": "Anda tidak dapat membangun sebagian anak tangga, jadi hasilnya harus bilangan bulat. Membulatkan ke atas memberikan satu anak tangga tambahan dengan anak tangga yang sedikit lebih pendek, yang lebih aman daripada membulatkan ke bawah dan berakhir dengan anak tangga yang lebih tinggi daripada target Anda."
+      },
+      {
+        "question": "Mengapa semua anak tangga harus memiliki tinggi yang persis sama?",
+        "answer": "Orang menaiki tangga dengan ingatan otot setelah beberapa anak tangga pertama. Jika satu anak tangga lebih tinggi atau lebih pendek satu sentimeter saja daripada yang lain, ritme itu rusak dan menyebabkan tersandung dan jatuh. Kalkulator ini menyebarkan total ketinggian secara merata sehingga setiap anak tangga cocok."
+      },
+      {
+        "question": "Bagaimana jika total bentang tidak sesuai dengan ruang saya?",
+        "answer": "Anda dapat menggunakan anak tangga yang lebih tinggi untuk mengurangi jumlah anak tangga, beralih ke pijakan yang lebih curam, atau membagi tangga dengan bordes, yang mengubahnya menjadi dua tangga yang lebih pendek. Tangga berbentuk L atau U dengan bordes sesuai dengan tapak yang jauh lebih kecil."
+      }
+    ],
+    "tips": [
+      "Selalu ukur total ketinggian antara permukaan lantai jadi, termasuk ubin atau lantai, bukan antara pelat kosong. Periksa peraturan bangunan setempat Anda untuk tinggi anak tangga maksimum yang diizinkan dan kedalaman pijakan minimum sebelum Anda membangun, dan sisakan ruang di bagian bawah tangga untuk area pendaratan yang jelas."
+    ]
+  }
+}

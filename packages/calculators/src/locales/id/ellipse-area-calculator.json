@@ -1,0 +1,77 @@
+{
+  "title": "Kalkulator Luas Elips",
+  "description": "Hitung luas elips dari sumbu semi-mayor dan semi-minornya dengan rumus A = pi x a x b.",
+  "keywords": [
+    "luas elips",
+    "elips",
+    "luas oval",
+    "luas elips",
+    "sumbu semi-mayor"
+  ],
+  "inputs": [
+    {
+      "id": "a",
+      "label": "Sumbu semi-mayor (a)"
+    },
+    {
+      "id": "b",
+      "label": "Sumbu semi-minor (b)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    }
+  ],
+  "formulaText": "A = pi x a x b, di mana a adalah sumbu semi-mayor dan b adalah sumbu semi-minor.",
+  "howItWorks": "Luas elips adalah pi dikali hasil kali kedua sumbu seminya. Masukkan jari-jari terpanjang dan terpendek dari pusat ke tepi, dan kalkulator akan menghasilkan luas dalam satuan persegi.",
+  "content": {
+    "intro": [
+      "Elips adalah bentuk oval yang Anda dapatkan saat meregangkan lingkaran ke satu arah. Bentuk ini muncul di mana-mana: pada orbit planet, pada bentuk lintasan lari, pada cermin dan lensa, dan pada garis luar cangkir kopi yang dilihat dari sudut. Mencari luas di dalam elips adalah soal geometri yang umum, dan kalkulator ini menyelesaikannya dalam hitungan detik.",
+      "Yang Anda butuhkan hanyalah dua sumbu semi elips: jari-jari terpanjang dan jari-jari terpendek, diukur dari pusat ke tepi. Masukkan kedua nilai dan kalkulator mengalikannya dengan pi untuk memberikan luasnya. Kalkulator ini bekerja untuk elips apa pun, termasuk lingkaran, yang hanyalah elips yang kedua sumbunya sama."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan sumbu semi-mayor a, jarak terpanjang dari pusat elips ke tepinya.",
+      "Langkah 2: Masukkan sumbu semi-minor b, jarak terpendek dari pusat ke tepi.",
+      "Langkah 3: Periksa bahwa kedua nilai menggunakan satuan yang sama, seperti sentimeter atau meter, agar hasilnya bermakna.",
+      "Langkah 4: Baca luasnya secara instan. Jika elips adalah lingkaran, masukkan jari-jari yang sama untuk a dan b.",
+      "Langkah 5: Untuk bekerja dari lebar dan tinggi penuh, bagilah masing-masing dengan 2 terlebih dahulu dan masukkan hasilnya sebagai a dan b."
+    ],
+    "formula": [
+      "Luas elips adalah A = pi x a x b, di mana a adalah sumbu semi-mayor dan b adalah sumbu semi-minor. Rumus ini merupakan perpanjangan alami dari rumus luas lingkaran: lingkaran memiliki luas pi x r kuadrat, dan elips meregangkan lingkaran ke dua arah, sehingga satu jari-jari kuadrat digantikan oleh hasil kali dua jari-jari yang berbeda.",
+      "Karena rumusnya hanya mengalikan tiga angka, rumus ini tepat untuk elips apa pun, berapa pun proporsinya. Elips yang sangat datar dengan b yang kecil memiliki luas yang kecil, sementara elips dengan sumbu yang sama adalah lingkaran. Hasilnya selalu dalam satuan persegi, jadi jika Anda memasukkan panjang dalam meter, luasnya keluar dalam meter persegi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Bedengan taman berbentuk elips",
+        "text": "Bedengan taman berbentuk elips memiliki sumbu semi-mayor 5 meter dan sumbu semi-minor 3 meter. Kalikan kedua sumbu, 5 x 3 = 15, lalu kalikan dengan pi, 3.14159 x 15 = 47.12. Bedengan taman itu mencakup 47.12 meter persegi. Jika Anda ingin menutupinya dengan mulsa pada kedalaman yang biayanya tetap per meter persegi, luas ini adalah angka yang akan Anda kalikan dengan harganya."
+      },
+      {
+        "title": "Contoh 2 — Elips yang lebih besar",
+        "text": "Desain lintasan lari menggunakan elips dengan sumbu semi-mayor 10 meter dan sumbu semi-minor 4 meter. Hasil kali sumbunya adalah 10 x 4 = 40, dan mengalikannya dengan pi menghasilkan 3.14159 x 40 = 125.66 meter persegi. Perhatikan bahwa menggandakan sumbu semi-mayor dari 5 menjadi 10 sambil meningkatkan sumbu semi-minor dari 3 menjadi 4 lebih dari menggandakan luasnya, karena luas bertambah seiring hasil kali kedua sumbu."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu sumbu semi-mayor dan semi-minor?",
+        "answer": "Sumbu semi-mayor adalah jari-jari terpanjang dari elips, diukur dari pusat ke titik terjauh di tepi. Sumbu semi-minor adalah jari-jari terpendek, diukur dari pusat ke titik terdekat di tepi. Bersama-sama keduanya menggambarkan ukuran dan bentuk elips sepenuhnya."
+      },
+      {
+        "question": "Apakah rumusnya bekerja untuk lingkaran?",
+        "answer": "Ya. Lingkaran adalah kasus khusus elips di mana kedua sumbu sama dengan jari-jari. Jika Anda memasukkan nilai yang sama untuk a dan b, rumusnya menjadi pi dikali r dikali r, yang merupakan rumus luas lingkaran yang sudah dikenal."
+      },
+      {
+        "question": "Bisakah saya memasukkan lebar dan tinggi penuh?",
+        "answer": "Tidak. Panjang penuh sumbu adalah dua kali sumbu semi, jadi menggunakan panjang penuh akan membuat hasilnya empat kali terlalu besar. Selalu masukkan jarak dari pusat ke tepi, bukan jarak sepanjang elips."
+      },
+      {
+        "question": "Bagaimana cara menemukan sumbu semi dari lebar dan tinggi penuh?",
+        "answer": "Jika Anda mengetahui lebar penuh dan tinggi penuh, bagilah masing-masing dengan 2 untuk mendapatkan sumbu semi. Sebagai contoh, elips dengan lebar 12 cm dan tinggi 8 cm memiliki sumbu semi-mayor 6 cm dan sumbu semi-minor 4 cm, sehingga luasnya adalah pi x 6 x 4 = 75.40 sentimeter persegi."
+      }
+    ],
+    "tips": [
+      "Ukur kedua sumbu dari pusat, bukan melintasi seluruh bentuk, karena memasukkan lebar penuh akan menghasilkan luas empat kali terlalu besar. Jika Anda hanya mengetahui luas dan satu sumbu, Anda dapat menyusun ulang rumus untuk menemukan sumbu lainnya dengan membagi luas dengan pi dikali sumbu yang diketahui. Untuk perkiraan kasar, ingatlah bahwa elips dengan sumbu a dan b selalu memiliki luas yang lebih kecil daripada persegi panjang a kali b yang melingkupinya, karena pi sekitar 3.14 dan persegi panjang itu akan memiliki luas 4ab."
+    ]
+  }
+}

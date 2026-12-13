@@ -1,0 +1,134 @@
+{
+  "title": "Konverter Masakan",
+  "description": "Konversi takaran masakan antara mililiter, sendok teh, sendok makan, cangkir, ons cairan, dan liter.",
+  "keywords": [
+    "konverter masakan",
+    "cangkir ke ml",
+    "sendok makan ke sendok teh",
+    "konverter resep"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "value": "ml",
+          "label": "Mililiter"
+        },
+        {
+          "value": "tsp",
+          "label": "Sendok teh"
+        },
+        {
+          "value": "tbsp",
+          "label": "Sendok makan"
+        },
+        {
+          "value": "cup",
+          "label": "Cangkir"
+        },
+        {
+          "value": "floz",
+          "label": "Ons cairan"
+        },
+        {
+          "value": "L",
+          "label": "Liter"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Ke",
+      "options": [
+        {
+          "value": "ml",
+          "label": "Mililiter"
+        },
+        {
+          "value": "tsp",
+          "label": "Sendok teh"
+        },
+        {
+          "value": "tbsp",
+          "label": "Sendok makan"
+        },
+        {
+          "value": "cup",
+          "label": "Cangkir"
+        },
+        {
+          "value": "floz",
+          "label": "Ons cairan"
+        },
+        {
+          "value": "L",
+          "label": "Liter"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "L": "Liter",
+    "cup": "Cangkir",
+    "floz": "Ons cairan",
+    "ml": "Mililiter",
+    "tbsp": "Sendok makan",
+    "tsp": "Sendok teh"
+  },
+  "formulaText": "Konversi melalui mililiter: kalikan dengan faktor satuan 'dari', bagi dengan faktor satuan 'ke'.",
+  "howItWorks": "Setiap volume masakan dikonversi melalui mililiter terlebih dahulu. Misalnya, 1 cangkir = 236.588 mililiter, jadi cangkir dikalikan 236.588 lalu dibagi 4.92892 untuk mendapatkan sendok teh.",
+  "content": {
+    "intro": [
+      "Resep dari berbagai negara menggunakan takaran volume yang berbeda: cangkir dan sendok makan di Amerika Serikat, mililiter dan liter di sebagian besar Eropa, dan sendok teh di mana-mana untuk jumlah kecil. Resep yang meminta 3 cangkir susu tidak berguna jika gelas ukur Anda ditandai dalam mililiter, dan menebak dapat merusak kue.",
+      "Konverter ini mengubah volume masakan apa pun antara mililiter, sendok teh, sendok makan, cangkir, ons cairan, dan liter secara instan. Pilih satuan yang Anda miliki dan satuan yang Anda inginkan, masukkan nilainya, dan jumlah yang dikonversi muncul, dihitung melalui mililiter sebagai basis umum."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jumlah yang ingin Anda konversi, misalnya 3.",
+      "Langkah 2: Pilih satuan yang Anda konversi, seperti cangkir.",
+      "Langkah 3: Pilih satuan yang Anda konversi, seperti mililiter.",
+      "Langkah 4: Baca nilai yang dikonversi dan takarlah.",
+      "Langkah 5: Untuk memanggang, konversi semuanya ke mililiter atau gram bila memungkinkan, karena takaran volume kurang tepat daripada menimbang."
+    ],
+    "formula": [
+      "Setiap konversi melalui mililiter. Setiap satuan memiliki faktor yang menunjukkan berapa mililiter yang setara dengannya: sendok teh adalah 4.92892 mililiter, sendok makan adalah 14.7868 mililiter, cangkir adalah 236.588 mililiter, ons cairan adalah 29.5735 mililiter, dan liter adalah 1000 mililiter. Untuk mengonversi, kalikan nilai dengan faktor satuan dari untuk mendapatkan mililiter, lalu bagi dengan faktor satuan ke.",
+      "Misalnya, 3 cangkir adalah 3 dikali 236.588, yaitu 709.764 mililiter. Aturan dua langkah yang sama berlaku untuk setiap pasangan satuan, jadi hanya enam faktor yang dibutuhkan untuk semua konversi. Perhatikan bahwa cangkir AS digunakan di sini; cangkir metrik 250 mililiter sedikit lebih besar."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Tiga cangkir ke mililiter",
+        "text": "Konversi 3 cangkir ke mililiter. Kalikan 3 dengan 236.588 untuk mendapatkan 709.764 mililiter, jadi 3 cangkir adalah 709.764 ml. Jika resep membutuhkan 3 cangkir susu, takarlah sekitar 710 ml. Mengonversi kembali, 709.764 dibagi 236.588 kembali tepat menjadi 3 cangkir."
+      },
+      {
+        "title": "Contoh 2 — Dua sendok makan ke sendok teh",
+        "text": "Konversi 2 sendok makan ke sendok teh. Kalikan 2 dengan 14.7868 untuk mendapatkan 29.5736 mililiter, lalu bagi dengan 4.92892, mililiter dalam satu sendok teh, yang menghasilkan 6. Jadi 2 sendok makan adalah 6 sendok teh. Ini sesuai dengan aturan dapur bahwa satu sendok makan sama dengan tiga sendok teh, yang patut diingat."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa sendok teh dalam satu sendok makan?",
+        "answer": "Ada tepat 3 sendok teh dalam satu sendok makan: 14.7868 dibagi 4.92892 adalah 3. Jadi 2 sendok makan adalah 6 sendok teh dan setengah sendok makan adalah 1.5 sendok teh. Ini adalah salah satu konversi dapur yang paling berguna untuk dihafal."
+      },
+      {
+        "question": "Berapa mililiter dalam satu cangkir?",
+        "answer": "Cangkir AS adalah 236.588 mililiter, biasanya dibulatkan menjadi 240 ml dalam resep. Cangkir metrik, yang digunakan di Australia dan beberapa negara lain, adalah tepat 250 ml, jadi periksa cangkir mana yang dimaksud resep Anda sebelum mengonversi."
+      },
+      {
+        "question": "Apakah ons cairan sama dengan ons?",
+        "answer": "Tidak. Ons cairan mengukur volume, sekitar 29.5735 mililiter, sementara ons mengukur berat, sekitar 28.35 gram. Keduanya dekat untuk air, karena 1 ons cairan air beratnya sekitar 1 ons, tetapi keduanya berbeda untuk sebagian besar bahan lainnya."
+      },
+      {
+        "question": "Mengapa mengonversi melalui mililiter?",
+        "answer": "Menggunakan mililiter sebagai satu langkah tengah berarti hanya enam faktor yang dibutuhkan, bukan satu untuk setiap kemungkinan pasangan satuan. Ini juga menjaga matematika tetap konsisten: kalikan dengan faktor dari, bagi dengan faktor ke, dan jawabannya selalu benar."
+      }
+    ],
+    "tips": [
+      "Untuk memanggang, timbang bahan alih-alih mengukur berdasarkan volume setiap kali resep memberikan berat, karena secangkir tepung dapat bervariasi 20% tergantung cara menyendoknya. Saat mengonversi, bulatkan ke jumlah yang masuk akal: 709.764 ml susu hanyalah 710 ml dalam praktiknya."
+    ]
+  }
+}

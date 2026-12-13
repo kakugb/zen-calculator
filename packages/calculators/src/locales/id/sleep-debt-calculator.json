@@ -1,0 +1,88 @@
+{
+  "title": "Kalkulator Utang Tidur",
+  "description": "Hitung berapa banyak utang tidur yang Anda kumpulkan dari malam-malam yang pendek, dan berapa malam tidur ekstra yang dibutuhkan untuk melunasinya.",
+  "keywords": [
+    "utang tidur",
+    "kurang tidur",
+    "mengejar tidur",
+    "pemulihan tidur"
+  ],
+  "inputs": [
+    {
+      "id": "neededHours",
+      "label": "Tidur yang Anda butuhkan setiap malam"
+    },
+    {
+      "id": "actualHours",
+      "label": "Tidur yang sebenarnya Anda dapatkan setiap malam"
+    },
+    {
+      "id": "nights",
+      "label": "Jumlah malam yang pendek"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "nightlyDebt",
+      "label": "Utang tidur per malam"
+    },
+    {
+      "id": "totalDebt",
+      "label": "Total utang tidur"
+    },
+    {
+      "id": "recoveryNights",
+      "label": "Malam untuk pulih (1 jam ekstra/malam)"
+    }
+  ],
+  "formulaText": "Utang tidur per malam = jam tidur yang dibutuhkan - jam tidur yang benar-benar didapat (tidak pernah di bawah nol). Total utang = utang per malam x jumlah malam yang pendek.",
+  "howItWorks": "Utang tidur adalah total berjalan dari tidur yang Anda lewatkan. Jika Anda butuh 8 jam tetapi hanya mendapat 6.5 jam, Anda menumpuk utang 1.5 jam setiap malam, dan setelah lima malam Anda berutang 7.5 jam pada diri sendiri. Kalkulator ini menjumlahkannya dan menunjukkan berapa malam dengan satu jam tidur ekstra yang dibutuhkan untuk melunasinya.",
+  "content": {
+    "intro": [
+      "Utang tidur adalah selisih antara tidur yang dibutuhkan tubuh Anda dan tidur yang benar-benar Anda dapatkan. Sebagian besar orang dewasa membutuhkan antara 7 dan 9 jam semalam, tetapi pekerjaan, belajar, dan begadang sering membuat kita kekurangan. Setiap malam yang pendek menambah total yang terus berjalan, dan total itu menjelaskan mengapa Anda merasa berkabut, mudah marah, dan lambat pada akhir minggu yang berat.",
+      "Kalkulator ini menjumlahkan utang tidur Anda dari jam yang Anda lewatkan setiap malam dan jumlah malam yang pendek, lalu menunjukkan berapa malam dengan satu jam tidur ekstra yang dibutuhkan untuk membayarnya kembali. Ini adalah cara sederhana untuk melihat biaya sebenarnya dari minggu yang sibuk dan merencanakan pemulihan yang realistis."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jam tidur yang Anda butuhkan setiap malam agar merasa segar, biasanya 7 hingga 9 jam untuk sebagian besar orang dewasa.",
+      "Langkah 2: Masukkan jam tidur yang benar-benar Anda dapatkan pada malam pendek biasa, misalnya 6.5 jam.",
+      "Langkah 3: Masukkan berapa malam pendek yang Anda alami berturut-turut, misalnya 5 untuk minggu kerja.",
+      "Langkah 4: Baca utang per malam Anda, total utang Anda, dan berapa malam pemulihan yang Anda butuhkan.",
+      "Langkah 5: Rencanakan tidur ekstra sekitar satu jam per malam sampai utang lunas, bukan mencoba mengejarnya dalam satu kali tidur panjang."
+    ],
+    "formula": [
+      "Utang tidur per malam adalah tidur yang Anda butuhkan dikurangi tidur yang Anda dapatkan, dan tidak pernah di bawah nol: tidur lebih lama dari yang Anda butuhkan tidak menciptakan utang negatif di sini. Jika Anda butuh 8 jam dan tidur 6.5 jam, utang per malam Anda adalah 1.5 jam. Total utang adalah utang per malam dikalikan jumlah malam yang pendek.",
+      "Perkiraan pemulihan mengasumsikan Anda menambah satu jam tidur ekstra per malam, sehingga jumlah malam pemulihan sama dengan total utang dalam jam. Total utang 7.5 jam karenanya membutuhkan sekitar 7.5 malam dengan satu jam ekstra setiap malam untuk melunasinya. Dalam praktiknya, pemulihan juga bergantung pada kualitas tidur, jadi waktu tidur yang teratur sama pentingnya dengan jam ekstra."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Lima malam pendek dengan 6.5 jam",
+        "text": "Anda membutuhkan 8 jam tidur semalam tetapi hanya mendapat 6.5 jam selama lima malam berturut-turut. Utang per malam Anda adalah 8 dikurangi 6.5, yaitu 1.5 jam. Selama lima malam, jumlahnya menjadi total utang 7.5 jam. Dengan satu jam tidur ekstra per malam, Anda akan membutuhkan sekitar 7.5 malam untuk pulih sepenuhnya."
+      },
+      {
+        "title": "Contoh 2 — Tiga malam hanya kurang setengah jam",
+        "text": "Anda membutuhkan 7.5 jam semalam dan tidur 7 jam selama tiga malam. Utang per malam Anda adalah 7.5 dikurangi 7, yaitu 0.5 jam. Selama tiga malam, total utangnya adalah 1.5 jam, jadi sekitar 1.5 malam dengan satu jam tidur ekstra akan melunasinya. Kekurangan kecil setiap malam bertambah dengan cepat, tetapi juga cepat dilunasi."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bisakah Anda benar-benar membayar utang tidur?",
+        "answer": "Ya, sebagian besar. Tidur ekstra selama beberapa malam dapat memulihkan kewaspadaan dan suasana hati setelah periode kekurangan tidur yang singkat. Pemulihan bekerja paling baik secara bertahap, menambah sekitar satu jam per malam, daripada tidur selama 14 jam sekaligus. Kekurangan tidur jangka sangat panjang mungkin membutuhkan waktu lebih lama untuk pulih, dan beberapa efek kekurangan tidur kronis lebih sulit dibalikkan."
+      },
+      {
+        "question": "Berapa banyak tidur yang dibutuhkan orang dewasa?",
+        "answer": "Sebagian besar orang dewasa membutuhkan 7 hingga 9 jam per malam, meskipun jumlah pastinya berbeda-beda menurut orang, usia, dan tingkat aktivitas. Remaja membutuhkan lebih banyak, sekitar 8 hingga 10 jam, dan orang yang lebih tua sering membutuhkan sedikit lebih sedikit. Panduan terbaik adalah perasaan Anda: jika Anda bangun dengan tidak segar dan membutuhkan kafein untuk berfungsi, Anda mungkin membutuhkan lebih banyak tidur."
+      },
+      {
+        "question": "Apakah satu kali tidur panjang di akhir pekan memperbaiki utang itu?",
+        "answer": "Itu membantu, tetapi tidak sepenuhnya melunasi seminggu malam yang pendek. Tidur siang yang panjang dapat mengurangi rasa kantuk, tetapi juga dapat menggeser jam tubuh Anda dan membuat Senin pagi lebih sulit. Tidur satu atau dua jam ekstra di akhir pekan ditambah waktu tidur yang lebih awal selama seminggu adalah rencana yang lebih baik daripada satu kali tidur kejar yang besar."
+      },
+      {
+        "question": "Apa yang terjadi jika utang tidur terus bertambah?",
+        "answer": "Utang tidur yang berkelanjutan merusak konsentrasi, memori, suasana hati, dan waktu reaksi, dan meningkatkan risiko kecelakaan. Selama berbulan-bulan dan bertahun-tahun, tidur terlalu sedikit secara teratur dikaitkan dengan kenaikan berat badan, tekanan darah tinggi, diabetes, dan penyakit jantung. Jika Anda terus-menerus lelah meskipun sudah cukup lama di tempat tidur, bicaralah dengan dokter, karena gangguan tidur mungkin menjadi penyebabnya."
+      }
+    ],
+    "tips": [
+      "Pertahankan waktu tidur dan waktu bangun yang teratur, bahkan di akhir pekan, karena ritme yang stabil membuat tidur lebih dalam dan pemulihan lebih cepat. Hindari layar dan cahaya terang pada jam terakhir sebelum tidur, jaga kamar tidur tetap sejuk dan gelap, dan hindari kafein setelah awal sore. Jika utang Anda besar, tambahkan jam ekstra secara bertahap selama seminggu alih-alih memaksakan satu kali tidur yang sangat panjang."
+    ]
+  }
+}

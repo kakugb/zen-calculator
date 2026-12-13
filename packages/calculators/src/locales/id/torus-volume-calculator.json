@@ -1,0 +1,81 @@
+{
+  "title": "Kalkulator Volume Torus",
+  "description": "Hitung volume dan luas permukaan torus (bentuk donat) dari jari-jari mayor dan jari-jari minornya.",
+  "keywords": [
+    "volume torus",
+    "torus",
+    "volume donat",
+    "volume cincin",
+    "luas permukaan torus"
+  ],
+  "inputs": [
+    {
+      "id": "majorRadius",
+      "label": "Jari-jari mayor (R)"
+    },
+    {
+      "id": "minorRadius",
+      "label": "Jari-jari minor (r)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume torus"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Luas permukaan"
+    }
+  ],
+  "formulaText": "V = 2 x pi^2 x R x r^2 dan A = 4 x pi^2 x R x r, di mana R adalah jari-jari mayor dan r adalah jari-jari minor.",
+  "howItWorks": "Torus adalah lingkaran yang diputar mengelilingi sebuah sumbu. Volume dan luas permukaannya keduanya berasal dari teorema centroid Pappus: pusat tabung menempuh lingkaran berjari-jari R, sehingga volumenya adalah jarak itu dikali luas penampang tabung.",
+  "content": {
+    "intro": [
+      "Torus adalah nama matematis untuk bentuk donat: cincin yang dibentuk dengan mengambil lingkaran dan memutarnya mengelilingi sebuah sumbu. Anda bertemu torus setiap hari dalam bagel, pelampung, O-ring karet, dan cincin renang tiup, dan para insinyur membutuhkan volume dan luas permukaannya untuk menghitung berapa banyak bahan yang dikandung cincin dan berapa banyak yang terekspos.",
+      "Kalkulator ini menemukan volume dan luas permukaan torus dari dua pengukuran: jari-jari mayor, dari pusat lubang ke pusat tabung, dan jari-jari minor, jari-jari tabung itu sendiri. Masukkan kedua nilai dan hasilnya muncul secara instan, menggunakan rumus tepat berdasarkan pi kuadrat."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jari-jari mayor R, jarak dari pusat lubang ke pusat tabung.",
+      "Langkah 2: Masukkan jari-jari minor r, jari-jari penampang bundar tabung.",
+      "Langkah 3: Pastikan jari-jari mayor lebih besar daripada jari-jari minor, atau bentuknya akan berpotongan dengan dirinya sendiri.",
+      "Langkah 4: Baca volume dan luas permukaan secara instan.",
+      "Langkah 5: Gunakan volume untuk jumlah bahan dalam cincin, dan luas permukaan untuk jumlah pelapis, cat, atau permukaan yang terekspos."
+    ],
+    "formula": [
+      "Volume torus adalah V = 2 x pi kuadrat x R x r kuadrat, di mana R adalah jari-jari mayor dan r adalah jari-jari minor. Luas permukaannya adalah A = 4 x pi kuadrat x R x r. Kedua rumus berasal dari teorema centroid Pappus, yang mengatakan bahwa volume dan luas permukaan bentuk yang dibuat dengan memutar lingkaran mengelilingi sebuah sumbu bergantung pada jarak yang ditempuh pusat lingkaran dan pada luas atau keliling lingkaran itu sendiri.",
+      "Pusat tabung menempuh lingkaran penuh berjari-jari R, jarak 2 x pi x R. Mengalikan jarak itu dengan luas penampang tabung, pi x r kuadrat, menghasilkan volume. Mengalikannya dengan keliling penampang tabung, 2 x pi x r, menghasilkan luas permukaan. Itulah sebabnya pi muncul dalam bentuk kuadrat pada kedua rumus."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Cincin berbentuk donat",
+        "text": "Cincin berbentuk donat memiliki jari-jari mayor 10 cm, diukur dari pusat lubang ke pusat tabung, dan jari-jari minor 2 cm, jari-jari tabung itu sendiri. Volumenya adalah 2 x pi kuadrat x 10 x 2 kuadrat. Karena pi kuadrat sekitar 9.8696, ini menghasilkan 2 x 9.8696 x 10 x 4 = 789.57 sentimeter kubik. Luas permukaannya adalah 4 x pi kuadrat x 10 x 2 = 789.57 sentimeter persegi. Kedua angka kebetulan sama di sini karena jari-jari minor adalah 2, yang merupakan kebetulan, bukan aturan."
+      },
+      {
+        "title": "Contoh 2 — O-ring karet",
+        "text": "O-ring karet memiliki jari-jari mayor 8 mm dan jari-jari minor 3 mm. Volumenya adalah 2 x pi kuadrat x 8 x 3 kuadrat = 2 x 9.8696 x 8 x 9 = 1,421.22 milimeter kubik. Luas permukaannya adalah 4 x pi kuadrat x 8 x 3 = 4 x 9.8696 x 8 x 3 = 947.48 milimeter persegi. Kali ini volume dan luas permukaannya berbeda, seperti biasanya. Luas permukaan memberi tahu Anda berapa banyak karet yang terekspos, sementara volume memberi tahu Anda berapa banyak karet yang dikandung cincin."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu jari-jari mayor dan minor?",
+        "answer": "Jari-jari mayor adalah jarak dari pusat lubang ke pusat tabung. Jari-jari minor adalah jari-jari tabung itu sendiri, penampang bundar yang Anda lihat jika Anda memotong torus menjadi dua. Jari-jari mayor harus selalu lebih besar daripada jari-jari minor, atau bentuknya akan tumpang tindih dengan dirinya sendiri."
+      },
+      {
+        "question": "Apakah donat benar-benar torus?",
+        "answer": "Ya. Donat, bagel, pelampung, dan O-ring semuanya adalah torus dalam kehidupan sehari-hari. Rumus yang sama berlaku untuk semuanya, selama Anda mengukur jari-jari mayor ke pusat tabung dan jari-jari minor melintasi tabung."
+      },
+      {
+        "question": "Mengapa volume dan luas permukaan sama pada contoh pertama?",
+        "answer": "Itu bisa terjadi untuk nilai tertentu, dan itu bukan kesalahan. Volume bergantung pada kuadrat jari-jari minor, sedangkan luas permukaan bergantung pada jari-jari minor itu sendiri, sehingga keduanya sama persis ketika jari-jari minor adalah 2 satuan. Dengan jari-jari minor lainnya, keduanya berbeda."
+      },
+      {
+        "question": "Bagaimana cara menemukan jari-jari mayor dari diameter luar?",
+        "answer": "Bagilah diameter luar dengan 2 dan kurangi jari-jari minor. Sebagai contoh, jika cincin itu berukuran 24 cm di bagian luar dan tabungnya setebal 4 cm, jari-jari minor adalah 2 cm dan jari-jari mayor adalah 12 - 2 = 10 cm."
+      }
+    ],
+    "tips": [
+      "Jangan bingung kedua jari-jari: jari-jari mayor menuju ke pusat tabung, bukan ke tepi luar. Jika Anda mengukur diameter luar, bagi dua dan kurangi jari-jari minor untuk mendapatkan jari-jari mayor. Jaga kedua pengukuran dalam satuan yang sama, dan ingat bahwa volume bertambah seiring kuadrat jari-jari minor, jadi tabung yang sedikit lebih tebal menambah banyak bahan."
+    ]
+  }
+}

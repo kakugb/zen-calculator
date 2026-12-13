@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Torsi",
+  "description": "Hitung torsi dari gaya dan jarak lengan tuas, dalam newton-meter dan pound-feet.",
+  "keywords": [
+    "torsi",
+    "rumus torsi",
+    "newton meter",
+    "torsi lengan tuas"
+  ],
+  "inputs": [
+    {
+      "id": "force",
+      "label": "Gaya"
+    },
+    {
+      "id": "distance",
+      "label": "Jarak dari poros"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "torque",
+      "label": "Torsi"
+    },
+    {
+      "id": "torqueLbFt",
+      "label": "Torsi dalam pound-feet"
+    }
+  ],
+  "formulaText": "Torsi = gaya × jarak, di mana gaya dalam newton dan jarak adalah lengan tuas dalam meter.",
+  "howItWorks": "Torsi adalah efek putar dari gaya. Mendorong kunci pas jauh dari baut memutarnya jauh lebih mudah daripada mendorong dekat baut, karena lengan tuas yang lebih panjang melipatgandakan gaya yang sama menjadi torsi yang lebih besar.",
+  "content": {
+    "intro": [
+      "Torsi adalah yang membuat sesuatu berputar. Setiap kali Anda membuka pintu, mengencangkan baut, mengayuh sepeda, atau menyalakan mesin, torsi bekerja, memutar satu bagian terhadap bagian lain. Tanpanya, roda tidak akan berputar dan mesin tidak dapat mendorong mobil ke depan.",
+      "Kalkulator ini menemukan torsi dari dua nilai: gaya yang diterapkan dalam newton dan jarak dari poros dalam meter. Kalkulator ini memberikan hasilnya dalam newton-meter (N·m) dan pound-feet (lb·ft), satuan yang umum digunakan untuk mesin mobil di Amerika Serikat."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan gaya dalam newton, misalnya 50 N. Gaya sekitar 10 N kira-kira berat benda 1 kg.",
+      "Langkah 2: Masukkan jarak dari titik poros dalam meter, misalnya 0.4 m untuk gagang kunci pas.",
+      "Langkah 3: Baca torsi dalam newton-meter. Ini mengasumsikan gaya diterapkan tegak lurus terhadap tuas.",
+      "Langkah 4: Gunakan hasil pound-feet saat membandingkan dengan spesifikasi mesin atau alat yang dinilai dalam satuan imperial.",
+      "Langkah 5: Coba jarak yang lebih panjang dengan gaya yang sama untuk melihat bagaimana torsi bertambah."
+    ],
+    "formula": [
+      "Torsi adalah gaya dikalikan jarak lengan tuas, ditulis sebagai τ = F × r, di mana F adalah gaya dan r adalah jarak dari poros. Satuannya adalah newton-meter (N·m). Satu newton-meter sama dengan sekitar 0.737562 pound-feet, dan demikianlah hasil kedua dihitung.",
+      "Rumus ini mengasumsikan gaya bekerja tegak lurus terhadap tuas, yang menghasilkan torsi maksimum. Jika gaya diterapkan pada sudut, hanya bagian yang tegak lurus yang dihitung, sehingga torsinya adalah F × r × sin(θ). Itulah sebabnya mendorong lurus sepanjang gagang kunci pas, bukannya melintang, hampir tidak menghasilkan efek putar."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Gaya 50 N pada kunci pas 0.4 m",
+        "text": "Anda mendorong kunci pas dengan gaya 50 N pada titik 0.4 m dari baut. Mengalikan 50 dengan 0.4 menghasilkan torsi 20.00 N·m. Mengubahnya ke pound-feet, 20 dikali 0.737562 adalah 14.75 lb·ft. Itu cukup untuk mengencangkan baut kecil, tetapi mur roda mobil membutuhkan jauh lebih banyak."
+      },
+      {
+        "title": "Contoh 2 — Gaya 120 N pada gagang 0.25 m",
+        "text": "Seorang mekanik menarik gagang yang lebih pendek dengan 120 N pada jarak 0.25 m dari poros. Mengalikan 120 dengan 0.25 menghasilkan torsi 30.00 N·m. Dalam pound-feet, 30 dikali 0.737562 adalah 22.13 lb·ft. Menggandakan panjang gagang menjadi 0.5 m akan menggandakan torsi menjadi 60 N·m dengan usaha yang sama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu torsi?",
+        "answer": "Torsi adalah padanan rotasi dari gaya: torsi mengukur seberapa kuat gaya memutar suatu benda di sekitar poros. Torsi bergantung pada besarnya gaya dan seberapa jauh dari poros gaya itu diterapkan. Gaya kecil yang jauh dari poros dapat menghasilkan torsi yang sama dengan gaya besar yang dekat dengannya."
+      },
+      {
+        "question": "Apa perbedaan antara torsi dan gaya?",
+        "answer": "Gaya mendorong atau menarik suatu benda dalam garis lurus, diukur dalam newton, sedangkan torsi memutar suatu benda di sekitar poros, diukur dalam newton-meter. Torsi selalu membutuhkan lengan tuas: gaya yang sama menghasilkan torsi yang lebih besar saat bekerja lebih jauh dari titik poros."
+      },
+      {
+        "question": "Mengapa torsi penting pada mesin mobil?",
+        "answer": "Torsi mesin adalah gaya puntir yang diberikan mesin ke roda, dan torsi menentukan seberapa kuat mobil berakselerasi dari kecepatan rendah. Torsi tinggi pada kecepatan mesin rendah membuat mobil terasa bertenaga saat menarik diri atau mendaki bukit, sementara tenaga kuda lebih penting untuk kecepatan tertinggi."
+      },
+      {
+        "question": "Apa itu newton-meter?",
+        "answer": "Newton-meter (N·m) adalah satuan SI torsi: satu newton gaya yang diterapkan satu meter dari poros. Ini adalah satuan standar di sebagian besar dunia. Di Amerika Serikat, torsi sering dinyatakan dalam pound-feet (lb·ft), di mana 1 N·m sama dengan sekitar 0.7376 lb·ft."
+      }
+    ],
+    "tips": [
+      "Ukur jarak dari poros ke titik tepat tempat gaya diterapkan, dan terapkan gaya tegak lurus untuk torsi maksimum. Untuk mur roda mobil, selalu gunakan kunci torsi yang diatur sesuai spesifikasi pabrikan: torsi yang terlalu kecil membuat mur mengendur, dan terlalu banyak dapat meregangkan atau mematahkan baut."
+    ]
+  }
+}

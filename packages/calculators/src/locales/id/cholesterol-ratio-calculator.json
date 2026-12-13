@@ -1,0 +1,94 @@
+{
+  "title": "Kalkulator Rasio Kolesterol",
+  "description": "Hitung rasio kolesterol total terhadap HDL Anda, ukuran sederhana risiko jantung yang digunakan dokter bersama angka kolesterol Anda.",
+  "keywords": [
+    "rasio kolesterol",
+    "rasio total hdl",
+    "kolesterol",
+    "risiko jantung"
+  ],
+  "inputs": [
+    {
+      "id": "total",
+      "label": "Kolesterol total"
+    },
+    {
+      "id": "hdl",
+      "label": "Kolesterol HDL (baik)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Rasio kolesterol total/HDL"
+    },
+    {
+      "id": "category",
+      "label": "Kategori",
+      "bands": [
+        {
+          "max": 3.5,
+          "label": "Sangat ideal"
+        },
+        {
+          "max": 5,
+          "label": "Baik"
+        },
+        {
+          "max": null,
+          "label": "Tinggi"
+        }
+      ]
+    }
+  ],
+  "formulaText": "Rasio kolesterol = kolesterol total / kolesterol HDL.",
+  "howItWorks": "Rasio kolesterol Anda membagi kolesterol total Anda dengan HDL Anda, kolesterol baik yang bersifat melindungi. Rasio yang lebih rendah lebih baik: itu berarti Anda memiliki HDL yang relatif lebih banyak untuk membersihkan kolesterol. Dokter menggunakan rasio ini bersama angka-angka individual untuk menilai risiko jantung.",
+  "content": {
+    "intro": [
+      "Kolesterol bergerak dalam darah Anda dalam berbagai bentuk. Kolesterol LDL dapat menumpuk di dinding arteri, sementara kolesterol HDL membantu membawa kolesterol menjauh dari arteri dan kembali ke hati. Kolesterol total Anda saja tidak menceritakan keseluruhan cerita, karena total yang tinggi bisa kurang mengkhawatirkan jika HDL Anda juga tinggi.",
+      "Rasio total terhadap HDL menggabungkan kedua angka menjadi satu angka yang digunakan dokter untuk menilai risiko jantung. Rasio ini hanyalah kolesterol total Anda dibagi kolesterol HDL Anda, dan rasio yang lebih rendah lebih baik. Kalkulator ini menghitungnya dan menilai hasilnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Temukan kolesterol total Anda dari hasil tes darah Anda, dalam mg/dL.",
+      "Langkah 2: Temukan kolesterol HDL Anda, kolesterol baik, dari hasil yang sama.",
+      "Langkah 3: Masukkan kedua angka ke dalam kalkulator.",
+      "Langkah 4: Baca rasio kolesterol Anda dan kategorinya.",
+      "Langkah 5: Bandingkan hasil Anda dengan tes sebelumnya untuk melihat apakah rasio Anda membaik dari waktu ke waktu."
+    ],
+    "formula": [
+      "Rumusnya adalah kolesterol total dibagi kolesterol HDL. Dengan total 200 mg/dL dan HDL 50 mg/dL, rasionya adalah 200 dibagi 50, yaitu 4.0. Itu termasuk dalam tingkat Baik, karena di atas 3.5 dan pada atau di bawah 5. Total yang sama sebesar 200 dengan HDL 60 akan menghasilkan rasio 3.3, yang Sangat ideal.",
+      "Tingkatannya adalah: 3.5 atau di bawahnya adalah Sangat ideal, hingga 5 adalah Baik, dan di atas 5 adalah Tinggi. Rasio ini berguna karena menaikkan HDL memperbaikinya bahkan ketika kolesterol total tetap sama, itulah sebabnya olahraga dan penurunan berat badan sama pentingnya dengan menurunkan total."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Total 200, HDL 50",
+        "text": "Tes darah Anda menunjukkan kolesterol total 200 mg/dL dan HDL 50 mg/dL. Rasio Anda adalah 200 dibagi 50, yaitu 4.0. Itu berada dalam tingkat Baik, karena di atas 3.5 dan pada atau di bawah 5. Angka-angka Anda masuk akal, meskipun HDL yang lebih tinggi akan mendorong rasio ke arah Sangat ideal."
+      },
+      {
+        "title": "Contoh 2 — Total 180, HDL 60",
+        "text": "Tes darah Anda menunjukkan kolesterol total 180 mg/dL dan HDL 60 mg/dL. Rasio Anda adalah 180 dibagi 60, yaitu 3.0. Itu berada dalam tingkat Sangat ideal, karena pada atau di bawah 3.5. HDL yang tinggi relatif terhadap total Anda adalah persis yang ingin dilihat dokter."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa rasio kolesterol yang bagus?",
+        "answer": "Rasio 3.5 atau di bawahnya adalah Sangat ideal, hingga 5 adalah Baik, dan di atas 5 adalah Tinggi. Rasio rata-rata sekitar 4.5 untuk pria dan 4.0 untuk wanita. Lebih rendah lebih baik, dan rasio penting bersama angka-angka individual: LDL yang sangat tinggi tetap bisa menjadi masalah bahkan ketika rasionya tampak wajar."
+      },
+      {
+        "question": "Bagaimana cara meningkatkan rasio kolesterol saya?",
+        "answer": "Menaikkan HDL membantu rasio secara langsung, dan olahraga aerobik teratur adalah cara yang paling dapat diandalkan untuk melakukannya. Menurunkan berat badan berlebih, berhenti merokok, dan mengonsumsi lemak sehat dari minyak zaitun, kacang-kacangan, dan ikan berminyak juga membantu. Menurunkan kolesterol total dengan lemak jenuh yang lebih sedikit dan lebih banyak serat meningkatkan rasio dari sisi lain."
+      },
+      {
+        "question": "Apakah rasio lebih baik daripada kolesterol total saja?",
+        "answer": "Rasio menambahkan informasi yang berguna, tetapi tidak menggantikan angka-angka individual. Rasio menunjukkan keseimbangan antara kolesterol total dan kolesterol pelindung, yang disembunyikan oleh kolesterol total saja. Dokter melihat rasio bersama LDL, HDL, trigliserida, tekanan darah, dan faktor risiko lainnya sebelum memutuskan pengobatan."
+      },
+      {
+        "question": "Bagaimana jika HDL saya sangat rendah?",
+        "answer": "HDL yang rendah, di bawah 40 mg/dL untuk pria atau di bawah 50 mg/dL untuk wanita, menaikkan rasio dan risiko jantung Anda bahkan jika kolesterol total Anda tampak normal. Olahraga, penurunan berat badan, dan berhenti merokok adalah cara paling efektif untuk menaikkan HDL. Beberapa obat dapat menaikkannya sedikit, tetapi perubahan gaya hidup adalah pengobatan utama yang akan disarankan dokter Anda terlebih dahulu."
+      }
+    ],
+    "tips": [
+      "Mintalah panel lipid lengkap, bukan hanya kolesterol total, sehingga Anda juga mendapatkan HDL, LDL, dan trigliserida. Tes ulang setelah tiga hingga enam bulan perubahan gaya hidup untuk melihat efeknya, dan selalu bawa hasilnya ke dokter Anda daripada menilainya sendiri. Tetap berolahraga secara teratur: bahkan 30 menit jalan cepat hampir setiap hari dapat meningkatkan HDL dan memperbaiki rasio Anda."
+    ]
+  }
+}

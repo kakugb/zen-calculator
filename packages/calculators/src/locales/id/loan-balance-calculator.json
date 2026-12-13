@@ -1,0 +1,93 @@
+{
+  "title": "Kalkulator Saldo Pinjaman",
+  "description": "Cari tahu berapa sisa utang pinjaman Anda setelah sejumlah pembayaran, plus EMI dan total yang sudah dibayar sejauh ini.",
+  "keywords": [
+    "saldo pinjaman",
+    "sisa saldo pinjaman",
+    "pelunasan pinjaman",
+    "pinjaman tertunggak",
+    "rekening pinjaman"
+  ],
+  "inputs": [
+    {
+      "id": "principal",
+      "label": "Jumlah pinjaman awal"
+    },
+    {
+      "id": "rate",
+      "label": "Suku bunga tahunan"
+    },
+    {
+      "id": "years",
+      "label": "Jangka waktu pinjaman"
+    },
+    {
+      "id": "paymentsMade",
+      "label": "Pembayaran yang sudah dilakukan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "emi",
+      "label": "EMI bulanan"
+    },
+    {
+      "id": "balance",
+      "label": "Sisa saldo"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Total yang sudah dibayar"
+    }
+  ],
+  "formulaText": "Saldo = P x (1+r)^k - EMI x ((1+r)^k - 1) / r, di mana r adalah suku bunga bulanan dan k adalah jumlah pembayaran yang dilakukan.",
+  "howItWorks": "Setiap pembayaran bulanan menutupi bunga bulan itu ditambah sebagian pokok. Saldo setelah sejumlah pembayaran adalah pokok awal yang tumbuh oleh bunga, dikurangi pembayaran yang dilakukan yang juga tumbuh oleh bunga yang sama.",
+  "content": {
+    "intro": [
+      "Setelah bertahun-tahun membayar pinjaman, wajar jika Anda bertanya-tanya berapa banyak yang masih Anda utang. Sisa saldo bukanlah sekadar jumlah awal dikurangi apa yang sudah Anda bayar, karena setiap pembayaran dibagi antara bunga dan pokok, dan pembagiannya berubah setiap bulan.",
+      "Kalkulator ini menghitung sisa saldo pinjaman Anda setelah sejumlah pembayaran. Masukkan jumlah pinjaman awal, suku bunga, jangka waktu pinjaman, dan berapa pembayaran yang sudah Anda lakukan, dan kalkulator akan menampilkan EMI bulanan Anda, saldo yang masih tertunggak, dan total yang sudah Anda bayar sejauh ini."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jumlah pinjaman awal, misalnya $200,000 untuk pinjaman rumah.",
+      "Langkah 2: Ketik suku bunga tahunan pinjaman, misalnya 8%.",
+      "Langkah 3: Tetapkan jangka waktu penuh pinjaman dalam tahun, gunakan 20 tahun untuk hipotek biasa.",
+      "Langkah 4: Masukkan berapa pembayaran bulanan yang sudah Anda lakukan sejauh ini, misalnya 60 pembayaran setelah lima tahun.",
+      "Langkah 5: Baca sisa saldo Anda, EMI Anda, dan total yang dibayar hingga saat ini."
+    ],
+    "formula": [
+      "Saldo setelah k pembayaran ditemukan dengan menumbuhkan pokok awal dengan suku bunga bulanan selama k bulan, lalu mengurangkan pembayaran yang Anda lakukan, yang juga ditumbuhkan oleh bunga. Rumusnya adalah Saldo = P x (1+r)^k - EMI x ((1+r)^k - 1) / r, di mana r adalah suku bunga bulanan dan EMI adalah pembayaran bulanan tetap.",
+      "Karena pembayaran awal sebagian besar menutupi bunga, saldo turun perlahan di awal dan lebih cepat belakangan. Setelah lima tahun pinjaman 20 tahun, misalnya, Anda sudah membayar seperempat dari pembayaran tetapi masih berutang jauh lebih banyak daripada tiga perempat pokok. Itulah sebabnya pembayaran tambahan di awal pinjaman menghemat begitu banyak bunga."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Pinjaman $200,000 setelah 60 pembayaran",
+        "text": "Anda meminjam $200,000 dengan bunga tahunan 8% selama 20 tahun dan sudah melakukan 60 pembayaran bulanan. EMI-nya adalah $1,672.88. Setelah 60 pembayaran, sisa saldo Anda adalah $175,051.18, meskipun Anda sudah membayar total $100,372.80. Hanya sekitar $24,948.82 dari pokok yang sudah dilunasi, karena sebagian besar pembayaran awal digunakan untuk bunga."
+      },
+      {
+        "title": "Contoh 2 — Pinjaman $100,000 setelah 24 pembayaran",
+        "text": "Anda meminjam $100,000 dengan bunga tahunan 6% selama 10 tahun dan sudah melakukan 24 pembayaran bulanan. EMI-nya adalah $1,110.21, dan Anda sudah membayar $26,645.04 sejauh ini. Sisa saldo Anda adalah $84,481.17. Dengan jangka waktu yang lebih pendek dan suku bunga yang lebih rendah, lebih banyak dari setiap pembayaran masuk ke pokok, sehingga saldo turun lebih cepat dibandingkan contoh pertama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa saldo saya masih sangat tinggi setelah bertahun-tahun membayar?",
+        "answer": "Bunga dikenakan atas saldo tertunggak, yang paling besar di awal. Pada tahun-tahun awal, sebagian besar setiap pembayaran menutupi bunga, sehingga pokok menyusut perlahan. Saldo baru mulai turun dengan cepat pada paruh kedua jangka waktu pinjaman."
+      },
+      {
+        "question": "Bisakah saya melunasi pinjaman lebih awal untuk mengurangi saldo?",
+        "answer": "Ya. Pembayaran tambahan apa pun langsung masuk ke pokok, yang menurunkan saldo dan mengurangi semua bunga di masa depan. Periksa terlebih dahulu apakah pemberi pinjaman Anda mengenakan denda pelunasan awal, karena beberapa pinjaman memang mengenakannya."
+      },
+      {
+        "question": "Apakah saldo termasuk bunga yang belum saya bayar?",
+        "answer": "Tidak. Sisa saldo hanyalah pokok yang masih Anda utang. Bunga di masa depan belum dikenakan, jadi bukan bagian dari saldo. Total biaya Anda yang tersisa adalah saldo ditambah bunga atas pembayaran di masa depan."
+      },
+      {
+        "question": "Bagaimana cara menggunakan ini saat refinancing?",
+        "answer": "Masukkan saldo Anda saat ini sebagai jumlah pinjaman dalam perhitungan pinjaman baru untuk membandingkannya. Jika suku bunga atau jangka waktu pinjaman baru lebih baik, refinancing dapat menurunkan pembayaran atau total biaya Anda, tetapi ingat untuk menghitung biaya refinancing apa pun."
+      }
+    ],
+    "tips": [
+      "Periksa saldo Anda setidaknya setahun sekali, dan bandingkan dengan laporan pemberi pinjaman Anda untuk menemukan kesalahan lebih awal. Jika Anda mampu melakukan pembayaran tambahan setiap tahun, arahkan ke pokok pada tahun-tahun pertama pinjaman, saat pembayaran itu menghemat bunga paling banyak. Pembayaran tambahan kecil di awal jauh lebih berharga daripada jumlah yang sama yang dibayarkan menjelang akhir."
+    ]
+  }
+}

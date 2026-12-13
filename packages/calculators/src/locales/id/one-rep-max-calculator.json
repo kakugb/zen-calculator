@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator One Rep Max",
+  "description": "Perkirakan one-rep max Anda dari angkatan submaksimal, dan lihat beban latihan untuk 80% dan 90% dari maks Anda.",
+  "keywords": [
+    "one rep max",
+    "1rm",
+    "angkatan maks",
+    "latihan kekuatan"
+  ],
+  "inputs": [
+    {
+      "id": "weight",
+      "label": "Beban yang diangkat"
+    },
+    {
+      "id": "reps",
+      "label": "Repetisi yang diselesaikan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "oneRepMax",
+      "label": "Perkiraan one-rep max"
+    },
+    {
+      "id": "training80",
+      "label": "80% dari 1RM (latihan kekuatan)"
+    },
+    {
+      "id": "training90",
+      "label": "90% dari 1RM (latihan berat)"
+    }
+  ],
+  "formulaText": "One-rep max = beban yang diangkat x (1 + repetisi / 30). Ini adalah rumus Epley, perkiraan standar yang digunakan dalam latihan kekuatan.",
+  "howItWorks": "One-rep max Anda, atau 1RM, adalah beban terberat yang dapat Anda angkat sekali dengan bentuk yang baik. Mengujinya secara langsung berisiko, jadi para pengangkat biasanya memperkirakannya dari beban yang lebih ringan yang diangkat beberapa repetisi. Kalkulator ini menggunakan rumus Epley, perkiraan yang paling banyak digunakan, dan menunjukkan beban untuk 80% dan 90% dari maks Anda.",
+  "content": {
+    "intro": [
+      "One-rep max Anda, atau 1RM, adalah beban maksimum yang dapat Anda angkat untuk satu repetisi dari latihan seperti squat, bench press, atau deadlift. Ini adalah ukuran standar kekuatan, dan sebagian besar program latihan menetapkan beban kerja Anda sebagai persentase dari 1RM: pekerjaan kekuatan berat sekitar 80 hingga 90 persen, dan pekerjaan hipertrofi yang lebih ringan sekitar 65 hingga 75 persen.",
+      "Menguji one-rep max yang sebenarnya melelahkan dan berisiko, jadi sebagian besar pengangkat memperkirakannya. Jika Anda dapat mengangkat 100 kg untuk 5 repetisi, maks Anda lebih tinggi dari 100 kg, dan sebuah rumus dapat memperkirakan seberapa tinggi. Kalkulator ini melakukan perkiraan itu dan menunjukkan beban latihan yang Anda butuhkan untuk program Anda."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan beban yang Anda angkat, dalam kilogram, untuk satu set yang dilakukan mendekati kegagalan.",
+      "Langkah 2: Masukkan berapa repetisi yang Anda selesaikan dengan beban itu.",
+      "Langkah 3: Baca perkiraan one-rep max Anda.",
+      "Langkah 4: Gunakan beban 80% untuk set kekuatan dan beban 90% untuk single atau double berat.",
+      "Langkah 5: Uji ulang setiap 6 hingga 8 minggu, atau kapan pun repetisi Anda pada beban tertentu jelas meningkat, agar program Anda tetap mutakhir."
+    ],
+    "formula": [
+      "Rumus Epley memperkirakan one-rep max Anda sebagai beban yang diangkat dikalikan satu ditambah jumlah repetisi dibagi 30. Mengangkat 100 kg untuk 5 repetisi menghasilkan 100 dikali 1 ditambah 5 per 30, yaitu 100 dikali 1.1667, atau 116.7 kg. Setiap repetisi tambahan menambah sekitar 3.3 persen pada perkiraan.",
+      "Beban latihan mengikuti langsung dari perkiraan: 80 persen dari 116.7 kg adalah 93.4 kg, dan 90 persen adalah 105.0 kg. Rumus ini paling akurat untuk set 1 hingga 10 repetisi; di atas sekitar 12 repetisi perkiraannya menjadi kurang dapat diandalkan, jadi gunakan beban yang lebih berat dan repetisi yang lebih sedikit untuk hasil terbaik."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 100 kg untuk 5 repetisi",
+        "text": "Anda bench press 100 kg untuk 5 repetisi. Perkiraan one-rep max Anda adalah 100 dikali 1 ditambah 5 per 30, yaitu 116.7 kg. Beban latihan 80% Anda adalah 116.7 dikali 0.8, yaitu 93.4 kg, dan beban 90% Anda adalah 116.7 dikali 0.9, yaitu 105.0 kg. Program kekuatan mungkin menggunakan 93.4 kg untuk set 5 repetisi."
+      },
+      {
+        "title": "Contoh 2 — 80 kg untuk 8 repetisi",
+        "text": "Anda squat 80 kg untuk 8 repetisi. Perkiraan one-rep max Anda adalah 80 dikali 1 ditambah 8 per 30, yaitu 101.3 kg. Beban latihan 80% Anda adalah 101.3 dikali 0.8, yaitu 81.0 kg, dan beban 90% Anda adalah 101.3 dikali 0.9, yaitu 91.2 kg. Gunakan 81.0 kg untuk set kerja Anda dan simpan 91.2 kg untuk hari-hari berat."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Untuk apa one-rep max digunakan?",
+        "answer": "One-rep max menetapkan beban latihan Anda. Sebagian besar program menentukan beban sebagai persentase dari 1RM Anda, misalnya 80% untuk set kekuatan 5 repetisi atau 90% untuk double berat. Mengetahui 1RM Anda menghentikan Anda dari menebak dan membuat latihan Anda progresif, karena Anda dapat menambah beban saat perkiraan maks Anda naik."
+      },
+      {
+        "question": "Seberapa akurat rumus Epley?",
+        "answer": "Rumus ini cukup akurat untuk set 1 hingga 10 repetisi, biasanya dalam beberapa persen dari maks yang benar-benar diuji. Akurasi menurun di atas 10 hingga 12 repetisi, karena daya tahan mulai sama pentingnya dengan kekuatan. Untuk perkiraan terbaik, ujilah dengan beban yang dapat Anda angkat selama 3 hingga 6 repetisi dengan bentuk yang baik, dilakukan mendekati kegagalan."
+      },
+      {
+        "question": "Haruskah saya menguji one-rep max saya yang sebenarnya?",
+        "answer": "Hanya jika Anda berpengalaman dan memiliki spotter. Upaya maks yang sebenarnya membawa risiko cedera, terutama pada bench press dan squat, dan sangat melelahkan. Bagi sebagian besar pengangkat, perkiraan dari set 5 repetisi sudah cukup akurat dan jauh lebih aman. Pengangkat kompetitif menguji maks mereka yang sebenarnya sesekali dalam kondisi terkendali."
+      },
+      {
+        "question": "Seberapa sering saya harus memperbarui 1RM saya?",
+        "answer": "Setiap 6 hingga 8 minggu, atau saat Anda jelas dapat melakukan lebih banyak repetisi daripada yang direncanakan pada beban kerja biasa Anda. Saat Anda menjadi lebih kuat, persentase lama Anda menjadi terlalu ringan, dan latihan terhenti. Perbarui perkiraan setelah setiap blok latihan dan sesuaikan beban program Anda dengan angka yang baru."
+      }
+    ],
+    "tips": [
+      "Selalu lakukan pemanasan menyeluruh sebelum set berat, dan gunakan spotter atau safety bar untuk upaya bench press dan squat. Jaga bentuk Anda tetap ketat: satu repetisi tambahan yang ceroboh akan menggelembungkan perkiraan dan menetapkan beban latihan Anda terlalu tinggi. Berkembanglah secara bertahap, tambahkan sedikit beban selama berminggu-minggu daripada melompat ke perkiraan maks Anda dalam satu sesi."
+    ]
+  }
+}

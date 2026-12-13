@@ -1,0 +1,81 @@
+{
+  "title": "Kalkulator Pajak Penghasilan",
+  "description": "Perkirakan pajak penghasilan Anda dengan sistem dua tarif sederhana, plus tarif pajak efektif dan penghasilan setelah pajak.",
+  "keywords": [
+    "pajak penghasilan",
+    "kalkulator pajak",
+    "tarif pajak",
+    "tarif pajak efektif",
+    "penghasilan setelah pajak"
+  ],
+  "inputs": [
+    {
+      "id": "income",
+      "label": "Penghasilan tahunan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "tax",
+      "label": "Pajak penghasilan"
+    },
+    {
+      "id": "effectiveRate",
+      "label": "Tarif pajak efektif"
+    },
+    {
+      "id": "afterTax",
+      "label": "Penghasilan setelah pajak"
+    }
+  ],
+  "formulaText": "Pajak = 10% dari penghasilan hingga $50.000, ditambah 20% dari penghasilan di atas $50.000. $50.000 pertama dikenakan pajak 10%, dan hanya jumlah di atasnya yang dikenakan pajak 20%.",
+  "howItWorks": "Kalkulator ini menggunakan sistem pajak dua tarif yang disederhanakan: $50.000 pertama dari penghasilan dikenakan pajak 10%, dan penghasilan di atas $50.000 dikenakan pajak 20%. Tarif efektif Anda adalah total pajak dibagi total penghasilan Anda.",
+  "content": {
+    "intro": [
+      "Pajak penghasilan dikenakan berdasarkan tarif bertingkat, yang berarti bagian-bagian berbeda dari penghasilan Anda dikenakan pajak dengan tarif yang berbeda. Hal itu membuat pajak atas penghasilan $80,000 lebih sulit dihitung di kepala daripada satu persentase tetap, dan mudah melebih-lebihkan jumlah yang Anda utang.",
+      "Kalkulator ini memperkirakan pajak Anda menggunakan sistem dua tarif sederhana: 10% untuk $50,000 pertama dari penghasilan dan 20% untuk apa pun di atasnya. Kalkulator menampilkan pajak yang Anda utang, tarif pajak efektif Anda, dan penghasilan yang Anda simpan setelah pajak."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan total penghasilan tahunan Anda sebelum pajak, misalnya $80,000.",
+      "Langkah 2: Baca jumlah pajak, tarif pajak efektif Anda, dan penghasilan setelah pajak Anda secara instan.",
+      "Langkah 3: Coba penghasilan yang lebih tinggi untuk melihat bagaimana pajak berubah ketika sebagian masuk ke tarif yang lebih tinggi.",
+      "Langkah 4: Bandingkan tarif efektif dengan tarif tertinggi 20% untuk melihat seberapa besar tarif yang lebih rendah menghemat uang Anda.",
+      "Langkah 5: Gunakan angka setelah pajak saat merencanakan anggaran tahunan Anda, karena itulah uang yang benar-benar dapat Anda belanjakan."
+    ],
+    "formula": [
+      "Pajak dihitung dalam dua bagian. $50,000 pertama dari penghasilan dikenakan pajak 10%, yaitu $5,000. Penghasilan di atas $50,000 dikenakan pajak 20%. Jadi pada penghasilan $80,000, tambahan $30,000 dikenakan pajak 20%, yaitu $6,000, sehingga total pajaknya adalah $11,000.",
+      "Tarif pajak efektif Anda adalah total pajak dibagi total penghasilan Anda, dikalikan 100. Pada $80,000, tarif efektifnya adalah $11,000 / $80,000 x 100, yaitu 13.75%. Tarif ini lebih rendah daripada tarif tertinggi 20% karena $50,000 pertama hanya dikenakan pajak 10%."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Penghasilan $80,000",
+        "text": "Penghasilan tahunan Anda adalah $80,000. $50,000 pertama dikenakan pajak 10%, yaitu $5,000, dan sisa $30,000 dikenakan pajak 20%, yaitu $6,000. Total pajak Anda adalah $11,000, tarif pajak efektif Anda adalah 13.75%, dan penghasilan setelah pajak Anda adalah $69,000. Meskipun tarif tertinggi Anda adalah 20%, Anda menyimpan lebih dari 86% penghasilan Anda."
+      },
+      {
+        "title": "Contoh 2 — Penghasilan $35,000",
+        "text": "Penghasilan tahunan Anda adalah $35,000, yang seluruhnya berada dalam tarif pertama. Pajaknya adalah 10% dari $35,000, yaitu $3,500. Tarif pajak efektif Anda adalah 10.00%, dan penghasilan setelah pajak Anda adalah $31,500. Karena tidak ada penghasilan Anda yang mencapai tarif yang lebih tinggi, tarif efektif Anda sama dengan tarif terendah."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara tarif marginal dan tarif efektif?",
+        "answer": "Tarif marginal adalah tarif yang dikenakan atas dolar penghasilan Anda berikutnya, yaitu 20% setelah Anda memperoleh lebih dari $50,000. Tarif efektif adalah total pajak Anda dibagi total penghasilan Anda, yang selalu lebih rendah karena $50,000 pertama hanya dikenakan pajak 10%."
+      },
+      {
+        "question": "Apakah berpenghasilan lebih banyak pernah membuat saya memiliki lebih sedikit setelah pajak?",
+        "answer": "Tidak, tidak dalam sistem tarif bertingkat. Hanya penghasilan di atas $50,000 yang dikenakan pajak 20%, sehingga penghasilan di bawahnya tidak tersentuh. Kenaikan gaji selalu meningkatkan penghasilan setelah pajak Anda, bahkan jika sebagiannya dikenakan pajak dengan tarif yang lebih tinggi."
+      },
+      {
+        "question": "Apakah ini tarif pajak yang sebenarnya di negara saya?",
+        "answer": "Tidak. Kalkulator ini menggunakan contoh dua tarif yang disederhanakan untuk menunjukkan cara kerja pajak bertingkat. Sistem pajak yang sebenarnya memiliki tingkatan, tarif, potongan, dan kredit yang berbeda, jadi selalu periksa aturan pajak yang sebenarnya di negara Anda atau tanyakan kepada ahli pajak."
+      },
+      {
+        "question": "Untuk apa penghasilan setelah pajak digunakan?",
+        "answer": "Penghasilan setelah pajak adalah uang yang benar-benar Anda miliki untuk hidup, menabung, dan berinvestasi. Anggaran, pemeriksaan keterjangkauan pinjaman, dan rencana tabungan semuanya harus didasarkan pada penghasilan setelah pajak, bukan pada angka gaji kotor dalam kontrak Anda."
+      }
+    ],
+    "tips": [
+      "Saat Anda mendapat kenaikan gaji, hitunglah keuntungan setelah pajak, bukan hanya keuntungan kotor, karena sebagian kenaikan mungkin masuk ke tarif yang lebih tinggi. Simpan catatan sederhana tentang penghasilan Anda dan pajak yang sudah dipotong, agar tagihan akhir tidak pernah mengejutkan Anda. Jika penghasilan Anda mendekati batas tarif, perubahan kecil dalam penghasilan hanya mengubah pajak Anda sedikit, tidak pernah dengan lompatan besar."
+    ]
+  }
+}

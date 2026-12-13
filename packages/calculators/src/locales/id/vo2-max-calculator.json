@@ -1,0 +1,106 @@
+{
+  "title": "Kalkulator VO2 Max",
+  "description": "Perkirakan VO2 max Anda, ukuran utama kebugaran aerobik, dari usia dan denyut jantung istirahat Anda.",
+  "keywords": [
+    "vo2 max",
+    "kebugaran aerobik",
+    "kebugaran kardio",
+    "denyut jantung maks"
+  ],
+  "inputs": [
+    {
+      "id": "age",
+      "label": "Usia"
+    },
+    {
+      "id": "restingHeartRate",
+      "label": "Denyut jantung istirahat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "maxHeartRate",
+      "label": "Perkiraan denyut jantung maksimum"
+    },
+    {
+      "id": "vo2max",
+      "label": "Perkiraan VO2 max"
+    },
+    {
+      "id": "fitness",
+      "label": "Tingkat kebugaran",
+      "bands": [
+        {
+          "max": 30,
+          "label": "Buruk"
+        },
+        {
+          "max": 38,
+          "label": "Di bawah rata-rata"
+        },
+        {
+          "max": 45,
+          "label": "Baik"
+        },
+        {
+          "max": 55,
+          "label": "Sangat baik"
+        },
+        {
+          "max": null,
+          "label": "Unggul"
+        }
+      ]
+    }
+  ],
+  "formulaText": "Denyut jantung maksimum = 220 - usia. VO2 max = 15.3 x denyut jantung maksimum / denyut jantung istirahat.",
+  "howItWorks": "VO2 max adalah jumlah maksimum oksigen yang dapat digunakan tubuh Anda selama olahraga intens, dan merupakan salah satu ukuran tunggal terbaik dari kebugaran aerobik. Kalkulator ini memperkirakannya dari usia dan denyut jantung istirahat Anda, menggunakan rumus terkenal yang menghubungkan denyut jantung istirahat yang rendah dengan jantung yang kuat dan efisien.",
+  "content": {
+    "intro": [
+      "VO2 max mengukur berapa banyak oksigen yang dapat diambil dan digunakan tubuh Anda selama olahraga berat, dalam mililiter per kilogram berat badan per menit. VO2 max yang lebih tinggi berarti jantung dan paru-paru Anda mengalirkan oksigen dengan lebih efisien, sehingga Anda dapat berlari, bersepeda, atau berenang lebih cepat dan lebih lama sebelum lelah. VO2 max banyak digunakan oleh atlet dan dokter sebagai ukuran kebugaran kardiovaskular.",
+      "Kalkulator ini memperkirakan VO2 max Anda hanya dari dua angka: usia Anda dan denyut jantung istirahat Anda. Denyut jantung istirahat yang rendah biasanya berarti jantung yang lebih kuat yang memompa lebih banyak darah pada setiap detak, itulah sebabnya orang yang lebih bugar cenderung memiliki denyut jantung istirahat yang lebih rendah dan nilai VO2 max yang lebih tinggi."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan usia Anda dalam tahun.",
+      "Langkah 2: Ukur denyut jantung istirahat Anda hal pertama di pagi hari, sebelum bangun dari tempat tidur, dan masukkan dalam denyut per menit.",
+      "Langkah 3: Baca perkiraan denyut jantung maksimum Anda dan perkiraan VO2 max Anda.",
+      "Langkah 4: Periksa tingkat kebugaran untuk melihat bagaimana hasil Anda dibandingkan dengan nilai-nilai umum.",
+      "Langkah 5: Ulangi tes setiap beberapa minggu untuk melacak apakah latihan Anda meningkatkan kebugaran Anda."
+    ],
+    "formula": [
+      "Perhitungannya memiliki dua langkah. Pertama, denyut jantung maksimum Anda diperkirakan sebagai 220 dikurangi usia Anda, aturan sederhana yang bekerja dengan baik untuk kebanyakan orang. Kemudian VO2 max Anda diperkirakan sebagai 15.3 dikali denyut jantung maksimum Anda dibagi denyut jantung istirahat Anda. Semakin rendah denyut jantung istirahat Anda, semakin tinggi hasilnya.",
+      "Sebagai contoh, orang berusia 30 tahun dengan denyut jantung istirahat 62 memiliki perkiraan denyut jantung maksimum 190 denyut per menit, dan VO2 max sebesar 15.3 dikali 190 dibagi 62, yaitu 46.9 ml/kg/min. Itu termasuk dalam tingkat Sangat baik. Perkiraan ini berguna untuk melacak tren, meskipun tes laboratorium diperlukan untuk nilai yang tepat."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Usia 30 tahun dengan denyut jantung istirahat 62",
+        "text": "Anda berusia 30 tahun dengan denyut jantung istirahat 62 denyut per menit. Perkiraan denyut jantung maksimum Anda adalah 220 dikurangi 30, yaitu 190 bpm. VO2 max Anda adalah 15.3 dikali 190 dibagi 62, yaitu 46.9 ml/kg/min. Itu berada dalam tingkat Sangat baik, karena di atas 45 dan di bawah 55."
+      },
+      {
+        "title": "Contoh 2 — Usia 40 tahun dengan denyut jantung istirahat 68",
+        "text": "Anda berusia 40 tahun dengan denyut jantung istirahat 68 denyut per menit. Perkiraan denyut jantung maksimum Anda adalah 220 dikurangi 40, yaitu 180 bpm. VO2 max Anda adalah 15.3 dikali 180 dibagi 68, yaitu 40.5 ml/kg/min. Itu berada dalam tingkat Baik, karena di atas 38 dan di bawah 45."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa VO2 max yang bagus?",
+        "answer": "Tergantung pada usia dan jenis kelamin, tetapi sebagai panduan kasar, di bawah 30 adalah Buruk, 30 hingga 38 adalah Di bawah rata-rata, 38 hingga 45 adalah Baik, 45 hingga 55 adalah Sangat baik, dan di atas 55 adalah Unggul untuk populasi umum. Atlet daya tahan yang terlatih sering mendapat nilai di atas 60, dan atlet elit dapat melebihi 70. Membandingkan diri Anda dengan orang seusia dan sejenis kelamin memberi gambaran yang paling adil."
+      },
+      {
+        "question": "Bagaimana cara mengukur denyut jantung istirahat saya dengan benar?",
+        "answer": "Ukur hal pertama di pagi hari, saat masih berbaring di tempat tidur, sebelum kopi, makanan, atau olahraga. Hitung denyut nadi Anda selama 60 detik, atau gunakan jam tangan atau tali dada. Ulangi selama tiga pagi dan ambil rata-ratanya, karena stres, penyakit, dan tidur yang buruk semuanya dapat menaikkannya sementara."
+      },
+      {
+        "question": "Bisakah saya meningkatkan VO2 max saya?",
+        "answer": "Ya. Olahraga aerobik teratur, terutama latihan interval dengan ledakan usaha keras yang singkat, dapat menaikkan VO2 max sebesar 10 hingga 20 persen selama beberapa bulan. Konsistensi lebih penting daripada satu latihan apa pun, dan peningkatan datang lebih cepat jika Anda memulai dari tingkat kebugaran yang lebih rendah. Bahkan jalan cepat membantu jika Anda saat ini tidak aktif."
+      },
+      {
+        "question": "Seberapa akurat perkiraan ini?",
+        "answer": "Ini adalah perkiraan yang wajar untuk melacak kebugaran Anda sendiri dari waktu ke waktu, tetapi bukan pengukuran medis. Rumus 220 dikurangi usia bisa meleset 10 denyut atau lebih untuk seseorang, dan rumus 15.3 adalah perkiraan. Tes laboratorium dengan masker yang mengukur pernapasan Anda selama berolahraga adalah standar emas jika Anda membutuhkan angka yang tepat."
+      }
+    ],
+    "tips": [
+      "Lacak denyut jantung istirahat Anda pada waktu yang sama setiap pagi, karena denyut jantung istirahat yang menurun selama beberapa minggu adalah tanda baik bahwa kebugaran Anda meningkat. Tambahkan satu atau dua sesi interval seminggu, seperti lari cepat pendek dengan joging pemulihan yang mudah, untuk menaikkan VO2 max Anda lebih cepat. Jika Anda merasakan nyeri dada, pusing, atau sesak napas yang tidak biasa selama berolahraga, berhentilah dan temui dokter."
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Volume Piramida",
+  "description": "Hitung volume piramida persegi panjang dari panjang alas, lebar alas, dan tinggi vertikalnya, plus luas alasnya.",
+  "keywords": [
+    "volume piramida",
+    "piramida",
+    "volume piramida",
+    "piramida persegi panjang",
+    "kalkulator piramida"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang alas"
+    },
+    {
+      "id": "width",
+      "label": "Lebar alas"
+    },
+    {
+      "id": "height",
+      "label": "Tinggi vertikal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume piramida"
+    },
+    {
+      "id": "baseArea",
+      "label": "Luas alas"
+    }
+  ],
+  "formulaText": "V = (panjang x lebar x tinggi) / 3, di mana tinggi adalah tinggi vertikal dari alas ke puncak.",
+  "howItWorks": "Piramida mengisi tepat sepertiga dari kotak dengan alas dan tinggi yang sama. Masukkan panjang alas, lebar alas, dan tinggi vertikal untuk mendapatkan volume dan luas alas.",
+  "content": {
+    "intro": [
+      "Piramida adalah salah satu bentuk yang paling mudah dikenali dalam geometri, dari piramida kuno Mesir hingga atap piramida, tenda, dan kemasan modern. Volumenya memberi tahu Anda berapa banyak ruang yang dilingkupinya, yang penting apakah Anda memperkirakan jumlah batu dalam sebuah monumen, udara di dalam tenda, atau bahan yang dibutuhkan untuk mencetak piramida dekoratif.",
+      "Kalkulator ini menghitung volume piramida dengan alas persegi panjang hanya dari tiga pengukuran: panjang dan lebar alas, dan tinggi vertikal. Kalkulator ini juga menunjukkan luas alasnya, sehingga Anda mendapatkan jejak dan kapasitas piramida dalam satu langkah."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan panjang alas persegi panjang.",
+      "Langkah 2: Masukkan lebar alas persegi panjang.",
+      "Langkah 3: Masukkan tinggi vertikal dari alas ke puncak, bukan tinggi miring di sepanjang sisi.",
+      "Langkah 4: Baca volume dan luas alas secara instan.",
+      "Langkah 5: Gunakan luas alas jika Anda membutuhkan jejak piramida, dan volume jika Anda membutuhkan kapasitasnya atau jumlah bahan yang dikandungnya."
+    ],
+    "formula": [
+      "Volume piramida persegi panjang adalah V = (panjang x lebar x tinggi) / 3. Bagian panjang dikali lebar adalah luas alas persegi panjang, sehingga rumusnya juga dapat ditulis sebagai V = (luas alas x tinggi) / 3. Pembagian dengan 3 berasal dari geometri bentuknya: piramida menempati tepat sepertiga volume kotak persegi panjang dengan alas dan tinggi yang sama.",
+      "Tinggi dalam rumus ini adalah tinggi vertikal, diukur tegak lurus terhadap alas dari pusatnya ke atas hingga ke puncak. Tinggi miring di sepanjang sisi segitiga adalah panjang yang berbeda dan tidak boleh digunakan di sini. Hasil luas alas ditampilkan secara terpisah karena berguna dengan sendirinya, misalnya saat Anda perlu mengetahui berapa banyak ruang lantai yang akan dicakup oleh tenda atau atap piramida."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Hiasan piramida kecil",
+        "text": "Hiasan piramida beralas persegi memiliki alas sepanjang 6 cm dan lebar 4 cm, dan tingginya 9 cm. Luas alasnya adalah 6 x 4 = 24 sentimeter persegi. Volumenya adalah sepertiga luas alas dikali tinggi: 24 x 9 / 3 = 72 sentimeter kubik. Jadi hiasan itu menampung 72 sentimeter kubik bahan, dan alasnya mencakup 24 sentimeter persegi."
+      },
+      {
+        "title": "Contoh 2 — Tenda piramida",
+        "text": "Tenda berbentuk piramida memiliki alas persegi panjang sepanjang 5 meter dan lebar 5 meter, dengan tinggi vertikal 12 meter. Luas alasnya adalah 5 x 5 = 25 meter persegi. Volumenya adalah 25 x 12 / 3 = 100 meter kubik, yang merupakan jumlah udara di dalam tenda. Kotak dengan alas dan tinggi yang sama akan menampung 300 meter kubik, tepat tiga kali lipat, yang menunjukkan mengapa pembagian dengan 3 penting."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa Anda membagi dengan 3 dalam rumus volume piramida?",
+        "answer": "Karena piramida meruncing dari alas yang lebar ke satu titik, piramida hanya mengisi sepertiga dari kotak yang melingkupinya. Ini berlaku untuk piramida apa pun, apa pun bentuk alasnya, dan itulah alasan rumus membagi dengan 3."
+      },
+      {
+        "question": "Apakah ini bekerja untuk piramida dengan alas segitiga?",
+        "answer": "Ya, selama tingginya adalah tinggi vertikal yang diukur lurus ke atas dari pusat alas ke puncak, bukan panjang miring di sepanjang sisi. Tinggi vertikal adalah tinggi yang muncul dalam rumus volume."
+      },
+      {
+        "question": "Apakah luas alas selalu panjang dikali lebar?",
+        "answer": "Tidak. Luas alas untuk piramida persegi panjang hanyalah panjang dikali lebar, yang ditampilkan kalkulator ini sebagai hasil kedua. Untuk alas segitiga, luas alasnya adalah setengah alas dikali tinggi segitiga, dan volumenya tetap sepertiga dari luas alas itu dikali tinggi vertikal."
+      },
+      {
+        "question": "Bagaimana cara menemukan tinggi jika saya mengetahui volumenya?",
+        "answer": "Kalikan volume dengan 3 dan bagi dengan luas alas. Sebagai contoh, piramida dengan volume 72 sentimeter kubik dan luas alas 24 sentimeter persegi memiliki tinggi 72 x 3 / 24 = 9 sentimeter."
+      }
+    ],
+    "tips": [
+      "Selalu gunakan tinggi vertikal, diukur lurus ke atas dari alas ke ujung. Jika Anda hanya mengetahui tinggi miring di sepanjang sisi, Anda memerlukan jarak dari pusat alas ke tepi sisi itu untuk menghitung tinggi vertikal dengan teorema Pythagoras. Ingat faktor sepertiga: piramida menampung tepat sepertiga volume kotak dengan alas dan tinggi yang sama, jadi jika jawaban Anda tampak terlalu besar, periksa apakah Anda sudah membagi dengan 3."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Mulsa",
+  "description": "Hitung berapa banyak mulsa yang Anda butuhkan dalam meter kubik dan berapa banyak kantong 50 liter yang setara, dari ukuran bedengan dan kedalaman mulsa.",
+  "keywords": [
+    "kalkulator mulsa",
+    "berapa banyak mulsa yang saya butuhkan",
+    "kalkulator kantong mulsa",
+    "volume mulsa taman"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang bedengan"
+    },
+    {
+      "id": "width",
+      "label": "Lebar bedengan"
+    },
+    {
+      "id": "depth",
+      "label": "Kedalaman mulsa"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume mulsa"
+    },
+    {
+      "id": "bags",
+      "label": "Kantong yang dibutuhkan (kantong 50 L)"
+    }
+  ],
+  "formulaText": "Volume = panjang × lebar × kedalaman / 100, dengan kedalaman dalam cm. Kantong = bulatkan ke atas (volume / 0.05), karena satu kantong 50 L menampung 0.05 m³.",
+  "howItWorks": "Kalkulator mengalikan luas bedengan dengan kedalaman mulsa untuk mendapatkan volume dalam meter kubik, lalu membaginya dengan 0.05 meter kubik per kantong 50 liter dan membulatkannya ke atas.",
+  "content": {
+    "intro": [
+      "Mulsa adalah salah satu cara paling sederhana untuk memperbaiki taman. Lapisan kulit kayu, serpihan kayu, atau kompos menjaga kelembapan di dalam tanah, menekan gulma, melindungi akar dari panas dan dingin, dan perlahan memberi makan tanah saat terurai. Tetapi membelinya membingungkan: pusat taman menjualnya per kantong dalam liter, sementara pemasok curah menjualnya per meter kubik.",
+      "Kalkulator ini menghilangkan tebakan. Masukkan ukuran bedengan dan seberapa dalam Anda menginginkan mulsa, dan kalkulator memberikan volume dalam meter kubik dan jumlah kantong 50 liter yang setara, dibulatkan ke atas agar Anda tidak kehabisan."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur panjang dan lebar bedengan atau area yang akan dimulsa dalam meter.",
+      "Langkah 2: Pilih kedalaman mulsa dalam sentimeter, biasanya 5 hingga 8 cm untuk bedeng bunga dan 8 hingga 10 cm untuk penekanan gulma.",
+      "Langkah 3: Baca volume dalam meter kubik dan jumlah kantong 50 liter yang Anda butuhkan.",
+      "Langkah 4: Untuk area yang luas, bandingkan harga kantong dengan pengiriman curah, yang biasanya jauh lebih murah per meter kubik.",
+      "Langkah 5: Jika bedengan Anda berbentuk tidak beraturan, bagi menjadi persegi panjang, hitung setiap volume, dan jumlahkan."
+    ],
+    "formula": [
+      "Volume adalah luas bedengan dikalikan kedalaman. Karena panjang dan lebar dalam meter dan kedalaman dalam sentimeter, kedalaman dibagi 100 untuk mengubahnya menjadi meter. Bedengan 5 m kali 4 m dengan mulsa 5 cm membutuhkan 5 dikali 4 dikali 5 dibagi 100, yaitu 1 meter kubik.",
+      "Jumlah kantong adalah volume dibagi 0.05, karena kantong 50 liter menampung 0.05 meter kubik, dibulatkan ke atas ke kantong utuh berikutnya. Membulatkan ke atas penting karena mulsa mengendap setelah beberapa minggu, dan bedengan yang sedikit kurang terlihat tambal sulam. Satu kantong tambahan murah dan berguna untuk menambah nanti."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Bedengan 5 m kali 4 m dengan mulsa 5 cm",
+        "text": "Bedengan Anda panjangnya 5 m dan lebarnya 4 m, dan Anda menginginkan mulsa sedalam 5 cm. Volumenya adalah 5 dikali 4 dikali 5 dibagi 100, yaitu 1 meter kubik. Membagi 1 dengan 0.05 menghasilkan tepat 20, jadi Anda membutuhkan 20 kantong masing-masing 50 liter."
+      },
+      {
+        "title": "Contoh 2 — Bedengan 6 m kali 3 m dengan mulsa 8 cm",
+        "text": "Bedengan Anda berukuran 6 m kali 3 m dan Anda menginginkan lapisan yang lebih dalam 8 cm untuk menahan gulma. Volumenya adalah 6 dikali 3 dikali 8 dibagi 100, yaitu 1.44 meter kubik. Membagi 1.44 dengan 0.05 menghasilkan 28.8, yang dibulatkan ke atas menjadi 29 kantong. Kantong tambahan itu menutupi pengendapan yang terjadi pada bulan pertama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Seberapa dalam mulsa seharusnya?",
+        "answer": "Targetkan 5 hingga 8 cm untuk sebagian besar bedeng bunga dan kebun sayur, dan 8 hingga 10 cm di mana penekanan gulma penting. Kurang dari 5 cm tidak banyak menghentikan gulma, sementara lebih dari 10 cm dapat tetap basah dan membuat tanah kekurangan udara."
+      },
+      {
+        "question": "Berapa liter dalam satu meter kubik?",
+        "answer": "Satu meter kubik adalah 1,000 liter. Kantong standar 50 liter karena itu menampung 0.05 meter kubik, jadi 20 kantong menghasilkan satu meter kubik. Mulsa curah dijual per meter kubik, itulah sebabnya kalkulator ini menunjukkan kedua angka."
+      },
+      {
+        "question": "Haruskah mulsa menyentuh batang tanaman?",
+        "answer": "Tidak. Jauhkan mulsa beberapa sentimeter dari batang dan batang pohon, karena mulsa yang menumpuk pada kulit kayu menahan kelembapan dan dapat menyebabkan pembusukan. Sisakan cincin bersih kecil di sekitar setiap tanaman dan sebarkan mulsa secara merata di seluruh bedengan."
+      },
+      {
+        "question": "Kapan mulsa curah lebih murah daripada kantong?",
+        "answer": "Untuk apa pun di atas sekitar 1 meter kubik, atau 20 kantong, pengiriman curah biasanya jauh lebih murah per meter kubik dan menghemat banyak plastik. Kantong paling baik untuk bedeng kecil, balkon, dan menambah lapisan yang sudah ada."
+      }
+    ],
+    "tips": [
+      "Sirami tanah dengan baik sebelum memulsa, dan siangi bedengan terlebih dahulu, karena mulsa mengunci apa pun yang ada di bawahnya. Tambahkan lapisan setahun sekali, karena mulsa terurai dan menipis seiring waktu, dan pilih mulsa yang sesuai dengan tanaman Anda: kulit kayu untuk semak, kompos untuk sayuran, dan kerikil untuk bedeng yang kering dan cerah."
+    ]
+  }
+}

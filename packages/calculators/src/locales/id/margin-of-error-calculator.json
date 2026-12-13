@@ -1,0 +1,95 @@
+{
+  "title": "Kalkulator Margin Kesalahan",
+  "description": "Hitung margin kesalahan untuk rata-rata sampel pada kepercayaan 90%, 95% atau 99%, beserta galat bakunya.",
+  "keywords": [
+    "margin kesalahan",
+    "kalkulator margin kesalahan",
+    "interval kepercayaan",
+    "rumus margin kesalahan"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Angka (dipisahkan koma)",
+      "placeholder": "Contoh: 2, 4, 4, 4, 5, 5, 7, 9"
+    },
+    {
+      "id": "confidence",
+      "label": "Tingkat kepercayaan",
+      "options": [
+        {
+          "value": 1.645,
+          "label": "90%"
+        },
+        {
+          "value": 1.96,
+          "label": "95%"
+        },
+        {
+          "value": 2.576,
+          "label": "99%"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "moe",
+      "label": "Margin kesalahan"
+    },
+    {
+      "id": "standardError",
+      "label": "Galat baku"
+    }
+  ],
+  "formulaText": "Margin kesalahan = z × s / akar(n), di mana z adalah 1.645 untuk 90%, 1.96 untuk 95% dan 2.576 untuk 99% kepercayaan.",
+  "howItWorks": "Margin kesalahan adalah galat baku dikalikan nilai-z yang dipilih berdasarkan tingkat kepercayaan. Tambahkan dan kurangkan dari rata-rata sampel untuk mendapatkan interval kepercayaan bagi rata-rata populasi sebenarnya.",
+  "content": {
+    "intro": [
+      "Jajak pendapat dan survei tidak pernah melaporkan satu angka tanpa margin kesalahan, karena hasil apa pun dari sampel bisa saja keluar berbeda dengan sampel yang berbeda. Margin kesalahan mengatakan seberapa jauh hasil sampel mungkin berada dari kebenaran, jadi jajak pendapat yang menunjukkan 52% dengan margin kesalahan 3 poin benar-benar berarti angka sebenarnya mungkin antara 49% dan 55%.",
+      "Kalkulator ini menemukan margin kesalahan untuk rata-rata sampel. Masukkan angka-angka Anda, pilih tingkat kepercayaan, dan kalkulator mengalikan galat baku dengan nilai-z yang cocok. Kalkulator ini juga menunjukkan galat baku itu sendiri, sehingga Anda dapat melihat berapa banyak margin yang berasal dari sebaran data dan berapa banyak dari tingkat kepercayaan."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan angka-angka Anda dipisahkan koma, misalnya 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Langkah 2: Pilih tingkat kepercayaan: 90%, 95% atau 99%.",
+      "Langkah 3: Baca margin kesalahan, hasil utama.",
+      "Langkah 4: Tambahkan dan kurangkan dari rata-rata sampel Anda untuk mendapatkan interval kepercayaan.",
+      "Langkah 5: Coba tingkat kepercayaan yang lebih tinggi dan perhatikan margin kesalahan bertambah, karena kepercayaan yang lebih besar membutuhkan interval yang lebih lebar."
+    ],
+    "formula": [
+      "Margin kesalahan adalah MOE = z × s / akar(n), di mana s adalah simpangan baku sampel, n adalah ukuran sampel, dan z adalah nilai untuk tingkat kepercayaan yang dipilih: 1.645 untuk 90%, 1.96 untuk 95%, dan 2.576 untuk 99%. Bagian s / akar(n) adalah galat baku, dan mengalikannya dengan z meregangkannya menjadi interval yang seharusnya berisi rata-rata sebenarnya dengan kepercayaan yang dinyatakan.",
+      "Kepercayaan yang lebih tinggi selalu berarti interval yang lebih lebar, karena satu-satunya cara untuk lebih yakin adalah mengizinkan rentang yang lebih besar. Margin kesalahan menyusut saat sampel bertambah, tetapi hanya mengikuti akar kuadrat n, jadi membagi dua margin membutuhkan pengamatan empat kali lebih banyak."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 2, 4, 4, 4, 5, 5, 7, 9 pada kepercayaan 95%",
+        "text": "Kedelapan angka ini memiliki rata-rata 5.00 dan simpangan baku sampel 2.14. Galat bakunya adalah 2.14 dibagi akar kuadrat dari 8, sekitar 2.83, yaitu 0.76. Mengalikan dengan nilai-z 95% sebesar 1.96 menghasilkan margin kesalahan 1.48. Interval kepercayaan 95% untuk rata-rata sebenarnya karena itu adalah 5.00 plus atau minus 1.48, atau kira-kira 3.52 hingga 6.48."
+      },
+      {
+        "title": "Contoh 2 — 10, 20, 30, 40, 50 pada kepercayaan 95%",
+        "text": "Kelima angka ini memiliki rata-rata 30.00 dan simpangan baku sampel 15.81. Galat bakunya adalah 15.81 dibagi akar kuadrat dari 5, sekitar 2.24, yaitu 7.07. Mengalikan dengan 1.96 menghasilkan margin kesalahan 13.86. Interval kepercayaan 95% adalah 30.00 plus atau minus 13.86, atau sekitar 16.14 hingga 43.86, rentang yang lebar karena sampelnya kecil dan tersebar."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa arti tingkat kepercayaan 95%?",
+        "answer": "Artinya jika Anda mengulangi pengambilan sampel berkali-kali, sekitar 95% interval yang Anda hitung akan berisi rata-rata populasi sebenarnya. Ini tidak berarti ada peluang 95% bahwa interval yang satu ini berisi rata-rata itu, tetapi untuk tujuan praktis ini adalah cara standar untuk menyatakan ketidakpastian suatu perkiraan."
+      },
+      {
+        "question": "Mengapa kepercayaan 99% memberikan margin kesalahan yang lebih besar?",
+        "answer": "Karena nilai-z lebih besar: 2.576 bukannya 1.96. Untuk menjadi lebih percaya diri, Anda harus mengizinkan rentang nilai yang masuk akal yang lebih lebar untuk rata-rata sebenarnya. Tidak ada cara untuk meningkatkan kepercayaan tanpa memperlebar interval, kecuali Anda mengumpulkan lebih banyak data."
+      },
+      {
+        "question": "Bagaimana saya menggunakan margin kesalahan untuk membangun interval kepercayaan?",
+        "answer": "Ambil rata-rata sampel, lalu tambahkan dan kurangkan margin kesalahan. Untuk rata-rata 5.00 dan margin kesalahan 1.48, intervalnya adalah 3.52 hingga 6.48. Rata-rata populasi sebenarnya secara masuk akal berada di mana saja dalam rentang itu."
+      },
+      {
+        "question": "Bagaimana saya bisa mengurangi margin kesalahan?",
+        "answer": "Kumpulkan sampel yang lebih besar. Margin kesalahan turun mengikuti akar kuadrat ukuran sampel, jadi Anda membutuhkan pengamatan empat kali lebih banyak untuk membagi duanya. Menurunkan tingkat kepercayaan juga mengecilkannya, tetapi itu berarti menerima kepastian yang lebih rendah."
+      }
+    ],
+    "tips": [
+      "Pilih kepercayaan 95% kecuali Anda memiliki alasan untuk melakukan sebaliknya, karena ini adalah standar dalam sebagian besar penelitian dan jajak pendapat. Selalu laporkan margin kesalahan di samping hasil sampel apa pun, dan ingatlah bahwa interval yang lebar itu jujur: interval itu memberi tahu Anda bahwa data tidak dapat mendukung klaim yang tepat."
+    ]
+  }
+}

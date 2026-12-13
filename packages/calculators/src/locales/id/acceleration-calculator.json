@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Percepatan",
+  "description": "Hitung percepatan dari perubahan kecepatan selama waktu tertentu, plus jarak yang ditempuh selama percepatan.",
+  "keywords": [
+    "percepatan",
+    "rumus percepatan",
+    "kecepatan waktu",
+    "percepatan seragam"
+  ],
+  "inputs": [
+    {
+      "id": "initialVelocity",
+      "label": "Kecepatan awal"
+    },
+    {
+      "id": "finalVelocity",
+      "label": "Kecepatan akhir"
+    },
+    {
+      "id": "time",
+      "label": "Waktu"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "acceleration",
+      "label": "Percepatan"
+    },
+    {
+      "id": "distance",
+      "label": "Jarak yang ditempuh"
+    }
+  ],
+  "formulaText": "Percepatan = (kecepatan akhir − kecepatan awal) / waktu, dengan kecepatan dalam m/s dan waktu dalam detik.",
+  "howItWorks": "Percepatan mengukur seberapa cepat kecepatan berubah. Mobil yang melaju kencang, bola yang melambat, dan roket yang lepas landas semuanya melibatkan percepatan, dan kalkulator ini menemukannya dari kecepatan awal dan akhir serta waktu yang dibutuhkan.",
+  "content": {
+    "intro": [
+      "Percepatan adalah seberapa cepat kecepatan berubah, dan percepatan membentuk hampir setiap perjalanan. Saat mobil menarik diri dari lampu lalu lintas, saat kereta mengerem memasuki stasiun, atau saat batu jatuh dari tebing, percepatan adalah besaran yang menggambarkan perubahan itu.",
+      "Kalkulator ini menemukan percepatan dari kecepatan awal, kecepatan akhir, dan waktu yang dibutuhkan, dan juga menghitung jarak yang ditempuh saat kecepatan berubah. Masukkan kecepatan dalam meter per detik dan waktu dalam detik."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan kecepatan awal dalam meter per detik, misalnya 0 m/s untuk mobil yang mulai dari keadaan diam.",
+      "Langkah 2: Masukkan kecepatan akhir dalam meter per detik, misalnya 100 m/s.",
+      "Langkah 3: Masukkan waktu dalam detik selama kecepatan berubah, misalnya 10 detik.",
+      "Langkah 4: Baca percepatan dalam meter per detik kuadrat (m/s²). Nilai positif berarti melaju kencang.",
+      "Langkah 5: Periksa jarak yang ditempuh selama percepatan, yang menggunakan kecepatan rata-rata selama waktu itu."
+    ],
+    "formula": [
+      "Percepatan adalah perubahan kecepatan dibagi waktu yang dibutuhkan, ditulis sebagai a = (v − u) / t, di mana u adalah kecepatan awal, v adalah kecepatan akhir, dan t adalah waktu. Satuannya adalah meter per detik kuadrat (m/s²), karena kecepatan dalam m/s dibagi waktu dalam detik.",
+      "Jarak yang ditempuh selama percepatan seragam adalah s = u × t + 0.5 × a × t². Bagian pertama adalah jarak dari kecepatan awal saja, dan bagian kedua menambahkan jarak ekstra yang diperoleh saat kecepatan meningkat. Jika benda mulai dari keadaan diam, bagian pertama adalah nol dan jarak hanya bergantung pada percepatan dan kuadrat waktu."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Dari diam ke 100 m/s dalam 10 detik",
+        "text": "Kendaraan mulai dari keadaan diam pada 0 m/s dan mencapai 100 m/s dalam 10 detik. Mengurangkan 0 dari 100 dan membaginya dengan 10 menghasilkan percepatan 10.00 m/s², kira-kira percepatan jatuh bebas di Bumi. Jaraknya adalah 0 × 10 ditambah 0.5 × 10 × 10 × 10, yaitu 500.00 meter."
+      },
+      {
+        "title": "Contoh 2 — Dari 20 m/s ke 60 m/s dalam 8 detik",
+        "text": "Kereta melaju dari 20 m/s ke 60 m/s dalam 8 detik. Perubahan kecepatannya adalah 40 m/s, dan membaginya dengan 8 menghasilkan percepatan 5.00 m/s². Jaraknya adalah 20 × 8 ditambah 0.5 × 5 × 8 × 8, yaitu 160 ditambah 160, atau 320.00 meter."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu percepatan?",
+        "answer": "Percepatan adalah laju perubahan kecepatan terhadap waktu, diukur dalam meter per detik kuadrat (m/s²). Percepatan positif berarti melaju kencang, percepatan negatif, yang juga disebut perlambatan, berarti melambat, dan percepatan nol berarti kecepatannya konstan."
+      },
+      {
+        "question": "Apakah percepatan sama dengan kecepatan?",
+        "answer": "Tidak. Kecepatan memberi tahu Anda seberapa cepat sesuatu bergerak, sedangkan percepatan memberi tahu Anda seberapa cepat kecepatan itu berubah. Mobil cepat yang melaju stabil pada 100 km/h memiliki percepatan nol, sementara mobil lambat yang menarik diri dari berhenti memiliki percepatan tinggi bahkan pada kecepatan rendah."
+      },
+      {
+        "question": "Berapa percepatan gravitasi?",
+        "answer": "Di dekat permukaan Bumi, gravitasi mempercepat benda jatuh sekitar 9.81 m/s², sering dibulatkan menjadi 10 m/s². Itu berarti benda yang jatuh bertambah kecepatannya sekitar 9.81 m/s setiap detik, mengabaikan hambatan udara. Di Bulan, gravitasi hanya sekitar 1.62 m/s²."
+      },
+      {
+        "question": "Bisakah percepatan bernilai negatif?",
+        "answer": "Ya. Percepatan negatif berarti kecepatan menurun, yang terjadi saat Anda mengerem. Jika mobil melambat dari 30 m/s menjadi 10 m/s dalam 4 detik, percepatannya adalah (10 − 30) / 4, yaitu −5 m/s². Tanda negatif hanya menunjukkan arah perubahan."
+      }
+    ],
+    "tips": [
+      "Jaga semua kecepatan dalam satuan yang sama: meter per detik di sini. Untuk mengubah km/h menjadi m/s, bagilah dengan 3.6. Waktu harus lebih besar dari nol, dan kalkulator mengasumsikan percepatan konstan selama seluruh periode. Untuk percepatan yang berubah, hasilnya adalah percepatan rata-rata."
+    ]
+  }
+}

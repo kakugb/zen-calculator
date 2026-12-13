@@ -1,0 +1,93 @@
+{
+  "title": "Kalkulator Pinjaman Mobil",
+  "description": "Hitung pembayaran pinjaman mobil bulanan Anda, jumlah yang perlu Anda pinjam, dan total bunga yang akan Anda bayar.",
+  "keywords": [
+    "pinjaman mobil",
+    "kredit mobil",
+    "cicilan mobil",
+    "pembiayaan mobil",
+    "cicilan mobil bulanan"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Harga mobil"
+    },
+    {
+      "id": "downPayment",
+      "label": "Uang muka"
+    },
+    {
+      "id": "rate",
+      "label": "Suku bunga tahunan"
+    },
+    {
+      "id": "years",
+      "label": "Jangka waktu pinjaman"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "loanAmount",
+      "label": "Jumlah pinjaman"
+    },
+    {
+      "id": "emi",
+      "label": "Pembayaran bulanan"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Total bunga"
+    }
+  ],
+  "formulaText": "Jumlah pinjaman = harga mobil - uang muka. Pembayaran bulanan = L x r x (1+r)^n / ((1+r)^n - 1), di mana r adalah suku bunga bulanan dan n adalah jumlah bulan.",
+  "howItWorks": "Jumlah pinjaman adalah harga mobil dikurangi uang muka Anda. Pembayaran bulanan kemudian dihitung dengan rumus pinjaman standar, menyebarkan jumlah yang dipinjam dan bunganya secara merata selama jangka waktu pinjaman.",
+  "content": {
+    "intro": [
+      "Pinjaman mobil mengubah pembelian besar menjadi pembayaran bulanan, tetapi biaya sebenarnya lebih dari harga yang tertera di kaca depan. Bunga menambah ribuan selama masa pinjaman, dan besarnya uang muka serta panjangnya jangka waktu sangat mengubah angka bulanan.",
+      "Kalkulator ini menghitung pinjaman mobil Anda dari harga, uang muka, suku bunga, dan jangka waktu. Kalkulator menunjukkan jumlah yang perlu Anda pinjam, pembayaran bulanan Anda, dan total bunga yang akan Anda bayar, sehingga Anda dapat menilai apa yang benar-benar mampu Anda bayar."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan harga penuh mobil, misalnya $30,000.",
+      "Langkah 2: Masukkan uang muka Anda, misalnya $5,000 yang dibayar dari tabungan atau tukar tambah.",
+      "Langkah 3: Ketik suku bunga tahunan yang ditawarkan pemberi pinjaman, misalnya 7%.",
+      "Langkah 4: Tetapkan jangka waktu pinjaman dalam tahun, gunakan 5 tahun untuk pinjaman mobil biasa.",
+      "Langkah 5: Baca jumlah pinjaman, pembayaran bulanan, dan total bunga, lalu coba uang muka yang lebih besar atau jangka waktu yang lebih pendek."
+    ],
+    "formula": [
+      "Jumlah pinjaman adalah harga mobil dikurangi uang muka. Pada mobil $30,000 dengan uang muka $5,000, Anda meminjam $25,000. Pembayaran bulanan menggunakan rumus pinjaman standar: pembayaran = L x r x (1+r)^n / ((1+r)^n - 1), di mana L adalah jumlah pinjaman, r adalah suku bunga bulanan, dan n adalah jumlah pembayaran bulanan.",
+      "Total bunga adalah pembayaran bulanan dikalikan jumlah bulan, dikurangi jumlah pinjaman. Jangka waktu yang lebih panjang menurunkan pembayaran bulanan tetapi menaikkan total bunga, karena Anda membayar bunga selama lebih banyak bulan atas saldo yang turun lebih lambat."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Mobil $30,000 selama 5 tahun",
+        "text": "Anda membeli mobil seharga $30,000 dengan uang muka $5,000, sehingga jumlah pinjamannya adalah $25,000. Dengan bunga tahunan 7% selama 5 tahun, pembayaran bulanannya adalah $495.03. Selama 60 bulan Anda membayar total $29,701.80, sehingga pinjaman itu membebani bunga $4,701.80. Mobil itu benar-benar membebani Anda $34,701.80 setelah bunganya dihitung."
+      },
+      {
+        "title": "Contoh 2 — Mobil $20,000 selama 4 tahun",
+        "text": "Anda membeli mobil seharga $20,000 dengan uang muka $2,000, sehingga jumlah pinjamannya adalah $18,000. Dengan bunga tahunan 5% selama 4 tahun, pembayaran bulanannya adalah $414.53. Selama 48 bulan Anda membayar total $19,897.44, sehingga pinjaman itu membebani bunga $1,897.44. Suku bunga yang lebih rendah dan jangka waktu yang lebih pendek membuat bunganya jauh di bawah contoh pertama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa uang muka yang harus saya bayar untuk mobil?",
+        "answer": "Uang muka 20% adalah target yang bagus, karena menurunkan jumlah yang Anda pinjam, memotong bunga, dan mencegah Anda berutang lebih banyak daripada nilai mobil. Bahkan 10% membantu: setiap dolar uang muka adalah dolar yang tidak Anda bayar bunganya."
+      },
+      {
+        "question": "Apakah jangka waktu pinjaman mobil yang lebih panjang merupakan ide yang bagus?",
+        "answer": "Jangka waktu itu menurunkan pembayaran bulanan, tetapi menaikkan total bunga dan membuat Anda terus membayar mobil yang nilainya menurun. Jangka waktu 5 tahun adalah keseimbangan yang umum. Pinjaman 7 tahun untuk mobil sering kali membebani bunga yang jauh lebih besar dan dapat membuat Anda berutang lebih banyak daripada nilai mobil."
+      },
+      {
+        "question": "Apakah skor kredit saya memengaruhi suku bunga pinjaman mobil?",
+        "answer": "Ya, sangat besar. Pemberi pinjaman menawarkan suku bunga yang lebih rendah kepada peminjam dengan kredit yang kuat, dan perbedaan bahkan 2% mengubah pembayaran bulanan dan total bunga sebesar ratusan atau ribuan. Periksa kredit Anda dan perbaiki kesalahan apa pun sebelum Anda mengajukan."
+      },
+      {
+        "question": "Bisakah saya melunasi pinjaman mobil lebih awal?",
+        "answer": "Dalam kebanyakan kasus, ya, dan pembayaran tambahan apa pun masuk ke pokok, yang memotong bunga. Periksa perjanjian pinjaman untuk denda pelunasan awal terlebih dahulu, karena beberapa pemberi pinjaman masih mengenakannya."
+      }
+    ],
+    "tips": [
+      "Dapatkan penawaran pinjaman dari bank Anda sebelum mengunjungi dealer, sehingga Anda dapat membandingkan suku bunga alih-alih menerima penawaran pertama. Jaga pembayaran bulanan di bawah sekitar 15% dari gaji yang Anda bawa pulang, dan ingat juga biaya operasionalnya: asuransi, bahan bakar, dan perawatan adalah tambahan di atas pinjaman. Jangka waktu yang lebih pendek dan uang muka yang lebih besar adalah dua cara termurah untuk memotong total biaya."
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "title": "Kalkulator Makro",
+  "description": "Bagilah kalori harian Anda menjadi gram protein, karbohidrat, dan lemak dari persentase yang Anda pilih.",
+  "keywords": [
+    "kalkulator makro",
+    "makro",
+    "protein karbohidrat lemak",
+    "pembagian makro"
+  ],
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Kalori harian"
+    },
+    {
+      "id": "proteinPercent",
+      "label": "Protein (%)"
+    },
+    {
+      "id": "carbPercent",
+      "label": "Karbohidrat"
+    },
+    {
+      "id": "fatPercent",
+      "label": "Lemak"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "protein",
+      "label": "Protein (gram)"
+    },
+    {
+      "id": "carbs",
+      "label": "Karbohidrat"
+    },
+    {
+      "id": "fat",
+      "label": "Lemak"
+    }
+  ],
+  "formulaText": "Gram protein = kalori x protein % / 100 / 4. Gram karbohidrat = kalori x karbohidrat % / 100 / 4. Gram lemak = kalori x lemak % / 100 / 9. Protein dan karbohidrat menyediakan 4 kalori per gram; lemak menyediakan 9.",
+  "howItWorks": "Makro adalah tiga nutrisi yang menyediakan energi: protein, karbohidrat, dan lemak. Protein dan karbohidrat masing-masing menyediakan 4 kalori per gram, sedangkan lemak menyediakan 9. Kalkulator ini membagi kalori harian Anda berdasarkan persentase yang Anda pilih dan mengubah setiap bagian menjadi gram, yang merupakan cara label makanan dan rencana makan mengukurnya.",
+  "content": {
+    "intro": [
+      "Kalori memberi tahu Anda berapa banyak energi yang Anda makan, tetapi makro memberi tahu Anda energi itu terbuat dari apa. Protein membangun dan memperbaiki otot, karbohidrat memberi bahan bakar untuk latihan dan aktivitas sehari-hari, dan lemak mendukung hormon dan membantu menyerap vitamin. Dua pola makan dengan kalori yang sama bisa terasa sangat berbeda tergantung pada pembagian antara ketiganya.",
+      "Kalkulator ini mengubah target kalori harian Anda dan persentase yang Anda pilih menjadi gram protein, karbohidrat, dan lemak. Target gram itulah yang benar-benar Anda lacak saat mencatat makanan, sehingga target itu mengubah rencana yang samar menjadi angka harian yang dapat Anda ikuti."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan target kalori harian Anda, misalnya 2000 kalori.",
+      "Langkah 2: Masukkan persentase kalori dari protein, misalnya 30%.",
+      "Langkah 3: Masukkan persentase dari karbohidrat, misalnya 40%.",
+      "Langkah 4: Masukkan persentase dari lemak, misalnya 30%, pastikan ketiga persentase berjumlah 100.",
+      "Langkah 5: Baca gram protein, karbohidrat, dan lemak harian Anda, dan gunakan sebagai target saat merencanakan makanan."
+    ],
+    "formula": [
+      "Konversinya sederhana: protein dan karbohidrat masing-masing menyediakan 4 kalori per gram, dan lemak menyediakan 9 kalori per gram. Pada 2000 kalori dengan 30 persen protein, kalori protein adalah 2000 dikali 30 dibagi 100, yaitu 600 kalori, dan membaginya dengan 4 menghasilkan 150 gram. Langkah yang sama menghasilkan 200 gram karbohidrat dari 40 persen, dan 66.7 gram lemak dari 30 persen.",
+      "Ketiga persentase harus berjumlah 100, karena setiap kalori berasal dari salah satu dari tiga makro. Jika jumlahnya kurang dari 100, kalkulator tetap mengonversi setiap bagian yang Anda masukkan, tetapi gramnya tidak akan mencakup semua kalori Anda, jadi periksa totalnya sebelum menggunakan hasilnya."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 2000 kalori pada 30/40/30",
+        "text": "Target Anda adalah 2000 kalori dengan 30% protein, 40% karbohidrat, dan 30% lemak. Protein adalah 2000 dikali 30 dibagi 100 dibagi 4, yaitu 150.0 gram. Karbohidrat adalah 2000 dikali 40 dibagi 100 dibagi 4, yaitu 200.0 gram. Lemak adalah 2000 dikali 30 dibagi 100 dibagi 9, yaitu 66.7 gram."
+      },
+      {
+        "title": "Contoh 2 — 1800 kalori pada 30/50/20",
+        "text": "Target Anda adalah 1800 kalori dengan 30% protein, 50% karbohidrat, dan 20% lemak. Protein adalah 1800 dikali 30 dibagi 100 dibagi 4, yaitu 135.0 gram. Karbohidrat adalah 1800 dikali 50 dibagi 100 dibagi 4, yaitu 225.0 gram. Lemak adalah 1800 dikali 20 dibagi 100 dibagi 9, yaitu 40.0 gram. Pembagian karbohidrat yang lebih tinggi ini cocok untuk latihan daya tahan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa persentasenya harus berjumlah 100?",
+        "answer": "Karena setiap kalori yang Anda makan berasal dari protein, karbohidrat, atau lemak, ketiga bagian itu harus mencakup semua kalori Anda. Jika jumlahnya kurang dari 100, beberapa kalori tidak terhitung; jika jumlahnya lebih dari 100, targetnya melebihi target kalori Anda. Sesuaikan angkanya sampai berjumlah tepat 100 sebelum menggunakan target gram."
+      },
+      {
+        "question": "Berapa pembagian makro yang bagus?",
+        "answer": "Titik awal yang umum adalah 30% protein, 40% karbohidrat, dan 30% lemak. Orang yang membangun otot sering menaikkan protein menjadi 30 atau 35%, sementara atlet daya tahan dapat menaikkan karbohidrat menjadi 50% atau lebih. Pembagian terbaik bergantung pada tujuan, latihan, dan apa yang dapat Anda pertahankan, jadi perlakukan pembagian pertama sebagai titik awal dan sesuaikan setelah beberapa minggu."
+      },
+      {
+        "question": "Berapa banyak protein yang saya butuhkan per hari?",
+        "answer": "Sebagian besar orang dewasa yang aktif merasa baik dengan 1.6 hingga 2.2 gram protein per kilogram berat badan per hari. Untuk orang 70 kg, itu kira-kira 112 hingga 154 gram. Lebih banyak protein membantu mempertahankan otot selama penurunan berat badan, tetapi di atas sekitar 2.2 gram per kilogram, manfaat tambahannya kecil bagi kebanyakan orang."
+      },
+      {
+        "question": "Haruskah saya melacak makro atau hanya kalori?",
+        "answer": "Kalori menentukan apakah Anda menambah atau menurunkan berat badan, sementara makro menentukan bagaimana perasaan Anda dan berapa banyak otot yang Anda pertahankan. Melacak kalori saja sudah cukup untuk penurunan berat badan yang sederhana, tetapi melacak makro membantu jika Anda berlatih keras, ingin mempertahankan otot sambil kehilangan lemak, atau terus merasa lapar dengan pembagian Anda saat ini. Coba lacak keduanya selama beberapa minggu, lalu pertahankan kebiasaan mana pun yang dapat Anda jalani."
+      }
+    ],
+    "tips": [
+      "Capai target protein Anda terlebih dahulu, karena ini adalah makro yang paling sering kurang dimakan orang, dan sebarkan ke seluruh makanan Anda daripada memakannya sekaligus saat makan malam. Gunakan aplikasi pelacak makanan selama dua minggu pertama untuk mempelajari seperti apa target gram Anda dalam bentuk makanan nyata. Sesuaikan satu makro dalam satu waktu dan beri setiap perubahan dua atau tiga minggu sebelum menilainya."
+    ]
+  }
+}

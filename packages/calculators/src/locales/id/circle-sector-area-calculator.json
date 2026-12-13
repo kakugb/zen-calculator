@@ -1,0 +1,81 @@
+{
+  "title": "Kalkulator Luas Juring Lingkaran",
+  "description": "Hitung luas dan panjang busur juring lingkaran dari jari-jari dan sudut pusatnya dalam derajat.",
+  "keywords": [
+    "luas juring lingkaran",
+    "luas juring",
+    "panjang busur",
+    "juring lingkaran",
+    "luas potongan pizza"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Jari-jari"
+    },
+    {
+      "id": "angle",
+      "label": "Sudut pusat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas juring"
+    },
+    {
+      "id": "arcLength",
+      "label": "Panjang busur"
+    }
+  ],
+  "formulaText": "A = (sudut / 360) x pi x r^2 dan L = (sudut / 360) x 2 x pi x r, di mana sudut dalam derajat.",
+  "howItWorks": "Juring adalah pecahan dari lingkaran penuh, sama dengan sudut pusatnya dibagi 360. Pecahan yang sama dari luas lingkaran adalah luas juring, dan pecahan yang sama dari kelilingnya adalah panjang busur.",
+  "content": {
+    "intro": [
+      "Juring adalah potongan lingkaran, bentuk potongan pizza, kipas, atau area yang disiram sprinkler saat menyapu melalui suatu sudut. Mencari luas juring dan panjang tepi lengkungnya adalah tugas geometri sehari-hari dalam memasak, berkebun, konstruksi, dan desain, dan hanya membutuhkan dua pengukuran: jari-jari dan sudut pusat.",
+      "Kalkulator ini menghitung luas juring dan panjang busurnya dari jari-jari dan sudut dalam derajat. Kalkulator ini memperlakukan juring sebagai pecahan dari seluruh lingkaran, sehingga hasilnya tepat untuk sudut apa pun dari potongan tipis hingga 360 derajat penuh."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan jari-jari lingkaran, jarak dari pusat ke tepi.",
+      "Langkah 2: Masukkan sudut pusat dalam derajat, antara 0 dan 360.",
+      "Langkah 3: Periksa bahwa sudut dalam derajat, bukan radian, sebelum Anda melanjutkan.",
+      "Langkah 4: Baca luas juring dan panjang busur secara instan.",
+      "Langkah 5: Jika Anda membutuhkan keliling penuh potongan itu, tambahkan dua kali jari-jari ke panjang busur."
+    ],
+    "formula": [
+      "Luas juring lingkaran adalah A = (sudut / 360) x pi x r kuadrat, di mana r adalah jari-jari dan sudut diukur dalam derajat. Panjang busur adalah L = (sudut / 360) x 2 x pi x r. Kedua rumus dimulai dari seluruh lingkaran dan mengambil pecahan yang sama darinya: sudut dibagi 360, yaitu pecahan putaran penuh yang dicakup juring.",
+      "Lingkaran penuh memiliki luas pi x r kuadrat dan keliling 2 x pi x r. Juring yang mencakup seperempat lingkaran, 90 derajat, memiliki seperempat dari luas itu dan seperempat dari keliling itu sebagai busurnya. Karena kedua hasil menggunakan pecahan yang sama, sudut harus dalam derajat; jika sudut Anda dalam radian, ubah terlebih dahulu dengan mengalikan 180 / pi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Potongan pizza seperempat",
+        "text": "Sepotong pizza adalah juring lingkaran dengan jari-jari 6 inci dan sudut pusat 90 derajat. Juring itu adalah seperempat dari seluruh lingkaran, karena 90 / 360 = 0.25. Luasnya adalah 0.25 x pi x 6 kuadrat = 0.25 x 3.14159 x 36 = 28.27 inci persegi. Kulit yang melengkung, busurnya, adalah 0.25 x 2 x pi x 6 = 9.42 inci panjangnya. Seperempat pizza 12 inci adalah potongan yang besar."
+      },
+      {
+        "title": "Contoh 2 — Juring sprinkler",
+        "text": "Sprinkler taman menyiram juring dengan jari-jari 10 meter dan sudut 120 derajat. Juring itu adalah sepertiga dari lingkaran penuh, karena 120 / 360 = 0.3333. Area yang disiram adalah 0.3333 x pi x 10 kuadrat = 0.3333 x 3.14159 x 100 = 104.72 meter persegi. Busur di tepi luar area yang disiram adalah 0.3333 x 2 x pi x 10 = 20.94 meter panjangnya. Mengetahui luasnya membantu Anda menghitung berapa banyak air yang diterima rumput."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu juring lingkaran?",
+        "answer": "Juring adalah potongan lingkaran, seperti sepotong pizza: dua jari-jari lurus dari pusat ke tepi, ditambah busur lengkung yang menghubungkannya. Sudut pusat adalah sudut antara kedua jari-jari di pusat lingkaran, diukur dalam derajat."
+      },
+      {
+        "question": "Mengapa Anda membagi sudut dengan 360?",
+        "answer": "Luas juring adalah pecahan yang sama dari luas seluruh lingkaran sebagaimana sudut adalah pecahan dari 360 derajat. Juring 90 derajat adalah seperempat lingkaran, juring 180 derajat adalah setengah, dan juring 360 derajat adalah seluruh lingkaran."
+      },
+      {
+        "question": "Bisakah ini menghitung setengah lingkaran?",
+        "answer": "Ya. Setengah lingkaran adalah juring dengan sudut pusat 180 derajat. Masukkan 180 sebagai sudut dan kalkulator memberikan setengah luas lingkaran penuh dan setengah keliling sebagai panjang busur."
+      },
+      {
+        "question": "Apakah panjang busur sama dengan keliling juring?",
+        "answer": "Panjang busur adalah pecahan keliling yang dimiliki juring, sedangkan keliling juring juga mencakup kedua jari-jari lurus. Untuk potongan pizza di atas, busurnya adalah 9.42 inci, tetapi keliling penuh potongan itu adalah 9.42 + 6 + 6 = 21.42 inci."
+      }
+    ],
+    "tips": [
+      "Pastikan sudut dalam derajat: 90 derajat adalah seperempat lingkaran, 180 adalah setengah, dan 360 adalah seluruh lingkaran. Jika sudut Anda dalam radian, kalikan dengan 57.2958 untuk mengubahnya menjadi derajat terlebih dahulu. Panjang busur hanyalah bagian lengkung dari tepi; kedua jari-jari lurus tidak termasuk, jadi tambahkan keduanya jika Anda membutuhkan total jarak di sekeliling potongan. Sebagai pemeriksaan, juring 360 derajat harus memberikan tepat luas dan keliling lingkaran penuh."
+    ]
+  }
+}

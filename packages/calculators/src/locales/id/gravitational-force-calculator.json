@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Gaya Gravitasi",
+  "description": "Hitung gaya gravitasi antara dua massa menggunakan hukum gravitasi universal Newton.",
+  "keywords": [
+    "gaya gravitasi",
+    "gravitasi newton",
+    "kalkulator gravitasi",
+    "gravitasi universal"
+  ],
+  "inputs": [
+    {
+      "id": "mass1",
+      "label": "Massa pertama"
+    },
+    {
+      "id": "mass2",
+      "label": "Massa kedua"
+    },
+    {
+      "id": "distance",
+      "label": "Jarak antar pusat"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "force",
+      "label": "Gaya gravitasi"
+    },
+    {
+      "id": "forceMicroN",
+      "label": "Gaya dalam mikronewton"
+    }
+  ],
+  "formulaText": "F = G × m₁ × m₂ / r², di mana G adalah 6.674 × 10⁻¹¹ N·m²/kg² dan r adalah jarak antara kedua massa.",
+  "howItWorks": "Setiap massa menarik setiap massa lain, dari apel yang jatuh ke Bumi hingga planet yang mengorbit Matahari. Hukum gravitasi Newton memberikan ukuran tepat tarikan itu dari kedua massa dan jarak di antara keduanya.",
+  "content": {
+    "intro": [
+      "Gravitasi adalah gaya fundamental yang paling lemah, namun gaya ini membentuk alam semesta. Gravitasi menahan Anda ke tanah, menjaga Bulan tetap mengorbit Bumi, dan mengikat galaksi-galaksi bersama melintasi miliaran tahun cahaya. Isaac Newton pertama kali menggambarkannya sebagai tarikan universal antara semua massa.",
+      "Kalkulator ini menerapkan hukum gravitasi universal Newton pada dua massa apa pun. Masukkan kedua massa dalam kilogram dan jarak antara pusatnya dalam meter, dan kalkulator akan menghasilkan gaya tarik dalam newton, ditambah gaya yang sama dalam mikronewton agar lebih mudah dibaca saat nilainya kecil."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan massa pertama dalam kilogram, misalnya 1,000 kg.",
+      "Langkah 2: Masukkan massa kedua dalam kilogram, misalnya 1,000 kg.",
+      "Langkah 3: Masukkan jarak antara pusat kedua massa dalam meter, misalnya 10 m.",
+      "Langkah 4: Baca gaya gravitasi dalam newton. Untuk benda sehari-hari, nilainya akan sangat kecil.",
+      "Langkah 5: Gunakan hasil mikronewton untuk membandingkan gaya-gaya kecil, karena 1 N sama dengan 1,000,000 µN."
+    ],
+    "formula": [
+      "Hukum gravitasi universal Newton adalah F = G × m₁ × m₂ / r². Di sini m₁ dan m₂ adalah kedua massa, r adalah jarak antara pusatnya, dan G adalah konstanta gravitasi, 6.674 × 10⁻¹¹ N·m²/kg². Gaya bertambah seiring massa dan berkurang seiring kuadrat jarak.",
+      "Karena G sangat kecil, tarikan antara benda-benda biasa hampir tidak terlihat: dua massa 1,000 kg yang berjarak 10 m saling menarik dengan kurang dari satu mikronewton. Namun saat satu massa adalah planet, rumus yang sama menghasilkan berat yang kita rasakan setiap hari, dan menggandakan jarak memotong gaya menjadi seperempat nilainya."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Dua massa 1,000 kg berjarak 10 m",
+        "text": "Dua massa masing-masing 1,000 kg berada 10 m terpisah. Gayanya adalah 6.674 × 10⁻¹¹ × 1,000 × 1,000 dibagi 10 × 10, yaitu 0.0000006674 N. Dalam mikronewton itu adalah 0.67 µN, terlalu lemah untuk dirasakan. Ini menunjukkan mengapa gravitasi antara benda sehari-hari tidak diperhatikan."
+      },
+      {
+        "title": "Contoh 2 — Massa 100 kg dan 50 kg berjarak 2 m",
+        "text": "Massa 100 kg dan massa 50 kg berjarak 2 m. Gayanya adalah 6.674 × 10⁻¹¹ × 100 × 50 dibagi 2 × 2, yaitu 0.0000000834 N. Diubah ke mikronewton, itu adalah 0.08 µN. Bahkan pada jarak pendek ini, tarikannya hanya sebagian kecil dari satu mikronewton."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa hukum gravitasi universal Newton?",
+        "answer": "Hukum ini menyatakan bahwa setiap massa menarik setiap massa lain dengan gaya yang sebanding dengan hasil kali massa-massa itu dan berbanding terbalik dengan kuadrat jarak di antara keduanya. Rumusnya adalah F = G × m₁ × m₂ / r², di mana G adalah konstanta gravitasi, 6.674 × 10⁻¹¹ N·m²/kg²."
+      },
+      {
+        "question": "Mengapa gravitasi sangat lemah antara benda sehari-hari?",
+        "answer": "Konstanta gravitasi G sangat kecil, sekitar 6.674 × 10⁻¹¹, sehingga gaya hanya menjadi terlihat saat setidaknya satu massa sangat besar, seperti planet. Antara dua orang atau dua mobil, tarikannya jutaan kali lebih lemah daripada gesekan atau hambatan udara, sehingga tidak pernah terasa."
+      },
+      {
+        "question": "Apa yang terjadi pada gravitasi jika jaraknya menjadi dua kali lipat?",
+        "answer": "Gaya turun menjadi seperempat dari nilai aslinya, karena gravitasi mengikuti hukum kuadrat terbalik: gaya bergantung pada 1 / r². Menggandakan jarak mengalikan penyebut dengan empat. Melipatgandakan jarak menjadi tiga kali lipat akan memotong gaya menjadi seper sembilan."
+      },
+      {
+        "question": "Apakah gravitasi sama di semua tempat di Bumi?",
+        "answer": "Hampir, tetapi tidak persis sama. Gravitasi sekitar 9.81 m/s² rata-rata, sedikit lebih kuat di kutub dan sedikit lebih lemah di khatulistiwa, karena Bumi menggembung di khatulistiwa dan berputar. Gravitasi juga melemah seiring ketinggian, karena Anda semakin jauh dari pusat Bumi."
+      }
+    ],
+    "tips": [
+      "Selalu gunakan jarak antara pusat massa, bukan antara permukaannya. Untuk seseorang yang berdiri di Bumi, jarak itu adalah jari-jari Bumi, sekitar 6,371 km, itulah sebabnya rumus yang sama menghasilkan berat Anda. Gunakan kilogram dan meter agar hasilnya langsung keluar dalam newton."
+    ]
+  }
+}

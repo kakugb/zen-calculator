@@ -1,0 +1,81 @@
+{
+  "title": "Kalkulator Jumlah",
+  "description": "Jumlahkan daftar angka apa pun secara instan dan lihat jumlah data dan rata-ratanya di samping total.",
+  "keywords": [
+    "kalkulator jumlah",
+    "tambah angka",
+    "jumlah angka",
+    "kalkulator total"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Angka (dipisahkan koma)",
+      "placeholder": "Contoh: 2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "sumValue",
+      "label": "Jumlah"
+    },
+    {
+      "id": "count",
+      "label": "Jumlah data"
+    },
+    {
+      "id": "mean",
+      "label": "Rata-rata"
+    }
+  ],
+  "formulaText": "Jumlah = x1 + x2 + ... + xn. Rata-rata = jumlah / jumlah data.",
+  "howItWorks": "Jumlah adalah total semua angka yang Anda masukkan. Kalkulator juga menghitung berapa banyak nilai yang ada dan membagi jumlah dengan jumlah itu untuk menghasilkan rata-rata.",
+  "content": {
+    "intro": [
+      "Menjumlahkan daftar angka yang panjang dengan tangan itu lambat dan rawan kesalahan, terutama saat daftar memiliki desimal atau puluhan entri. Satu angka yang terlewat atau satu kesalahan membawa mengubah total, dan memeriksa pekerjaan berarti menjumlahkan semuanya dari awal lagi.",
+      "Kalkulator ini menjumlahkan daftar angka apa pun secara instan. Ketik nilai-nilai yang dipisahkan koma dan kalkulator menunjukkan jumlahnya, berapa banyak angka yang Anda masukkan, dan rata-rata daftar. Kalkulator ini berguna untuk menjumlahkan pengeluaran, skor, pengukuran, atau kumpulan angka apa pun di mana totalnya penting."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan angka-angka Anda dipisahkan koma, misalnya 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Langkah 2: Periksa jumlahnya untuk memastikan tidak ada angka yang terlewat.",
+      "Langkah 3: Baca jumlahnya, yaitu total semua nilai.",
+      "Langkah 4: Gunakan rata-rata di sampingnya jika Anda juga membutuhkan nilai rata-rata.",
+      "Langkah 5: Tempel daftar yang lebih panjang dari spreadsheet, dengan tetap menjaga koma, untuk menjumlahkannya dalam satu langkah."
+    ],
+    "formula": [
+      "Jumlah ditemukan dengan menjumlahkan setiap angka: jumlah = x1 + x2 + ... + xn. Penjumlahan bersifat komutatif, jadi urutan angka tidak mengubah hasilnya, dan mengelompokkannya secara berbeda juga tidak mengubahnya. Itu memudahkan memeriksa total dengan menjumlahkan angka dalam urutan yang berbeda.",
+      "Rata-rata adalah jumlah dibagi jumlah data, jadi satu total memberi Anda rata-rata secara gratis. Jika angkanya semua positif, jumlahnya lebih besar daripada nilai tunggal mana pun; jika sebagian negatif, angka itu membatalkan sebagian yang positif. Jumlah data penting karena nilai yang hilang mengubah jumlah dan rata-rata."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "Tambahkan 2 + 4 + 4 + 4 + 5 + 5 + 7 + 9 untuk mendapatkan jumlah 40.00. Ada 8 angka, jadi rata-ratanya adalah 40 dibagi 8, yaitu 5.00. Menambahkan angka dalam urutan terbalik menghasilkan total yang sama 40, yang merupakan cara cepat untuk memeriksa hasil."
+      },
+      {
+        "title": "Contoh 2 — 12, 18, 25, 30, 45",
+        "text": "Tambahkan 12 + 18 + 25 + 30 + 45 untuk mendapatkan jumlah 130.00. Ada 5 angka, jadi rata-ratanya adalah 130 dibagi 5, yaitu 26.00. Jika ini adalah lima pengeluaran harian dalam dolar, total pengeluarannya adalah $130.00 dan rata-rata per hari adalah $26.00."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bisakah saya menambahkan angka desimal?",
+        "answer": "Ya. Masukkan desimal dengan titik, seperti 2.5, 3.75, 1.25, dan jumlahnya dihitung secara tepat. Hasilnya ditampilkan hingga dua tempat desimal, jadi 2.5 + 3.75 + 1.25 menghasilkan 7.50."
+      },
+      {
+        "question": "Bisakah saya menambahkan angka negatif?",
+        "answer": "Ya, angka negatif dikurangkan dari total. Misalnya, 10, -3, 5 berjumlah 12.00, karena -3 membatalkan sebagian nilai positif. Ini berguna untuk menjumlahkan keuntungan dan kerugian bersama-sama."
+      },
+      {
+        "question": "Apakah urutan angka penting?",
+        "answer": "Tidak. Penjumlahan bersifat komutatif, jadi urutan apa pun menghasilkan jumlah yang sama dan rata-rata yang sama. Masukkan angka dalam urutan apa pun yang paling mudah, dipisahkan koma."
+      },
+      {
+        "question": "Berapa daftar terbesar yang bisa saya jumlahkan?",
+        "answer": "Tidak ada batas praktis untuk penggunaan sehari-hari: daftar ratusan angka dijumlahkan secara instan. Untuk daftar yang sangat panjang, tempelkan dari spreadsheet dengan koma di antara nilai-nilai, dan periksa jumlahnya untuk memastikan tidak ada yang terlewat."
+      }
+    ],
+    "tips": [
+      "Selalu periksa jumlahnya sebelum mempercayai total, karena angka yang hilang adalah kesalahan penjumlahan yang paling umum. Saat menjumlahkan uang, pertahankan dua tempat desimal sepanjang waktu agar sen tidak pernah hilang, dan tambahkan angka dalam urutan yang berbeda untuk memeriksa ulang total yang penting."
+    ]
+  }
+}

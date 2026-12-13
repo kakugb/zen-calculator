@@ -1,0 +1,106 @@
+{
+  "title": "Kalkulator Kalori yang Terbakar",
+  "description": "Perkirakan berapa banyak kalori yang Anda bakar selama berolahraga dari aktivitas, berat badan, dan durasi latihan Anda.",
+  "keywords": [
+    "kalori yang terbakar",
+    "kalori olahraga",
+    "kalori MET",
+    "kalori latihan"
+  ],
+  "inputs": [
+    {
+      "id": "activity",
+      "label": "Aktivitas",
+      "options": [
+        {
+          "value": 3.5,
+          "label": "Berjalan"
+        },
+        {
+          "value": 8,
+          "label": "Berlari"
+        },
+        {
+          "value": 7.5,
+          "label": "Bersepeda"
+        },
+        {
+          "value": 6,
+          "label": "Berenang"
+        },
+        {
+          "value": 5,
+          "label": "Angkat beban"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Berat badan"
+    },
+    {
+      "id": "minutes",
+      "label": "Durasi"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "calories",
+      "label": "Kalori yang terbakar"
+    },
+    {
+      "id": "perHour",
+      "label": "Kalori yang terbakar per jam"
+    }
+  ],
+  "formulaText": "Kalori yang terbakar = nilai MET aktivitas x berat badan dalam kg x durasi dalam jam.",
+  "howItWorks": "Setiap aktivitas memiliki nilai MET, ukuran seberapa banyak energi yang digunakan dibandingkan dengan istirahat. Berjalan sekitar 3.5 MET, berlari sekitar 8 MET. Kalikan nilai MET dengan berat badan dan waktu yang dihabiskan, dan Anda mendapatkan kalori yang terbakar.",
+  "content": {
+    "intro": [
+      "Mengetahui berapa banyak kalori yang Anda bakar selama berolahraga membantu Anda merencanakan penurunan berat badan, menyeimbangkan asupan makanan, dan menetapkan tujuan latihan yang realistis. Lari 30 menit membakar jauh lebih banyak daripada jalan 30 menit, dan orang yang lebih berat membakar lebih banyak daripada orang yang lebih ringan yang melakukan aktivitas yang sama, karena menggerakkan tubuh yang lebih berat membutuhkan lebih banyak energi.",
+      "Kalkulator ini memperkirakan kalori yang Anda bakar dari aktivitas yang Anda pilih, berat badan Anda, dan berapa lama Anda berolahraga. Kalkulator ini menggunakan nilai MET, ukuran standar intensitas olahraga yang digunakan oleh ilmuwan olahraga, sehingga perkiraannya didasarkan pada metode yang sama yang digunakan para peneliti."
+    ],
+    "howToUse": [
+      "Langkah 1: Pilih aktivitas Anda dari daftar, seperti berlari, bersepeda, berenang, berjalan, atau angkat beban.",
+      "Langkah 2: Masukkan berat badan Anda dalam kilogram.",
+      "Langkah 3: Masukkan berapa menit Anda berolahraga.",
+      "Langkah 4: Baca total kalori yang terbakar dan kalori yang akan Anda bakar per jam dengan kecepatan itu.",
+      "Langkah 5: Bandingkan aktivitas untuk melihat latihan mana yang memberikan pembakaran terbaik untuk waktu yang Anda miliki."
+    ],
+    "formula": [
+      "Rumusnya adalah kalori yang terbakar sama dengan nilai MET aktivitas dikalikan berat badan dalam kilogram dikalikan durasi dalam jam. MET 1 berarti istirahat, jadi berlari pada 8 MET menggunakan sekitar delapan kali energi duduk diam. Hasilnya adalah perkiraan, karena pembakaran sebenarnya juga bergantung pada kebugaran, kecepatan, dan medan.",
+      "Sebagai contoh, berlari pada 8 MET selama 30 menit dengan berat 70 kg menghasilkan 8 dikali 70 dikali 0.5 jam, yaitu 280 kalori. Berjalan 30 menit yang sama pada 3.5 MET untuk orang 80 kg menghasilkan 3.5 dikali 80 dikali 1 jam, yaitu 280 kalori untuk satu jam penuh. Durasi dan intensitas sama-sama penting."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Berlari selama 30 menit dengan berat 70 kg",
+        "text": "Anda berbobot 70 kg dan berlari selama 30 menit. Berlari memiliki nilai MET 8, jadi kalori yang terbakar adalah 8 dikali 70 dikali 0.5 jam, yaitu 280 kalori. Laju pembakaran Anda adalah 560 kalori per jam dengan kecepatan itu, jadi menggandakan lari menjadi satu jam penuh akan membakar sekitar 560 kalori."
+      },
+      {
+        "title": "Contoh 2 — Berjalan selama 60 menit dengan berat 80 kg",
+        "text": "Anda berbobot 80 kg dan berjalan selama 60 menit. Berjalan memiliki nilai MET 3.5, jadi kalori yang terbakar adalah 3.5 dikali 80 dikali 1 jam, yaitu 280 kalori. Laju pembakaran Anda adalah 280 kalori per jam, setengah dari laju berlari, itulah sebabnya berjalan membutuhkan waktu dua kali lebih lama untuk membakar energi yang sama."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu nilai MET?",
+        "answer": "MET, atau metabolic equivalent, mengukur berapa banyak energi yang digunakan suatu aktivitas dibandingkan dengan duduk diam saat istirahat. Istirahat adalah 1 MET, berjalan sekitar 3.5 MET, dan berlari sekitar 8 MET. Semakin tinggi nilai MET, semakin banyak kalori yang Anda bakar per menit pada berat badan yang sama."
+      },
+      {
+        "question": "Mengapa orang yang lebih berat membakar lebih banyak kalori?",
+        "answer": "Menggerakkan tubuh yang lebih berat membutuhkan lebih banyak energi, jadi aktivitas yang sama dengan kecepatan yang sama membakar lebih banyak kalori bagi orang yang lebih berat. Itulah sebabnya rumus mengalikan nilai MET dengan berat badan. Itu juga berarti bahwa saat Anda menurunkan berat badan, latihan yang sama membakar kalori sedikit lebih sedikit, sehingga Anda mungkin perlu berolahraga lebih lama untuk mempertahankan pembakaran yang sama."
+      },
+      {
+        "question": "Seberapa akurat perkiraan ini?",
+        "answer": "Ini adalah perkiraan yang bagus, biasanya dalam kisaran sekitar 10 hingga 20 persen dari nilai sebenarnya. Pembakaran kalori yang sebenarnya juga bergantung pada kebugaran, kecepatan, medan, dan komposisi tubuh Anda. Jam kebugaran yang mengukur detak jantung dapat memberikan perkiraan yang lebih personal, tetapi metode MET adalah standar yang digunakan dalam penelitian."
+      },
+      {
+        "question": "Apakah ini termasuk kalori yang akan saya bakar juga?",
+        "answer": "Ya, totalnya termasuk kalori yang akan dibakar tubuh Anda saat istirahat selama waktu itu. Pembakaran ekstra dari olahraga itu sendiri sedikit lebih sedikit daripada total yang ditampilkan. Untuk sebagian besar keperluan perencanaan, seperti penurunan berat badan, angka total adalah angka yang berguna, karena itulah biaya energi penuh dari periode itu."
+      }
+    ],
+    "tips": [
+      "Gabungkan olahraga dengan makan yang bijaksana untuk menurunkan berat badan, karena jauh lebih mudah melewatkan 300 kalori makanan daripada membakar 300 kalori dengan berlari. Campurkan sesi intensitas yang lebih tinggi dengan berjalan dan latihan kekuatan, dan tingkatkan durasi secara bertahap untuk menghindari cedera. Lacak latihan Anda selama beberapa minggu dan Anda akan segera mengetahui aktivitas mana yang memberikan hasil terbaik untuk waktu Anda."
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Panjang Gelombang",
+  "description": "Hitung panjang gelombang suatu gelombang dari kecepatan dan frekuensinya, plus periode gelombang.",
+  "keywords": [
+    "panjang gelombang",
+    "kecepatan gelombang frekuensi",
+    "rumus panjang gelombang",
+    "periode gelombang"
+  ],
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Kecepatan gelombang"
+    },
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "wavelength",
+      "label": "Panjang gelombang"
+    },
+    {
+      "id": "period",
+      "label": "Periode"
+    }
+  ],
+  "formulaText": "Panjang gelombang = kecepatan gelombang / frekuensi, di mana kecepatan dalam m/s dan frekuensi dalam hertz.",
+  "howItWorks": "Setiap gelombang memiliki kecepatan, frekuensi, dan panjang gelombang, dan ketiganya saling terkait: gelombang yang lebih cepat atau frekuensi yang lebih rendah meregangkan panjang gelombang, sementara frekuensi yang lebih tinggi mengemas lebih banyak gelombang ke dalam jarak yang sama.",
+  "content": {
+    "intro": [
+      "Panjang gelombang adalah jarak antara satu puncak gelombang dan puncak berikutnya, dan panjang gelombang menentukan sebagian besar cara gelombang berperilaku. Stasiun radio, nada musik, warna cahaya, dan pemindaian ultrasound semuanya digambarkan berdasarkan panjang gelombangnya, meskipun gelombangnya bergerak dengan kecepatan yang sangat berbeda.",
+      "Kalkulator ini menemukan panjang gelombang dari kecepatan gelombang dan frekuensi. Masukkan kecepatan dalam meter per detik dan frekuensi dalam hertz, dan kalkulator akan menghasilkan panjang gelombang dalam meter, beserta periodenya, yaitu waktu untuk satu siklus gelombang lengkap."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan kecepatan gelombang dalam meter per detik. Suara di udara bergerak sekitar 340 m/s, sedangkan cahaya bergerak sekitar 300,000,000 m/s.",
+      "Langkah 2: Masukkan frekuensi dalam hertz, misalnya 440 Hz untuk nada A di atas C tengah.",
+      "Langkah 3: Baca panjang gelombang dalam meter. Frekuensi yang lebih rendah menghasilkan panjang gelombang yang lebih panjang pada kecepatan yang sama.",
+      "Langkah 4: Periksa periodenya, waktu dalam detik untuk satu gelombang penuh melewati suatu titik.",
+      "Langkah 5: Coba medium yang berbeda, seperti suara dalam air sekitar 1,500 m/s, untuk melihat bagaimana panjang gelombang berubah."
+    ],
+    "formula": [
+      "Persamaan gelombang adalah v = f × λ, di mana v adalah kecepatan gelombang, f adalah frekuensi, dan λ (lambda) adalah panjang gelombang. Menyusunnya kembali menghasilkan λ = v / f: panjang gelombang sama dengan kecepatan dibagi frekuensi. Periode T adalah kebalikan dari frekuensi, T = 1 / f, dan mengukur waktu untuk satu siklus lengkap.",
+      "Karena kecepatan tetap dalam medium tertentu, frekuensi dan panjang gelombang berbanding terbalik: menggandakan frekuensi akan membagi dua panjang gelombang. Inilah sebabnya peluit bernada tinggi memiliki panjang gelombang yang jauh lebih pendek daripada nada bass yang dalam, meskipun keduanya bergerak melalui udara dengan kecepatan yang sama."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Gelombang suara 440 Hz di udara",
+        "text": "Suara bergerak dengan kecepatan 340 m/s di udara, dan nada A di atas C tengah memiliki frekuensi 440 Hz. Membagi 340 dengan 440 menghasilkan panjang gelombang 0.77 m, jadi setiap gelombang panjangnya sekitar 77 sentimeter. Periodenya adalah 1 dibagi 440, yaitu 0.0023 detik, yang berarti 440 gelombang lewat setiap detik."
+      },
+      {
+        "title": "Contoh 2 — Gelombang suara 500 Hz di air",
+        "text": "Di dalam air, suara bergerak jauh lebih cepat, sekitar 1,500 m/s. Untuk frekuensi 500 Hz, membagi 1,500 dengan 500 menghasilkan panjang gelombang 3.00 m, hampir empat kali lebih panjang daripada nada serupa di udara. Periodenya adalah 1 dibagi 500, yaitu 0.0020 detik."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu panjang gelombang?",
+        "answer": "Panjang gelombang adalah jarak antara dua titik yang cocok pada gelombang yang berurutan, seperti puncak ke puncak atau lembah ke lembah. Panjang gelombang biasanya ditulis dengan huruf Yunani lambda (λ) dan diukur dalam meter. Panjang gelombang yang panjang dimiliki oleh gelombang berfrekuensi rendah seperti nada bass dan gelombang radio."
+      },
+      {
+        "question": "Apa perbedaan antara frekuensi dan panjang gelombang?",
+        "answer": "Frekuensi menghitung berapa banyak siklus gelombang yang melewati suatu titik setiap detik, diukur dalam hertz, sedangkan panjang gelombang mengukur panjang satu siklus dalam meter. Untuk kecepatan gelombang yang tetap, keduanya berbanding terbalik: frekuensi yang lebih tinggi berarti panjang gelombang yang lebih pendek, dan frekuensi yang lebih rendah berarti panjang gelombang yang lebih panjang."
+      },
+      {
+        "question": "Apakah panjang gelombang berubah saat gelombang memasuki medium baru?",
+        "answer": "Ya. Frekuensinya tetap sama, tetapi kecepatannya berubah di medium baru, sehingga panjang gelombangnya berubah agar sesuai. Suara yang memasuki air bertambah cepat dan panjang gelombangnya bertambah, sementara cahaya yang memasuki kaca melambat dan panjang gelombangnya menyusut."
+      },
+      {
+        "question": "Berapa panjang gelombang cahaya tampak?",
+        "answer": "Cahaya tampak memiliki panjang gelombang dari sekitar 380 nanometer untuk ungu hingga sekitar 750 nanometer untuk merah. Itu jauh lebih pendek daripada gelombang suara, itulah sebabnya gelombang cahaya dapat mengungkapkan detail halus yang tidak dapat diungkapkan gelombang suara. Gelombang radio, sebaliknya, dapat bermeter-meter atau bahkan berkilometer panjangnya."
+      }
+    ],
+    "tips": [
+      "Gunakan kecepatan yang benar untuk mediumnya: sekitar 340 m/s untuk suara di udara, 1,500 m/s di air, dan 300,000,000 m/s untuk cahaya dalam ruang hampa. Ingatlah bahwa frekuensi tidak pernah berubah saat gelombang melintasi medium baru; hanya kecepatan dan panjang gelombang yang berubah. Untuk cahaya, ubah hasil meter menjadi nanometer dengan mengalikan satu miliar."
+    ]
+  }
+}

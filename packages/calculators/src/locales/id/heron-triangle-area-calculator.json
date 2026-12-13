@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Luas Segitiga Heron",
+  "description": "Hitung luas segitiga apa pun dari ketiga panjang sisinya menggunakan rumus Heron, plus semiperimeternya.",
+  "keywords": [
+    "rumus heron",
+    "rumus heron",
+    "luas segitiga dari sisi",
+    "luas segitiga heron",
+    "luas segitiga"
+  ],
+  "inputs": [
+    {
+      "id": "a",
+      "label": "Sisi a"
+    },
+    {
+      "id": "b",
+      "label": "Sisi b"
+    },
+    {
+      "id": "c",
+      "label": "Sisi c"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    },
+    {
+      "id": "semiperimeter",
+      "label": "Setengah keliling"
+    }
+  ],
+  "formulaText": "A = sqrt(s x (s - a) x (s - b) x (s - c)), di mana s = (a + b + c) / 2 adalah semiperimeter.",
+  "howItWorks": "Rumus Heron menemukan luas segitiga hanya dari ketiga sisinya. Pertama hitung semiperimeter s, setengah keliling, lalu ambil akar kuadrat dari s dikali s dikurangi setiap sisi.",
+  "content": {
+    "intro": [
+      "Rumus Heron adalah salah satu hasil paling cerdas dalam geometri: rumus ini menemukan luas segitiga hanya dari ketiga panjang sisinya, tanpa tinggi dan tanpa sudut. Para surveyor telah menggunakannya selama berabad-abad untuk mengukur ladang segitiga, karena sisi-sisi sebidang tanah mudah diukur dengan pita sementara tingginya sering kali tidak.",
+      "Kalkulator ini menerapkan rumus Heron pada segitiga apa pun. Masukkan ketiga panjang sisi dan kalkulator akan menghasilkan luasnya, beserta semiperimeter, yang merupakan setengah keliling dan nilai antara kunci dalam rumus. Kalkulator ini bekerja untuk setiap jenis segitiga, dari segitiga siku-siku klasik 3-4-5 hingga segitiga tak sama sisi yang panjang dan tipis."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan panjang sisi a, salah satu dari ketiga sisi.",
+      "Langkah 2: Masukkan panjang sisi b, sisi kedua.",
+      "Langkah 3: Masukkan panjang sisi c, sisi ketiga.",
+      "Langkah 4: Baca luas dan semiperimeter secara instan.",
+      "Langkah 5: Periksa bahwa sisi terpanjang lebih pendek daripada jumlah dua sisi lainnya, atau ketiga panjang itu tidak dapat membentuk segitiga nyata."
+    ],
+    "formula": [
+      "Rumus Heron mengatakan bahwa luas segitiga dengan sisi a, b, dan c adalah A = sqrt(s x (s - a) x (s - b) x (s - c)), di mana s adalah semiperimeter, s = (a + b + c) / 2. Rumus ini dinamai dari Heron dari Alexandria, yang menggambarkannya sekitar tahun 60 M, dan rumus ini luar biasa karena menemukan luas hanya dari panjang sisi.",
+      "Semiperimeter muncul empat kali dalam rumus: sekali dengan sendirinya dan sekali dikurangi dari setiap sisi. Karena s lebih besar daripada setiap sisi dalam segitiga nyata, setiap faktor positif, sehingga akar kuadratnya adalah bilangan real. Jika sisi-sisi itu tidak dapat membentuk segitiga, salah satu faktor menjadi nol atau negatif, yang merupakan tanda bahwa pengukurannya mustahil."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Segitiga 3-4-5",
+        "text": "Petak taman segitiga memiliki sisi 3 meter, 4 meter, dan 5 meter. Pertama temukan semiperimeter: (3 + 4 + 5) / 2 = 6 meter. Kemudian terapkan rumus Heron: luasnya adalah akar kuadrat dari 6 x (6 - 3) x (6 - 4) x (6 - 5), yaitu akar kuadrat dari 6 x 3 x 2 x 1 = akar kuadrat dari 36 = 6 meter persegi. Ini adalah segitiga siku-siku, karena 3 kuadrat ditambah 4 kuadrat sama dengan 5 kuadrat, dan luasnya juga sama dengan setengah dari 3 x 4 = 6, yang mengonfirmasi jawabannya."
+      },
+      {
+        "title": "Contoh 2 — Layar segitiga sama kaki",
+        "text": "Layar segitiga memiliki sisi 5 meter, 5 meter, dan 6 meter. Semiperimeternya adalah (5 + 5 + 6) / 2 = 8 meter. Rumus Heron menghasilkan akar kuadrat dari 8 x (8 - 5) x (8 - 5) x (8 - 6), yaitu akar kuadrat dari 8 x 3 x 3 x 2 = akar kuadrat dari 144 = 12 meter persegi. Jika Anda membeli kain layar, Anda membutuhkan 12 meter persegi, ditambah sedikit tambahan untuk jahitan dan keliman."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu semiperimeter?",
+        "answer": "Semiperimeter adalah setengah keliling segitiga, ditemukan dengan menambahkan ketiga sisi dan membaginya dengan 2. Rumus Heron dibangun di sekitarnya: luasnya adalah akar kuadrat dari semiperimeter dikali semiperimeter dikurangi setiap sisi secara bergantian."
+      },
+      {
+        "question": "Apakah saya perlu mengetahui tinggi segitiga?",
+        "answer": "Tidak. Rumus Heron hanya membutuhkan ketiga panjang sisi, yang merupakan keuntungan besarnya. Anda tidak pernah perlu mengukur tinggi atau sudut, yang menjadikannya ideal untuk survei tanah, di mana sisi-sisi petak segitiga mudah diukur dengan pita."
+      },
+      {
+        "question": "Apakah rumus Heron bekerja untuk segitiga apa pun?",
+        "answer": "Ya, selama ketiga sisi benar-benar dapat membentuk segitiga. Setiap sisi harus lebih pendek daripada jumlah dua sisi lainnya. Jika sisi terpanjang sama dengan atau lebih panjang daripada jumlah dua sisi lainnya, tidak ada segitiga dan rumusnya gagal."
+      },
+      {
+        "question": "Apakah rumus ini bekerja untuk segitiga siku-siku?",
+        "answer": "Ya. Rumus Heron bekerja untuk setiap segitiga, termasuk segitiga siku-siku, segitiga sama kaki, dan segitiga tak sama sisi. Contoh 3-4-5 adalah segitiga siku-siku, dan rumusnya memberikan jawaban yang sama dengan metode sederhana setengah alas dikali tinggi."
+      }
+    ],
+    "tips": [
+      "Ketiga sisi harus memenuhi pertidaksamaan segitiga: sisi terpanjang harus lebih pendek daripada jumlah dua sisi lainnya, atau tidak ada segitiga. Jika rumusnya tampak gagal, periksa pengukuran Anda terhadap aturan ini. Rumus Heron tepat, jadi ini adalah cara yang baik untuk memeriksa luas yang Anda temukan dengan cara lain, misalnya alas dikali tinggi dibagi 2. Untuk segitiga siku-siku, kedua sisi yang lebih pendek adalah alas dan tinggi, sehingga setengah hasil kalinya harus cocok persis dengan hasil Heron."
+    ]
+  }
+}

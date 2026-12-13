@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Massa Jenis",
+  "description": "Hitung massa jenis bahan dari massa dan volumenya, dan ubah volumenya menjadi liter.",
+  "keywords": [
+    "massa jenis",
+    "massa volume massa jenis",
+    "rumus massa jenis",
+    "berat jenis"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "volume",
+      "label": "Volume (cm³)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "density",
+      "label": "Massa jenis"
+    },
+    {
+      "id": "volumeLiters",
+      "label": "Volume dalam liter"
+    }
+  ],
+  "formulaText": "Massa jenis = massa / volume, di mana massa dalam gram dan volume dalam sentimeter kubik.",
+  "howItWorks": "Massa jenis memberi tahu Anda berapa banyak massa yang dikemas ke dalam volume tertentu. Dua benda dapat memiliki ukuran yang sama tetapi massa jenis yang sangat berbeda: balok baja jauh lebih padat daripada balok kayu dengan ukuran yang sama.",
+  "content": {
+    "intro": [
+      "Massa jenis adalah salah satu sifat paling berguna dalam fisika dan kehidupan sehari-hari. Sifat ini memberi tahu Anda berapa banyak massa yang dijejalkan ke dalam sejumlah ruang tertentu, dan menjelaskan mengapa beberapa benda mengapung sementara yang lain tenggelam, mengapa minyak berada di atas air, dan mengapa pemberat timah kecil terasa jauh lebih berat daripada sepotong busa yang besar.",
+      "Kalkulator ini menghitung massa jenis hanya dari dua pengukuran: massa dan volume. Masukkan massa dalam gram dan volume dalam sentimeter kubik, dan kalkulator akan langsung memberikan massa jenis dalam gram per sentimeter kubik, plus volume yang dikonversi ke liter untuk kemudahan."
+    ],
+    "howToUse": [
+      "Langkah 1: Timbang benda dan masukkan massanya dalam gram, misalnya 500 g.",
+      "Langkah 2: Ukur volume dalam sentimeter kubik, misalnya 250 cm³. Untuk bentuk yang teratur, ukur sisi-sisinya dan kalikan; untuk benda yang tidak teratur, gunakan perpindahan air.",
+      "Langkah 3: Baca hasil massa jenis dalam g/cm³. Nilai mendekati 1 berarti bahan tersebut kira-kira sama padatnya dengan air.",
+      "Langkah 4: Periksa volume dalam liter jika Anda membutuhkannya untuk resep, tangki, atau ukuran wadah.",
+      "Langkah 5: Bandingkan hasilnya dengan massa jenis yang diketahui untuk mengidentifikasi bahan atau memeriksa apakah suatu benda akan mengapung."
+    ],
+    "formula": [
+      "Massa jenis didefinisikan sebagai massa dibagi volume, ditulis sebagai ρ = m / V. Huruf Yunani rho (ρ) adalah simbol standar untuk massa jenis. Dalam kalkulator ini, massa diukur dalam gram dan volume dalam sentimeter kubik, sehingga hasilnya keluar dalam gram per sentimeter kubik (g/cm³).",
+      "Karena 1 cm³ air memiliki massa tepat 1 gram, air memiliki massa jenis 1 g/cm³. Bahan yang lebih padat daripada air tenggelam di dalamnya, sementara bahan yang kurang padat daripada air mengapung. Rumus yang sama bekerja dalam satuan apa pun yang konsisten: kilogram dan meter kubik menghasilkan kg/m³, yang 1,000 kali lebih besar daripada nilai g/cm³."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Sampel 500 g dalam 250 cm³",
+        "text": "Anda memiliki sampel dengan massa 500 g dan volume 250 cm³. Membagi 500 dengan 250 menghasilkan massa jenis 2.00 g/cm³, dua kali lebih padat daripada air, sehingga sampel akan tenggelam. Volumenya adalah 250 dibagi 1,000, yaitu 0.25 liter. Massa jenis 2 g/cm³ adalah khas bahan seperti kaca atau paduan aluminium."
+      },
+      {
+        "title": "Contoh 2 — Balok baja 780 g dalam 100 cm³",
+        "text": "Balok baja berbobot 780 g dan menempati 100 cm³. Membagi 780 dengan 100 menghasilkan massa jenis 7.80 g/cm³, mendekati massa jenis baja yang diketahui sekitar 7.85 g/cm³, yang mengonfirmasi bahwa balok itu adalah baja, bukan logam yang lebih ringan. Volumenya berubah menjadi 100 dibagi 1,000, atau 0.10 liter."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu massa jenis?",
+        "answer": "Massa jenis adalah massa suatu zat per satuan volume, biasanya ditulis sebagai ρ = m / V. Sifat ini menggambarkan seberapa rapat materi dalam suatu benda dikemas. Bahan padat seperti timah mengemas banyak massa ke dalam ruang kecil, sementara bahan ringan seperti busa menyebarkan sedikit massa ke volume yang besar."
+      },
+      {
+        "question": "Mengapa beberapa benda mengapung dan yang lain tenggelam?",
+        "answer": "Suatu benda mengapung jika massa jenis rata-ratanya lebih rendah daripada massa jenis cairan tempat benda itu berada, dan tenggelam jika lebih tinggi. Air memiliki massa jenis 1 g/cm³, jadi kayu pada sekitar 0.6 g/cm³ mengapung, sementara besi pada 7.87 g/cm³ tenggelam. Kapal mengapung karena lambungnya yang berongga membuat massa jenis rata-ratanya lebih rendah daripada air."
+      },
+      {
+        "question": "Berapa massa jenis air?",
+        "answer": "Air murni memiliki massa jenis 1 g/cm³ (1,000 kg/m³) pada 4°C, di mana air berada pada titik terpadatnya. Pada suhu kamar, air sekitar 0.998 g/cm³. Air laut sedikit lebih padat, sekitar 1.025 g/cm³, karena garam-garamnya yang terlarut."
+      },
+      {
+        "question": "Bagaimana cara mengukur volume benda yang tidak teratur?",
+        "answer": "Gunakan perpindahan air: isi silinder ukur dengan air, catat ketinggiannya, rendam benda sepenuhnya, dan baca ketinggian baru. Kenaikan ketinggian air sama dengan volume benda dalam sentimeter kubik jika silinder ditandai dalam mililiter, karena 1 mL sama dengan 1 cm³."
+      }
+    ],
+    "tips": [
+      "Selalu gunakan satuan yang cocok: gram dengan sentimeter kubik, atau kilogram dengan meter kubik. Mencampur satuan adalah kesalahan paling umum. Jika Anda membutuhkan kg/m³, kalikan hasil g/cm³ dengan 1,000. Suhu juga penting, karena sebagian besar bahan mengembang dan menjadi sedikit kurang padat saat dipanaskan."
+    ]
+  }
+}

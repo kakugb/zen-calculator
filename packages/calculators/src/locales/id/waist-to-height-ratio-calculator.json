@@ -1,0 +1,98 @@
+{
+  "title": "Kalkulator Rasio Pinggang terhadap Tinggi",
+  "description": "Periksa rasio pinggang terhadap tinggi Anda, ukuran sederhana lemak perut dan risiko kesehatan yang bekerja lebih baik daripada BMI bagi banyak orang.",
+  "keywords": [
+    "rasio pinggang terhadap tinggi",
+    "whtr",
+    "lemak perut",
+    "rasio pinggang"
+  ],
+  "inputs": [
+    {
+      "id": "waist",
+      "label": "Lingkar pinggang"
+    },
+    {
+      "id": "height",
+      "label": "Tinggi badan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Rasio pinggang terhadap tinggi"
+    },
+    {
+      "id": "category",
+      "label": "Kategori",
+      "bands": [
+        {
+          "max": 0.4,
+          "label": "Rendah"
+        },
+        {
+          "max": 0.5,
+          "label": "Sehat"
+        },
+        {
+          "max": 0.6,
+          "label": "Risiko meningkat"
+        },
+        {
+          "max": null,
+          "label": "Risiko tinggi"
+        }
+      ]
+    }
+  ],
+  "formulaText": "Rasio pinggang terhadap tinggi = lingkar pinggang / tinggi badan. Kedua pengukuran harus menggunakan satuan yang sama.",
+  "howItWorks": "Rasio pinggang terhadap tinggi Anda membandingkan ukuran pinggang Anda dengan tinggi badan Anda. Aturan sederhana adalah menjaga pinggang Anda kurang dari setengah tinggi badan Anda. Lemak perut lebih erat kaitannya dengan penyakit jantung dan diabetes daripada lemak di tempat lain, sehingga rasio ini sering lebih berguna daripada BMI.",
+  "content": {
+    "intro": [
+      "Rasio pinggang terhadap tinggi Anda, atau WHtR, adalah lingkar pinggang Anda dibagi tinggi badan Anda. Ini adalah salah satu pemeriksaan kesehatan paling sederhana yang ada: ukur pinggang Anda, bagi dengan tinggi badan Anda, dan bandingkan hasilnya dengan 0.5. Aturan yang terkenal adalah menjaga pinggang Anda kurang dari setengah tinggi badan Anda.",
+      "Rasio ini bekerja dengan baik karena menangkap lemak perut, yaitu jenis yang paling erat kaitannya dengan penyakit jantung, diabetes tipe 2, dan tekanan darah tinggi. Berbeda dengan BMI, rasio ini tidak mengacaukan otot dengan lemak, dan bekerja untuk orang dengan tinggi yang berbeda, karena orang yang lebih tinggi diperbolehkan memiliki pinggang yang lebih besar."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur pinggang Anda setinggi pusar, dengan pita pengukur yang pas tetapi tidak ketat, setelah mengembuskan napas.",
+      "Langkah 2: Masukkan pengukuran pinggang Anda dalam sentimeter.",
+      "Langkah 3: Masukkan tinggi badan Anda dalam sentimeter.",
+      "Langkah 4: Baca rasio pinggang terhadap tinggi Anda dan kategorinya.",
+      "Langkah 5: Jika rasio Anda di atas 0.5, tetapkan tujuan untuk menurunkannya secara bertahap melalui pola makan dan olahraga."
+    ],
+    "formula": [
+      "Rumusnya adalah lingkar pinggang dibagi tinggi badan, dengan kedua pengukuran dalam satuan yang sama. Pinggang 85 cm dan tinggi 175 cm menghasilkan 85 dibagi 175, yaitu 0.49. Itu termasuk dalam tingkat Sehat, karena di atas 0.4 dan pada atau di bawah 0.5.",
+      "Tingkatannya adalah: 0.4 atau di bawahnya adalah Rendah, hingga 0.5 adalah Sehat, hingga 0.6 adalah Risiko meningkat, dan di atas 0.6 adalah Risiko tinggi. Rasio di bawah 0.4 sangat rendah dan dapat berarti lemak tubuh yang sangat sedikit, sementara apa pun di atas 0.5 adalah titik di mana risiko kesehatan mulai meningkat."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Pinggang 85 cm, tinggi 175 cm",
+        "text": "Pinggang Anda adalah 85 cm dan tinggi badan Anda adalah 175 cm. Rasio pinggang terhadap tinggi Anda adalah 85 dibagi 175, yaitu 0.49. Itu berada dalam tingkat Sehat, karena di atas 0.4 dan pada atau di bawah 0.5. Pinggang Anda sedikit di bawah setengah tinggi badan Anda, yang merupakan target yang harus dicapai."
+      },
+      {
+        "title": "Contoh 2 — Pinggang 95 cm, tinggi 170 cm",
+        "text": "Pinggang Anda adalah 95 cm dan tinggi badan Anda adalah 170 cm. Rasio pinggang terhadap tinggi Anda adalah 95 dibagi 170, yaitu 0.56. Itu berada dalam tingkat Risiko meningkat, karena di atas 0.5 dan pada atau di bawah 0.6. Mengurangi beberapa sentimeter dari pinggang Anda akan membawa rasio kembali ke kisaran sehat."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa 0.5 menjadi target?",
+        "answer": "Menjaga pinggang Anda di bawah setengah tinggi badan Anda adalah aturan sederhana yang didukung oleh penelitian besar: orang di atas 0.5 memiliki risiko penyakit jantung, diabetes, dan kematian dini yang jelas lebih tinggi daripada orang di bawahnya. Aturan ini berlaku untuk pria dan wanita dan untuk sebagian besar kelompok etnis, itulah sebabnya dokter semakin menggunakannya bersama BMI."
+      },
+      {
+        "question": "Apakah rasio pinggang terhadap tinggi lebih baik daripada BMI?",
+        "answer": "Bagi banyak orang, ya. BMI menggunakan berat dan tinggi badan, sehingga tidak dapat membedakan otot dari lemak, dan orang yang berotot dapat dinilai kelebihan berat badan. Rasio pinggang terhadap tinggi mengukur lemak perut secara langsung, yaitu lemak yang paling terkait dengan penyakit. BMI tetap berguna, tetapi rasio menambahkan informasi yang dilewatkan BMI, terutama bagi orang dengan BMI normal tetapi pinggang besar."
+      },
+      {
+        "question": "Bagaimana cara mengukur pinggang saya dengan benar?",
+        "answer": "Berdirilah dengan santai dan lilitkan pita pengukur di sekitar pinggang Anda setinggi pusar, di atas kulit telanjang atau kemeja tipis. Jaga pita tetap rata dan pas tanpa menekan, embuskan napas secara alami, dan lakukan pengukuran. Jangan menarik perut Anda ke dalam. Ukur di pagi hari sebelum makan untuk hasil yang paling konsisten."
+      },
+      {
+        "question": "Bagaimana cara menurunkan rasio pinggang terhadap tinggi saya?",
+        "answer": "Kurangi lemak perut melalui defisit kalori yang moderat, olahraga aerobik teratur, dan latihan kekuatan, yang bersama-sama mengecilkan pinggang sambil mempertahankan otot. Mengurangi minuman manis, alkohol, dan makanan ultra-olahan membantu, begitu juga tidur 7 hingga 9 jam semalam, karena tidur yang buruk meningkatkan hormon yang mendorong lemak perut. Targetkan penurunan yang lambat dan stabil sekitar setengah kilogram per minggu."
+      }
+    ],
+    "tips": [
+      "Ukur pinggang Anda sebulan sekali, pada waktu yang sama setiap hari, dan tuliskan angkanya agar Anda dapat melihat trennya. Pinggang yang mengecil lebih penting daripada angka pada timbangan, karena itu berarti Anda kehilangan lemak yang membahayakan kesehatan Anda. Jika rasio Anda di atas 0.6, bicaralah dengan dokter tentang rencana, karena risiko pada tingkat itu signifikan."
+    ]
+  }
+}

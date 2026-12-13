@@ -1,0 +1,126 @@
+{
+  "title": "Konverter Data",
+  "description": "Konversi antara byte, kilobyte, megabyte, gigabyte, dan terabyte secara instan.",
+  "keywords": [
+    "konverter data",
+    "GB ke MB",
+    "MB ke GB",
+    "byte ke kilobyte",
+    "konverter penyimpanan"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "value": "B",
+          "label": "Byte"
+        },
+        {
+          "value": "KB",
+          "label": "Kilobyte"
+        },
+        {
+          "value": "MB",
+          "label": "Megabyte"
+        },
+        {
+          "value": "GB",
+          "label": "Gigabyte"
+        },
+        {
+          "value": "TB",
+          "label": "Terabyte"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Ke",
+      "options": [
+        {
+          "value": "B",
+          "label": "Byte"
+        },
+        {
+          "value": "KB",
+          "label": "Kilobyte"
+        },
+        {
+          "value": "MB",
+          "label": "Megabyte"
+        },
+        {
+          "value": "GB",
+          "label": "Gigabyte"
+        },
+        {
+          "value": "TB",
+          "label": "Terabyte"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "B": "Byte",
+    "GB": "Gigabyte",
+    "KB": "Kilobyte",
+    "MB": "Megabyte",
+    "TB": "Terabyte"
+  },
+  "formulaText": "Konversi melalui byte: kalikan dengan faktor satuan 'dari', bagi dengan faktor satuan 'ke'. Setiap langkah naik 1024 kali lebih besar.",
+  "howItWorks": "Setiap satuan data dikonversi melalui byte terlebih dahulu. Misalnya, 1 gigabyte = 1073741824 byte, jadi gigabyte dikalikan 1073741824 lalu dibagi 1048576 untuk mendapatkan megabyte.",
+  "content": {
+    "intro": [
+      "Ukuran file dan penyimpanan diukur dalam byte, kilobyte, megabyte, gigabyte, dan terabyte, dan angkanya melonjak dengan faktor 1024 pada setiap langkah. Itu membuat konversi mental menjadi canggung: apakah video 500 megabyte itu setengah gigabyte, dan berapa kilobyte dalam file 2 gigabyte?",
+      "Konverter ini mengubah ukuran data apa pun antara byte, kilobyte, megabyte, gigabyte, dan terabyte secara instan. Pilih satuan yang Anda miliki dan satuan yang Anda inginkan, masukkan nilainya, dan ukuran yang dikonversi muncul, dihitung melalui byte sebagai basis umum. Konverter ini berguna untuk memeriksa unduhan, penyimpanan, dan batas file."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan ukuran data yang ingin Anda konversi, misalnya 2.",
+      "Langkah 2: Pilih satuan yang Anda konversi, seperti gigabyte.",
+      "Langkah 3: Pilih satuan yang Anda konversi, seperti megabyte.",
+      "Langkah 4: Baca nilai yang dikonversi, dan tukar satuannya untuk mengonversi kembali dan memeriksa jawaban Anda.",
+      "Langkah 5: Periksa apakah perangkat atau layanan Anda menggunakan 1024 atau 1000 per langkah, karena beberapa produsen mengutip gigabyte desimal."
+    ],
+    "formula": [
+      "Setiap konversi melalui byte. Setiap satuan memiliki faktor yang menunjukkan berapa byte yang setara dengannya: kilobyte adalah 1024 byte, megabyte adalah 1048576 byte, gigabyte adalah 1073741824 byte, dan terabyte adalah 1099511627776 byte. Untuk mengonversi, kalikan nilai dengan faktor satuan dari untuk mendapatkan byte, lalu bagi dengan faktor satuan ke.",
+      "Misalnya, 2 gigabyte adalah 2 dikali 1073741824, yaitu 2147483648 byte, dan membaginya dengan 1048576 menghasilkan 2048 megabyte. Aturan dua langkah yang sama berlaku untuk setiap pasangan satuan, jadi hanya lima faktor yang dibutuhkan untuk semua konversi."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Dua gigabyte ke megabyte",
+        "text": "Konversi 2 gigabyte ke megabyte. Kalikan 2 dengan 1073741824 untuk mendapatkan 2147483648 byte, lalu bagi dengan 1048576, byte dalam satu megabyte, yang menghasilkan 2048. Jadi 2 gigabyte adalah 2048 megabyte. File video 2 gigabyte karena itu memakan penyimpanan 2048 megabyte."
+      },
+      {
+        "title": "Contoh 2 — 500 megabyte ke gigabyte",
+        "text": "Konversi 500 megabyte ke gigabyte. Kalikan 500 dengan 1048576 untuk mendapatkan 524288000 byte, lalu bagi dengan 1073741824, byte dalam satu gigabyte, yang menghasilkan 0.4883. Jadi 500 megabyte adalah sekitar 0.4883 gigabyte, sedikit di bawah setengah gigabyte. Itulah sebabnya file 500 megabyte mudah masuk ke drive 1 gigabyte."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa megabyte dalam satu gigabyte?",
+        "answer": "Ada 1024 megabyte dalam satu gigabyte saat menggunakan satuan biner, yang digunakan sistem operasi. Beberapa produsen hard drive mengutip 1000 megabyte per gigabyte sebagai gantinya, itulah sebabnya drive berlabel 1 terabyte muncul sebagai sekitar 931 gigabyte di komputer Anda."
+      },
+      {
+        "question": "Berapa byte dalam satu kilobyte?",
+        "answer": "Satu kilobyte adalah 1024 byte dalam sistem biner yang digunakan komputer. Angka 1024 adalah 2 pangkat 10, itulah sebabnya penyimpanan komputer melonjak 1024 pada setiap langkah, bukan 1000."
+      },
+      {
+        "question": "Berapa gigabyte dalam satu terabyte?",
+        "answer": "Ada 1024 gigabyte dalam satu terabyte. Drive 1.5 terabyte karena itu menampung 1536 gigabyte. Jika produsen menggunakan satuan desimal, mereka mungkin mengutip 1000 gigabyte per terabyte sebagai gantinya, jadi periksa sistem mana yang digunakan."
+      },
+      {
+        "question": "Mengapa mengonversi melalui byte?",
+        "answer": "Menggunakan byte sebagai satu langkah tengah berarti hanya lima faktor yang dibutuhkan, bukan satu untuk setiap kemungkinan pasangan satuan. Ini juga menjaga matematika tetap konsisten: kalikan dengan faktor dari, bagi dengan faktor ke, dan jawabannya selalu benar."
+      }
+    ],
+    "tips": [
+      "Ingat aturan 1024: setiap langkah naik 1024 kali lebih besar, jadi satu gigabyte adalah 1024 megabyte dan satu megabyte adalah 1024 kilobyte. Saat drive tampak lebih kecil daripada labelnya, biasanya itu perbedaan 1000-versus-1024, bukan kerusakan, jadi konversilah dengan sistem yang benar sebelum khawatir."
+    ]
+  }
+}

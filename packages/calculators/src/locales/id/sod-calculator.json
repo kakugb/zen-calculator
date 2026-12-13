@@ -1,0 +1,85 @@
+{
+  "title": "Kalkulator Rumput",
+  "description": "Hitung berapa banyak palet rumput (gulungan turf) yang Anda butuhkan untuk halaman baru, dari panjang dan lebar area serta cakupan satu palet.",
+  "keywords": [
+    "kalkulator rumput",
+    "kalkulator turf",
+    "berapa banyak rumput yang saya butuhkan",
+    "kalkulator palet rumput",
+    "rumput halaman"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang halaman"
+    },
+    {
+      "id": "width",
+      "label": "Lebar halaman"
+    },
+    {
+      "id": "palletCoverage",
+      "label": "Cakupan per palet"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "pallets",
+      "label": "Palet rumput yang dibutuhkan"
+    },
+    {
+      "id": "area",
+      "label": "Luas halaman"
+    }
+  ],
+  "formulaText": "Palet = bulatkan ke atas (panjang × lebar / cakupan palet). Luas halaman = panjang × lebar.",
+  "howItWorks": "Kalkulator menghitung luas halaman, membaginya dengan luas yang dicakup satu palet, dan membulatkannya ke atas menjadi palet utuh, karena rumput dijual per palet.",
+  "content": {
+    "intro": [
+      "Memasang rumput adalah cara tercepat untuk mendapatkan halaman yang sudah jadi: rumput hijau segar dalam satu hari, tanpa menunggu benih tumbuh. Masalahnya adalah rumput mudah rusak. Setelah dipotong, rumput harus dipasang dalam satu atau dua hari, jadi memesan jumlah yang tepat itu penting. Terlalu sedikit meninggalkan bercak kosong, dan terlalu banyak berarti rumput mahal layu di bawah sinar matahari.",
+      "Kalkulator ini menghitung berapa banyak palet rumput yang Anda butuhkan. Masukkan panjang dan lebar halaman Anda dan luas yang dicakup satu palet, dan kalkulator memberikan jumlah palet yang dibulatkan ke atas, ditambah total luas halaman."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur panjang dan lebar area yang akan diturf dalam meter, menggunakan titik terpanjang dan terlebar.",
+      "Langkah 2: Tanyakan kepada pemasok Anda berapa banyak luas yang dicakup satu palet, umumnya sekitar 50 meter persegi.",
+      "Langkah 3: Baca jumlah palet dan luas halaman, lalu pesan palet sebanyak itu untuk pengiriman pada hari pemasangan.",
+      "Langkah 4: Jika halaman Anda berbentuk tidak beraturan, ukur dalam persegi panjang dan jumlahkan luasnya sebelum memasukkannya.",
+      "Langkah 5: Siapkan tanah dan siapkan bantuan sebelum rumput tiba, karena rumput harus dipasang pada hari yang sama."
+    ],
+    "formula": [
+      "Luas halaman adalah panjang dikalikan lebar. Luas itu dibagi dengan cakupan satu palet, dan hasilnya dibulatkan ke atas ke palet utuh berikutnya. Membulatkan ke atas penting karena rumput dijual per palet, dan halaman yang kekurangan satu gulungan akan memiliki strip kosong yang membutuhkan waktu berminggu-minggu untuk terisi.",
+      "Untuk halaman yang tidak beraturan, pecah bentuknya menjadi persegi panjang, hitung setiap luas, dan jumlahkan. Sedikit rumput tambahan berguna juga: memotong gulungan di sekitar lengkungan, jalan setapak, dan bedeng bunga selalu membuang sebagian rumput, dan beberapa gulungan cadangan memungkinkan Anda mengganti potongan yang gagal berakar."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Halaman taman 10 m kali 8 m",
+        "text": "Halaman Anda panjangnya 10 m dan lebarnya 8 m, luasnya 80 meter persegi. Satu palet mencakup 50 meter persegi, jadi 80 dibagi 50 adalah 1.6, yang dibulatkan ke atas menjadi 2 palet. Dua palet mencakup 100 meter persegi, menyisakan 20 meter persegi cadangan untuk pemotongan dan penambalan."
+      },
+      {
+        "title": "Contoh 2 — Halaman depan 12 m kali 9 m",
+        "text": "Halaman depan Anda berukuran 12 m kali 9 m, luasnya 108 meter persegi, dan satu palet mencakup 40 meter persegi. Membagi 108 dengan 40 menghasilkan 2.7, yang dibulatkan ke atas menjadi 3 palet. Tiga palet mencakup 120 meter persegi, jadi Anda memiliki 12 meter persegi cadangan untuk memangkas di sekitar jalan masuk dan jalan setapak."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa luas yang dicakup satu palet rumput?",
+        "answer": "Itu bervariasi menurut pemasok dan ukuran gulungan, tetapi palet standar biasanya mencakup sekitar 40 hingga 50 meter persegi. Selalu konfirmasikan cakupannya dengan pemasok Anda sebelum memesan, karena palet gulungan kecil mencakup lebih sedikit daripada palet gulungan besar."
+      },
+      {
+        "question": "Berapa banyak rumput tambahan yang harus saya pesan?",
+        "answer": "Pesan setidaknya satu palet tambahan atau sekitar 5 hingga 10% tambahan untuk halaman persegi panjang, dan 10 hingga 15% tambahan untuk halaman dengan lengkungan, jalan setapak, atau bedeng yang harus dipotong. Rumput cadangan juga berguna untuk menambal potongan yang tidak berakar dengan baik."
+      },
+      {
+        "question": "Seberapa cepat rumput harus dipasang setelah pengiriman?",
+        "answer": "Rumput harus dipasang pada hari yang sama saat dikirim, dan paling lambat dalam 24 jam, terutama dalam cuaca hangat. Gulungan yang ditumpuk cepat panas dan rumput di bawahnya bisa mati. Sirami tanah sebelum memasang dan sirami halaman yang sudah jadi segera."
+      },
+      {
+        "question": "Bisakah saya memasang rumput di halaman yang bentuknya tidak beraturan?",
+        "answer": "Ya. Ukur halaman sebagai sekumpulan persegi panjang, jumlahkan luasnya, dan gunakan totalnya dalam kalkulator ini. Potong gulungan agar sesuai dengan lengkungan dan tepi dengan pisau tajam, dan rapatkan sambungannya sehingga tidak ada tanah yang terlihat."
+      }
+    ],
+    "tips": [
+      "Siapkan tanah sebelum rumput tiba: singkirkan gulma dan batu, gemburkan tanah atas, ratakan, dan campurkan sedikit pupuk. Pasang gulungan dalam pola bata dengan sambungan berselang-seling, sirami dengan banyak air setiap hari selama dua minggu pertama, dan tunggu sampai akarnya menancap sebelum memotong rumput."
+    ]
+  }
+}

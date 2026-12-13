@@ -1,0 +1,84 @@
+{
+  "title": "Kalkulator Nat Ubin",
+  "description": "Hitung berapa banyak kantong nat ubin yang Anda butuhkan dan berat totalnya, dari luas berubin, cakupan satu kantong, dan berat kantong.",
+  "keywords": [
+    "kalkulator nat ubin",
+    "berapa banyak nat yang saya butuhkan",
+    "kalkulator kantong nat",
+    "cakupan nat"
+  ],
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Luas area berubin"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Cakupan per kantong"
+    },
+    {
+      "id": "bagWeight",
+      "label": "Berat per kantong"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bags",
+      "label": "Kantong nat yang dibutuhkan"
+    },
+    {
+      "id": "totalWeight",
+      "label": "Total berat nat"
+    }
+  ],
+  "formulaText": "Kantong = bulatkan ke atas (luas berubin / cakupan per kantong). Berat total = kantong × berat kantong.",
+  "howItWorks": "Kalkulator membagi luas berubin dengan luas yang dicakup satu kantong nat, membulatkannya ke atas menjadi kantong utuh, dan mengalikannya dengan berat kantong untuk total berat yang harus dibawa dan dicampur.",
+  "content": {
+    "intro": [
+      "Nat adalah sentuhan akhir yang mengunci ubin pada tempatnya, menyegel sambungan terhadap air, dan memberikan tampilan akhir pada lantai atau dinding. Kehabisan nat di tengah pekerjaan adalah masalah nyata, karena batch baru yang dicampur kemudian dapat mengering dengan warna yang sedikit berbeda, meninggalkan bercak yang terlihat di tengah lantai Anda.",
+      "Kalkulator ini memberi tahu Anda berapa banyak kantong nat yang harus dibeli dan berapa beratnya. Masukkan luas berubin, cakupan yang tercetak pada kantong, dan berat kantong, dan kalkulator akan menghitung jumlah kantong yang dibulatkan ke atas, sehingga Anda menyelesaikan pekerjaan dengan satu campuran yang konsisten."
+    ],
+    "howToUse": [
+      "Langkah 1: Ukur total luas berubin dalam meter persegi, termasuk dinding dan lantai yang Anda rencanakan untuk dinat.",
+      "Langkah 2: Periksa label kantong untuk cakupannya, biasanya diberikan dalam meter persegi per kantong untuk lebar sambungan standar.",
+      "Langkah 3: Masukkan berat satu kantong, umumnya 5 kg untuk kantong kecil atau 10 hingga 20 kg untuk kantong besar.",
+      "Langkah 4: Baca jumlah kantong dan berat totalnya, lalu beli sebanyak itu, idealnya dari batch yang sama.",
+      "Langkah 5: Jika sambungan Anda lebih lebar dari standar atau ubin Anda kecil, izinkan satu kantong tambahan, karena keduanya menggunakan lebih banyak nat."
+    ],
+    "formula": [
+      "Jumlah kantong adalah luas berubin dibagi cakupan satu kantong, dibulatkan ke atas ke kantong utuh berikutnya. Lantai 30 meter persegi dengan kantong yang mencakup 10 meter persegi membutuhkan tepat 3 kantong, tetapi lantai 45 meter persegi membutuhkan 4 kantong, karena 5 meter persegi tambahan masih membutuhkan satu kantong utuh tambahan.",
+      "Berat total hanyalah jumlah kantong dikalikan berat satu kantong. Ini penting saat Anda membawa nat ke atas atau memesan pengiriman, dan ini juga memberi tahu Anda berapa banyak bubuk kering yang akan Anda campur, yang membantu Anda merencanakan pekerjaan dalam batch yang tetap bisa dikerjakan."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Menat lantai 30 meter persegi",
+        "text": "Lantai Anda seluas 30 meter persegi, satu kantong 5 kg mencakup 10 meter persegi, jadi 30 dibagi 10 adalah tepat 3 kantong. Berat totalnya adalah 3 kantong dikali 5 kg, yaitu 15 kg. Tiga kantong cukup untuk seluruh lantai, tanpa sisa untuk disimpan."
+      },
+      {
+        "title": "Contoh 2 — Menat kamar mandi dan dapur 45 meter persegi",
+        "text": "Luas berubin Anda adalah 45 meter persegi dan setiap kantong 5 kg mencakup 12 meter persegi. Membagi 45 dengan 12 menghasilkan 3.75, yang dibulatkan ke atas menjadi 4 kantong. Berat totalnya adalah 4 kantong dikali 5 kg, yaitu 20 kg. Kantong keempat mencakup 9 meter persegi terakhir dengan sedikit cadangan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa banyak nat yang saya butuhkan per meter persegi?",
+        "answer": "Itu tergantung pada ukuran ubin dan lebar sambungan. Ubin besar dengan sambungan 2 hingga 3 mm menggunakan sangat sedikit nat, sementara ubin mosaik kecil dengan sambungan lebar dapat menggunakan beberapa kali lebih banyak. Cakupan pada kantong mengasumsikan sambungan standar, jadi periksa terhadap ukuran ubin Anda."
+      },
+      {
+        "question": "Mengapa membeli semua nat dari batch yang sama?",
+        "answer": "Warna nat dapat sedikit berbeda antara batch produksi. Membeli semua kantong Anda sekaligus dari batch yang sama menjaga warna tetap konsisten di seluruh lantai, yang paling penting dengan nat berwarna terang atau berwarna."
+      },
+      {
+        "question": "Haruskah saya menggunakan nat berpasir atau tanpa pasir?",
+        "answer": "Gunakan nat tanpa pasir untuk sambungan hingga lebar 3 mm, seperti ubin dinding, dan nat berpasir untuk sambungan lantai yang lebih lebar, karena pasir menghentikan nat menyusut dan retak saat mengering. Selalu ikuti rekomendasi produsen ubin."
+      },
+      {
+        "question": "Berapa lama nat campuran tetap dapat digunakan?",
+        "answer": "Sebagian besar nat semen tetap bisa dikerjakan selama sekitar 30 hingga 60 menit setelah dicampur, tergantung pada suhu. Campur hanya sebanyak yang dapat Anda aplikasikan dalam waktu itu, dan jangan pernah menambahkan air ke nat yang sudah mulai mengeras, karena itu melemahkannya."
+      }
+    ],
+    "tips": [
+      "Campur nat menjadi pasta yang halus dan kental dan biarkan beristirahat selama beberapa menit sebelum digunakan, sesuai petunjuk. Kerjakan dengan kuat ke dalam sambungan dengan pelampung karet, lap ubin dengan spons lembap sebelum nat mengering, dan jaga ruangan tidak digunakan sampai nat benar-benar mengeras."
+    ]
+  }
+}

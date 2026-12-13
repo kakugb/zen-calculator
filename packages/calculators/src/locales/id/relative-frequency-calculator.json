@@ -1,0 +1,80 @@
+{
+  "title": "Kalkulator Frekuensi Relatif",
+  "description": "Temukan frekuensi relatif suatu kejadian sebagai persentase dan sebagai proporsi, dari frekuensi dan totalnya.",
+  "keywords": [
+    "frekuensi relatif",
+    "kalkulator frekuensi relatif",
+    "persentase frekuensi",
+    "kalkulator proporsi"
+  ],
+  "inputs": [
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    },
+    {
+      "id": "total",
+      "label": "Jumlah total pengamatan"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "relativeFrequency",
+      "label": "Frekuensi relatif"
+    },
+    {
+      "id": "proportion",
+      "label": "Proporsi"
+    }
+  ],
+  "formulaText": "Frekuensi relatif = frekuensi / total × 100. Proporsi = frekuensi / total.",
+  "howItWorks": "Frekuensi relatif adalah seberapa sering sesuatu terjadi, dinyatakan sebagai bagian dari semua pengamatan. Bagi frekuensi dengan total untuk mendapatkan proporsi, lalu kalikan dengan 100 untuk mendapatkan persentase.",
+  "content": {
+    "intro": [
+      "Frekuensi relatif menjawab pertanyaan sederhana: dari semua yang diamati, seberapa sering hal tertentu ini terjadi? Jika 12 dari 50 pelanggan memilih kemeja biru, frekuensi relatifnya adalah 24%, yang jauh lebih mudah dipahami dan dibandingkan daripada hitungan mentah 12.",
+      "Kalkulator ini mengubah frekuensi dan total menjadi persentase frekuensi relatif dan proporsi. Kalkulator ini adalah blok bangunan dasar tabel frekuensi, histogram, dan probabilitas, dan memungkinkan Anda membandingkan kelompok dengan ukuran berbeda secara adil, karena persentase selalu berbagi skala yang sama."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan frekuensi, jumlah kali kejadian terjadi, misalnya 12.",
+      "Langkah 2: Masukkan jumlah total pengamatan, misalnya 50.",
+      "Langkah 3: Baca frekuensi relatif sebagai persentase.",
+      "Langkah 4: Baca proporsi di sampingnya jika Anda membutuhkan bentuk desimal untuk perhitungan lebih lanjut.",
+      "Langkah 5: Ulangi untuk kategori lain dan periksa bahwa semua persentase berjumlah 100%."
+    ],
+    "formula": [
+      "Frekuensi relatif adalah frekuensi dibagi total, dikalikan 100: frekuensi relatif = (frekuensi / total) × 100. Proporsi adalah pembagian yang sama tanpa perkalian, jadi proporsi adalah desimal antara 0 dan 1. Untuk 12 dari 50, proporsinya adalah 12 / 50 = 0.24, dan frekuensi relatifnya adalah 0.24 × 100 = 24%.",
+      "Frekuensi relatif berguna karena menghilangkan pengaruh ukuran sampel. Hitungan 12 berarti sesuatu yang berbeda dalam survei 50 orang dibandingkan survei 500 orang, tetapi 24% berarti hal yang sama dalam keduanya. Menjumlahkan frekuensi relatif semua kategori selalu menghasilkan 100%, yang merupakan pemeriksaan yang baik bahwa tidak ada yang terlewat."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — 12 dari 50",
+        "text": "Sebuah toko menemukan bahwa 12 dari 50 pelanggan membeli kemeja biru. Proporsinya adalah 12 dibagi 50, yaitu 0.24, dan frekuensi relatifnya adalah 0.24 dikali 100, yaitu 24.00%. Jadi sekitar satu dari empat pelanggan memilih biru. Jika warna lain mencakup 76% sisanya, persentasenya berjumlah dengan benar."
+      },
+      {
+        "title": "Contoh 2 — 18 dari 40",
+        "text": "Dalam kelas beranggotakan 40 siswa, 18 mengatakan matematika adalah mata pelajaran favorit mereka. Proporsinya adalah 18 dibagi 40, yaitu 0.45, dan frekuensi relatifnya adalah 45.00%. Hampir separuh kelas lebih menyukai matematika. Membandingkan 45% dengan 24% dari contoh pertama adalah adil meskipun kelas dan toko memiliki total yang berbeda."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa perbedaan antara frekuensi dan frekuensi relatif?",
+        "answer": "Frekuensi adalah hitungan mentah seberapa sering sesuatu terjadi, seperti 12. Frekuensi relatif adalah hitungan itu sebagai bagian dari total, seperti 24%. Hitungan mentah bergantung pada ukuran sampel, sementara frekuensi relatif dapat dibandingkan antar sampel dengan ukuran berbeda."
+      },
+      {
+        "question": "Apa perbedaan antara frekuensi relatif dan probabilitas?",
+        "answer": "Keduanya terkait erat. Frekuensi relatif adalah apa yang benar-benar terjadi dalam data yang diamati, sementara probabilitas adalah apa yang diprediksi teori seharusnya terjadi. Saat jumlah pengamatan bertambah, frekuensi relatif biasanya semakin mendekati probabilitas sebenarnya."
+      },
+      {
+        "question": "Haruskah semua frekuensi relatif berjumlah 100%?",
+        "answer": "Ya, jika setiap pengamatan dihitung dalam tepat satu kategori. Jika persentase Anda berjumlah kurang dari 100%, ada kategori yang hilang; jika berjumlah lebih, beberapa pengamatan dihitung dua kali. Perbedaan pembulatan kecil sebesar 0.01% adalah normal."
+      },
+      {
+        "question": "Bisakah totalnya nol?",
+        "answer": "Tidak. Tanpa pengamatan sama sekali, tidak ada yang bisa dibagi, jadi frekuensi relatif tidak terdefinisi. Masukkan total minimal 1, dan frekuensi yang tidak lebih besar dari total."
+      }
+    ],
+    "tips": [
+      "Gunakan frekuensi relatif setiap kali Anda membandingkan kelompok dengan ukuran berbeda, karena hitungan mentah akan menyesatkan Anda. Selalu periksa bahwa kategori Anda mencakup setiap pengamatan dan persentasenya berjumlah 100%, yang menangkap data yang hilang atau dihitung ganda sebelum menimbulkan masalah."
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Kalkulator Bagi Tagihan",
+  "description": "Bagi tagihan restoran di antara teman-teman, termasuk tip, dan lihat tepat berapa yang dibayar setiap orang.",
+  "keywords": [
+    "bagi tagihan",
+    "kalkulator bagi tagihan",
+    "pembagi tagihan",
+    "bagi tagihan restoran"
+  ],
+  "inputs": [
+    {
+      "id": "total",
+      "label": "Total tagihan"
+    },
+    {
+      "id": "people",
+      "label": "Jumlah orang"
+    },
+    {
+      "id": "tipPercent",
+      "label": "Tip (%)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "tip",
+      "label": "Jumlah tip"
+    },
+    {
+      "id": "totalWithTip",
+      "label": "Total dengan tip"
+    },
+    {
+      "id": "perPerson",
+      "label": "Per orang"
+    }
+  ],
+  "formulaText": "Tip = total × tip% / 100. Total dengan tip = total + tip. Per orang = total dengan tip / jumlah orang.",
+  "howItWorks": "Tip dihitung sebagai persentase dari tagihan, ditambahkan ke tagihan untuk menghasilkan total, lalu total dibagi rata dengan jumlah orang.",
+  "content": {
+    "intro": [
+      "Membagi tagihan restoran di antara teman-teman seharusnya sederhana, tetapi tip selalu mempersulitnya. Seseorang harus menghitung 15% dari $120, menambahkannya ke tagihan, dan membaginya dengan empat orang, biasanya sementara pelayan menunggu dan semua orang meraih ponsel mereka. Matematika mental di bawah tekanan menyebabkan kesalahan pembulatan dan kekurangan yang canggung.",
+      "Kalkulator ini melakukan seluruh pembagian dalam satu langkah. Masukkan total tagihan, jumlah orang, dan persentase tip, dan kalkulator menunjukkan tip, total dengan tip, dan tepat berapa yang dibayar setiap orang. Tidak ada lagi tebakan, tidak ada lagi perdebatan tentang siapa berutang berapa."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan total tagihan, misalnya $120.",
+      "Langkah 2: Masukkan berapa banyak orang yang membagi tagihan, misalnya 4.",
+      "Langkah 3: Atur persentase tip, misalnya 15%.",
+      "Langkah 4: Baca jumlah tip dan total dengan tip.",
+      "Langkah 5: Setiap orang membayar jumlah per orang yang ditampilkan, dan jumlahnya bertambah menjadi total penuh."
+    ],
+    "formula": [
+      "Tip adalah total tagihan dikali persentase tip dibagi 100: tip = total × tip% / 100. Untuk tagihan $120 dengan tip 15%, itu adalah 120 × 15 / 100 = $18.00. Total dengan tip adalah tagihan ditambah tip, $138.00, dan bagian per orang adalah total dibagi jumlah orang, 138 / 4 = $34.50.",
+      "Semua orang membayar bagian yang sama dalam pembagian yang sama, yang menjaga keadilan saat kelompok berbagi makanan. Jika satu orang memesan jauh lebih banyak daripada yang lain, bagi hanya hidangan bersama secara rata dan selesaikan pesanan individu secara terpisah."
+    ],
+    "examples": [
+      {
+        "title": "Contoh 1 — Tagihan $120, 4 orang, tip 15%",
+        "text": "Tagihan $120 dibagi antara 4 orang dengan tip 15% menghasilkan tip 120 dikali 15 dibagi 100, yaitu $18.00. Total dengan tip adalah $138.00, dan setiap orang membayar 138 dibagi 4, yaitu $34.50. Empat pembayaran $34.50 berjumlah tepat $138.00, jadi tagihan tertutup sepenuhnya."
+      },
+      {
+        "title": "Contoh 2 — Tagihan $85, 3 orang, tip 20%",
+        "text": "Tagihan $85 dibagi antara 3 orang dengan tip 20% menghasilkan tip 85 dikali 20 dibagi 100, yaitu $17.00. Total dengan tip adalah $102.00, dan setiap orang membayar 102 dibagi 3, yaitu $34.00. Tip 20% yang murah hati hanya membebani setiap orang $5.67 tambahan dibandingkan tanpa tip sama sekali."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Haruskah tip dihitung sebelum atau sesudah pajak?",
+        "answer": "Biasanya pada jumlah sebelum pajak, yang merupakan kebiasaan di sebagian besar tempat. Beberapa orang memberi tip pada total termasuk pajak, yang menghasilkan tip yang sedikit lebih besar. Bagaimanapun, sepakati sebelum menghitung agar semua orang menggunakan angka yang sama."
+      },
+      {
+        "question": "Bagaimana jika tagihan tidak terbagi rata?",
+        "answer": "Kalkulator membulatkan setiap bagian ke dua tempat desimal. Jika bagian yang dibulatkan berjumlah satu sen lebih atau kurang dari total, satu orang membayar sen tambahan, atau kelompok membulatkan ke atas dan meninggalkan kembalian sebagai bagian dari tip."
+      },
+      {
+        "question": "Berapa persentase tip standar?",
+        "answer": "15% hingga 20% adalah standar di Amerika Serikat untuk layanan yang baik, 10% umum di banyak negara lain, dan beberapa tempat sudah menyertakan biaya layanan. Periksa tagihan untuk biaya layanan sebelum menambahkan tip di atasnya."
+      },
+      {
+        "question": "Bisakah saya membagi tagihan secara tidak sama?",
+        "answer": "Kalkulator ini membagi tagihan secara sama rata, yang cocok untuk kelompok yang berbagi makanan. Untuk pembagian yang tidak sama, hitung hidangan masing-masing orang secara terpisah dan gunakan kalkulator hanya untuk hidangan bersama, pajak, dan tip."
+      }
+    ],
+    "tips": [
+      "Sepakati persentase tip sebelum siapa pun mulai menghitung, dan periksa apakah biaya layanan sudah ada pada tagihan agar Anda tidak memberi tip dua kali. Membulatkan bagian setiap orang ke atas ke dolar terdekat adalah cara mudah untuk menutupi kesalahan kecil dan meninggalkan sedikit tambahan untuk pelayan."
+    ]
+  }
+}
