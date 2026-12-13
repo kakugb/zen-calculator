@@ -1,0 +1,157 @@
+{
+ "title": "Konverter Panjang",
+ "description": "Konversi antara meter, kilometer, sentimeter, mil, yard, kaki, dan inci secara instan.",
+ "keywords": [
+  "konverter panjang",
+  "konverter satuan",
+  "meter ke kaki",
+  "km ke mil",
+  "konversi panjang"
+ ],
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Nilai"
+  },
+  {
+   "id": "fromUnit",
+   "label": "Dari",
+   "options": [
+    {
+     "value": "m",
+     "label": "Meter"
+    },
+    {
+     "value": "km",
+     "label": "Kilometer"
+    },
+    {
+     "value": "cm",
+     "label": "Sentimeter"
+    },
+    {
+     "value": "mm",
+     "label": "Milimeter"
+    },
+    {
+     "value": "mi",
+     "label": "Mil"
+    },
+    {
+     "value": "yd",
+     "label": "Yard"
+    },
+    {
+     "value": "ft",
+     "label": "Kaki"
+    },
+    {
+     "value": "in",
+     "label": "Inci"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Ke",
+   "options": [
+    {
+     "value": "m",
+     "label": "Meter"
+    },
+    {
+     "value": "km",
+     "label": "Kilometer"
+    },
+    {
+     "value": "cm",
+     "label": "Sentimeter"
+    },
+    {
+     "value": "mm",
+     "label": "Milimeter"
+    },
+    {
+     "value": "mi",
+     "label": "Mil"
+    },
+    {
+     "value": "yd",
+     "label": "Yard"
+    },
+    {
+     "value": "ft",
+     "label": "Kaki"
+    },
+    {
+     "value": "in",
+     "label": "Inci"
+    }
+   ]
+  }
+ ],
+ "units": {
+  "m": "Meter",
+  "km": "Kilometer",
+  "cm": "Sentimeter",
+  "mm": "Milimeter",
+  "mi": "Mil",
+  "yd": "Yard",
+  "ft": "Kaki",
+  "in": "Inci"
+ },
+ "formulaText": "Konversi melalui meter: kalikan dengan faktor satuan 'dari', bagi dengan faktor satuan 'ke'.",
+ "howItWorks": "Setiap satuan dikonversi melalui meter terlebih dahulu. Misalnya, 1 mil = 1609.344 meter, jadi mil dikalikan 1609.344 lalu dibagi 0.3048 untuk mendapatkan kaki.",
+ "content": {
+  "intro": [
+   "Panjang diukur dengan satuan yang berbeda di seluruh dunia: meter dan kilometer di kebanyakan negara, mil, yard, kaki, dan inci di Amerika Serikat, serta sentimeter dan milimeter untuk benda kecil. Mengonversi di antara mereka dengan tangan berarti mengingat faktor yang sulit seperti 1.609344 kilometer dalam satu mil, sehingga kesalahan mudah terjadi.",
+   "Konverter ini mengubah panjang apa pun antara meter, kilometer, sentimeter, milimeter, mil, yard, kaki, dan inci secara instan. Pilih satuan yang Anda miliki dan satuan yang Anda inginkan, masukkan nilainya, dan panjang yang dikonversi akan muncul, dihitung melalui meter sebagai basis umum. Salah konversi bisa berarti memesan ukuran yang salah, jadi konverter yang andal layak disimpan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan nilai panjang yang ingin Anda konversi, misalnya 5.",
+   "Langkah 2: Pilih satuan asal konversi Anda, misalnya kilometer.",
+   "Langkah 3: Pilih satuan tujuan konversi Anda, misalnya mil.",
+   "Langkah 4: Baca nilai yang dikonversi, dan tukar satuannya untuk mengonversi kembali dan memeriksa jawaban Anda.",
+   "Langkah 5: Periksa konversi dengan mengonversi kembali: ubah jawaban dari satuan baru ke satuan lama, dan Anda seharusnya kembali ke angka awal, dengan selisih pembulatan kecil."
+  ],
+  "formula": [
+   "Setiap konversi melalui meter. Setiap satuan memiliki faktor yang menyatakan berapa meter yang setara dengannya: satu kilometer adalah 1000 meter, satu mil adalah 1609.344 meter, satu kaki adalah 0.3048 meter, dan satu inci adalah 0.0254 meter. Untuk mengonversi, kalikan nilai dengan faktor satuan asal untuk mendapatkan meter, lalu bagi dengan faktor satuan tujuan.",
+   "Misalnya, 5 kilometer adalah 5 dikali 1000, yaitu 5000 meter, dan 5000 dibagi 1609.344 menghasilkan sekitar 3.1069 mil. Aturan dua langkah yang sama berlaku untuk setiap pasangan satuan, jadi hanya delapan faktor yang dibutuhkan untuk semua konversi."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Lima kilometer ke mil",
+    "text": "Konversi 5 kilometer ke mil. Kalikan 5 dengan 1000 untuk mendapatkan 5000 meter, lalu bagi 5000 dengan 1609.344, jumlah meter dalam satu mil, yang menghasilkan 3.1069. Jadi 5 kilometer adalah sekitar 3.1069 mil, atau kira-kira 3.11 mil. Lari 5 kilometer sedikit lebih dari tiga mil."
+   },
+   {
+    "title": "Contoh 2 — Satu mil ke kaki",
+    "text": "Konversi 1 mil ke kaki. Kalikan 1 dengan 1609.344 untuk mendapatkan 1609.344 meter, lalu bagi dengan 0.3048, jumlah meter dalam satu kaki, yang menghasilkan 5280. Jadi 1 mil tepat 5280 kaki, definisi standar yang digunakan di Amerika Serikat. Ini angka yang berguna untuk diingat."
+   },
+   {
+    "title": "Contoh 3 — Dua belas inci ke sentimeter",
+    "text": "Konversi 12 inci ke sentimeter. Kalikan 12 dengan 0.0254 untuk mendapatkan 0.3048 meter, lalu bagi dengan 0.01, jumlah meter dalam satu sentimeter, yang menghasilkan 30.48. Jadi 12 inci adalah 30.48 sentimeter, itulah sebabnya satu kaki sekitar 30 sentimeter."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa kaki dalam satu mil?",
+    "answer": "Ada tepat 5280 kaki dalam satu mil. Ini berasal dari definisinya: satu mil adalah 1609.344 meter dan satu kaki adalah 0.3048 meter, dan 1609.344 dibagi 0.3048 tepat 5280. Ini salah satu dari sedikit konversi imperial yang tepat dan layak dihafal."
+   },
+   {
+    "question": "Berapa sentimeter dalam satu inci?",
+    "answer": "Ada tepat 2.54 sentimeter dalam satu inci, karena satu inci didefinisikan sebagai 0.0254 meter dan satu sentimeter adalah 0.01 meter. Jadi 12 inci adalah 30.48 sentimeter, dan 1 sentimeter sekitar 0.3937 inci."
+   },
+   {
+    "question": "Mengapa mengonversi melalui meter?",
+    "answer": "Menggunakan meter sebagai satu langkah tengah berarti hanya delapan faktor yang dibutuhkan, bukan satu untuk setiap pasangan satuan yang mungkin. Ini juga menjaga matematika tetap konsisten: kalikan dengan faktor asal, bagi dengan faktor tujuan, dan jawabannya selalu benar."
+   },
+   {
+    "question": "Apa perbedaan yard dan meter?",
+    "answer": "Satu yard adalah 0.9144 meter, jadi sedikit lebih pendek dari satu meter. Tiga kaki membentuk satu yard, dan satu meter sekitar 1.0936 yard. Untuk perkiraan kasar, yard dan meter hampir sama, tetapi keduanya tidak sama."
+   }
+  ],
+  "tips": [
+   "Untuk perkiraan cepat, ingatlah bahwa satu kilometer sekitar 0.62 mil, satu meter sekitar 3.28 kaki, dan satu inci sekitar 2.54 sentimeter. Saat ketepatan penting, seperti dalam konstruksi atau teknik, gunakan faktor yang tepat, bukan yang dibulatkan, dan periksa lagi satuan mana yang menjadi satuan asal dan mana yang menjadi satuan tujuan."
+  ]
+ }
+}

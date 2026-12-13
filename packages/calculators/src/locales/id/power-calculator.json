@@ -1,0 +1,79 @@
+{
+ "title": "Kalkulator Daya",
+ "description": "Hitung daya dari usaha yang dilakukan dan waktu yang dibutuhkan.",
+ "keywords": [
+  "kalkulator daya",
+  "watt",
+  "daya listrik"
+ ],
+ "inputs": [
+  {
+   "id": "work",
+   "label": "Usaha"
+  },
+  {
+   "id": "time",
+   "label": "Waktu"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "power",
+   "label": "Daya"
+  }
+ ],
+ "formulaText": "Daya = Usaha / Waktu.",
+ "howItWorks": "Daya adalah seberapa cepat usaha dilakukan. Melakukan usaha 100 joule dalam 5 detik membutuhkan 20 watt; melakukannya dalam 1 detik membutuhkan 100 watt.",
+ "content": {
+  "intro": [
+   "Daya adalah seberapa cepat usaha dilakukan, dan Kalkulator Daya ini menemukannya dengan membagi usaha yang dilakukan dengan waktu yang dibutuhkan. Dua orang dapat melakukan pekerjaan yang sama, tetapi orang yang selesai lebih cepat menghasilkan daya lebih besar.",
+   "Daya diukur dalam watt, satuan yang Anda lihat pada setiap bohlam dan peralatan. Daya penting untuk memilih motor, memahami tagihan listrik, dan membandingkan atlet: pelari sprint dan pelari maraton mungkin melakukan total usaha yang serupa, tetapi daya keluaran pelari sprint jauh lebih tinggi. Daya juga menjelaskan mengapa dua mesin yang melakukan pekerjaan yang sama dapat memiliki rating daya yang sangat berbeda ketika salah satunya selesai jauh lebih cepat."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan usaha yang dilakukan dalam joule.",
+   "Langkah 2: Masukkan waktu yang dibutuhkan dalam detik.",
+   "Langkah 3: Baca daya dalam watt. Melakukan usaha yang sama dalam setengah waktu menggandakan daya.",
+   "Langkah 4: Untuk membandingkan dengan peralatan, ingatlah bahwa 1,000 watt adalah satu kilowatt, satuan pada tagihan listrik.",
+   "Langkah 5: Coba kurangi waktu menjadi setengah sambil menjaga usaha tetap, dan perhatikan dayanya tepat menjadi dua kali lipat. Lalu bandingkan hasilnya dengan peralatan yang dikenal, seperti bohlam 60 watt, untuk menilai besarnya."
+  ],
+  "formula": [
+   "Daya sama dengan usaha dibagi waktu: P = W / t. Melakukan usaha 100 joule dalam 5 detik membutuhkan 100 dibagi 5, yaitu 20 watt. Melakukan 100 joule yang sama dalam 1 detik membutuhkan 100 watt, lima kali lebih banyak daya.",
+   "Satu watt adalah satu joule per detik. Definisi sederhana itu menghubungkan ketiga besaran: jika Anda tahu dua dari daya, usaha, dan waktu, Anda bisa menemukan yang ketiga. Kalkulator menangani pembagiannya, jadi Anda hanya membutuhkan usaha dan waktu. Hubungan yang sama juga berlaku sebaliknya: kalikan daya dengan waktu untuk menemukan total usaha yang dilakukan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Usaha 100 J dalam 5 detik",
+    "text": "Melakukan usaha 100 joule dalam 5 detik membutuhkan 100 dibagi 5, yaitu 20 watt daya. Ini adalah contoh bawaan kalkulator. Bohlam LED kecil memakai daya sekitar ini, jadi usahanya sederhana."
+   },
+   {
+    "title": "Contoh 2 — Usaha 500 J dalam 10 detik",
+    "text": "Melakukan usaha 500 joule dalam 10 detik membutuhkan 500 dibagi 10, yaitu 50 watt. Usaha 500 joule yang sama yang dilakukan dalam 5 detik akan membutuhkan 100 watt, menunjukkan bahwa kecepatan, bukan hanya total usaha, yang menentukan daya."
+   },
+   {
+    "title": "Contoh 3 — Usaha 1,000 J dalam 4 detik",
+    "text": "Melakukan usaha 1,000 joule dalam 4 detik membutuhkan 1,000 dibagi 4, yaitu 250 watt. Itu sekitar daya pesepeda kuat yang sedang sprint, dan kira-kira seperempat kilowatt."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan daya dan energi?",
+    "answer": "Energi adalah jumlah total usaha yang dilakukan, diukur dalam joule. Daya adalah seberapa cepat energi itu digunakan, diukur dalam watt. Bohlam 100 watt yang menyala selama satu jam memakai energi jauh lebih besar daripada ketel 1,000 watt yang dijalankan selama satu menit."
+   },
+   {
+    "question": "Apa itu watt?",
+    "answer": "Watt adalah satu joule per detik. Bohlam 60 watt memakai 60 joule setiap detik saat menyala. Seribu watt adalah satu kilowatt, dan listrik biasanya ditagih dalam kilowatt-jam, yaitu daya dikali waktu."
+   },
+   {
+    "question": "Bisakah daya bernilai nol?",
+    "answer": "Ya, ketika tidak ada usaha yang dilakukan atau waktunya tak terhingga. Menahan beban diam tidak melakukan usaha, jadi dayanya nol. Daya hanya muncul ketika usaha benar-benar dilakukan dari waktu ke waktu. Jika usahanya nol, pembilangnya nol, jadi dayanya nol berapa pun waktu yang berlalu."
+   },
+   {
+    "question": "Bagaimana atlet menggunakan daya?",
+    "answer": "Pesepeda dan pendayung mengukur daya dalam watt untuk melacak latihan, karena daya menunjukkan usaha secara langsung. Pesepeda yang mempertahankan 250 watt bekerja jauh lebih keras daripada yang mempertahankan 150 watt, berapa pun kecepatannya di jalan tertentu."
+   }
+  ],
+  "tips": [
+   "Saat membeli peralatan, watt memberi tahu Anda biaya berjalan: pemanas 2,000 watt memakai listrik dua kali lipat per jam dibandingkan pemanas 1,000 watt. Untuk olahraga, daya adalah ukuran yang lebih adil daripada kecepatan saja, karena daya memperhitungkan bukit, angin, dan berat badan yang diabaikan kecepatan. Untuk latihan, bagi usaha yang Anda lakukan dengan detik yang dibutuhkan untuk mendapatkan daya rata-rata Anda dalam watt, cara yang adil untuk membandingkan sesi."
+  ]
+ }
+}

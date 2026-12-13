@@ -1,0 +1,80 @@
+{
+ "title": "Kalkulator ROI",
+ "description": "Hitung pengembalian investasi (ROI) sebagai persentase, ditambah laba bersih investasi Anda.",
+ "keywords": [
+  "roi",
+  "pengembalian investasi",
+  "imbal hasil investasi",
+  "return on investment"
+ ],
+ "inputs": [
+  {
+   "id": "cost",
+   "label": "Investasi awal"
+  },
+  {
+   "id": "gain",
+   "label": "Nilai akhir"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "roi",
+   "label": "Pengembalian investasi"
+  },
+  {
+   "id": "profit",
+   "label": "Laba bersih"
+  }
+ ],
+ "formulaText": "ROI = (Nilai akhir - Biaya) / Biaya x 100.",
+ "howItWorks": "ROI memberi tahu Anda berapa banyak laba yang Anda peroleh relatif terhadap yang Anda investasikan. ROI 50% berarti Anda memperoleh setengah investasi Anda kembali sebagai laba.",
+ "content": {
+  "intro": [
+   "Pengembalian investasi, atau ROI, adalah cara paling sederhana untuk menilai apakah investasi itu sepadan. ROI menyatakan laba Anda sebagai persentase dari yang Anda investasikan, jadi laba $500 dari $1,000 terlihat sangat berbeda dari laba $500 yang sama dari $100,000. Ini adalah angka pertama yang dihitung kebanyakan investor, karena ROI mengubah keuntungan atau kerugian apa pun menjadi satu persentase yang dapat dibandingkan.",
+   "Kalkulator ini menghitung ROI dari biaya awal dan nilai akhir, serta menunjukkan laba bersih dalam dolar. Gunakan untuk membandingkan saham, properti, usaha kecil, atau bahkan kampanye pemasaran, pada skala sederhana yang sama."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan investasi awal, total jumlah yang Anda investasikan.",
+   "Langkah 2: Masukkan nilai akhir, nilai investasi sekarang atau harga jualnya.",
+   "Langkah 3: Baca ROI sebagai persentase dan laba bersih dalam dolar, lalu periksa apakah laba itu sepadan dengan risikonya.",
+   "Langkah 4: Ulangi untuk investasi lain untuk membandingkan keduanya berdampingan.",
+   "Langkah 5: Perhatikan berapa lama investasi itu dipegang, karena ROI saja tidak menunjukkan waktu yang terlibat."
+  ],
+  "formula": [
+   "Rumus ROI adalah (Nilai akhir dikurangi Biaya) dibagi Biaya, dikali 100. Labanya adalah nilai akhir dikurangi biaya. Jika Anda menginvestasikan $1,000 dan menjual seharga $1,500, labanya adalah $500, dan ROI-nya adalah $500 dibagi $1,000 dikali 100, yaitu 50%.",
+   "ROI positif berarti Anda menghasilkan uang, dan ROI negatif berarti Anda kehilangan uang. ROI tidak memperhitungkan waktu, jadi pengembalian 50% selama satu tahun jauh lebih baik daripada 50% yang sama selama sepuluh tahun, itulah sebabnya investor juga melihat pengembalian tahunan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Investasi $1,000, jual seharga $1,500",
+    "text": "Anda menginvestasikan $1,000 dalam saham dan kemudian menjualnya seharga $1,500. Labanya adalah $1,500 dikurangi $1,000, yaitu $500. ROI-nya adalah $500 dibagi $1,000 dikali 100, yaitu 50%. Setiap dolar yang Anda investasikan mengembalikan $1.50, jadi investasi itu menghasilkan setengah biayanya lagi sebagai laba. Itu pengembalian yang kuat untuk satu investasi."
+   },
+   {
+    "title": "Contoh 2 — Investasi $5,000, jual seharga $6,800",
+    "text": "Anda menginvestasikan $5,000 dalam usaha kecil dan kemudian menjual bagian Anda seharga $6,800. Labanya adalah $6,800 dikurangi $5,000, yaitu $1,800. ROI-nya adalah $1,800 dibagi $5,000 dikali 100, yaitu 36%. Meskipun laba dalam dolar lebih besar daripada contoh pertama, ROI-nya lebih rendah, karena lebih banyak uang yang dipertaruhkan."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa ROI yang bagus?",
+    "answer": "Tergantung risiko dan waktu yang terlibat. Pasar saham secara historis mengembalikan sekitar 7 hingga 10% per tahun rata-rata. ROI 50% sangat baik selama satu tahun, tetapi biasa selama sepuluh tahun. Investasi berisiko tinggi seharusnya menawarkan ROI yang diharapkan lebih tinggi agar sepadan dengan taruhannya."
+   },
+   {
+    "question": "Bisakah ROI bernilai negatif?",
+    "answer": "Ya. Jika Anda menjual dengan harga lebih rendah dari yang Anda bayar, labanya negatif dan ROI-nya pun negatif. Menjual investasi $2,000 seharga $1,600 menghasilkan kerugian $400, yaitu ROI minus 20%. ROI negatif adalah kerugian, dan besar kerugiannya diukur dengan rumus yang sama."
+   },
+   {
+    "question": "Haruskah saya memasukkan biaya dan pajak dalam biaya?",
+    "answer": "Ya, untuk hasil yang jujur. Biaya perantara, biaya pembelian, dan pajak semuanya bagian dari yang Anda bayar, jadi masukkan semuanya dalam investasi awal agar tidak melebih-lebihkan pengembalian Anda. Menghilangkannya membuat pengembalian terlihat lebih baik dari sebenarnya."
+   },
+   {
+    "question": "Apakah ROI memperhitungkan waktu?",
+    "answer": "Tidak, dan itu kelemahan utamanya. ROI 36% selama satu tahun dan 36% yang sama selama lima tahun adalah hasil yang sangat berbeda. Untuk perbandingan waktu, hitung juga pengembalian tahunan. Menganualisasikan pengembalian, membaginya dengan tahun dipegang, memberikan perbandingan yang lebih adil."
+   }
+  ],
+  "tips": [
+   "Gunakan ROI untuk membandingkan investasi dengan ukuran berbeda pada pijakan yang sama, tetapi selalu perhatikan jangka waktu dan risiko yang terlibat. ROI tinggi pada taruhan berisiko tidak sama dengan ROI sederhana pada investasi yang aman, jadi jangan pernah menilai investasi hanya berdasarkan ROI. Dan ingatlah bahwa pengembalian masa lalu tidak pernah menjamin hasil di masa depan."
+  ]
+ }
+}

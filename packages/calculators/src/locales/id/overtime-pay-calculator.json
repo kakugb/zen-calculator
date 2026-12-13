@@ -1,0 +1,88 @@
+{
+ "title": "Kalkulator Upah Lembur",
+ "description": "Hitung upah mingguan termasuk lembur dengan tarif satu setengah kali (1.5x) tarif per jam Anda.",
+ "keywords": [
+  "lembur",
+  "upah lembur",
+  "upah mingguan",
+  "gaji lembur"
+ ],
+ "inputs": [
+  {
+   "id": "rate",
+   "label": "Tarif per jam"
+  },
+  {
+   "id": "regularHours",
+   "label": "Jam reguler"
+  },
+  {
+   "id": "overtimeHours",
+   "label": "Jam lembur"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "totalPay",
+   "label": "Total upah mingguan"
+  },
+  {
+   "id": "regularPay",
+   "label": "Upah reguler"
+  },
+  {
+   "id": "overtimePay",
+   "label": "Upah lembur"
+  }
+ ],
+ "formulaText": "Total upah = tarif per jam x jam reguler + 1.5 x tarif per jam x jam lembur.",
+ "howItWorks": "Lembur biasanya dibayar 1.5 kali tarif per jam normal. Kalkulator ini memisahkan upah reguler dari premi lembur agar Anda bisa melihat keduanya.",
+ "content": {
+  "intro": [
+   "Upah lembur adalah uang tambahan yang Anda peroleh karena bekerja melebihi jam reguler Anda, dan di banyak negara dibayar dengan tarif premi, biasanya satu setengah kali. Beberapa jam tambahan seminggu dapat menambah jumlah yang berarti pada upah Anda, tetapi tidak selalu jelas berapa jumlahnya sampai hari gajian.",
+   "Kalkulator ini menghitung total upah mingguan Anda dari tarif per jam, jam reguler, dan jam lembur Anda. Kalkulator ini memisahkan upah reguler dari upah lembur, sehingga Anda bisa melihat persis berapa nilai jam tambahan itu. Kalkulator ini juga membantu Anda memeriksa slip gaji dan memastikan jam lembur dibayar dengan benar."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan tarif per jam Anda, misalnya $20.",
+   "Langkah 2: Masukkan jam reguler Anda untuk minggu itu, biasanya 40 untuk jadwal penuh waktu.",
+   "Langkah 3: Masukkan jam lembur Anda, jam yang dikerjakan melebihi jam reguler, dalam minggu yang sama.",
+   "Langkah 4: Baca upah reguler, upah lembur, dan total upah mingguan Anda, lalu bandingkan premi lembur dengan jam reguler Anda.",
+   "Langkah 5: Kalikan total mingguan dengan 52 untuk memperkirakan berapa penghasilan setahun dengan minggu-minggu serupa."
+  ],
+  "formula": [
+   "Total upah adalah tarif per jam dikali jam reguler, ditambah 1.5 dikali tarif per jam dikali jam lembur. Pengali 1.5 adalah satu setengah kali: setiap jam lembur dibayar satu setengah kali tarif normal, jadi dengan $20 per jam, satu jam lembur bernilai $30.",
+   "Upah reguler sederhananya adalah tarif dikali jam reguler. Untuk 40 jam reguler dengan $20 per jam, itu adalah $800. Upah lembur adalah 1.5 dikali tarif dikali jam lembur, jadi 10 jam lembur menambah $300, sehingga totalnya menjadi $1,100."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — $20 per jam, 40 jam reguler, 10 jam lembur",
+    "text": "Tarif Anda $20 per jam, Anda bekerja 40 jam reguler dan 10 jam lembur. Upah reguler adalah $20 dikali 40, yaitu $800. Upah lembur adalah $20 dikali 1.5 dikali 10, yaitu $300. Total upah mingguan Anda adalah $1,100. Sepuluh jam lembur itu bernilai sama dengan 15 jam reguler."
+   },
+   {
+    "title": "Contoh 2 — $25 per jam, 40 jam reguler, 8 jam lembur",
+    "text": "Tarif Anda $25 per jam, Anda bekerja 40 jam reguler dan 8 jam lembur. Upah reguler adalah $25 dikali 40, yaitu $1,000. Upah lembur adalah $25 dikali 1.5 dikali 8, yaitu $300. Total upah mingguan Anda adalah $1,300. Bekerja 8 jam tambahan itu menambah hampir sepertiga dari upah mingguan reguler."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa itu satu setengah kali?",
+    "answer": "Satu setengah kali berarti 1.5 kali tarif per jam normal Anda. Dengan $20 per jam, satu jam lembur dibayar $30. Beberapa pekerjaan membayar dua kali lipat, 2 kali tarif, untuk hari Minggu atau hari libur umum. Dua kali lipat adalah 2 kali tarif, dan kadang dibayar pada hari libur umum."
+   },
+   {
+    "question": "Kapan lembur dimulai?",
+    "answer": "Tergantung kontrak Anda dan hukum setempat. Di Amerika Serikat, lembur biasanya dimulai setelah 40 jam dalam seminggu, sedangkan di beberapa tempat dimulai setelah 8 jam dalam sehari. Periksa kontrak kerja Anda untuk aturan pastinya."
+   },
+   {
+    "question": "Apakah upah lembur dikenai pajak berbeda?",
+    "answer": "Tidak, upah lembur dikenai pajak sebagai penghasilan biasa, tetapi gaji yang lebih besar dapat mendorong Anda ke kelompok pajak yang lebih tinggi untuk periode itu. Beberapa sistem penggajian menahan pajak ekstra untuk lembur, yang biasanya dikoreksi saat Anda mengajukan pengembalian pajak."
+   },
+   {
+    "question": "Haruskah saya mengambil lembur atau cuti sebagai gantinya?",
+    "answer": "Tergantung prioritas Anda. Lembur menambah penghasilan, tetapi jam tambahan dapat menyebabkan kelelahan dan berkurangnya waktu bersama keluarga. Jika Anda ditawari cuti sebagai ganti, bandingkan nilainya dengan upah lembur sebelum memilih. Jika cuti itu lebih berharga bagi Anda daripada uang tambahan, ambillah cuti itu."
+   }
+  ],
+  "tips": [
+   "Lacak jam Anda dengan cermat, termasuk waktu mulai dan selesai, agar upah Anda sesuai dengan jam yang benar-benar Anda kerjakan. Jika tarif lembur Anda bukan satu setengah kali, periksa kontrak Anda, karena beberapa pekerjaan membayar premi yang berbeda atau tarif tetap. Simpan catatan sederhana tentang jam Anda setiap minggu, agar kesalahan pembayaran mudah terlihat dan dibuktikan."
+  ]
+ }
+}

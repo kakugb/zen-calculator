@@ -1,0 +1,79 @@
+{
+ "title": "Kalkulator Momentum",
+ "description": "Hitung momentum benda yang bergerak dari massa dan kecepatannya.",
+ "keywords": [
+  "momentum",
+  "momentum linear",
+  "momentum gerak"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "velocity",
+   "label": "Kecepatan"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "momentum",
+   "label": "Momentum benda"
+  }
+ ],
+ "formulaText": "Momentum = Massa x Kecepatan.",
+ "howItWorks": "Momentum mengukur seberapa sulit menghentikan benda yang bergerak. Benda berat yang lambat dapat memiliki momentum yang sama dengan benda ringan yang cepat.",
+ "content": {
+  "intro": [
+   "Momentum mengukur seberapa sulit menghentikan benda yang bergerak, dan Kalkulator Momentum ini menemukannya dengan mengalikan massa dengan kecepatan. Truk berat yang melaju pelan dan peluru ringan yang melesat cepat keduanya dapat membawa momentum besar, karena alasan yang berlawanan.",
+   "Momentum penting dalam tabrakan, olahraga, dan keselamatan transportasi. Momentum kekal dalam tabrakan, itulah sebabnya penyelidik tabrakan dan insinyur mempelajarinya dengan saksama. Satuannya adalah kilogram meter per detik, ditulis kg m/s. Momentum juga penting dalam desain keselamatan kendaraan, karena zona remuk dan kantung udara bekerja dengan menyebarkan perubahan momentum dalam waktu yang lebih lama."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan massa benda dalam kilogram.",
+   "Langkah 2: Masukkan kecepatannya dalam meter per detik.",
+   "Langkah 3: Baca momentum dalam kg m/s. Bandingkan benda-benda untuk melihat mana yang lebih sulit dihentikan.",
+   "Langkah 4: Ingatlah bahwa momentum memiliki arah, seperti kecepatan, jadi arah yang berlawanan memberikan tanda yang berlawanan.",
+   "Langkah 5: Coba benda berat yang lambat dan benda ringan yang cepat berdampingan untuk melihat bagaimana momentum mereka dibandingkan. Catat kedua hasilnya dan perhatikan benda mana yang lebih sulit dihentikan."
+  ],
+  "formula": [
+   "Momentum sama dengan massa dikali kecepatan: p = m × v. Benda 4 kg yang bergerak 3 m/s memiliki 4 dikali 3, yaitu 12 kg m/s momentum. Berbeda dengan energi kinetik, tidak ada pengkuadratan, jadi menggandakan massa atau kecepatan akan tepat menggandakan momentum.",
+   "Proporsi sederhana itu mengarah pada wawasan yang berguna: benda berat yang lambat dapat menyamai benda ringan yang cepat. Benda 100 kg pada 2 m/s dan benda 10 kg pada 20 m/s keduanya memiliki momentum 200 kg m/s, dan keduanya sama sulit dihentikan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Bola 2 kg pada 5 m/s",
+    "text": "Bola 2 kg bergerak pada 5 m/s. Momentumnya adalah 2 dikali 5, yaitu 10 kg m/s. Menangkapnya berarti menghilangkan momentum itu, itulah sebabnya bola cepat lebih menyengat tangan Anda daripada bola lambat."
+   },
+   {
+    "title": "Contoh 2 — Pelari 80 kg pada 6 m/s",
+    "text": "Pelari 80 kg bergerak pada 6 m/s. Momentumnya adalah 80 dikali 6, yaitu 480 kg m/s. Berhenti dalam satu detik membutuhkan gaya 480 newton, itulah sebabnya pelari sprint mencondongkan tubuh saat berhenti."
+   },
+   {
+    "title": "Contoh 3 — Mobil 1,500 kg pada 20 m/s",
+    "text": "Mobil 1,500 kg melaju pada 20 m/s, sekitar 72 km/jam. Momentumnya adalah 1,500 dikali 20, yaitu 30,000 kg m/s. Momentum besar itu sebabnya tabrakan mobil sangat merusak dan rem harus kuat."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan momentum dan energi kinetik?",
+    "answer": "Keduanya bergantung pada massa dan kecepatan, tetapi momentum adalah massa dikali kecepatan sedangkan energi kinetik adalah setengah massa dikali kecepatan kuadrat. Momentum adalah vektor yang berarah dan kekal dalam tabrakan; energi kinetik adalah skalar dan dapat berubah menjadi panas dan bunyi."
+   },
+   {
+    "question": "Apa arti kekekalan momentum?",
+    "answer": "Dalam sistem tertutup tanpa gaya luar, total momentum sebelum tabrakan sama dengan total setelahnya. Itulah sebabnya bola yang bergerak dapat membuat bola yang diam bergerak: momentum berpindah dari satu ke yang lain tanpa menghilang."
+   },
+   {
+    "question": "Mengapa momentum adalah vektor?",
+    "answer": "Karena kecepatan memiliki arah, dan momentum mewarisinya. Dua benda yang bergerak saling mendekat memiliki momentum berlawanan arah, yang sebagian saling meniadakan. Arah itu penting dalam setiap perhitungan tabrakan, karena dua momentum yang menuju satu sama lain sebagian saling meniadakan, sedangkan dua yang menuju arah yang sama saling menambah."
+   },
+   {
+    "question": "Bisakah momentum bernilai nol?",
+    "answer": "Ya, ketika benda diam, karena kecepatannya nol. Total momentum suatu sistem juga bisa nol jika momentum yang sama besar dalam arah berlawanan saling meniadakan. Sistem yang diam tidak bergerak sama sekali, jadi setiap kecepatannya nol dan total momentumnya nol."
+   }
+  ],
+  "tips": [
+   "Gunakan momentum untuk berpikir tentang keselamatan: menggandakan kecepatan kendaraan menggandakan momentumnya, jadi rem harus bekerja dua kali lebih keras untuk menghentikannya dalam jarak yang sama. Dalam olahraga, pemain yang lebih berat dan pemain ringan yang lebih cepat bisa sama sulit ditekel ketika momentum mereka sama. Dalam tabrakan, total momentum sebelum benturan sama dengan total sesudahnya, dan dari situlah penyelidik merekonstruksi kejadian dari puing-puing."
+  ]
+ }
+}

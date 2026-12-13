@@ -1,0 +1,84 @@
+{
+ "title": "Kalkulator Hukum Ohm",
+ "description": "Hitung tegangan, arus, dan hambatan dengan hukum Ohm, ditambah daya yang dihamburkan.",
+ "keywords": [
+  "hukum ohm",
+  "tegangan arus hambatan",
+  "hukum Ohm",
+  "volt ampere ohm"
+ ],
+ "inputs": [
+  {
+   "id": "current",
+   "label": "Arus"
+  },
+  {
+   "id": "resistance",
+   "label": "Hambatan"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "voltage",
+   "label": "Tegangan"
+  },
+  {
+   "id": "power",
+   "label": "Daya"
+  }
+ ],
+ "formulaText": "V = I x R. Daya = V x I.",
+ "howItWorks": "Hukum Ohm menghubungkan tegangan, arus, dan hambatan dalam rangkaian: naikkan hambatan pada arus yang sama dan tegangannya naik bersamanya.",
+ "content": {
+  "intro": [
+   "Hukum Ohm adalah dasar rangkaian listrik, dan Kalkulator Hukum Ohm ini menggunakannya untuk menemukan tegangan dari arus dan hambatan, serta daya yang dihamburkan rangkaian. Dengan hanya dua angka, Anda bisa memprediksi bagaimana rangkaian akan berperilaku sebelum membangunnya.",
+   "Tukang listrik, siswa, dan penghobi menggunakannya setiap hari: menentukan ukuran resistor untuk LED, memeriksa elemen pemanas, atau mencari tahu mengapa sekring terus putus. Tegangan diukur dalam volt, arus dalam ampere, dan hambatan dalam ohm. Hukum ini juga membantu saat memilih baterai dan pengisi daya, karena tegangan, arus, dan hambatan harus semuanya cocok agar rangkaian bekerja dengan aman."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan arus yang mengalir melalui rangkaian dalam ampere.",
+   "Langkah 2: Masukkan hambatan dalam ohm.",
+   "Langkah 3: Baca tegangan dalam volt dan daya dalam watt. Daya memberi tahu Anda berapa banyak panas yang akan dihasilkan resistor.",
+   "Langkah 4: Jika dayanya terlihat terlalu tinggi untuk komponen Anda, naikkan hambatan atau kurangi arusnya.",
+   "Langkah 5: Coba hambatan yang lebih tinggi dengan arus yang sama dan perhatikan tegangannya naik secara proporsional. Lalu periksa juga dayanya, karena tegangan yang lebih tinggi pada arus yang sama berarti lebih banyak panas."
+  ],
+  "formula": [
+   "Hukum Ohm menyatakan tegangan sama dengan arus dikali hambatan: V = I × R. Arus 2 ampere melalui 5 ohm menghasilkan 2 dikali 5, yaitu 10 volt. Naikkan hambatan pada arus yang sama dan tegangannya naik bersamanya, persis cara kerja sakelar peredup.",
+   "Daya adalah tegangan dikali arus: P = V × I. Pada 10 volt dan 2 ampere, dayanya adalah 20 watt. Karena tegangan itu sendiri adalah arus dikali hambatan, daya juga dapat ditulis sebagai arus kuadrat dikali hambatan, itulah sebabnya arus tinggi menyebabkan begitu banyak pemanasan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — 2 A melalui 5 ohm",
+    "text": "Arus 2 ampere mengalir melalui resistor 5 ohm. Tegangannya adalah 2 dikali 5, yaitu 10 volt. Dayanya adalah 10 dikali 2, yaitu 20 watt, jadi resistor mengubah 20 joule energi listrik menjadi panas setiap detik."
+   },
+   {
+    "title": "Contoh 2 — 3 A melalui 4 ohm",
+    "text": "Arus 3 ampere mengalir melalui resistor 4 ohm. Tegangannya adalah 3 dikali 4, yaitu 12 volt. Dayanya adalah 12 dikali 3, yaitu 36 watt. Resistor di sini membutuhkan rating di atas 36 watt agar bertahan."
+   },
+   {
+    "title": "Contoh 3 — 0.5 A melalui 12 ohm",
+    "text": "Arus 0.5 ampere mengalir melalui resistor 12 ohm. Tegangannya adalah 0.5 dikali 12, yaitu 6 volt. Dayanya adalah 6 dikali 0.5, yaitu 3 watt, beban kecil seperti rangkaian bohlam senter."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa arti V, I, dan R?",
+    "answer": "V adalah tegangan dalam volt, tekanan listrik yang mendorong arus mengelilingi rangkaian. I adalah arus dalam ampere, aliran muatan. R adalah hambatan dalam ohm, seberapa besar rangkaian melawan aliran itu. Hukum Ohm menghubungkan ketiganya."
+   },
+   {
+    "question": "Mengapa resistor menjadi panas?",
+    "answer": "Karena resistor mengubah energi listrik menjadi panas. Daya yang dihamburkan adalah tegangan dikali arus, jadi resistor yang membawa 2 ampere pada 10 volt menghasilkan 20 watt panas. Itu berguna pada pemanas, tetapi dapat menghancurkan resistor yang terlalu kecil."
+   },
+   {
+    "question": "Apa yang terjadi jika hambatan nol?",
+    "answer": "Secara teori arusnya menjadi sangat besar untuk tegangan berapa pun, yaitu korsleting. Dalam praktiknya, kabel memiliki hambatan kecil dan catu daya membatasi arusnya, tetapi korsleting berbahaya dan itulah yang dilindungi sekring dan pemutus arus."
+   },
+   {
+    "question": "Bisakah saya menggunakan hukum Ohm untuk komponen apa pun?",
+    "answer": "Hukum ini berlaku persis untuk resistor ohmik, di mana hambatan tetap konstan. Banyak komponen nyata, seperti dioda dan bohlam filamen, mengubah hambatan seiring suhu atau tegangan, jadi hukum Ohm hanya memberikan jawaban perkiraan untuk komponen itu."
+   }
+  ],
+  "tips": [
+   "Selalu periksa rating daya, bukan hanya hambatan: resistor yang tahan terhadap tegangan mungkin tetap terbakar jika watt-nya terlalu tinggi. Bekerjalah dalam ampere dan ohm secara konsisten, ubah miliampere dengan membagi 1,000 terlebih dahulu, karena 500 mA adalah 0.5 A dan mencampur satuan adalah kesalahan pemula yang paling umum."
+  ]
+ }
+}

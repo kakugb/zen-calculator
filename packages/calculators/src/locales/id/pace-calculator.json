@@ -1,0 +1,79 @@
+{
+ "title": "Kalkulator Pace Lari",
+ "description": "Hitung pace lari Anda per kilometer dan kecepatan rata-rata dari jarak dan waktu.",
+ "keywords": [
+  "pace lari",
+  "pace per km",
+  "kecepatan lari",
+  "pace berlari"
+ ],
+ "inputs": [
+  {
+   "id": "distance",
+   "label": "Jarak"
+  },
+  {
+   "id": "time",
+   "label": "Waktu"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "pace",
+   "label": "Pace (menit/km)"
+  },
+  {
+   "id": "speed",
+   "label": "Kecepatan rata-rata"
+  }
+ ],
+ "formulaText": "Pace = Waktu / Jarak. Kecepatan = Jarak / (Waktu dalam jam).",
+ "howItWorks": "Pace adalah waktu yang dibutuhkan untuk menempuh satu kilometer, sedangkan kecepatan adalah jarak yang ditempuh dalam satu jam. Keduanya menggambarkan lari yang sama dari sisi yang berlawanan.",
+ "content": {
+  "intro": [
+   "Pace lari adalah waktu yang dibutuhkan untuk menempuh satu kilometer, dan ini adalah angka yang paling diperhatikan pelari. Berbeda dengan total waktu, pace memungkinkan Anda membandingkan lari dengan jarak yang berbeda, menilai apakah Anda meningkat, dan merencanakan lomba — jika Anda tahu pace Anda, Anda tahu waktu finis Anda sebelum memulai.",
+   "Kalkulator ini mengubah jarak dan waktu apa pun menjadi dua angka: pace Anda dalam menit per kilometer dan kecepatan rata-rata Anda dalam kilometer per jam. Keduanya menggambarkan lari yang sama dari sisi yang berlawanan, dan keduanya berguna — pace untuk rencana latihan, kecepatan untuk gambaran cepat tentang seberapa cepat Anda bergerak."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan jarak yang Anda lari, dalam kilometer. Anda bisa menggunakan apa saja, dari satu kilometer hingga maraton penuh.",
+   "Langkah 2: Masukkan waktu yang dibutuhkan, dalam menit. Misalnya, 30 menit untuk lari 5 km.",
+   "Langkah 3: Baca pace Anda dalam menit per kilometer, ditampilkan hingga dua desimal.",
+   "Langkah 4: Periksa juga kecepatan rata-rata Anda dalam kilometer per jam, yang berguna saat membandingkan dengan bersepeda atau aktivitas lain."
+  ],
+  "formula": [
+   "Pace adalah waktu dibagi jarak: pace = waktu dalam menit / jarak dalam kilometer. Lari 5 km selama 30 menit menghasilkan 30 / 5 = 6.00 menit per kilometer, yang sama artinya setiap kilometer membutuhkan enam menit.",
+   "Kecepatan adalah kebalikannya: kecepatan = jarak / waktu dalam jam. Lari yang sama adalah 5 km dibagi 0.5 jam, yaitu 10 km/jam. Pace dan kecepatan dihubungkan oleh aturan sederhana — pace dalam menit per kilometer sama dengan 60 dibagi kecepatan dalam kilometer per jam."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Lari 5 km dalam 30 menit",
+    "text": "Berlari 5 km dalam 30 menit menghasilkan pace 30 / 5 = 6.00 menit per kilometer. Kecepatan rata-ratanya adalah 5 km dibagi 0.5 jam, yaitu 10.00 km/jam. Pace 6 menit per kilometer adalah pace joging yang nyaman bagi banyak pelari rekreasi."
+   },
+   {
+    "title": "Contoh 2 — Lari 10 km dalam 55 menit",
+    "text": "Berlari 10 km dalam 55 menit menghasilkan pace 55 / 10 = 5.50 menit per kilometer. Kecepatan rata-ratanya adalah 10 km dibagi 55/60 jam, yaitu 10.91 km/jam. Pada jarak maraton 42.2 km, pace itu akan menghasilkan waktu finis sekitar 3 jam 52 menit."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa pace lari yang bagus?",
+    "answer": "Tergantung pengalaman dan tujuan Anda. Pemula sering berlari sekitar 7 hingga 8 menit per kilometer, pelari biasa sekitar 5 hingga 6, dan amatir kompetitif sekitar 4 hingga 5. Pace terbaik adalah pace yang bisa Anda pertahankan dengan nyaman untuk jarak target Anda."
+   },
+   {
+    "question": "Apakah pace sama dengan kecepatan?",
+    "answer": "Keduanya menggambarkan lari yang sama, tetapi dalam satuan yang berlawanan. Pace adalah waktu per jarak, seperti 6 menit per kilometer, sedangkan kecepatan adalah jarak per waktu, seperti 10 km/jam. Pelari biasanya berbicara dalam pace; kebanyakan olahraga lain berbicara dalam kecepatan."
+   },
+   {
+    "question": "Bagaimana cara mengubah pace menjadi waktu finis lomba?",
+    "answer": "Kalikan pace Anda dengan jarak lomba. Pada 6 menit per kilometer, lomba 10 km membutuhkan sekitar 60 menit dan setengah maraton 21.1 km membutuhkan sekitar 2 jam 7 menit. Itu mengasumsikan Anda mempertahankan pace yang sama sepanjang lomba, yang membutuhkan latihan."
+   },
+   {
+    "question": "Haruskah saya berlari dengan pace yang sama setiap kali?",
+    "answer": "Tidak. Latihan yang baik mencampur lari lambat yang mudah, yang membangun daya tahan, dengan sesi yang lebih cepat seperti interval dan tempo. Sebagian besar lari mingguan Anda seharusnya terasa cukup nyaman untuk mengobrol."
+   }
+  ],
+  "tips": [
+   "Gunakan pace untuk menetapkan target latihan, bukan untuk menilai setiap lari. Bukit, panas, dan kelelahan semuanya memperlambat Anda, jadi bandingkan rute dan kondisi yang serupa. Pace yang terasa mudah pada pagi yang datar bisa terasa berat pada sore yang panas, dan itu normal."
+  ]
+ }
+}

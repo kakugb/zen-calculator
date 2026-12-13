@@ -1,0 +1,89 @@
+{
+ "title": "Kalkulator EMI Pinjaman",
+ "description": "Hitung Angsuran Bulanan Tetap (EMI) pinjaman Anda, ditambah total bunga dan total jumlah yang akan Anda bayar.",
+ "keywords": [
+  "emi",
+  "emi pinjaman",
+  "angsuran bulanan",
+  "pembayaran pinjaman",
+  "cicilan"
+ ],
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Jumlah pinjaman"
+  },
+  {
+   "id": "rate",
+   "label": "Suku bunga tahunan"
+  },
+  {
+   "id": "months",
+   "label": "Jangka waktu pinjaman"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "emi",
+   "label": "EMI bulanan"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Total bunga"
+  },
+  {
+   "id": "totalPayment",
+   "label": "Total pembayaran"
+  }
+ ],
+ "formulaText": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), dengan r adalah suku bunga bulanan.",
+ "howItWorks": "EMI adalah jumlah bulanan tetap yang melunasi pinjaman Anda selama jangka waktu yang dipilih. Pembayaran awal sebagian besar menutupi bunga; pembayaran selanjutnya sebagian besar mengurangi pokok.",
+ "content": {
+  "intro": [
+   "Angsuran Bulanan Tetap, atau EMI, adalah jumlah tetap yang Anda bayar setiap bulan hingga pinjaman lunas sepenuhnya. Baik Anda meminjam untuk mobil, rumah, atau keperluan pribadi, mengetahui EMI Anda sebelum menandatangani memberi tahu Anda persis berapa biaya pinjaman setiap bulan, dan apakah pembayaran itu nyaman dalam anggaran Anda.",
+   "Kalkulator ini menghitung EMI bulanan Anda dari jumlah pinjaman, suku bunga tahunan, dan jangka waktu pinjaman. Kalkulator ini juga menunjukkan total bunga yang akan Anda bayar selama masa pinjaman dan total jumlah yang akan Anda lunasi, sehingga Anda bisa membandingkan pemberi pinjaman dan jangka waktu pinjaman secara berdampingan sebelum berkomitmen."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan jumlah pinjaman yang Anda rencanakan, misalnya $100,000 untuk pinjaman mobil.",
+   "Langkah 2: Ketik suku bunga tahunan yang dikutip pemberi pinjaman, misalnya 10%.",
+   "Langkah 3: Atur jangka waktu pinjaman dalam bulan, gunakan 12 bulan untuk pinjaman satu tahun atau 60 bulan untuk lima tahun.",
+   "Langkah 4: Baca EMI bulanan, total bunga, dan total pelunasan Anda secara instan, lalu sesuaikan jangka waktu atau suku bunga untuk membandingkan pilihan.",
+   "Langkah 5: Coba jangka waktu yang lebih panjang untuk menurunkan pembayaran bulanan, atau jangka waktu yang lebih pendek untuk memangkas total bunga."
+  ],
+  "formula": [
+   "Rumus EMI menyebarkan pinjaman dan bunganya secara merata di setiap bulan jangka waktu. Pertama, suku bunga tahunan dibagi 12 untuk mendapatkan suku bunga bulanan. Suku bunga bulanan itu kemudian digunakan untuk menghitung pembayaran tetap yang menutupi bunga dan pokok setiap bulan, sehingga saldonya mencapai tepat nol dengan pembayaran terakhir.",
+   "Karena bunga dikenakan pada sisa saldo, pembayaran awal sebagian besar menutupi bunga, sedangkan pembayaran selanjutnya sebagian besar mengurangi pokok. Jangka waktu yang lebih panjang menurunkan EMI bulanan tetapi menaikkan total bunga, itulah sebabnya membandingkan total pelunasan sama pentingnya dengan angka bulanan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Pinjaman satu tahun sebesar $100,000",
+    "text": "Anda meminjam $100,000 dengan bunga tahunan 10% selama 12 bulan. Suku bunga bulanannya adalah 10% dibagi 12, atau 0.8333%. Memasukkan angka-angka ini ke rumus EMI menghasilkan pembayaran bulanan $8,791.59. Selama 12 bulan Anda membayar total $105,499.08, di mana $5,499.08 adalah bunga. Jangka waktu yang lebih pendek membuat bunga tetap rendah, tetapi pembayaran bulanannya tinggi."
+   },
+   {
+    "title": "Contoh 2 — Pinjaman dua tahun sebesar $20,000",
+    "text": "Anda meminjam $20,000 dengan bunga tahunan 8% selama 24 bulan. Rumus EMI menghasilkan pembayaran bulanan $904.55. Total pelunasannya adalah $21,709.20, jadi pinjaman ini membutuhkan biaya bunga $1,709.20. Dibandingkan dengan pinjaman satu tahun di atas, jumlah yang lebih kecil dan suku bunga yang lebih rendah membuat pembayaran bulanan di bawah $1,000. Memperpanjang jangka waktu menjadi 36 bulan akan menurunkan pembayaran lebih jauh tetapi menaikkan total bunga."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa itu EMI?",
+    "answer": "EMI, atau Angsuran Bulanan Tetap, adalah pembayaran bulanan tetap yang melunasi pinjaman selama jangka waktu yang ditetapkan. Setiap pembayaran menutupi sebagian bunga dan sebagian pokok, sehingga saldo pinjaman turun menjadi nol pada pembayaran terakhir."
+   },
+   {
+    "question": "Apakah jangka waktu pinjaman yang lebih panjang selalu lebih mahal?",
+    "answer": "Ya, dalam total bunga. Jangka waktu yang lebih panjang menurunkan EMI bulanan Anda, yang bisa membuat pinjaman terasa terjangkau, tetapi bunga terus bertambah selama lebih banyak bulan. Selalu bandingkan total pelunasan, bukan hanya pembayaran bulanan, sebelum memilih jangka waktu."
+   },
+   {
+    "question": "Bisakah saya mengurangi EMI setelah mengambil pinjaman?",
+    "answer": "Anda bisa menurunkan total bunga dengan melakukan pembayaran ekstra ke pokok, yang memperpendek pinjaman. Beberapa pemberi pinjaman juga membiarkan Anda membiayai ulang dengan suku bunga yang lebih rendah atau memperpanjang jangka waktu, tetapi memperpanjang jangka waktu biasanya meningkatkan total bunga yang Anda bayar."
+   },
+   {
+    "question": "Mengapa EMI pertama sebagian besar bunga?",
+    "answer": "Bunga dikenakan pada saldo yang belum dibayar, yang paling besar di awal pinjaman. Saat Anda melunasi pokok bulan demi bulan, saldo menyusut, jadi lebih sedikit dari setiap pembayaran berikutnya yang masuk ke bunga dan lebih banyak yang mengurangi jumlah utang Anda."
+   }
+  ],
+  "tips": [
+   "Bandingkan setidaknya tiga pemberi pinjaman sebelum meminjam, karena perbedaan suku bunga 1% saja dapat mengubah total bunga hingga ribuan dolar pada pinjaman besar. Jaga EMI di bawah sekitar 40% dari penghasilan bulanan Anda agar Anda tetap memiliki ruang untuk tabungan dan pengeluaran tak terduga. Jangka waktu yang lebih pendek membutuhkan biaya lebih besar setiap bulan tetapi menghemat banyak bunga secara keseluruhan."
+  ]
+ }
+}

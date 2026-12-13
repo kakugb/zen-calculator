@@ -1,0 +1,84 @@
+{
+ "title": "Kalkulator Nilai Sekarang",
+ "description": "Cari tahu berapa nilai sejumlah uang di masa depan hari ini dengan tingkat diskonto tertentu.",
+ "keywords": [
+  "nilai sekarang",
+  "nilai terdiskonto",
+  "nilai waktu uang",
+  "diskonto"
+ ],
+ "inputs": [
+  {
+   "id": "future",
+   "label": "Jumlah masa depan"
+  },
+  {
+   "id": "rate",
+   "label": "Tingkat diskonto"
+  },
+  {
+   "id": "years",
+   "label": "Jangka waktu (tahun)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "presentValue",
+   "label": "Nilai sekarang"
+  },
+  {
+   "id": "discount",
+   "label": "Diskonto"
+  }
+ ],
+ "formulaText": "PV = FV / (1 + r)^n, dengan r adalah tingkat diskonto dan n adalah jumlah tahun.",
+ "howItWorks": "Uang di masa depan bernilai lebih kecil hari ini karena uang itu bisa menghasilkan bunga sementara itu. Nilai sekarang mendiskontokan jumlah masa depan kembali dengan tingkat yang dipilih.",
+ "content": {
+  "intro": [
+   "Satu dolar hari ini lebih berharga daripada satu dolar dalam sepuluh tahun, karena uang hari ini dapat diinvestasikan dan menghasilkan bunga. Nilai sekarang adalah alat yang memberi harga pada gagasan itu: alat ini memberi tahu Anda berapa nilai sejumlah uang di masa depan saat ini. Ini salah satu gagasan paling berguna dalam keuangan, dan mendasari cara obligasi, pinjaman, dan investasi dihargai.",
+   "Kalkulator ini mendiskontokan jumlah masa depan kembali ke hari ini dengan tingkat yang dipilih. Investor menggunakannya untuk menilai apakah pembayaran di masa depan sepadan dengan harganya, bisnis menggunakannya untuk membandingkan proyek, dan penabung menggunakannya untuk menghitung berapa banyak yang perlu mereka investasikan hari ini untuk mencapai tujuan di masa depan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan jumlah masa depan, jumlah yang Anda harapkan terima.",
+   "Langkah 2: Masukkan tingkat diskonto, imbal hasil yang bisa Anda peroleh di tempat lain, misalnya 5% per tahun.",
+   "Langkah 3: Masukkan jumlah tahun hingga Anda menerima uang itu.",
+   "Langkah 4: Baca nilai sekarang dan diskontonya, yaitu berapa banyak nilai yang diambil waktu dari jumlah masa depan.",
+   "Langkah 5: Bandingkan nilai sekarang dengan harga yang diminta hari ini untuk menilai apakah kesepakatan itu adil."
+  ],
+  "formula": [
+   "Rumus nilai sekarang adalah PV = FV dibagi (1 + r) pangkat n. Di sini FV adalah jumlah masa depan, r adalah tingkat diskonto sebagai desimal, dan n adalah jumlah tahun. Penyebutnya tumbuh seiring tingkat dan waktu, jadi jumlah yang jauh atau sangat didiskonto jauh lebih kecil nilainya hari ini.",
+   "Diskonto sederhananya adalah jumlah masa depan dikurangi nilai sekarang. Misalnya, $20,000 yang jatuh tempo dalam 10 tahun dengan bunga 5% bernilai $12,278.27 hari ini, jadi diskontonya adalah $7,721.73. Semakin jauh uang itu, semakin besar diskontonya."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — $20,000 dalam 10 tahun dengan bunga 5%",
+    "text": "Anda dijanjikan $20,000 dalam 10 tahun, dan Anda bisa memperoleh 5% per tahun di tempat lain. Nilai sekarangnya adalah $20,000 dibagi 1.05 pangkat 10, yaitu $12,278.27. Diskontonya adalah $7,721.73. Dengan kata lain, menginvestasikan $12,278.27 hari ini dengan bunga 5% akan tumbuh menjadi $20,000 dalam 10 tahun. Itulah jumlah yang perlu Anda investasikan hari ini untuk menerima $20,000 dalam sepuluh tahun."
+   },
+   {
+    "title": "Contoh 2 — $50,000 dalam 5 tahun dengan bunga 6%",
+    "text": "Anda dijanjikan $50,000 dalam 5 tahun, dan tingkat diskonto Anda adalah 6%. Nilai sekarangnya adalah $50,000 dibagi 1.06 pangkat 5, yaitu $37,362.91. Diskontonya adalah $12,637.09. Jika seseorang menawarkan $35,000 hari ini sebagai ganti $50,000 dalam 5 tahun, Anda sebaiknya menolak, karena $35,000 kurang dari nilai sekarang."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Tingkat diskonto berapa yang sebaiknya saya gunakan?",
+    "answer": "Gunakan imbal hasil yang wajar Anda peroleh dari investasi serupa, atau biaya pinjaman Anda. Tingkat yang lebih tinggi berarti Anda menilai uang masa depan lebih rendah hari ini, jadi nilai sekarang turun. Investasi yang lebih berisiko pantas mendapatkan tingkat diskonto yang lebih tinggi, yang menurunkan nilai sekarang."
+   },
+   {
+    "question": "Mengapa nilai sekarang lebih kecil dari jumlah masa depan?",
+    "answer": "Karena nilai waktu uang. Uang yang diterima hari ini dapat diinvestasikan dan menghasilkan bunga, jadi pembayaran di masa depan harus didiskonto untuk mencerminkan bunga yang Anda korbankan dengan menunggu. Bunga yang hilang itu persis yang diukur diskonto."
+   },
+   {
+    "question": "Bisakah nilai sekarang digunakan untuk serangkaian pembayaran?",
+    "answer": "Ya, dengan mendiskonto setiap pembayaran secara terpisah dan menjumlahkannya. Begitulah cara obligasi, anuitas, dan pembayaran pinjaman dinilai, meskipun kalkulator ini menangani satu jumlah lump sum. Setiap pembayaran didiskonto sesuai waktunya sendiri, lalu semua nilai dijumlahkan."
+   },
+   {
+    "question": "Apa arti nilai sekarang yang negatif?",
+    "answer": "Biasanya berarti masukannya dibaca terbalik. Nilai sekarang positif untuk penerimaan di masa depan, dan dibandingkan dengan biaya hari ini: jika biayanya lebih tinggi dari nilai sekarang, kesepakatan itu merugikan."
+   }
+  ],
+  "tips": [
+   "Gunakan nilai sekarang kapan pun Anda membandingkan uang pada waktu yang berbeda, seperti jumlah lump sum versus pembayaran tahunan, atau dua investasi yang membayar pada tahun yang berbeda. Selalu gunakan tingkat diskonto yang sama untuk setiap pilihan yang Anda bandingkan. Jika nilai sekarang lebih tinggi dari harganya, kesepakatan itu bernilai bagus; jika lebih rendah, tinggalkan saja."
+  ]
+ }
+}

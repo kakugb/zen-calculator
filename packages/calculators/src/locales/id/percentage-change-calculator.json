@@ -1,0 +1,85 @@
+{
+ "title": "Kalkulator Perubahan Persentase",
+ "description": "Temukan perubahan persentase antara dua nilai — seberapa besar sesuatu naik atau turun dalam persen.",
+ "keywords": [
+  "kenaikan persentase",
+  "penurunan persentase",
+  "perubahan persen",
+  "pertumbuhan",
+  "persen naik turun"
+ ],
+ "inputs": [
+  {
+   "id": "oldValue",
+   "label": "Nilai lama"
+  },
+  {
+   "id": "newValue",
+   "label": "Nilai baru"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "change",
+   "label": "Perubahan persentase"
+  },
+  {
+   "id": "difference",
+   "label": "Selisih"
+  }
+ ],
+ "formulaText": "Perubahan % = (baru - lama) / lama x 100. Hasil positif adalah kenaikan, hasil negatif adalah penurunan.",
+ "howItWorks": "Kurangi nilai lama dari nilai baru, bagi dengan nilai lama, dan kalikan dengan 100. Tandanya memberi tahu Anda apakah nilainya naik atau turun.",
+ "content": {
+  "intro": [
+   "Perubahan persentase menunjukkan seberapa besar sesuatu telah tumbuh atau menyusut dibandingkan dengan titik awalnya. Kenaikan harga dari 100 menjadi 120 adalah kenaikan 20 persen, sedangkan penurunan dari 100 menjadi 80 adalah penurunan 20 persen. Persentase membuat perubahan mudah dibandingkan, bahkan ketika nilai awalnya sangat berbeda.",
+   "Kalkulator ini menghitung perubahan persentase antara dua nilai apa pun. Masukkan nilai lama dan nilai baru, dan kalkulator mengembalikan perubahan sebagai persentase ditambah selisih biasa. Jawaban positif berarti kenaikan dan jawaban negatif berarti penurunan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan nilai lama, angka awal yang Anda bandingkan.",
+   "Langkah 2: Masukkan nilai baru, angka selanjutnya yang ingin Anda bandingkan.",
+   "Langkah 3: Baca perubahan persentasenya. Hasil positif adalah kenaikan dan hasil negatif adalah penurunan.",
+   "Langkah 4: Periksa selisih di bawahnya, yaitu nilai baru dikurangi nilai lama dalam satuan biasa.",
+   "Langkah 5: Periksa tanda dan besarannya: kenaikan memberikan jawaban positif, penurunan memberikan jawaban negatif, dan menggandakan nilai awal seharusnya selalu menunjukkan perubahan tepat 100 persen."
+  ],
+  "formula": [
+   "Pertama kurangi nilai lama dari nilai baru untuk menemukan selisihnya. Lalu bagi selisih itu dengan nilai lama, yang menempatkan perubahan sebanding dengan titik awal. Terakhir kalikan dengan 100 untuk menyatakannya sebagai persentase. Untuk 100 naik menjadi 120, selisihnya adalah 20, dibagi 100 adalah 0.20, dikali 100 menghasilkan 20 persen.",
+   "Tanda jawaban membawa maknanya. Hasil positif berarti nilainya naik, hasil negatif berarti nilainya turun, dan nol berarti tidak ada yang berubah. Perhatikan bahwa nilai lama tidak boleh nol, karena membagi dengan nol tidak memiliki jawaban."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Kenaikan harga",
+    "text": "Langganan naik dari 100 menjadi 120. Kurangi 100 dari 120 untuk mendapatkan selisih 20. Bagi 20 dengan 100 untuk mendapatkan 0.20, lalu kalikan dengan 100 untuk mendapatkan 20 persen. Harganya naik 20 persen, dan selisihnya adalah 20. Kalkulator menampilkan 20.00 persen."
+   },
+   {
+    "title": "Contoh 2 — Penurunan harga",
+    "text": "Ponsel turun harganya dari 80 menjadi 60. Kurangi 80 dari 60 untuk mendapatkan selisih minus 20. Bagi minus 20 dengan 80 untuk mendapatkan minus 0.25, lalu kalikan dengan 100 untuk mendapatkan minus 25 persen. Harganya turun 25 persen, dan selisihnya adalah minus 20."
+   },
+   {
+    "title": "Contoh 3 — Pertumbuhan yang kuat",
+    "text": "Usaha kecil tumbuh dari 50 pelanggan per hari menjadi 75. Kurangi 50 dari 75 untuk mendapatkan selisih 25. Bagi 25 dengan 50 untuk mendapatkan 0.50, lalu kalikan dengan 100 untuk mendapatkan 50 persen. Jumlah pelanggan tumbuh 50 persen, dan selisihnya adalah 25."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa arti perubahan persentase negatif?",
+    "answer": "Hasil negatif berarti nilai baru lebih kecil dari nilai lama, jadi sesuatu menurun. Misalnya, minus 25 persen berarti nilainya turun seperempat. Besar angkanya memberi tahu Anda seberapa besar penurunannya."
+   },
+   {
+    "question": "Mengapa membagi dengan nilai lama, bukan nilai baru?",
+    "answer": "Perubahan persentase selalu mengukur perubahan relatif terhadap titik awal, jadi nilai lama adalah acuannya. Membagi dengan nilai baru akan menjawab pertanyaan yang berbeda dan memberikan persentase yang berbeda dan menyesatkan."
+   },
+   {
+    "question": "Bisakah perubahan persentase lebih dari 100 persen?",
+    "answer": "Ya. Jika nilai lebih dari dua kali lipat, kenaikannya lebih dari 100 persen. Kenaikan dari 50 menjadi 150 adalah kenaikan 200 persen, karena selisih 100 adalah dua kali nilai awal 50. Melipatgandakan nilai tiga kali adalah kenaikan 200 persen, karena alasan yang sama."
+   },
+   {
+    "question": "Bagaimana jika nilai lama nol?",
+    "answer": "Perubahan persentase tidak dapat dihitung dari nol, karena membagi dengan nol tidak terdefinisi. Jika sesuatu mulai dari nol dan menjadi positif, jelaskan perubahan itu dalam angka biasa, misalnya naik dari 0 menjadi 40. Kenaikan dari nol paling baik dilaporkan sebagai selisih biasa."
+   }
+  ],
+  "tips": [
+   "Gunakan perubahan persentase untuk membandingkan pertumbuhan antar bisnis, investasi, atau harga dengan ukuran yang sangat berbeda. Ingatlah bahwa penurunan 50 persen diikuti kenaikan 50 persen tidak kembali ke awal: 100 turun menjadi 50, lalu naik hanya menjadi 75. Selalu nyatakan nilai awal di samping persentasenya."
+  ]
+ }
+}

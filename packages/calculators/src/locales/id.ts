@@ -1,0 +1,192 @@
+/**
+ * Indonesian translation overlays, one per calculator (keyed by slug).
+ *
+ * Generated file — do not edit by hand. Regenerate after adding or changing
+ * overlay files in `src/locales/id/`:
+ *   node scripts/build-registry.mjs id
+ */
+import type { CalculatorTranslation } from "../types";
+
+import t_age_calculator from "./id/age-calculator.json";
+import t_area_converter from "./id/area-converter.json";
+import t_area_of_circle_calculator from "./id/area-of-circle-calculator.json";
+import t_bmi_calculator from "./id/bmi-calculator.json";
+import t_bmr_calculator from "./id/bmr-calculator.json";
+import t_body_fat_percentage_calculator from "./id/body-fat-percentage-calculator.json";
+import t_body_surface_area_calculator from "./id/body-surface-area-calculator.json";
+import t_break_even_calculator from "./id/break-even-calculator.json";
+import t_brick_calculator from "./id/brick-calculator.json";
+import t_calorie_needs_calculator from "./id/calorie-needs-calculator.json";
+import t_carbohydrate_intake_calculator from "./id/carbohydrate-intake-calculator.json";
+import t_circumference_calculator from "./id/circumference-calculator.json";
+import t_coefficient_of_variation_calculator from "./id/coefficient-of-variation-calculator.json";
+import t_compound_interest_calculator from "./id/compound-interest-calculator.json";
+import t_concrete_volume_calculator from "./id/concrete-volume-calculator.json";
+import t_cone_volume_calculator from "./id/cone-volume-calculator.json";
+import t_credit_card_payoff_calculator from "./id/credit-card-payoff-calculator.json";
+import t_cube_volume_calculator from "./id/cube-volume-calculator.json";
+import t_cylinder_volume_calculator from "./id/cylinder-volume-calculator.json";
+import t_date_difference_calculator from "./id/date-difference-calculator.json";
+import t_debt_to_income_calculator from "./id/debt-to-income-calculator.json";
+import t_discount_calculator from "./id/discount-calculator.json";
+import t_distance_between_points_calculator from "./id/distance-between-points-calculator.json";
+import t_distance_calculator from "./id/distance-calculator.json";
+import t_down_payment_calculator from "./id/down-payment-calculator.json";
+import t_drywall_calculator from "./id/drywall-calculator.json";
+import t_exponent_calculator from "./id/exponent-calculator.json";
+import t_fence_calculator from "./id/fence-calculator.json";
+import t_flooring_calculator from "./id/flooring-calculator.json";
+import t_force_calculator from "./id/force-calculator.json";
+import t_fuel_cost_calculator from "./id/fuel-cost-calculator.json";
+import t_future_value_calculator from "./id/future-value-calculator.json";
+import t_gpa_calculator from "./id/gpa-calculator.json";
+import t_grade_percentage_calculator from "./id/grade-percentage-calculator.json";
+import t_gravel_calculator from "./id/gravel-calculator.json";
+import t_ideal_weight_calculator from "./id/ideal-weight-calculator.json";
+import t_inflation_calculator from "./id/inflation-calculator.json";
+import t_kinetic_energy_calculator from "./id/kinetic-energy-calculator.json";
+import t_lean_body_mass_calculator from "./id/lean-body-mass-calculator.json";
+import t_length_converter from "./id/length-converter.json";
+import t_loan_emi_calculator from "./id/loan-emi-calculator.json";
+import t_log_calculator from "./id/log-calculator.json";
+import t_mean_median_mode_calculator from "./id/mean-median-mode-calculator.json";
+import t_momentum_calculator from "./id/momentum-calculator.json";
+import t_mortgage_calculator from "./id/mortgage-calculator.json";
+import t_ohms_law_calculator from "./id/ohms-law-calculator.json";
+import t_overtime_pay_calculator from "./id/overtime-pay-calculator.json";
+import t_pace_calculator from "./id/pace-calculator.json";
+import t_paint_calculator from "./id/paint-calculator.json";
+import t_percentage_calculator from "./id/percentage-calculator.json";
+import t_percentage_change_calculator from "./id/percentage-change-calculator.json";
+import t_potential_energy_calculator from "./id/potential-energy-calculator.json";
+import t_power_calculator from "./id/power-calculator.json";
+import t_present_value_calculator from "./id/present-value-calculator.json";
+import t_probability_calculator from "./id/probability-calculator.json";
+import t_protein_intake_calculator from "./id/protein-intake-calculator.json";
+import t_pythagorean_theorem_calculator from "./id/pythagorean-theorem-calculator.json";
+import t_quadratic_equation_calculator from "./id/quadratic-equation-calculator.json";
+import t_rectangle_area_calculator from "./id/rectangle-area-calculator.json";
+import t_roi_calculator from "./id/roi-calculator.json";
+import t_roofing_calculator from "./id/roofing-calculator.json";
+import t_salary_to_hourly_calculator from "./id/salary-to-hourly-calculator.json";
+import t_sales_tax_calculator from "./id/sales-tax-calculator.json";
+import t_savings_goal_calculator from "./id/savings-goal-calculator.json";
+import t_simple_interest_calculator from "./id/simple-interest-calculator.json";
+import t_slope_calculator from "./id/slope-calculator.json";
+import t_speed_calculator from "./id/speed-calculator.json";
+import t_speed_converter from "./id/speed-converter.json";
+import t_sphere_volume_calculator from "./id/sphere-volume-calculator.json";
+import t_square_footage_calculator from "./id/square-footage-calculator.json";
+import t_square_root_calculator from "./id/square-root-calculator.json";
+import t_standard_deviation_calculator from "./id/standard-deviation-calculator.json";
+import t_steps_to_calories_calculator from "./id/steps-to-calories-calculator.json";
+import t_target_heart_rate_calculator from "./id/target-heart-rate-calculator.json";
+import t_temperature_converter from "./id/temperature-converter.json";
+import t_tile_calculator from "./id/tile-calculator.json";
+import t_time_calculator from "./id/time-calculator.json";
+import t_tip_calculator from "./id/tip-calculator.json";
+import t_trapezoid_area_calculator from "./id/trapezoid-area-calculator.json";
+import t_triangle_area_calculator from "./id/triangle-area-calculator.json";
+import t_variance_calculator from "./id/variance-calculator.json";
+import t_volume_converter from "./id/volume-converter.json";
+import t_waist_to_hip_ratio_calculator from "./id/waist-to-hip-ratio-calculator.json";
+import t_wallpaper_calculator from "./id/wallpaper-calculator.json";
+import t_water_intake_calculator from "./id/water-intake-calculator.json";
+import t_weight_converter from "./id/weight-converter.json";
+import t_weight_loss_time_calculator from "./id/weight-loss-time-calculator.json";
+import t_weighted_average_calculator from "./id/weighted-average-calculator.json";
+import t_work_calculator from "./id/work-calculator.json";
+import t_z_score_calculator from "./id/z-score-calculator.json";
+
+export const idTranslations: Record<string, CalculatorTranslation> = {
+  "age-calculator": t_age_calculator as CalculatorTranslation,
+  "area-converter": t_area_converter as CalculatorTranslation,
+  "area-of-circle-calculator": t_area_of_circle_calculator as CalculatorTranslation,
+  "bmi-calculator": t_bmi_calculator as CalculatorTranslation,
+  "bmr-calculator": t_bmr_calculator as CalculatorTranslation,
+  "body-fat-percentage-calculator": t_body_fat_percentage_calculator as CalculatorTranslation,
+  "body-surface-area-calculator": t_body_surface_area_calculator as CalculatorTranslation,
+  "break-even-calculator": t_break_even_calculator as CalculatorTranslation,
+  "brick-calculator": t_brick_calculator as CalculatorTranslation,
+  "calorie-needs-calculator": t_calorie_needs_calculator as CalculatorTranslation,
+  "carbohydrate-intake-calculator": t_carbohydrate_intake_calculator as CalculatorTranslation,
+  "circumference-calculator": t_circumference_calculator as CalculatorTranslation,
+  "coefficient-of-variation-calculator": t_coefficient_of_variation_calculator as CalculatorTranslation,
+  "compound-interest-calculator": t_compound_interest_calculator as CalculatorTranslation,
+  "concrete-volume-calculator": t_concrete_volume_calculator as CalculatorTranslation,
+  "cone-volume-calculator": t_cone_volume_calculator as CalculatorTranslation,
+  "credit-card-payoff-calculator": t_credit_card_payoff_calculator as CalculatorTranslation,
+  "cube-volume-calculator": t_cube_volume_calculator as CalculatorTranslation,
+  "cylinder-volume-calculator": t_cylinder_volume_calculator as CalculatorTranslation,
+  "date-difference-calculator": t_date_difference_calculator as CalculatorTranslation,
+  "debt-to-income-calculator": t_debt_to_income_calculator as CalculatorTranslation,
+  "discount-calculator": t_discount_calculator as CalculatorTranslation,
+  "distance-between-points-calculator": t_distance_between_points_calculator as CalculatorTranslation,
+  "distance-calculator": t_distance_calculator as CalculatorTranslation,
+  "down-payment-calculator": t_down_payment_calculator as CalculatorTranslation,
+  "drywall-calculator": t_drywall_calculator as CalculatorTranslation,
+  "exponent-calculator": t_exponent_calculator as CalculatorTranslation,
+  "fence-calculator": t_fence_calculator as CalculatorTranslation,
+  "flooring-calculator": t_flooring_calculator as CalculatorTranslation,
+  "force-calculator": t_force_calculator as CalculatorTranslation,
+  "fuel-cost-calculator": t_fuel_cost_calculator as CalculatorTranslation,
+  "future-value-calculator": t_future_value_calculator as CalculatorTranslation,
+  "gpa-calculator": t_gpa_calculator as CalculatorTranslation,
+  "grade-percentage-calculator": t_grade_percentage_calculator as CalculatorTranslation,
+  "gravel-calculator": t_gravel_calculator as CalculatorTranslation,
+  "ideal-weight-calculator": t_ideal_weight_calculator as CalculatorTranslation,
+  "inflation-calculator": t_inflation_calculator as CalculatorTranslation,
+  "kinetic-energy-calculator": t_kinetic_energy_calculator as CalculatorTranslation,
+  "lean-body-mass-calculator": t_lean_body_mass_calculator as CalculatorTranslation,
+  "length-converter": t_length_converter as CalculatorTranslation,
+  "loan-emi-calculator": t_loan_emi_calculator as CalculatorTranslation,
+  "log-calculator": t_log_calculator as CalculatorTranslation,
+  "mean-median-mode-calculator": t_mean_median_mode_calculator as CalculatorTranslation,
+  "momentum-calculator": t_momentum_calculator as CalculatorTranslation,
+  "mortgage-calculator": t_mortgage_calculator as CalculatorTranslation,
+  "ohms-law-calculator": t_ohms_law_calculator as CalculatorTranslation,
+  "overtime-pay-calculator": t_overtime_pay_calculator as CalculatorTranslation,
+  "pace-calculator": t_pace_calculator as CalculatorTranslation,
+  "paint-calculator": t_paint_calculator as CalculatorTranslation,
+  "percentage-calculator": t_percentage_calculator as CalculatorTranslation,
+  "percentage-change-calculator": t_percentage_change_calculator as CalculatorTranslation,
+  "potential-energy-calculator": t_potential_energy_calculator as CalculatorTranslation,
+  "power-calculator": t_power_calculator as CalculatorTranslation,
+  "present-value-calculator": t_present_value_calculator as CalculatorTranslation,
+  "probability-calculator": t_probability_calculator as CalculatorTranslation,
+  "protein-intake-calculator": t_protein_intake_calculator as CalculatorTranslation,
+  "pythagorean-theorem-calculator": t_pythagorean_theorem_calculator as CalculatorTranslation,
+  "quadratic-equation-calculator": t_quadratic_equation_calculator as CalculatorTranslation,
+  "rectangle-area-calculator": t_rectangle_area_calculator as CalculatorTranslation,
+  "roi-calculator": t_roi_calculator as CalculatorTranslation,
+  "roofing-calculator": t_roofing_calculator as CalculatorTranslation,
+  "salary-to-hourly-calculator": t_salary_to_hourly_calculator as CalculatorTranslation,
+  "sales-tax-calculator": t_sales_tax_calculator as CalculatorTranslation,
+  "savings-goal-calculator": t_savings_goal_calculator as CalculatorTranslation,
+  "simple-interest-calculator": t_simple_interest_calculator as CalculatorTranslation,
+  "slope-calculator": t_slope_calculator as CalculatorTranslation,
+  "speed-calculator": t_speed_calculator as CalculatorTranslation,
+  "speed-converter": t_speed_converter as CalculatorTranslation,
+  "sphere-volume-calculator": t_sphere_volume_calculator as CalculatorTranslation,
+  "square-footage-calculator": t_square_footage_calculator as CalculatorTranslation,
+  "square-root-calculator": t_square_root_calculator as CalculatorTranslation,
+  "standard-deviation-calculator": t_standard_deviation_calculator as CalculatorTranslation,
+  "steps-to-calories-calculator": t_steps_to_calories_calculator as CalculatorTranslation,
+  "target-heart-rate-calculator": t_target_heart_rate_calculator as CalculatorTranslation,
+  "temperature-converter": t_temperature_converter as CalculatorTranslation,
+  "tile-calculator": t_tile_calculator as CalculatorTranslation,
+  "time-calculator": t_time_calculator as CalculatorTranslation,
+  "tip-calculator": t_tip_calculator as CalculatorTranslation,
+  "trapezoid-area-calculator": t_trapezoid_area_calculator as CalculatorTranslation,
+  "triangle-area-calculator": t_triangle_area_calculator as CalculatorTranslation,
+  "variance-calculator": t_variance_calculator as CalculatorTranslation,
+  "volume-converter": t_volume_converter as CalculatorTranslation,
+  "waist-to-hip-ratio-calculator": t_waist_to_hip_ratio_calculator as CalculatorTranslation,
+  "wallpaper-calculator": t_wallpaper_calculator as CalculatorTranslation,
+  "water-intake-calculator": t_water_intake_calculator as CalculatorTranslation,
+  "weight-converter": t_weight_converter as CalculatorTranslation,
+  "weight-loss-time-calculator": t_weight_loss_time_calculator as CalculatorTranslation,
+  "weighted-average-calculator": t_weighted_average_calculator as CalculatorTranslation,
+  "work-calculator": t_work_calculator as CalculatorTranslation,
+  "z-score-calculator": t_z_score_calculator as CalculatorTranslation,
+};

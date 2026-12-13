@@ -1,0 +1,87 @@
+{
+ "title": "Kalkulator Kerikil",
+ "description": "Hitung berapa banyak kerikil yang Anda butuhkan berdasarkan volume dan berat untuk jalan masuk, jalur, atau lapisan dasar.",
+ "keywords": [
+  "kalkulator kerikil",
+  "volume kerikil",
+  "berat kerikil",
+  "kerikil"
+ ],
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Panjang"
+  },
+  {
+   "id": "width",
+   "label": "Lebar"
+  },
+  {
+   "id": "depth",
+   "label": "Kedalaman"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume total"
+  },
+  {
+   "id": "weight",
+   "label": "Berat"
+  }
+ ],
+ "formulaText": "Volume = Panjang x Lebar x Kedalaman. Berat = Volume x 1.6 ton per m^3.",
+ "howItWorks": "Kerikil dijual berdasarkan berat atau volume. Kerikil lepas beratnya sekitar 1.6 ton per meter kubik, jadi volume dikali 1.6 menghasilkan berat pesanan.",
+ "content": {
+  "intro": [
+   "Kerikil dipesan berdasarkan berat atau volume, dan pemasok mengutipnya dengan kedua cara, sehingga mudah memesan jumlah yang salah. Jalan masuk yang sedikit lebih dalam dari rencana bisa membutuhkan berton-ton lebih banyak dari perkiraan, sementara lapisan yang tipis membuat tanah terlihat. Kalkulator kerikil mengubah tiga ukuran menjadi volume dalam meter kubik dan berat dalam ton.",
+   "Kalkulator ini mengalikan panjang, lebar, dan kedalaman untuk mendapatkan volume, lalu mengubahnya menjadi berat menggunakan massa jenis kerikil lepas, sekitar 1.6 ton per meter kubik. Kalkulator ini berlaku untuk jalan masuk, jalur, teras, dan bedeng taman, serta membantu Anda membandingkan penawaran yang dihargai per ton dengan yang dihargai per meter kubik."
+  ],
+  "howToUse": [
+   "Langkah 1: Ukur panjang area dalam meter.",
+   "Langkah 2: Ukur lebarnya dalam meter.",
+   "Langkah 3: Tentukan kedalaman dalam meter. Jalan masuk biasanya membutuhkan 0.1 meter, sekitar 10 cm, sedangkan jalur taman ringan mungkin hanya membutuhkan 0.05 meter.",
+   "Langkah 4: Baca volume dalam meter kubik dan berat dalam ton, lalu pesan jumlah itu, dibulatkan ke atas sesuai muatan minimum pemasok bila perlu."
+  ],
+  "formula": [
+   "Rumus volumenya adalah: Volume = panjang x lebar x kedalaman, dengan semua ukuran dalam meter. Area sepanjang 5 meter, lebar 4 meter, dan dalam 0.1 meter membutuhkan 5 x 4 x 0.1 = 2 meter kubik kerikil. Kedalaman paling berpengaruh, karena menggandakan kedalaman menggandakan seluruh pesanan.",
+   "Berat berasal dari massa jenis kerikil lepas, sekitar 1.6 ton per meter kubik: Berat = volume x 1.6. Jadi 2 meter kubik beratnya 2 x 1.6 = 3.2 ton. Kerikil basah lebih berat, dan jenis batu yang berbeda sedikit bervariasi, jadi anggap berat itu sebagai perkiraan dan konfirmasikan dengan pemasok Anda."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Jalan masuk 5 m x 4 m, dalam 0.1 m",
+    "text": "Jalan masuk sepanjang 5 meter dan lebar 4 meter dengan kerikil sedalam 0.1 meter membutuhkan 5 x 4 x 0.1 = 2 meter kubik. Dengan 1.6 ton per meter kubik, beratnya adalah 2 x 1.6 = 3.2 ton. Kebanyakan pemasok mengirim per ton, jadi Anda akan memesan sekitar 3.5 ton untuk mengantisipasi penurunan permukaan."
+   },
+   {
+    "title": "Contoh 2 — Jalur 10 m x 3 m, dalam 0.15 m",
+    "text": "Jalur sepanjang 10 meter dan lebar 3 meter, sedalam 0.15 meter, membutuhkan 10 x 3 x 0.15 = 4.5 meter kubik kerikil. Beratnya adalah 4.5 x 1.6 = 7.2 ton. Truk bak standar mengangkut sekitar 20 ton, jadi ini pengiriman kecil dalam satu kali kirim."
+   },
+   {
+    "title": "Contoh 3 — Bedeng taman 6 m x 2.5 m, dalam 0.2 m",
+    "text": "Bedeng taman 6 meter x 2.5 meter dengan lapisan dalam 0.2 meter membutuhkan 6 x 2.5 x 0.2 = 3 meter kubik. Beratnya adalah 3 x 1.6 = 4.8 ton. Untuk lapisan atas dekoratif saja, kedalaman 0.05 meter hanya membutuhkan seperempat dari jumlah itu."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Seberapa dalam kerikil untuk jalan masuk?",
+    "answer": "Jalan masuk membutuhkan sekitar 0.1 meter, atau 10 cm, kerikil di atas lapisan dasar yang dipadatkan. Lapisan yang lebih tipis akan memperlihatkan tanah di bawahnya dan bergeser di bawah ban, sedangkan lapisan yang jauh lebih tebal membuang uang."
+   },
+   {
+    "question": "Berapa ton dalam satu meter kubik kerikil?",
+    "answer": "Kerikil lepas beratnya sekitar 1.6 ton per meter kubik. Kalikan volume Anda dalam meter kubik dengan 1.6 untuk mendapatkan berat dalam ton."
+   },
+   {
+    "question": "Apakah kerikil dijual berdasarkan berat atau volume?",
+    "answer": "Keduanya, tergantung pemasok. Kerikil curah biasanya dijual per ton, sedangkan kerikil dalam karung dijual per volume atau per karung. Kalkulator ini memberikan kedua angka agar Anda bisa membandingkannya."
+   },
+   {
+    "question": "Haruskah saya memesan kerikil ekstra?",
+    "answer": "Ya, pesan sekitar 10 persen ekstra. Kerikil mengendap dan memadat setelah dipasang, tepinya menyebar, dan tanah di bawahnya jarang rata sempurna."
+   }
+  ],
+  "tips": [
+   "Pasang membran penahan gulma di bawah kerikil dan padatkan tanah terlebih dahulu, atau batu akan tenggelam ke tanah lunak dan gulma akan tumbuh menembusnya. Beri pembatas dari kayu atau batu di tepi area agar kerikil tetap di tempatnya, dan tambahkan setahun sekali karena kerikil menipis karena pemakaian dan cuaca."
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "title": "Kalkulator Massa Tubuh Tanpa Lemak",
+ "description": "Perkirakan massa tubuh tanpa lemak Anda (semua kecuali lemak) dengan rumus Boer.",
+ "keywords": [
+  "massa tubuh tanpa lemak",
+  "lbm",
+  "massa bebas lemak",
+  "LBM"
+ ],
+ "inputs": [
+  {
+   "id": "gender",
+   "label": "Jenis kelamin",
+   "options": [
+    {
+     "value": "male",
+     "label": "Laki-laki"
+    },
+    {
+     "value": "female",
+     "label": "Perempuan"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Berat badan"
+  },
+  {
+   "id": "height",
+   "label": "Tinggi badan"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "lbm",
+   "label": "Massa tubuh tanpa lemak"
+  },
+  {
+   "id": "fatMass",
+   "label": "Massa lemak tubuh"
+  }
+ ],
+ "formulaText": "Pria: LBM = 0.407 x berat + 0.267 x tinggi - 19.2. Wanita: LBM = 0.252 x berat + 0.473 x tinggi - 48.3.",
+ "howItWorks": "Massa tubuh tanpa lemak adalah berat Anda dikurangi lemak tubuh — otot, tulang, air, dan organ. Rumus Boer memperkirakannya dari berat, tinggi, dan jenis kelamin.",
+ "content": {
+  "intro": [
+   "Massa tubuh tanpa lemak adalah segala sesuatu dalam tubuh Anda yang bukan lemak — otot, tulang, organ, kulit, dan air di dalamnya. Inilah bagian dari Anda yang bekerja: membakar kalori, menggerakkan Anda, dan membuat Anda tetap kuat. Mengetahuinya membantu Anda menetapkan tujuan yang lebih baik daripada berat saja.",
+   "Kalkulator ini menggunakan rumus Boer, yang memperkirakan massa tubuh tanpa lemak dari berat, tinggi, dan jenis kelamin Anda. Kalkulator ini juga menunjukkan massa lemak Anda, yang sederhananya adalah total berat Anda dikurangi massa tanpa lemak, sehingga Anda bisa melihat pembagian antara keduanya."
+  ],
+  "howToUse": [
+   "Langkah 1: Pilih jenis kelamin Anda, karena pria dan wanita memiliki konstanta yang berbeda dalam rumus Boer.",
+   "Langkah 2: Masukkan berat badan Anda dalam kilogram dan tinggi badan Anda dalam sentimeter.",
+   "Langkah 3: Baca massa tubuh tanpa lemak Anda dalam kilogram, ditampilkan hingga satu desimal.",
+   "Langkah 4: Periksa juga massa lemak Anda — berat Anda dikurangi massa tanpa lemak — untuk melihat berapa banyak berat Anda yang merupakan lemak."
+  ],
+  "formula": [
+   "Rumus Boer untuk pria adalah: LBM = 0.407 x berat (kg) + 0.267 x tinggi (cm) - 19.2. Untuk wanita adalah: LBM = 0.252 x berat (kg) + 0.473 x tinggi (cm) - 48.3. Konstanta yang berbeda mencerminkan bahwa wanita, rata-rata, membawa proporsi lemak tubuh yang lebih tinggi pada berat dan tinggi yang sama.",
+   "Massa lemak kemudian dihitung dengan pengurangan: massa lemak = total berat - massa tubuh tanpa lemak. Membagi massa lemak dengan total berat menghasilkan perkiraan persentase lemak tubuh, meskipun rumus Boer dirancang untuk massa tanpa lemak itu sendiri, jadi persentase itu adalah panduan kasar, bukan pengukuran yang tepat."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Pria 80 kg, tinggi 180 cm",
+    "text": "Untuk pria dengan berat 80 kg dan tinggi 180 cm: 0.407 x 80 adalah 32.56, 0.267 x 180 adalah 48.06, jadi 32.56 + 48.06 - 19.2 = 61.4 kg massa tubuh tanpa lemak. Massa lemaknya adalah 80 - 61.4 = 18.6 kg, yaitu sekitar 23% dari beratnya."
+   },
+   {
+    "title": "Contoh 2 — Wanita 60 kg, tinggi 165 cm",
+    "text": "Untuk wanita dengan berat 60 kg dan tinggi 165 cm: 0.252 x 60 adalah 15.12, 0.473 x 165 adalah 78.05, jadi 15.12 + 78.05 - 48.3 = 44.9 kg massa tubuh tanpa lemak. Massa lemaknya adalah 60 - 44.9 = 15.1 kg, yaitu sekitar 25% dari beratnya."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan massa tubuh tanpa lemak dan massa otot?",
+    "answer": "Massa tubuh tanpa lemak mencakup semua kecuali lemak — otot, tulang, organ, kulit, dan air. Massa otot hanyalah bagian otot dari itu. Massa tubuh tanpa lemak lebih mudah diperkirakan dari tinggi dan berat, sedangkan massa otot sejati membutuhkan pemindaian atau pengukuran khusus."
+   },
+   {
+    "question": "Mengapa saya harus melacak massa tubuh tanpa lemak?",
+    "answer": "Saat Anda menurunkan berat badan, Anda ingin kehilangan lemak, bukan otot. Jika berat Anda turun tetapi massa tanpa lemak Anda tetap stabil, penurunan itu sebagian besar lemak, yang ideal. Jika massa tanpa lemak juga turun, Anda mungkin membutuhkan lebih banyak protein atau latihan kekuatan untuk melindungi otot Anda."
+   },
+   {
+    "question": "Seberapa akurat rumus Boer?",
+    "answer": "Ini perkiraan yang wajar untuk kebanyakan orang dewasa, tetapi dikembangkan dari kelompok orang tertentu dan bisa kurang akurat untuk orang yang sangat berotot, sangat kurus, atau sangat tinggi. Untuk melacak perubahan pada diri Anda dari waktu ke waktu, trennya lebih berguna daripada angka mutlaknya."
+   },
+   {
+    "question": "Bagaimana cara meningkatkan massa tubuh tanpa lemak?",
+    "answer": "Latihan kekuatan adalah pendorong utamanya, ditambah protein yang cukup — kira-kira 1.4 hingga 2.2 gram per kilogram berat badan per hari — dan kalori total yang cukup untuk mendukung pertumbuhan otot. Kenaikannya lambat, biasanya satu atau dua kilogram otot dalam beberapa bulan untuk pemula."
+   }
+  ],
+  "tips": [
+   "Gunakan massa tubuh tanpa lemak untuk menilai penurunan berat badan Anda secara jujur. Jika timbangan turun tetapi massa tanpa lemak Anda juga turun, tambahkan latihan kekuatan dan protein daripada memangkas kalori lebih jauh — menjaga otot adalah yang menjaga metabolisme dan kekuatan Anda tetap tinggi."
+  ]
+ }
+}

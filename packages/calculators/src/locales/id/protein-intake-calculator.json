@@ -1,0 +1,97 @@
+{
+ "title": "Kalkulator Asupan Protein",
+ "description": "Perkirakan kebutuhan protein harian Anda dari berat badan dan tingkat aktivitas Anda.",
+ "keywords": [
+  "asupan protein",
+  "protein harian",
+  "kebutuhan protein",
+  "protein per hari"
+ ],
+ "inputs": [
+  {
+   "id": "weight",
+   "label": "Berat badan"
+  },
+  {
+   "id": "activity",
+   "label": "Tingkat aktivitas",
+   "options": [
+    {
+     "value": 0.8,
+     "label": "Tidak aktif (0.8 g/kg)"
+    },
+    {
+     "value": 1.0,
+     "label": "Ringan (1.0 g/kg)"
+    },
+    {
+     "value": 1.4,
+     "label": "Cukup aktif (1.4 g/kg)"
+    },
+    {
+     "value": 1.8,
+     "label": "Sangat aktif (1.8 g/kg)"
+    },
+    {
+     "value": 2.2,
+     "label": "Atlet (2.2 g/kg)"
+    }
+   ]
+  }
+ ],
+ "outputs": [
+  {
+   "id": "protein",
+   "label": "Protein harian"
+  }
+ ],
+ "formulaText": "Protein harian = Berat badan (kg) x faktor protein (0.8-2.2 g/kg menurut aktivitas).",
+ "howItWorks": "Orang yang aktif membutuhkan lebih banyak protein untuk memperbaiki dan membangun otot. Faktornya naik seiring aktivitas, dari 0.8 g per kg berat badan hingga 2.2 g untuk atlet.",
+ "content": {
+  "intro": [
+   "Protein adalah bahan pembangun tubuh. Protein memperbaiki otot setelah berolahraga, mendukung sistem kekebalan tubuh, dan membuat Anda merasa kenyang setelah makan. Namun kebutuhan protein sangat bervariasi — pekerja kantor yang tidak aktif membutuhkan jauh lebih sedikit daripada atlet angkat beban, dan kebanyakan saran umum hanya ditulis untuk salah satunya.",
+   "Kalkulator ini menyesuaikan protein harian Anda dengan berat badan dan tingkat aktivitas Anda, dari 0.8 gram per kilogram untuk orang yang tidak aktif hingga 2.2 gram per kilogram untuk atlet. Hasilnya adalah target harian dalam gram yang dapat Anda sebarkan ke seluruh makanan Anda."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan berat badan Anda dalam kilogram.",
+   "Langkah 2: Pilih tingkat aktivitas yang sesuai dengan Anda, dari tidak aktif pada 0.8 g/kg hingga atlet pada 2.2 g/kg.",
+   "Langkah 3: Baca target protein harian Anda dalam gram per hari.",
+   "Langkah 4: Bagi totalnya ke seluruh makanan Anda — misalnya, target 100 g berarti kira-kira 25 g pada masing-masing empat kali makan."
+  ],
+  "formula": [
+   "Rumusnya adalah perkalian sederhana: protein harian dalam gram sama dengan berat badan Anda dalam kilogram dikali faktor protein. Faktornya bergantung pada aktivitas: 0.8 untuk tidak aktif, 1.0 untuk ringan, 1.4 untuk cukup aktif, 1.8 untuk sangat aktif, dan 2.2 untuk atlet.",
+   "Faktor-faktor itu mencerminkan seberapa banyak perbaikan otot yang harus dilakukan tubuh Anda. Orang yang tidak aktif membutuhkan protein yang cukup untuk memelihara jaringan, sedangkan orang yang berlatih keras merusak lebih banyak otot dan membutuhkan lebih banyak bahan mentah untuk membangunnya kembali. Angka minimum 0.8 g/kg yang sering dikutip berasal dari angka kecukupan gizi yang dianjurkan untuk orang dewasa."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Orang cukup aktif dengan berat 70 kg",
+    "text": "Orang dengan berat 70 kg yang cukup aktif menggunakan faktor 1.4 g/kg. Jadi 70 x 1.4 = 98 gram protein per hari. Dibagi tiga kali makan, itu sekitar 33 gram per makan — kira-kira seporsi ayam atau ikan sebesar telapak tangan pada setiap makan."
+   },
+   {
+    "title": "Contoh 2 — Orang sangat aktif dengan berat 85 kg",
+    "text": "Orang dengan berat 85 kg yang sangat aktif menggunakan faktor 1.8 g/kg. Jadi 85 x 1.8 = 153 gram protein per hari. Itu target yang tinggi yang biasanya membutuhkan makanan kaya protein pada setiap makan, seperti telur, produk susu, daging, ikan, lentil, atau shake protein."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa banyak protein yang benar-benar saya butuhkan?",
+    "answer": "Kebanyakan orang dewasa membutuhkan 0.8 hingga 1.0 g per kilogram berat badan, sedangkan orang yang berlatih rutin membutuhkan 1.4 hingga 2.2 g per kilogram. Lebih banyak tidak selalu lebih baik — di atas sekitar 2.2 g/kg, manfaat tambahan untuk membangun otot pada kebanyakan orang hanya sedikit."
+   },
+   {
+    "question": "Bisakah saya makan semua protein saya dalam satu kali makan?",
+    "answer": "Tubuh Anda dapat menggunakan satu dosis besar, tetapi menyebarkan protein sepanjang hari bekerja lebih baik untuk perbaikan otot. Bidik 20 hingga 40 gram pada setiap makan, termasuk sarapan, yang merupakan makanan di mana kebanyakan orang makan protein paling sedikit."
+   },
+   {
+    "question": "Apakah terlalu banyak protein berbahaya?",
+    "answer": "Bagi orang sehat, asupan hingga sekitar 2.2 g/kg umumnya dianggap aman, meskipun asupan yang sangat tinggi dapat memberatkan ginjal bagi penderita penyakit ginjal. Jika Anda memiliki kondisi ginjal, tanyakan kepada dokter Anda sebelum menaikkan asupan protein."
+   },
+   {
+    "question": "Apa sumber protein yang baik?",
+    "answer": "Sumber hewani meliputi daging, ikan, telur, dan produk susu; sumber nabati meliputi lentil, kacang arab, kacang-kacangan, tahu, kacang, dan biji-bijian. Protein hewani lengkap, mengandung semua asam amino esensial, sedangkan menggabungkan berbagai makanan nabati sepanjang hari mencakup hal yang sama."
+   }
+  ],
+  "tips": [
+   "Buat sarapan Anda berarti — tambahkan telur, yoghurt Yunani, atau keju cottage, bukan hanya mengandalkan sereal. Jika Anda kesulitan mencapai target dari makanan, shake protein setelah latihan adalah cara praktis untuk menutup kekurangan tanpa makan berlebihan."
+  ]
+ }
+}

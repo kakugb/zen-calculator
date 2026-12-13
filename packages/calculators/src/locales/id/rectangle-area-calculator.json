@@ -1,0 +1,84 @@
+{
+ "title": "Kalkulator Luas Persegi Panjang",
+ "description": "Hitung luas dan keliling persegi panjang dari panjang dan lebarnya.",
+ "keywords": [
+  "luas persegi panjang",
+  "luas persegi",
+  "keliling persegi panjang",
+  "area persegi panjang"
+ ],
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Panjang"
+  },
+  {
+   "id": "width",
+   "label": "Lebar"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Luas"
+  },
+  {
+   "id": "perimeter",
+   "label": "Keliling"
+  }
+ ],
+ "formulaText": "Luas = Panjang x Lebar. Keliling = 2 x (Panjang + Lebar).",
+ "howItWorks": "Luas mengukur permukaan yang ditutupi persegi panjang; keliling adalah jarak mengelilingi tepinya. Keduanya berasal langsung dari panjang dan lebar.",
+ "content": {
+  "intro": [
+   "Persegi panjang adalah bentuk kebanyakan ruangan, lapangan, layar, dan lembaran kertas, jadi luasnya adalah salah satu pengukuran yang paling sering digunakan dalam kehidupan sehari-hari. Luas memberi tahu Anda berapa banyak permukaan yang ditutupi persegi panjang, yang menentukan berapa banyak cat, lantai, rumput, atau kain yang Anda butuhkan, dan berapa biaya pekerjaannya.",
+   "Kalkulator ini menemukan luas dan keliling persegi panjang dari panjang dan lebarnya. Masukkan kedua sisinya dan kalkulator mengembalikan luas dalam satuan persegi dan keliling, jarak mengelilingi tepinya, dalam satuan biasa. Lantai, cat, dan kain semuanya dijual berdasarkan luas, jadi ini salah satu perhitungan paling praktis yang akan pernah Anda gunakan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan panjang, sisi yang lebih panjang dari persegi panjang.",
+   "Langkah 2: Masukkan lebar, sisi yang lebih pendek dari persegi panjang.",
+   "Langkah 3: Baca luasnya, yang diberikan dalam satuan persegi.",
+   "Langkah 4: Baca keliling di bawahnya, yaitu total jarak mengelilingi persegi panjang.",
+   "Langkah 5: Periksa luasnya dengan memperkirakan: persegi panjang 5 x 4 seharusnya menutupi sekitar 20 kotak satuan, dan jika panjangnya berlipat ganda sementara lebarnya tetap, luasnya seharusnya tepat berlipat ganda juga."
+  ],
+  "formula": [
+   "Luas sama dengan panjang dikali lebar. Persegi panjang sepanjang 5 satuan dan lebar 4 satuan menutupi 5 dikali 4, yaitu 20 satuan persegi. Anda dapat membayangkannya sebagai 5 kolom berisi 4 kotak satuan, atau total 20 kotak satuan, yang persis dihitung perkalian.",
+   "Keliling sama dengan dua kali panjang ditambah lebar, ditulis sebagai 2 dikali (panjang ditambah lebar). Untuk persegi panjang yang sama, itu adalah 2 dikali 9, yaitu 18 satuan. Keliling adalah panjang, jadi diukur dalam satuan biasa, bukan satuan persegi."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Persegi panjang 5 x 4",
+    "text": "Cari luas dan keliling persegi panjang sepanjang 5 satuan dan lebar 4 satuan. Luasnya adalah 5 dikali 4, yaitu 20 satuan persegi. Kelilingnya adalah 2 dikali (5 ditambah 4), yaitu 2 dikali 9, yaitu 18 satuan. Ini adalah contoh bawaan dalam kalkulator."
+   },
+   {
+    "title": "Contoh 2 — Ruangan 10 x 3 meter",
+    "text": "Cari luas dan keliling ruangan sepanjang 10 meter dan lebar 3 meter. Luasnya adalah 10 dikali 3, yaitu 30 meter persegi, jadi Anda membutuhkan 30 meter persegi lantai. Kelilingnya adalah 2 dikali (10 ditambah 3), yaitu 26 meter papan skirting."
+   },
+   {
+    "title": "Contoh 3 — Persegi 7 x 7",
+    "text": "Cari luas dan keliling persegi dengan sisi 7. Persegi adalah persegi panjang khusus, jadi luasnya adalah 7 dikali 7, yaitu 49 satuan persegi. Kelilingnya adalah 2 dikali (7 ditambah 7), yaitu 28 satuan. Keempat sisinya sama, jadi kelilingnya juga 4 dikali 7."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Dalam satuan apa luas diukur?",
+    "answer": "Luas diukur dalam satuan persegi yang sesuai dengan panjang sisinya. Jika sisinya dalam meter, luasnya dalam meter persegi; jika sisinya dalam sentimeter, luasnya dalam sentimeter persegi. Keliling tetap dalam satuan panjang awal."
+   },
+   {
+    "question": "Apakah persegi adalah persegi panjang?",
+    "answer": "Ya. Persegi adalah persegi panjang dengan keempat sisi sama, jadi rumus yang sama berlaku. Luasnya adalah sisi kuadrat, dan kelilingnya adalah empat kali sisi. Persegi panjang tidak harus persegi, tetapi setiap persegi adalah persegi panjang."
+   },
+   {
+    "question": "Bisakah dua persegi panjang memiliki luas yang sama tetapi keliling yang berbeda?",
+    "answer": "Ya. Persegi 4 x 4 memiliki luas 16 dan keliling 16, sedangkan persegi panjang 2 x 8 juga memiliki luas 16 tetapi keliling 20. Bentuk panjang yang tipis memiliki keliling lebih besar untuk luas yang sama, yang penting saat membeli pembatas atau pagar."
+   },
+   {
+    "question": "Bagaimana cara menemukan lebar jika saya tahu luas dan panjangnya?",
+    "answer": "Bagi luas dengan panjang. Jika persegi panjang memiliki luas 20 satuan persegi dan panjang 5, lebarnya adalah 20 dibagi 5, yaitu 4. Penataan ulang yang sama berlaku sebaliknya."
+   }
+  ],
+  "tips": [
+   "Ukur kedua sisi dalam satuan yang sama sebelum memulai, dan konversi jika perlu: 1 meter adalah 100 sentimeter. Untuk lantai atau cat, tambahkan sekitar 10 persen ekstra pada luas untuk pemotongan dan limbah. Ingatlah bahwa luas dalam satuan persegi dan keliling dalam satuan biasa, jadi jangan pernah mencampur kedua angka itu."
+  ]
+ }
+}

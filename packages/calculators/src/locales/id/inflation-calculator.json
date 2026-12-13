@@ -1,0 +1,84 @@
+{
+ "title": "Kalkulator Inflasi",
+ "description": "Lihat bagaimana inflasi mengubah harga dari waktu ke waktu — berapa harga sesuatu di masa depan.",
+ "keywords": [
+  "inflasi",
+  "harga masa depan",
+  "daya beli",
+  "kenaikan harga"
+ ],
+ "inputs": [
+  {
+   "id": "price",
+   "label": "Harga saat ini"
+  },
+  {
+   "id": "rate",
+   "label": "Tingkat inflasi tahunan"
+  },
+  {
+   "id": "years",
+   "label": "Jangka waktu (tahun)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "futurePrice",
+   "label": "Harga masa depan"
+  },
+  {
+   "id": "increase",
+   "label": "Total kenaikan"
+  }
+ ],
+ "formulaText": "Harga masa depan = Harga saat ini x (1 + tingkat inflasi)^tahun.",
+ "howItWorks": "Inflasi yang sederhana pun menumpuk: pada 3% per tahun, harga naik sekitar sepertiga dalam satu dekade. Kalkulator ini memajemukkan tingkat inflasi tahun demi tahun.",
+ "content": {
+  "intro": [
+   "Inflasi diam-diam mengecilkan daya beli uang Anda. Kopi yang harganya $3 hari ini tidak akan berharga $3 dalam sepuluh tahun, dan gaji yang tidak pernah naik sebenarnya adalah pemotongan gaji setiap tahun. Bahkan tingkat inflasi 3% yang sederhana akan berlipat menjadi perubahan besar selama satu dekade.",
+   "Kalkulator ini menunjukkan harga suatu barang setelah beberapa tahun dengan tingkat inflasi tahunan tertentu. Gunakan untuk merencanakan pensiun, melihat seberapa besar tabungan Anda harus tumbuh hanya untuk mengimbangi inflasi, atau memahami mengapa harga terasa jauh lebih murah saat Anda masih muda. Kalkulator ini juga menunjukkan seberapa besar penghasilan Anda harus naik hanya untuk tetap di tempat."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan harga barang saat ini, misalnya $100.",
+   "Langkah 2: Masukkan tingkat inflasi tahunan, misalnya 3%, berdasarkan rata-rata terbaru atau target bank sentral Anda.",
+   "Langkah 3: Masukkan jumlah tahun ke depan.",
+   "Langkah 4: Baca harga masa depan dan total kenaikannya, lalu bandingkan harga masa depan dengan yang Anda bayar hari ini.",
+   "Langkah 5: Coba tingkat yang lebih tinggi, misalnya 5%, untuk melihat seberapa buruk gambaran itu jika inflasi naik."
+  ],
+  "formula": [
+   "Harga masa depan adalah harga saat ini dikali (1 + tingkat inflasi) pangkat jumlah tahun. Dengan inflasi 3% selama 10 tahun, barang seharga $100 menjadi $100 dikali 1.03 pangkat 10, yaitu $134.39. Kenaikannya adalah harga masa depan dikurangi harga saat ini, di sini $34.39.",
+   "Inflasi bersifat majemuk, jadi pengaruhnya semakin cepat dari waktu ke waktu. Pada 3% per tahun, harga naik sekitar sepertiga dalam satu dekade dan kira-kira berlipat ganda dalam 24 tahun, itulah sebabnya penabung jangka panjang membutuhkan investasi yang mengalahkan inflasi."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Barang $100 dengan inflasi 3% selama 10 tahun",
+    "text": "Sebuah barang berharga $100 hari ini, dan inflasi berjalan 3% per tahun. Setelah 10 tahun harganya menjadi $100 dikali 1.03 pangkat 10, yaitu $134.39. Total kenaikannya adalah $34.39. Dengan kata lain, $100 dalam sepuluh tahun hanya akan membeli apa yang dibeli sekitar $74.41 hari ini."
+   },
+   {
+    "title": "Contoh 2 — Barang $250 dengan inflasi 5% selama 5 tahun",
+    "text": "Sebuah barang berharga $250 hari ini, dan inflasi berjalan 5% per tahun. Setelah 5 tahun harganya menjadi $250 dikali 1.05 pangkat 5, yaitu $319.07. Total kenaikannya adalah $69.07. Dengan inflasi 5%, harga naik lebih dari seperempat hanya dalam lima tahun."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Tingkat inflasi berapa yang sebaiknya saya gunakan?",
+    "answer": "Bank sentral di banyak negara menargetkan sekitar 2% per tahun, dan rata-rata jangka panjang sering kali 2 hingga 3%. Untuk rencana pensiun yang hati-hati, banyak orang menguji 3% untuk memastikan tabungan mereka tetap bertahan. Menguji tingkat yang lebih tinggi menunjukkan apakah rencana Anda bertahan jika inflasi melonjak."
+   },
+   {
+    "question": "Apakah inflasi memengaruhi tabungan saya?",
+    "answer": "Ya. Jika tabungan Anda menghasilkan 2% sementara inflasi 3%, uang Anda kehilangan 1% daya belinya setiap tahun, meskipun saldonya bertambah. Investasi perlu mengalahkan inflasi agar kekayaan Anda benar-benar tumbuh. Itulah sebabnya uang tunai di rekening berbunga rendah perlahan kehilangan nilai riil dari waktu ke waktu."
+   },
+   {
+    "question": "Mengapa harga tidak naik secara merata?",
+    "answer": "Inflasi adalah rata-rata dari banyak barang dan jasa. Beberapa hal, seperti elektronik, sering menjadi lebih murah, sedangkan perumahan, layanan kesehatan, dan pendidikan sering naik lebih cepat daripada rata-rata. Tingkat inflasi pribadi Anda bergantung pada apa yang benar-benar Anda belanjakan."
+   },
+   {
+    "question": "Bagaimana inflasi memengaruhi gaji tetap?",
+    "answer": "Gaji yang tetap sama kehilangan daya beli setiap tahun. Dengan inflasi 3%, gaji $50,000 hanya bernilai sekitar $37,000 dalam daya beli hari ini setelah 10 tahun, itulah sebabnya kenaikan gaji perlu setidaknya menyamai inflasi."
+   }
+  ],
+  "tips": [
+   "Saat merencanakan masa depan, selalu berpikir dalam nilai riil, setelah inflasi, bukan hanya dolar nominal. Dana pensiun yang terlihat besar dalam 30 tahun mungkin membeli jauh lebih sedikit dari yang Anda harapkan setelah puluhan tahun inflasi diperhitungkan. Upah, pensiun, dan tabungan semuanya perlu tumbuh setidaknya secepat inflasi untuk mempertahankan nilainya."
+  ]
+ }
+}

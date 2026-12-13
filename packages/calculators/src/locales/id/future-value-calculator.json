@@ -1,0 +1,92 @@
+{
+ "title": "Kalkulator Nilai Masa Depan",
+ "description": "Proyeksikan nilai masa depan tabungan Anda dengan setoran awal ditambah kontribusi bulanan rutin dan bunga majemuk.",
+ "keywords": [
+  "nilai masa depan",
+  "pertumbuhan investasi",
+  "proyeksi tabungan",
+  "bunga majemuk"
+ ],
+ "inputs": [
+  {
+   "id": "initial",
+   "label": "Setoran awal"
+  },
+  {
+   "id": "monthly",
+   "label": "Kontribusi bulanan"
+  },
+  {
+   "id": "rate",
+   "label": "Suku bunga tahunan"
+  },
+  {
+   "id": "years",
+   "label": "Jangka waktu (tahun)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "futureValue",
+   "label": "Nilai masa depan"
+  },
+  {
+   "id": "totalContributions",
+   "label": "Total kontribusi"
+  },
+  {
+   "id": "interestEarned",
+   "label": "Bunga yang diperoleh"
+  }
+ ],
+ "formulaText": "FV = P(1+r)^n + PMT x ((1+r)^n - 1) / r, dengan r adalah suku bunga bulanan dan n adalah jumlah bulan.",
+ "howItWorks": "Uang Anda tumbuh dengan dua cara: setoran awal berbunga majemuk, dan setiap kontribusi bulanan berbunga majemuk sejak bulan ditambahkan. Bunga yang diperoleh adalah nilai masa depan dikurangi semua yang Anda setorkan.",
+ "content": {
+  "intro": [
+   "Nilai masa depan menjawab pertanyaan sederhana namun kuat: berapa nilai uang saya suatu hari nanti? Baik Anda menabung untuk pensiun, uang muka rumah, atau pendidikan anak, mengetahui nilai masa depan dari kontribusi rutin membantu Anda menyusun rencana yang realistis dan mempertahankannya.",
+   "Kalkulator ini memproyeksikan seberapa besar tabungan Anda akan tumbuh, dengan menggabungkan setoran awal, kontribusi bulanan, dan bunga majemuk selama beberapa tahun yang Anda pilih. Kalkulator ini juga menunjukkan berapa banyak yang Anda setorkan dan berapa bagian dari jumlah akhir yang merupakan bunga. Melihat nilai masa depan dapat memotivasi Anda untuk mulai sekarang, bukan nanti, karena waktu melakukan sebagian besar pekerjaan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan setoran awal Anda, jumlah lump sum yang Anda mulai.",
+   "Langkah 2: Masukkan kontribusi bulanan Anda, jumlah yang akan Anda tambahkan setiap bulan.",
+   "Langkah 3: Masukkan suku bunga tahunan yang Anda harapkan, misalnya 6% untuk investasi yang seimbang.",
+   "Langkah 4: Masukkan jumlah tahun Anda akan terus menabung, misalnya 10 atau 20 tahun.",
+   "Langkah 5: Baca nilai masa depan, total kontribusi Anda, dan bunga yang diperoleh, lalu perhatikan berapa besar bagian bunga dari totalnya."
+  ],
+  "formula": [
+   "Nilai masa depan memiliki dua bagian. Setoran awal tumbuh dengan bunga majemuk: P dikali (1+r) pangkat n, dengan r adalah suku bunga bulanan dan n adalah jumlah bulan. Setiap kontribusi bulanan juga berbunga majemuk sejak bulan ditambahkan, menggunakan rumus anuitas PMT dikali ((1+r) pangkat n dikurangi 1) dibagi r.",
+   "Suku bunga bulanan adalah suku bunga tahunan dibagi 12 dan dibagi 100. Karena setiap kontribusi memperoleh bunga dalam jangka waktu yang berbeda, totalnya tumbuh lebih cepat daripada jumlah kontribusi, dan selisihnya semakin lebar semakin lama Anda menabung."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — $5,000 sekarang ditambah $200 per bulan dengan bunga 6% selama 10 tahun",
+    "text": "Anda mulai dengan $5,000 dan menambahkan $200 setiap bulan dengan bunga tahunan 6% selama 10 tahun. Suku bunga bulanannya adalah 0.5% selama 120 bulan. Nilai masa depannya adalah $41,872.85. Total kontribusi Anda adalah $29,000, jadi bunga yang diperoleh adalah $12,872.85, hampir sepertiga dari jumlah akhir."
+   },
+   {
+    "title": "Contoh 2 — $10,000 sekarang ditambah $100 per bulan dengan bunga 4% selama 5 tahun",
+    "text": "Anda mulai dengan $10,000 dan menambahkan $100 setiap bulan dengan bunga tahunan 4% selama 5 tahun. Suku bunga bulanannya adalah 0.3333% selama 60 bulan. Nilai masa depannya adalah $18,839.86. Total kontribusi Anda adalah $16,000, jadi bunga yang diperoleh adalah $2,839.86 selama lima tahun. Bunga di sini porsinya lebih kecil karena lima tahun adalah waktu yang singkat untuk bunga majemuk."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan nilai masa depan dan bunga majemuk?",
+    "answer": "Bunga majemuk menumbuhkan satu setoran, sedangkan nilai masa depan juga menambahkan kontribusi bulanan rutin. Nilai masa depan adalah alat yang lebih baik untuk rencana tabungan di mana Anda terus menambah uang setiap bulan."
+   },
+   {
+    "question": "Suku bunga berapa yang sebaiknya saya gunakan?",
+    "answer": "Gunakan suku bunga jangka panjang yang realistis untuk investasi Anda. Rekening tabungan mungkin menghasilkan 2 hingga 5%, sedangkan investasi yang terdiversifikasi secara historis rata-rata sekitar 7% per tahun sebelum inflasi, meski dengan risiko yang jauh lebih besar. Menggunakan suku bunga yang lebih rendah memberi perkiraan yang hati-hati, sedangkan suku bunga yang lebih tinggi menunjukkan potensi keuntungan."
+   },
+   {
+    "question": "Apakah kalkulator ini menyesuaikan dengan inflasi?",
+    "answer": "Tidak, hasilnya dalam dolar nominal, jumlah sebenarnya yang akan Anda miliki. Untuk melihat daya belinya, gunakan kalkulator inflasi untuk menghitung berapa nilai jumlah masa depan itu dalam uang hari ini."
+   },
+   {
+    "question": "Bagaimana jika saya berhenti berkontribusi setelah beberapa tahun?",
+    "answer": "Uang yang sudah ditabung terus berbunga majemuk, jadi tetap tumbuh. Anda bisa menghitungnya dalam dua langkah: hitung nilainya saat Anda berhenti berkontribusi, lalu tumbuhkan jumlah itu dengan bunga majemuk untuk sisa tahun. Uang yang tetap diinvestasikan terus bekerja untuk Anda, bahkan saat Anda berhenti menambahnya."
+   }
+  ],
+  "tips": [
+   "Menaikkan kontribusi bulanan Anda sebesar $50 saja dapat menambah ribuan dolar pada jumlah akhir selama satu dekade, berkat bunga majemuk. Mulailah dengan jumlah yang Anda mampu, otomatiskan kontribusinya, dan naikkan sedikit setiap kali penghasilan Anda naik. Semakin awal Anda memulai, semakin sedikit yang perlu Anda tabung setiap bulan untuk mencapai tujuan yang sama."
+  ]
+ }
+}

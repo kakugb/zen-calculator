@@ -1,0 +1,79 @@
+{
+ "title": "Kalkulator Energi Kinetik",
+ "description": "Hitung energi kinetik benda yang bergerak dari massa dan kecepatannya.",
+ "keywords": [
+  "energi kinetik",
+  "energi gerak",
+  "joule"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "velocity",
+   "label": "Kecepatan"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Energi kinetik"
+  }
+ ],
+ "formulaText": "EK = 1/2 x massa x kecepatan^2.",
+ "howItWorks": "Energi gerak tumbuh dengan kuadrat kecepatan: menggandakan kecepatan melipatgandakan energi kinetik empat kali, sedangkan menggandakan massa hanya menggandakannya dua kali.",
+ "content": {
+  "intro": [
+   "Energi kinetik adalah energi yang dimiliki benda karena bergerak, dan Kalkulator Energi Kinetik ini menemukannya dari massa dan kecepatan benda. Bola yang menggelinding, mobil yang bergerak, dan batu yang dilempar semuanya membawa energi kinetik, dan semakin cepat mereka bergerak, semakin banyak yang mereka bawa.",
+   "Hasilnya penting dalam keselamatan jalan, olahraga, dan teknik: ini menjelaskan mengapa sedikit peningkatan kecepatan membuat tabrakan jauh lebih dahsyat, dan mengapa menghentikan kendaraan berat membutuhkan usaha pengereman yang besar. Energi diukur dalam joule, satuan standar energi. Ini juga alat pengajaran yang berguna, karena mengubah satu masukan pada satu waktu menunjukkan dengan jelas faktor mana yang lebih berpengaruh."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan massa benda dalam kilogram.",
+   "Langkah 2: Masukkan kecepatannya dalam meter per detik.",
+   "Langkah 3: Baca energi kinetik dalam joule. Coba gandakan kecepatannya untuk melihat energinya menjadi empat kali lipat.",
+   "Langkah 4: Bandingkan berbagai benda, seperti bola ringan yang cepat dan bola berat yang lambat, untuk melihat mana yang membawa lebih banyak energi.",
+   "Langkah 5: Coba gandakan kecepatan sambil menjaga massa tetap, dan perhatikan energinya dikali empat. Coba juga dengan benda yang jauh lebih berat untuk melihat perbedaan yang dibuat massa."
+  ],
+  "formula": [
+   "Energi kinetik sama dengan setengah dikali massa dikali kecepatan kuadrat: EK = 1/2 × m × v². Kecepatan yang dikuadratkan adalah poin kuncinya. Gandakan kecepatan dan energinya dikali empat; lipat tigakan dan energinya dikali sembilan. Menggandakan massa, sebaliknya, hanya menggandakan energi.",
+   "Ambil benda 10 kg yang bergerak 4 m/s: setengah dari 10 adalah 5, 4 kuadrat adalah 16, dan 5 dikali 16 adalah 80 joule. Mobil 1,500 kg pada 20 m/s membawa 300,000 joule, yang menunjukkan betapa cepat angka itu membesar untuk kendaraan nyata."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Benda 10 kg pada 4 m/s",
+    "text": "Benda 10 kg bergerak pada 4 m/s. Energi kinetiknya adalah 0.5 dikali 10 dikali 4 kuadrat. Empat kuadrat adalah 16, jadi hasilnya adalah 5 dikali 16, yaitu 80 joule. Ini jumlah energi yang sederhana, mirip bola yang dilempar dengan kuat."
+   },
+   {
+    "title": "Contoh 2 — Mobil 1,500 kg pada 20 m/s",
+    "text": "Mobil 1,500 kg melaju pada 20 m/s, sekitar 72 km/jam. Energi kinetiknya adalah 0.5 dikali 1,500 dikali 400, yaitu 300,000 joule. Jika mobil menggandakan kecepatannya menjadi 40 m/s, energinya akan menjadi empat kali lipat, yaitu 1,200,000 joule, itulah sebabnya kecepatan sangat penting dalam tabrakan."
+   },
+   {
+    "title": "Contoh 3 — Menggandakan kecepatan melipatgandakan energi empat kali",
+    "text": "Bola 2 kg pada 3 m/s memiliki 0.5 dikali 2 dikali 9, yaitu 9 joule. Pada 6 m/s bola yang sama memiliki 0.5 dikali 2 dikali 36, yaitu 36 joule. Menggandakan kecepatan mengalikan energi empat kali, dari 9 menjadi 36 joule."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Mengapa kecepatan dikuadratkan dalam rumus?",
+    "answer": "Karena usaha yang dilakukan untuk mempercepat benda tumbuh dengan kuadrat kecepatan. Mendorong benda dua kali lebih cepat membutuhkan empat kali usaha, karena jarak gaya dan kecepatan sama-sama meningkat. Suku kuadrat menangkap fisika itu dengan tepat."
+   },
+   {
+    "question": "Apa itu joule?",
+    "answer": "Joule adalah satuan standar energi. Satu joule adalah usaha yang dilakukan gaya satu newton untuk menggerakkan sesuatu sejauh satu meter. Bohlam 100 watt memakai 100 joule setiap detik, jadi 300,000 joule dapat menyalakannya selama 50 menit."
+   },
+   {
+    "question": "Apakah benda berat yang lambat memiliki energi lebih besar daripada benda ringan yang cepat?",
+    "answer": "Tergantung angkanya. Energi tumbuh linear dengan massa tetapi dengan kuadrat kecepatan, jadi kecepatan biasanya menang. Benda 10 kg pada 10 m/s memiliki 500 joule, sedangkan benda 100 kg pada 2 m/s hanya memiliki 200 joule."
+   },
+   {
+    "question": "Bisakah energi kinetik bernilai negatif?",
+    "answer": "Tidak. Massa positif dan kecepatan dikuadratkan, jadi hasilnya selalu nol atau positif. Benda yang diam memiliki energi kinetik nol, dan gerakan apa pun memberinya nilai positif. Saat diam, kecepatannya nol, jadi suku kuadratnya nol dan seluruh hasilnya juga nol."
+   }
+  ],
+  "tips": [
+   "Gunakan kalkulator ini untuk memahami batas kecepatan: mobil pada 100 km/jam membawa energi jauh lebih dari dua kali lipat mobil pada 50 km/jam, karena energi naik dengan kuadrat kecepatan. Dalam olahraga, gagasan yang sama menjelaskan mengapa servis tenis yang cepat jauh lebih sulit dikembalikan daripada servis yang lambat, meskipun bolanya sama berat."
+  ]
+ }
+}

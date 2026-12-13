@@ -1,0 +1,107 @@
+{
+ "title": "Kalkulator Persentase Nilai",
+ "description": "Ubah skor ujian Anda menjadi persentase dan nilai huruf.",
+ "keywords": [
+  "nilai",
+  "nilai ujian",
+  "persentase skor",
+  "nilai huruf",
+  "persen"
+ ],
+ "inputs": [
+  {
+   "id": "score",
+   "label": "Skor Anda"
+  },
+  {
+   "id": "total",
+   "label": "Total nilai"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "percent",
+   "label": "Persentase"
+  },
+  {
+   "id": "letter",
+   "label": "Nilai huruf",
+   "bands": [
+    {
+     "max": 59,
+     "label": "F"
+    },
+    {
+     "max": 69,
+     "label": "D"
+    },
+    {
+     "max": 79,
+     "label": "C"
+    },
+    {
+     "max": 89,
+     "label": "B"
+    },
+    {
+     "max": null,
+     "label": "A"
+    }
+   ]
+  }
+ ],
+ "formulaText": "Persentase = skor / total x 100.",
+ "howItWorks": "Bagi skor Anda dengan total nilai dan kalikan dengan 100. Nilai huruf mengikuti skala umum: A 90% ke atas, B 80–89%, C 70–79%, D 60–69%, F di bawah 60%.",
+ "content": {
+  "intro": [
+   "Skor ujian mentah tidak berarti banyak dengan sendirinya, dan Kalkulator Persentase Nilai ini mengubahnya menjadi persentase dan nilai huruf. Mendapat 45 dari 50 dan 90 dari 100 adalah pencapaian yang sama, dan persentase membuat hal itu jelas sekilas.",
+   "Guru, siswa, dan orang tua menggunakannya untuk menafsirkan nilai secara adil di berbagai ujian dengan panjang yang berbeda. Nilai huruf mengikuti skala umum di mana 90 persen ke atas adalah A, 80 hingga 89 adalah B, 70 hingga 79 adalah C, 60 hingga 69 adalah D, dan di bawah 60 adalah F. Kalkulator ini juga berlaku untuk tugas, kuis, dan pekerjaan kursus, di mana pun nilai mentah perlu dipahami sebagai bagian dari total."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan skor Anda, nilai yang benar-benar Anda peroleh.",
+   "Langkah 2: Masukkan total nilai yang diujikan.",
+   "Langkah 3: Baca persentase Anda dan nilai huruf di sampingnya.",
+   "Langkah 4: Jika Anda ingin tahu apa yang dibutuhkan untuk nilai berikutnya, hitung mundur dari batas persentase.",
+   "Langkah 5: Hitung nilai yang Anda butuhkan untuk naik satu tingkat dengan memasukkan persentase batas sebagai target Anda. Lalu uji juga skor yang lebih rendah, agar Anda tahu persis di mana setiap batas nilai berada."
+  ],
+  "formula": [
+   "Persentase adalah skor Anda dibagi total, dikali 100. Skor 85 dari 100 menghasilkan 85 dibagi 100 dikali 100, yaitu 85 persen, nilai B. Metode yang sama berlaku untuk total berapa pun: pembagian menghilangkan pengaruh panjang ujian.",
+   "Nilai huruf mengikuti rentang tetap: A untuk 90 persen atau lebih, B untuk 80 hingga 89, C untuk 70 hingga 79, D untuk 60 hingga 69, dan F di bawah 60. Beberapa sekolah menggunakan rentang yang berbeda, jadi anggap huruf itu sebagai panduan, bukan hasil resmi."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — 85 dari 100",
+    "text": "Skor 85 dari 100 menghasilkan 85 dibagi 100 dikali 100, yaitu 85.0 persen, nilai B. Ini adalah contoh bawaan kalkulator: hasil yang bagus, lima poin persentase kurang dari A. Perhatikan bagaimana setiap langkah mengikuti langsung dari rumus, tanpa informasi tambahan untuk mencapai jawabannya."
+   },
+   {
+    "title": "Contoh 2 — 45 dari 50",
+    "text": "Skor 45 dari 50 menghasilkan 45 dibagi 50 dikali 100, yaitu 90.0 persen, nilai A. Skor mentahnya terlihat kecil, tetapi persentase menunjukkan hasil yang sangat baik. Langkah yang sama berlaku untuk nilai apa pun yang Anda masukkan, jadi cobalah angka Anda sendiri dan periksa hasilnya dengan tangan."
+   },
+   {
+    "title": "Contoh 3 — 63 dari 90",
+    "text": "Skor 63 dari 90 menghasilkan 63 dibagi 90 dikali 100, yaitu 70.0 persen, nilai C. Tepat 70 persen berada di batas rentang C, jadi satu nilai lagi tidak akan mengubah hurufnya. Contoh ini mudah diperiksa dengan tangan, sehingga menjadi ujian yang baik bahwa Anda menggunakan rumus dengan benar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa persen yang saya butuhkan untuk nilai A?",
+    "answer": "Pada skala umum yang digunakan di sini, 90 persen atau lebih mendapat A. Pada ujian dari 50, itu berarti setidaknya 45 nilai; dari 80, berarti setidaknya 72. Beberapa sekolah menetapkan batas A pada 93 persen, jadi periksa skala penilaian Anda sendiri."
+   },
+   {
+    "question": "Apakah 70 persen nilai yang bagus?",
+    "answer": "Nilai itu mendapat C pada skala umum, yang berarti lulus dan hasil rata-rata. Apakah itu bagus tergantung pada mata pelajaran dan rata-rata kelas: 70 persen pada ujian yang sangat sulit mungkin termasuk skor terbaik di kelas."
+   },
+   {
+    "question": "Bagaimana jika skor saya lebih tinggi dari total?",
+    "answer": "Itu biasanya berarti ada nilai bonus, dan persentasenya akan melebihi 100. Perhitungannya tetap berlaku: 55 dari 50 adalah 110 persen. Beberapa sekolah membatasi hasilnya pada 100 persen, jadi periksa kebijakan guru Anda."
+   },
+   {
+    "question": "Apa bedanya dengan IPK?",
+    "answer": "Persentase menggambarkan satu ujian atau tugas, sedangkan IPK merata-ratakan nilai Anda di banyak mata kuliah pada skala 4.0. Persentase menjadi nilai, dan nilai menjadi IPK, jadi kalkulator ini menangani langkah pertama."
+   }
+  ],
+  "tips": [
+   "Untuk menemukan nilai yang dibutuhkan untuk target tertentu, kalikan total dengan persentase target dan bagi dengan 100: untuk A pada ujian dari 80, Anda membutuhkan 80 dikali 90 dibagi 100, yaitu 72 nilai. Bidik beberapa nilai di atas batas, karena satu kesalahan saja bisa menurunkan satu tingkat nilai huruf."
+  ]
+ }
+}

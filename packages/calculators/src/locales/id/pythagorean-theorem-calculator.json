@@ -1,0 +1,85 @@
+{
+ "title": "Kalkulator Teorema Pythagoras",
+ "description": "Temukan sisi miring segitiga siku-siku dari kedua kakinya menggunakan teorema Pythagoras.",
+ "keywords": [
+  "pythagoras",
+  "sisi miring",
+  "segitiga siku-siku",
+  "a kuadrat tambah b kuadrat",
+  "teorema pythagoras"
+ ],
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Sisi a (kaki)"
+  },
+  {
+   "id": "b",
+   "label": "Sisi b (kaki)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "c",
+   "label": "Sisi miring (c)"
+  },
+  {
+   "id": "area",
+   "label": "Luas segitiga"
+  }
+ ],
+ "formulaText": "c = akar(a^2 + b^2)",
+ "howItWorks": "Dalam segitiga siku-siku, kuadrat sisi miring sama dengan jumlah kuadrat kedua sisi lainnya. Untuk segitiga 3-4-5, sisi miringnya adalah 5.",
+ "content": {
+  "intro": [
+   "Teorema Pythagoras adalah salah satu fakta paling berguna dalam seluruh geometri. Dalam segitiga siku-siku apa pun, kuadrat sisi miring, sisi yang berhadapan dengan sudut siku-siku, sama dengan jumlah kuadrat kedua sisi lainnya. Pembangun, surveyor, dan navigator telah mengandalkannya selama ribuan tahun untuk menemukan jarak yang tidak dapat mereka ukur secara langsung.",
+   "Kalkulator ini menemukan sisi miring dari dua sisi yang lebih pendek, yang disebut kaki, dan juga memberikan luas segitiga. Masukkan kedua kakinya dan kalkulator mengembalikan sisi miring hingga dua desimal, siap digunakan di lokasi bangunan, di kelas, atau dalam desain."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan sisi a, panjang salah satu kaki segitiga siku-siku.",
+   "Langkah 2: Masukkan sisi b, panjang kaki yang lain.",
+   "Langkah 3: Baca sisi miring, berlabel c, yang merupakan sisi terpanjang segitiga.",
+   "Langkah 4: Periksa luas segitiga di bawahnya, yaitu setengah dari a dikali b.",
+   "Langkah 5: Periksa hasilnya: sisi miring harus lebih panjang dari salah satu kaki tetapi lebih pendek dari jumlah kedua kaki, dan mengkuadratkannya seharusnya sama dengan jumlah kuadrat kaki-kakinya."
+  ],
+  "formula": [
+   "Teorema ini menyatakan bahwa a kuadrat ditambah b kuadrat sama dengan c kuadrat, dengan c adalah sisi miring. Untuk menemukan c, kuadratkan kedua kaki, jumlahkan kuadratnya, dan ambil akar kuadrat dari totalnya. Untuk kaki 3 dan 4, itu adalah 9 ditambah 16, yaitu 25, dan akar kuadrat dari 25 adalah 5.",
+   "Luas segitiga siku-siku jauh lebih sederhana: luasnya adalah setengah dari a dikali b, karena segitiga menutupi tepat setengah dari persegi panjang yang dibangun pada kedua kakinya. Untuk kaki 3 dan 4, luasnya adalah setengah dari 12, yaitu 6 satuan persegi."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Segitiga klasik 3-4-5",
+    "text": "Segitiga siku-siku memiliki kaki 3 dan 4. Kuadratkan keduanya untuk mendapatkan 9 dan 16, jumlahkan untuk mendapatkan 25, dan ambil akar kuadrat dari 25, yaitu 5. Sisi miringnya adalah 5. Luasnya adalah setengah dari 3 dikali 4, yaitu 6 satuan persegi."
+   },
+   {
+    "title": "Contoh 2 — Kaki 5 dan 12",
+    "text": "Segitiga siku-siku memiliki kaki 5 dan 12. Kuadratkan keduanya untuk mendapatkan 25 dan 144, jumlahkan untuk mendapatkan 169, dan ambil akar kuadrat dari 169, yaitu 13. Sisi miringnya adalah 13. Luasnya adalah setengah dari 5 dikali 12, yaitu 30 satuan persegi."
+   },
+   {
+    "title": "Contoh 3 — Kaki 6 dan 8",
+    "text": "Segitiga siku-siku memiliki kaki 6 dan 8. Kuadratkan keduanya untuk mendapatkan 36 dan 64, jumlahkan untuk mendapatkan 100, dan ambil akar kuadrat dari 100, yaitu 10. Sisi miringnya adalah 10. Luasnya adalah setengah dari 6 dikali 8, yaitu 24 satuan persegi."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa itu sisi miring?",
+    "answer": "Sisi miring adalah sisi terpanjang segitiga siku-siku, dan berada di seberang sudut siku-siku. Sisi miring selalu lebih panjang dari salah satu kaki, karena kuadratnya sama dengan jumlah kuadrat kedua kaki."
+   },
+   {
+    "question": "Apakah teorema ini berlaku untuk setiap segitiga?",
+    "answer": "Tidak, teorema ini hanya berlaku untuk segitiga siku-siku, yang memiliki satu sudut tepat 90 derajat. Untuk segitiga lain, Anda membutuhkan hukum kosinus, aturan yang lebih umum yang menyusut menjadi teorema ini ketika sudutnya 90 derajat."
+   },
+   {
+    "question": "Apa itu tripel Pythagoras?",
+    "answer": "Tripel Pythagoras adalah kumpulan tiga bilangan bulat yang memenuhi teorema, seperti 3, 4, dan 5, atau 5, 12, dan 13. Menggandakan tripel menghasilkan tripel lain: 6, 8, dan 10 juga berlaku, karena 36 ditambah 64 sama dengan 100."
+   },
+   {
+    "question": "Bagaimana pembangun menggunakan teorema ini?",
+    "answer": "Pembangun memeriksa apakah sudut siku-siku menggunakan aturan 3-4-5: tandai 3 satuan di sepanjang satu dinding dan 4 di sepanjang dinding lain, dan diagonal di antara tandanya seharusnya tepat 5. Jika bukan 5, sudutnya bukan sudut siku-siku."
+   }
+  ],
+  "tips": [
+   "Selalu kenali sisi miring terlebih dahulu: sisi itu berhadapan dengan sudut siku-siku dan satu-satunya sisi yang muncul sendirian di satu sisi persamaan. Jaga ketiga panjang dalam satuan yang sama, dan periksa jawaban Anda dengan mengkuadratkan sisi miring dan memastikan hasilnya sama dengan jumlah kuadrat kaki-kakinya."
+  ]
+ }
+}

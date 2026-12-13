@@ -1,0 +1,92 @@
+{
+ "title": "Kalkulator Biaya Bahan Bakar",
+ "description": "Perkirakan bahan bakar yang dibutuhkan dan biaya perjalanan dari jarak, efisiensi bahan bakar, dan harga bahan bakar.",
+ "keywords": [
+  "biaya bahan bakar",
+  "biaya bensin",
+  "biaya perjalanan",
+  "mpg",
+  "konsumsi bbm"
+ ],
+ "inputs": [
+  {
+   "id": "distance",
+   "label": "Jarak perjalanan"
+  },
+  {
+   "id": "mpg",
+   "label": "Efisiensi bahan bakar"
+  },
+  {
+   "id": "price",
+   "label": "Harga bahan bakar"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gallons",
+   "label": "Bahan bakar yang dibutuhkan"
+  },
+  {
+   "id": "cost",
+   "label": "Biaya perjalanan"
+  },
+  {
+   "id": "costPerMile",
+   "label": "Biaya per mil"
+  }
+ ],
+ "formulaText": "Galon = jarak / mpg; biaya = galon x harga per galon.",
+ "howItWorks": "Bagi jarak perjalanan dengan mil per galon kendaraan Anda untuk mendapatkan bahan bakar yang dibutuhkan, lalu kalikan dengan harga per galon untuk mendapatkan total biaya.",
+ "content": {
+  "intro": [
+   "Bahan bakar sering menjadi biaya terbesar dalam perjalanan darat, dan sulit ditebak hanya dari jaraknya saja. Mobil yang menempuh 30 mil per galon biayanya setengah dari mobil yang hanya menempuh 15 mil per galon, dan perubahan kecil pada harga bahan bakar akan terasa setelah ratusan mil. Kalkulator biaya bahan bakar mengubah perjalanan Anda menjadi jumlah galon yang jelas, total biaya, dan biaya per mil.",
+   "Kalkulator ini membagi jarak perjalanan dengan efisiensi bahan bakar kendaraan Anda untuk menemukan bahan bakar yang dibutuhkan, lalu mengalikannya dengan harga per galon. Alat ini berguna untuk menyusun anggaran perjalanan liburan, membandingkan dua mobil, atau memutuskan apakah berkendara lebih hemat daripada terbang untuk akhir pekan."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan jarak perjalanan dalam mil. Untuk perjalanan pulang-pergi, gandakan jarak satu arah atau masukkan jarak pulang-pergi penuh.",
+   "Langkah 2: Masukkan efisiensi bahan bakar kendaraan Anda dalam mil per galon. Anda bisa menemukannya di buku panduan, atau menghitungnya dari tangki penuh dan jarak yang ditempuh.",
+   "Langkah 3: Masukkan harga bahan bakar saat ini per galon dalam dolar.",
+   "Langkah 4: Baca galon yang dibutuhkan, total biaya perjalanan, dan biaya per mil, yang berguna untuk membandingkan mobil."
+  ],
+  "formula": [
+   "Rumus pertama adalah: Galon = jarak / mil per galon. Perjalanan 300 mil dengan mobil yang menempuh 30 mil per galon membutuhkan 300 / 30 = 10 galon bahan bakar. Total biaya adalah: Biaya = galon x harga per galon, jadi dengan harga $3.50 per galon, perjalanan itu membutuhkan biaya 10 x $3.50 = $35.",
+   "Biaya per mil adalah: Biaya per mil = harga per galon / mil per galon. Dengan harga $3.50 per galon dan 30 mil per galon, hasilnya adalah $3.50 / 30 = $0.12 per mil, dibulatkan ke dua desimal. Angka ini adalah cara paling adil untuk membandingkan mobil, karena tidak bergantung pada panjang perjalanan tertentu."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Perjalanan 300 mil dengan 30 mpg dan $3.50 per galon",
+    "text": "Perjalanan 300 mil dengan mobil yang menempuh 30 mil per galon membutuhkan 300 / 30 = 10 galon bahan bakar. Dengan harga $3.50 per galon, perjalanan itu membutuhkan biaya 10 x $3.50 = $35. Biaya per mil adalah $3.50 / 30 = $0.12 per mil, jadi perjalanan 100 mil dengan mobil yang sama membutuhkan biaya sekitar $12."
+   },
+   {
+    "title": "Contoh 2 — Perjalanan 450 mil dengan 25 mpg dan $4.00 per galon",
+    "text": "Perjalanan 450 mil dengan mobil yang menempuh 25 mil per galon membutuhkan 450 / 25 = 18 galon. Dengan harga $4.00 per galon, total biayanya adalah 18 x $4.00 = $72. Biaya per mil adalah $4.00 / 25 = $0.16, jadi setiap tambahan 100 mil menambah biaya perjalanan sekitar $16."
+   },
+   {
+    "title": "Contoh 3 — Perjalanan 120 mil dengan 40 mpg dan $3.50 per galon",
+    "text": "Perjalanan singkat 120 mil dengan mobil hemat yang menempuh 40 mil per galon membutuhkan 120 / 40 = 3 galon bahan bakar. Dengan harga $3.50 per galon, biayanya adalah 3 x $3.50 = $10.50. Biaya per mil adalah $3.50 / 40 = $0.09, kira-kira setengah dari biaya mobil pada contoh sebelumnya."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa itu mil per galon?",
+    "answer": "Mil per galon, atau mpg, adalah seberapa jauh mobil melaju dengan satu galon bahan bakar. Mobil yang menempuh 30 mpg melaju sejauh 30 mil per galon, jadi mpg yang lebih tinggi berarti berkendara lebih murah."
+   },
+   {
+    "question": "Bagaimana cara mengetahui mpg mobil saya?",
+    "answer": "Isi tangki sampai penuh, atur ulang pengukur jarak perjalanan, berkendaralah seperti biasa, lalu isi lagi. Bagi jarak yang ditempuh dengan galon yang digunakan. Banyak mobil modern juga menampilkan mpg rata-rata di dasbor."
+   },
+   {
+    "question": "Apakah kalkulator ini termasuk tol dan parkir?",
+    "answer": "Tidak, kalkulator ini hanya menghitung bahan bakar. Tambahkan tol, parkir, makanan, dan penginapan secara terpisah untuk mendapatkan total biaya perjalanan."
+   },
+   {
+    "question": "Mengapa biaya bahan bakar saya sebenarnya lebih tinggi dari perkiraan?",
+    "answer": "Angka mpg resmi diukur dalam kondisi ideal. Berkendara di kota, AC, muatan berat, boks atap, dan akselerasi agresif semuanya memakai bahan bakar lebih banyak daripada angka di buku panduan."
+   }
+  ],
+  "tips": [
+   "Periksa harga bahan bakar di sepanjang rute Anda sebelum berangkat, karena harganya bisa berbeda satu dolar per galon antar kota. Berkendara dengan kecepatan stabil di jalan tol, menjaga tekanan ban, dan melepas boks atap saat tidak dibutuhkan dapat memangkas biaya per mil secara nyata."
+  ]
+ }
+}

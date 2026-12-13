@@ -1,0 +1,92 @@
+{
+ "title": "Kalkulator Persamaan Kuadrat",
+ "description": "Selesaikan persamaan kuadrat ax^2 + bx + c = 0 dan temukan akar serta diskriminannya.",
+ "keywords": [
+  "persamaan kuadrat",
+  "rumus kuadrat",
+  "menyelesaikan kuadrat",
+  "akar kuadrat"
+ ],
+ "inputs": [
+  {
+   "id": "a",
+   "label": "a (koefisien x^2)"
+  },
+  {
+   "id": "b",
+   "label": "b (koefisien x)"
+  },
+  {
+   "id": "c",
+   "label": "c (konstanta)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "discriminant",
+   "label": "Diskriminan"
+  },
+  {
+   "id": "root1",
+   "label": "Akar 1"
+  },
+  {
+   "id": "root2",
+   "label": "Akar 2"
+  }
+ ],
+ "formulaText": "Diskriminan = b^2 - 4ac. Akar = (-b +/- akar(diskriminan)) / 2a.",
+ "howItWorks": "Diskriminan memberi tahu Anda berapa banyak akar riil yang ada: positif berarti dua akar, nol berarti satu akar berulang, dan negatif berarti tidak ada akar riil.",
+ "content": {
+  "intro": [
+   "Persamaan kuadrat memiliki bentuk a x kuadrat ditambah b x ditambah c sama dengan nol, dan muncul dalam gerak proyektil, soal luas, optimasi, dan di mana pun suatu besaran bergantung pada kuadrat. Solusinya, yang disebut akar, adalah nilai x yang membuat persamaan itu benar.",
+   "Kalkulator ini menyelesaikan persamaan kuadrat dari tiga koefisiennya, a, b, dan c. Kalkulator ini memberikan diskriminan, yang mengungkapkan berapa banyak akar yang ada, dan akar-akarnya sendiri, masing-masing hingga dua desimal, menggunakan rumus kuadrat. Kuadrat menggambarkan apa pun yang mempercepat atau melambat dengan mulus, dari bola yang dilempar hingga bisnis yang mencari harga terbaik."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan a, koefisien dari x kuadrat. Nilai itu tidak boleh nol, atau persamaannya bukan kuadrat.",
+   "Langkah 2: Masukkan b, koefisien dari x, dan c, suku konstantanya.",
+   "Langkah 3: Baca diskriminannya, yang memberi tahu Anda berapa banyak akar riil yang ada.",
+   "Langkah 4: Baca kedua akarnya, yaitu nilai x yang memenuhi persamaan.",
+   "Langkah 5: Periksa setiap akar dengan mensubstitusikannya kembali ke persamaan awal: sisi kiri harus menghasilkan nol, dan jika diskriminannya negatif, jangan harapkan ada akar riil sama sekali."
+  ],
+  "formula": [
+   "Diskriminan adalah b kuadrat dikurangi 4 a c. Jika positif, ada dua akar riil yang berbeda; jika nol, ada satu akar berulang; jika negatif, tidak ada akar riil. Untuk a sama dengan 1, b sama dengan minus 3, dan c sama dengan 2, diskriminannya adalah 9 dikurangi 8, yaitu 1, jadi ada dua akar.",
+   "Akar-akarnya berasal dari rumus kuadrat: x sama dengan minus b ditambah atau dikurangi akar kuadrat diskriminan, semuanya dibagi 2 a. Untuk persamaan yang sama, akar-akarnya adalah (3 ditambah 1) dibagi 2, yaitu 2, dan (3 dikurangi 1) dibagi 2, yaitu 1."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — x kuadrat dikurangi 3x ditambah 2",
+    "text": "Selesaikan x kuadrat dikurangi 3x ditambah 2 sama dengan 0, jadi a adalah 1, b adalah minus 3, dan c adalah 2. Diskriminannya adalah 9 dikurangi 8, yaitu 1, jadi ada dua akar. Akar-akarnya adalah (3 ditambah 1) dibagi 2, yaitu 2, dan (3 dikurangi 1) dibagi 2, yaitu 1. Baik 2 maupun 1 memenuhi persamaan."
+   },
+   {
+    "title": "Contoh 2 — x kuadrat dikurangi 5x ditambah 6",
+    "text": "Selesaikan x kuadrat dikurangi 5x ditambah 6 sama dengan 0, jadi a adalah 1, b adalah minus 5, dan c adalah 6. Diskriminannya adalah 25 dikurangi 24, yaitu 1, jadi ada dua akar. Akar-akarnya adalah (5 ditambah 1) dibagi 2, yaitu 3, dan (5 dikurangi 1) dibagi 2, yaitu 2."
+   },
+   {
+    "title": "Contoh 3 — Akar berulang",
+    "text": "Selesaikan x kuadrat ditambah 2x ditambah 1 sama dengan 0, jadi a adalah 1, b adalah 2, dan c adalah 1. Diskriminannya adalah 4 dikurangi 4, yaitu 0, jadi ada satu akar berulang. Akarnya adalah minus 2 dibagi 2, yaitu minus 1, dihitung dua kali. Persamaannya adalah (x ditambah 1) kuadrat sama dengan 0."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa yang disampaikan diskriminan kepada saya?",
+    "answer": "Diskriminan, b kuadrat dikurangi 4ac, memberi tahu Anda berapa banyak akar riil yang ada sebelum Anda menghitungnya. Nilai positif berarti dua akar berbeda, nol berarti satu akar berulang, dan nilai negatif berarti tidak ada akar riil, hanya akar kompleks."
+   },
+   {
+    "question": "Bagaimana jika a sama dengan nol?",
+    "answer": "Maka persamaan itu sama sekali bukan kuadrat: suku x kuadrat menghilang dan Anda tersisa persamaan linear, b x ditambah c sama dengan nol, yang memiliki satu solusi x sama dengan minus c dibagi b. Kalkulator ini mengharapkan a tidak nol."
+   },
+   {
+    "question": "Bagaimana cara memeriksa akar?",
+    "answer": "Masukkan akar kembali ke persamaan awal dan pastikan hasilnya nol. Untuk x kuadrat dikurangi 3x ditambah 2 dengan akar 2, itu adalah 4 dikurangi 6 ditambah 2, yaitu 0. Jika hasilnya bukan nol, akarnya salah."
+   },
+   {
+    "question": "Apa itu akar kompleks?",
+    "answer": "Ketika diskriminannya negatif, akar kuadrat dalam rumus tidak memiliki jawaban riil, dan akar-akarnya adalah bilangan kompleks yang melibatkan satuan imajiner i. Akar itu tetap ada dalam matematika lanjut, tetapi bukan titik pada garis bilangan biasa."
+   }
+  ],
+  "tips": [
+   "Selalu tulis persamaan dalam bentuk standar a x kuadrat ditambah b x ditambah c sama dengan nol sebelum membaca a, b, dan c, dan perhatikan tandanya: tanda minus di depan suku membuat koefisiennya negatif. Periksa diskriminan terlebih dahulu, karena diskriminan memberi tahu Anda jenis jawaban yang diharapkan, lalu verifikasi setiap akar dengan substitusi."
+  ]
+ }
+}

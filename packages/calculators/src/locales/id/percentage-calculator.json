@@ -1,0 +1,84 @@
+{
+ "title": "Kalkulator Persentase",
+ "description": "Hitung X persen dari suatu angka, dan cari tahu berapa persen suatu angka dari angka lain.",
+ "keywords": [
+  "persentase",
+  "persen",
+  "persen dari",
+  "hitung persen"
+ ],
+ "inputs": [
+  {
+   "id": "percent",
+   "label": "Persentase"
+  },
+  {
+   "id": "number",
+   "label": "Dari angka"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "result",
+   "label": "Hasil"
+  },
+  {
+   "id": "remainder",
+   "label": "Jumlah yang tersisa"
+  }
+ ],
+ "formulaText": "Hasil = persen / 100 x angka.",
+ "howItWorks": "Persentase hanyalah pecahan dari 100. Ubah persen menjadi desimal dengan membagi 100, lalu kalikan dengan angkanya.",
+ "content": {
+  "intro": [
+   "Persentase mengubah pecahan yang sulit menjadi angka yang dipahami semua orang sekilas. Persentase sederhananya berarti bagian dari seratus, jadi 20 persen sama dengan 20 dari setiap 100, atau seperlima. Toko menggunakan persentase untuk diskon, bank menggunakannya untuk bunga, dan guru menggunakannya untuk nilai, itulah sebabnya alat persentase yang cepat menghemat waktu berkali-kali.",
+   "Kalkulator ini menemukan persentase dari angka apa pun dalam hitungan detik. Masukkan persentase dan angka yang dikenakannya, dan kalkulator mengembalikan hasilnya ditambah jumlah yang tersisa. Angka kedua itu berguna saat Anda ingin tahu apa yang tersisa setelah diskon, pajak, atau tip diambil. Baik itu penjualan, nilai, atau anggaran, persentase mengubah angka mentah menjadi perbandingan yang bisa dipahami siapa pun dalam hitungan detik."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan persentase yang ingin Anda hitung, misalnya 20 untuk 20 persen.",
+   "Langkah 2: Masukkan angka yang dikenai persentase, seperti harga 150.",
+   "Langkah 3: Baca hasilnya, yaitu jumlah persentase, dan jumlah yang tersisa yang ditampilkan di bawahnya.",
+   "Langkah 4: Ubah salah satu nilai untuk menguji skenario lain, seperti diskon yang lebih besar atau total yang berbeda.",
+   "Langkah 5: Periksa jawaban Anda dengan memperkirakan terlebih dahulu: 10 persen dari 150 adalah 15, jadi 20 persen seharusnya dua kali lipatnya, yaitu 30, dan hasil apa pun yang jauh dari perkiraan berarti ada nilai yang salah ketik."
+  ],
+  "formula": [
+   "Perhitungannya sederhana setelah Anda ingat bahwa persen berarti per seratus. Pertama bagi persentase dengan 100 untuk mengubahnya menjadi desimal, lalu kalikan desimal itu dengan angkanya. Untuk 20 persen dari 150, itu adalah 20 dibagi 100, yaitu 0.20, dikali 150, yang menghasilkan 30. Langkah yang sama berlaku untuk angka apa pun yang Anda masukkan.",
+   "Jumlah yang tersisa hanyalah angka awal dikurangi hasilnya. Pada contoh yang sama, 150 dikurangi 30 menyisakan 120. Ini berlaku untuk persentase berapa pun, termasuk nilai di atas 100, yang sederhananya memberikan hasil lebih besar dari angka awal."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Diskon 20 persen",
+    "text": "Jaket berharga 150 dan didiskon 20 persen. Bagi 20 dengan 100 untuk mendapatkan 0.20, lalu kalikan 0.20 dengan 150, yang menghasilkan 30. Diskonnya adalah 30, jadi harga jualnya adalah 150 dikurangi 30, yaitu 120. Anda menghemat 30 dan membayar 120."
+   },
+   {
+    "title": "Contoh 2 — Tip 15 persen",
+    "text": "Makanan berharga 80 dan Anda ingin memberi tip 15 persen. Bagi 15 dengan 100 untuk mendapatkan 0.15, lalu kalikan 0.15 dengan 80, yang menghasilkan 12. Tipnya adalah 12, jadi total tagihan menjadi 80 ditambah 12, yaitu 92. Kalkulator menampilkan tip sebagai 12.00."
+   },
+   {
+    "title": "Contoh 3 — Seperempat dari total",
+    "text": "Anda membutuhkan 25 persen dari 200 untuk uang muka. Bagi 25 dengan 100 untuk mendapatkan 0.25, lalu kalikan 0.25 dengan 200, yang menghasilkan 50. Uang mukanya adalah 50, dan jumlah yang tersisa adalah 200 dikurangi 50, yaitu 150. Seperempat selalu 25 persen."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa sebenarnya arti persen?",
+    "answer": "Persen berarti per seratus, dari bahasa Latin per centum. Jadi 20 persen berarti 20 bagian dari 100. Sebagai pecahan itu adalah 20 per 100, yang disederhanakan menjadi seperlima, dan sebagai desimal itu adalah 0.20."
+   },
+   {
+    "question": "Bagaimana cara menemukan berapa persen suatu angka dari angka lain?",
+    "answer": "Bagi bagian dengan keseluruhan dan kalikan dengan 100. Misalnya, 30 dari 150 adalah 30 dibagi 150, yaitu 0.20, dikali 100, yang menghasilkan 20 persen. Kalkulator ini menemukan persentase dari suatu angka, bukan pertanyaan sebaliknya."
+   },
+   {
+    "question": "Bisakah persentase lebih dari 100?",
+    "answer": "Ya. Persentase di atas 100 sederhananya berarti hasilnya lebih besar dari angka awal. Misalnya, 150 persen dari 200 adalah 300, karena 1.50 dikali 200 sama dengan 300. Ini terjadi pada pertumbuhan, markup, dan perbandingan."
+   },
+   {
+    "question": "Apa perbedaan persen dan poin persentase?",
+    "answer": "Perubahan dari 20 persen menjadi 25 persen adalah kenaikan 5 poin persentase, tetapi kenaikan relatif 25 persen, karena 5 dibagi 20 adalah 0.25. Kedua frasa itu menggambarkan hal yang berbeda, jadi pisahkan keduanya dalam laporan."
+   }
+  ],
+  "tips": [
+   "Gunakan persentase untuk membandingkan hal-hal dengan ukuran berbeda secara adil, seperti nilai ujian atau kenaikan harga. Selalu periksa apakah persentase berlaku untuk harga awal atau harga yang sudah didiskon, karena keduanya memberikan jawaban yang berbeda. Pembulatan ke dua desimal menjaga perhitungan uang tetap rapi. Saat diskon berlaku setelah diskon lain, terapkan satu per satu, bukan menjumlahkan persentasenya."
+  ]
+ }
+}

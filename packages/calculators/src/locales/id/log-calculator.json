@@ -1,0 +1,81 @@
+{
+ "title": "Kalkulator Logaritma",
+ "description": "Hitung logaritma suatu angka dengan basis apa pun — basis 10, log natural, atau basis pilihan Anda.",
+ "keywords": [
+  "log",
+  "logaritma",
+  "ln",
+  "log natural",
+  "logaritma basis"
+ ],
+ "inputs": [
+  {
+   "id": "number",
+   "label": "Angka"
+  },
+  {
+   "id": "base",
+   "label": "Basis"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "result",
+   "label": "Logaritma"
+  }
+ ],
+ "formulaText": "log_b(x) = ln(x) / ln(b), dengan ln adalah log natural.",
+ "howItWorks": "Logaritma menjawab pertanyaan: basis harus dipangkatkan berapa untuk mendapatkan angka ini? log10(100) = 2 karena 10^2 = 100.",
+ "content": {
+  "intro": [
+   "Logaritma menjawab pertanyaan sederhana: basis harus dipangkatkan berapa untuk mendapatkan angka ini? Logaritma 100 dengan basis 10 adalah 2, karena 10 pangkat 2 adalah 100. Logaritma mengubah perkalian menjadi penjumlahan, itulah sebabnya logaritma menggerakkan skala Richter, desibel, pH, dan pertumbuhan majemuk.",
+   "Kalkulator ini menemukan logaritma dari angka positif apa pun dengan basis apa pun. Gunakan basis 10 untuk logaritma umum, basis e untuk logaritma natural, atau basis 2 untuk komputasi, dan kalkulator mengembalikan jawabannya hingga empat desimal. Karena logaritma memampatkan rentang besar menjadi angka kecil, logaritma adalah bahasa alami untuk skala yang mencakup banyak orde besaran."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan angka yang logaritmanya ingin Anda cari, misalnya 100.",
+   "Langkah 2: Masukkan basisnya, misalnya 10 untuk logaritma umum atau 2 untuk logaritma biner.",
+   "Langkah 3: Baca hasilnya, ditampilkan hingga empat desimal.",
+   "Langkah 4: Periksa dengan menaikkan basis ke pangkat itu: jawabannya seharusnya mengembalikan angka awal Anda.",
+   "Langkah 5: Verifikasi hasilnya dengan menaikkan basis ke jawaban: jika log basis 10 dari 100 adalah 2, maka 10 pangkat 2 harus mengembalikan 100, dan ketidakcocokan berarti ada nilai yang dimasukkan salah."
+  ],
+  "formula": [
+   "Logaritma didefinisikan dengan membalikkan pangkat. Jika basis b dipangkatkan y sama dengan x, maka logaritma x dengan basis b adalah y. Kalkulator menggunakan aturan perubahan basis: log basis b dari x sama dengan log natural dari x dibagi log natural dari b. Itu memungkinkan basis apa pun dihitung dari logaritma natural.",
+   "Untuk basis 10, jawabannya mudah diperkirakan: log basis 10 dari 1000 adalah 3, karena 10 pangkat tiga adalah 1000, dan log basis 10 dari 10 adalah 1. Logaritma natural, ditulis ln, menggunakan basis e, sekitar 2.71828, dan log natural dari 10 sekitar 2.3026."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Log basis sepuluh dari seratus",
+    "text": "Cari log basis 10 dari 100. Kita membutuhkan pangkat yang mengubah 10 menjadi 100. Karena 10 kuadrat adalah 10 dikali 10, yaitu 100, pangkatnya adalah 2. Jadi log basis 10 dari 100 adalah 2. Ini adalah contoh bawaan dalam kalkulator."
+   },
+   {
+    "title": "Contoh 2 — Log basis dua dari tiga puluh dua",
+    "text": "Cari log basis 2 dari 32. Kita membutuhkan pangkat yang mengubah 2 menjadi 32. Mengalikan 2 dengan dirinya sendiri lima kali menghasilkan 2, 4, 8, 16, dan 32, jadi pangkatnya adalah 5. Oleh karena itu log basis 2 dari 32 adalah 5, hasil yang terus digunakan dalam komputasi."
+   },
+   {
+    "title": "Contoh 3 — Log natural dari sepuluh",
+    "text": "Cari logaritma natural dari 10, yaitu log basis e dari 10. Dengan aturan perubahan basis, ln dari 10 dibagi ln dari e adalah sekitar 2.3026 dibagi 1, yaitu 2.3026. Memeriksa, e pangkat 2.3026 sekitar 10. Coba metode yang sama dengan angka Anda sendiri untuk berlatih."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan log dan ln?",
+    "answer": "Log biasanya berarti basis 10, sedangkan ln berarti logaritma natural dengan basis e, sekitar 2.71828. Keduanya hanya berbeda dengan faktor konstan: ln dari x sama dengan log basis 10 dari x dikali sekitar 2.3026. Kalkulator ini menangani keduanya melalui basis yang Anda pilih."
+   },
+   {
+    "question": "Bisakah saya mengambil log dari nol atau angka negatif?",
+    "answer": "Tidak, tidak dengan bilangan riil. Logaritma hanya didefinisikan untuk angka positif, karena tidak ada pangkat riil dari basis positif yang dapat menghasilkan nol atau hasil negatif. Kalkulator membutuhkan angka lebih besar dari nol."
+   },
+   {
+    "question": "Berapa log basis sepuluh dari seribu?",
+    "answer": "Jawabannya adalah 3, karena 10 pangkat 3 adalah 1000. Secara umum, log basis 10 menghitung jumlah nol: log basis 10 dari 10 adalah 1, dari 100 adalah 2, dari 1000 adalah 3, dan dari satu juta adalah 6."
+   },
+   {
+    "question": "Mengapa logaritma digunakan untuk gempa bumi dan suara?",
+    "answer": "Karena besaran itu mencakup rentang yang sangat besar, dan logaritma memampatkannya menjadi angka yang mudah dikelola. Setiap langkah penuh pada skala Richter berarti energi sekitar 32 kali lebih besar, dan setiap 10 desibel berarti intensitas suara sepuluh kali lebih besar."
+   }
+  ],
+  "tips": [
+   "Untuk memeriksa logaritma, naikkan basis ke jawaban dan pastikan Anda mendapatkan angka awal kembali. Ingatlah bahwa log dari 1 selalu 0, apa pun basisnya, karena angka apa pun pangkat 0 adalah 1. Saat ragu, gunakan basis 10 untuk skala sehari-hari dan basis e untuk pertumbuhan, kalkulus, dan sains."
+  ]
+ }
+}

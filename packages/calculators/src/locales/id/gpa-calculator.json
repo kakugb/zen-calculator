@@ -1,0 +1,82 @@
+{
+ "title": "Kalkulator IPK",
+ "description": "Hitung Indeks Prestasi Kumulatif (IPK) Anda dari nilai mata kuliah pada skala 4.0.",
+ "keywords": [
+  "ipk",
+  "indeks prestasi",
+  "kalkulator ipk",
+  "nilai",
+  "GPA"
+ ],
+ "inputs": [
+  {
+   "id": "grades",
+   "label": "Nilai mata kuliah (skala 0–4, dipisah koma)",
+   "placeholder": "3.7, 4.0, 3.3, 3.0"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gpa",
+   "label": "IPK Anda"
+  },
+  {
+   "id": "courses",
+   "label": "Mata kuliah yang dihitung"
+  }
+ ],
+ "formulaText": "IPK = jumlah poin nilai / jumlah mata kuliah.",
+ "howItWorks": "Masukkan setiap nilai mata kuliah pada skala 4.0 (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0), dipisahkan dengan koma. IPK adalah rata-rata dari semua nilai.",
+ "content": {
+  "intro": [
+   "Indeks Prestasi Kumulatif, atau IPK, merangkum prestasi akademik Anda dalam satu angka, dan Kalkulator IPK ini menghitungnya dari nilai mata kuliah Anda pada skala standar 4.0. Perguruan tinggi, pemberi kerja, dan panitia beasiswa semuanya membacanya sebagai ukuran cepat tentang seberapa konsisten Anda berprestasi.",
+   "Pada skala 4.0, nilai A bernilai 4.0, B bernilai 3.0, C bernilai 2.0, D bernilai 1.0, dan F bernilai 0. Kalkulator ini merata-ratakan poin nilai di semua mata kuliah Anda, jadi satu semester yang kuat dapat menaikkan hasilnya dan satu mata kuliah yang lemah menurunkannya. Kalkulator ini juga membantu perencanaan, karena Anda bisa menguji nilai apa yang Anda butuhkan semester depan untuk mencapai IPK yang Anda targetkan."
+  ],
+  "howToUse": [
+   "Langkah 1: Daftarkan nilai mata kuliah Anda sebagai poin nilai pada skala 4.0, misalnya 3.7, 4.0, 3.3, 3.0.",
+   "Langkah 2: Pisahkan nilai-nilai itu dengan koma dan masukkan ke kolom nilai.",
+   "Langkah 3: Baca IPK Anda dari 4.0 dan jumlah mata kuliah yang dihitung.",
+   "Langkah 4: Untuk menguji hasil di masa depan, tambahkan nilai yang Anda harapkan untuk mata kuliah baru dan lihat bagaimana IPK bergerak.",
+   "Langkah 5: Tambahkan nilai yang Anda harapkan pada mata kuliah mendatang dan lihat seberapa jauh IPK Anda bergerak sebelum semester dimulai."
+  ],
+  "formula": [
+   "IPK adalah jumlah poin nilai Anda dibagi jumlah mata kuliah. Dengan nilai 3.7, 4.0, 3.3, dan 3.0, jumlahnya adalah 14.0, dan dibagi 4 mata kuliah menghasilkan IPK 3.50. Setiap mata kuliah dihitung sama dalam rata-rata sederhana ini.",
+   "Perhatikan bahwa kalkulator ini menggunakan rata-rata tanpa bobot: setiap mata kuliah berkontribusi sama besar, berapa pun jumlah SKS-nya. Beberapa sekolah membobot mata kuliah berdasarkan SKS, sehingga mata kuliah empat SKS dihitung dua kali lipat dari mata kuliah dua SKS. Periksa metode sekolah Anda sebelum membandingkan hasil. Karena setiap mata kuliah dihitung sama di sini, satu nilai buruk paling merugikan saat Anda baru mengambil sedikit mata kuliah."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Nilai 3.7, 4.0, 3.3, 3.0",
+    "text": "Empat mata kuliah dengan nilai 3.7, 4.0, 3.3, dan 3.0 berjumlah 14.0 poin nilai. Dibagi 4 mata kuliah menghasilkan IPK 3.50 dari 4.0. Ini hasil yang kuat, kira-kira campuran nilai A dan B. Contoh ini mudah diperiksa dengan tangan, sehingga menjadi ujian yang baik bahwa Anda menggunakan rumus dengan benar."
+   },
+   {
+    "title": "Contoh 2 — Nilai 4.0, 3.0, 3.0, 2.0",
+    "text": "Empat mata kuliah dengan nilai 4.0, 3.0, 3.0, dan 2.0 berjumlah 12.0 poin nilai. Dibagi 4 menghasilkan IPK 3.00. Satu nilai C menarik rata-rata turun setengah poin penuh dari hasil A murni. Perhatikan bagaimana setiap langkah mengikuti langsung dari rumus, tanpa informasi tambahan untuk mencapai jawabannya."
+   },
+   {
+    "title": "Contoh 3 — Nilai 4.0, 4.0, 3.7",
+    "text": "Tiga mata kuliah dengan nilai 4.0, 4.0, dan 3.7 berjumlah 11.7 poin nilai. Dibagi 3 menghasilkan IPK 3.90. Dengan mata kuliah yang lebih sedikit, setiap nilai membawa bobot lebih besar, jadi satu nilai B-plus pun tetap menghasilkan IPK yang sangat tinggi. Langkah yang sama berlaku untuk nilai apa pun yang Anda masukkan, jadi cobalah angka Anda sendiri dan periksa hasilnya dengan tangan."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa IPK yang bagus?",
+    "answer": "Pada skala 4.0, 3.5 ke atas umumnya kuat, 3.0 adalah rata-rata B yang solid, dan banyak program kompetitif mencari 3.7 atau lebih tinggi. Standar berbeda-beda menurut sekolah dan negara, jadi bandingkan IPK Anda dengan rata-rata institusi Anda sendiri, bukan satu batas global."
+   },
+   {
+    "question": "Bagaimana nilai huruf diubah menjadi poin nilai?",
+    "answer": "Pada skala umum, A adalah 4.0, B adalah 3.0, C adalah 2.0, D adalah 1.0, dan F adalah 0. Banyak sekolah juga menggunakan nilai plus dan minus, seperti A-minus 3.7 dan B-plus 3.3. Periksa tabel sekolah Anda, karena nilai ini bisa berbeda."
+   },
+   {
+    "question": "Apakah kalkulator ini membobot mata kuliah berdasarkan SKS?",
+    "answer": "Tidak, kalkulator ini memberi bobot yang sama untuk setiap mata kuliah, yaitu IPK tanpa bobot yang sederhana. Jika mata kuliah Anda memiliki SKS yang berbeda, gunakan rata-rata tertimbang, dengan mengalikan setiap nilai dengan SKS-nya sebelum dibagi total SKS."
+   },
+   {
+    "question": "Bisakah saya menaikkan IPK dengan satu mata kuliah lagi?",
+    "answer": "Ya, tetapi pengaruhnya mengecil seiring bertambahnya mata kuliah. Dengan 4 mata kuliah pada 3.50, satu A lagi di 4.0 menaikkan Anda ke 3.60. Dengan 20 mata kuliah, A yang sama hanya menggerakkan sedikit, jadi peningkatan yang stabil di banyak mata kuliah paling penting."
+   }
+  ],
+  "tips": [
+   "Lacak IPK Anda setiap semester, bukan sekali setahun, agar nilai yang menurun tertangkap lebih awal selagi masih ada waktu untuk pulih. Jika sekolah Anda menggunakan nilai plus dan minus, masukkan poin nilai persis dari tabelnya, karena A-minus di 3.7 dan A di 4.0 mengubah rata-rata secara nyata."
+  ]
+ }
+}

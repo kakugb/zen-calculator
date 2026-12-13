@@ -1,0 +1,93 @@
+{
+ "title": "Kalkulator Berat Ideal",
+ "description": "Temukan rentang berat badan ideal Anda menggunakan rumus Devine dan rentang BMI yang sehat sesuai tinggi badan Anda.",
+ "keywords": [
+  "berat ideal",
+  "berat sehat",
+  "rumus devine",
+  "berat badan ideal"
+ ],
+ "inputs": [
+  {
+   "id": "gender",
+   "label": "Jenis kelamin",
+   "options": [
+    {
+     "value": "male",
+     "label": "Laki-laki"
+    },
+    {
+     "value": "female",
+     "label": "Perempuan"
+    }
+   ]
+  },
+  {
+   "id": "height",
+   "label": "Tinggi badan"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "idealWeight",
+   "label": "Berat ideal (Devine)"
+  },
+  {
+   "id": "lowEnd",
+   "label": "Rentang sehat — batas bawah (BMI 18.5)"
+  },
+  {
+   "id": "highEnd",
+   "label": "Rentang sehat — batas atas (BMI 24.9)"
+  }
+ ],
+ "formulaText": "Devine: pria 50 kg + 2.3 kg per inci di atas 5 kaki; wanita 45.5 kg + 2.3 kg per inci di atas 5 kaki.",
+ "howItWorks": "Rumus Devine memberikan satu berat ideal untuk tinggi dan jenis kelamin Anda. Rentang sehat berasal dari rentang BMI 18.5–24.9, yang lebih cocok untuk kebanyakan orang dewasa daripada satu angka tunggal.",
+ "content": {
+  "intro": [
+   "Berat ideal adalah gagasan sederhana dengan kenyataan yang rumit: tidak ada satu berat sempurna untuk seseorang, hanya rentang yang sesuai dengan tinggi, bentuk tubuh, dan kesehatannya. Kalkulator ini memberi Anda dua pandangan — satu target dari rumus Devine dan rentang sehat berdasarkan BMI — sehingga Anda bisa membidik rentang, bukan angka ajaib.",
+   "Rumus Devine berasal dari tahun 1970-an, ketika dibuat untuk membantu dokter menentukan dosis obat. Rumus ini tetap populer karena mudah dipahami, sedangkan rentang berbasis BMI 18.5 hingga 24.9 mencerminkan rentang berat yang terkait dengan risiko kesehatan terendah bagi kebanyakan orang dewasa."
+  ],
+  "howToUse": [
+   "Langkah 1: Pilih jenis kelamin Anda, karena rumus Devine berangkat dari berat dasar yang berbeda untuk pria dan wanita.",
+   "Langkah 2: Masukkan tinggi badan Anda dalam sentimeter. Rumus mengubahnya menjadi inci secara internal, karena rumus ini ditulis dalam satuan imperial.",
+   "Langkah 3: Baca berat ideal Anda dari rumus Devine, ditampilkan dalam kilogram hingga satu desimal.",
+   "Langkah 4: Lihat juga rentang sehatnya — berat yang membuat BMI Anda berada di antara 18.5 dan 24.9. Kebanyakan orang menganggap rentang lebih berguna daripada satu angka."
+  ],
+  "formula": [
+   "Rumus Devine berangkat dari berat dasar pada tinggi lima kaki: 50 kg untuk pria dan 45.5 kg untuk wanita. Untuk setiap inci di atas lima kaki, ditambahkan 2.3 kg. Dalam simbol, untuk pria: berat ideal = 50 + 2.3 x (tinggi dalam inci - 60), dan untuk wanita berat dasarnya adalah 45.5 kg.",
+   "Rentang sehat berasal dari BMI. Batas bawahnya adalah 18.5 x tinggi dalam meter kuadrat, dan batas atasnya adalah 24.9 x tinggi dalam meter kuadrat. Rentang ini biasanya mencakup beberapa kilogram, yang realistis — berat yang sehat bergantung pada otot, struktur tulang, dan usia, selain tinggi badan."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Pria setinggi 175 cm",
+    "text": "Pria setinggi 175 cm kira-kira 68.9 inci, yaitu 8.9 inci di atas lima kaki. Rumus Devine menghasilkan 50 + 2.3 x 8.9 = 70.5 kg. Rentang BMI sehatnya adalah 18.5 x 1.75 kuadrat = 56.7 kg hingga 24.9 x 1.75 kuadrat = 76.3 kg."
+   },
+   {
+    "title": "Contoh 2 — Wanita setinggi 165 cm",
+    "text": "Wanita setinggi 165 cm kira-kira 65.0 inci, yaitu 5.0 inci di atas lima kaki. Rumus Devine menghasilkan 45.5 + 2.3 x 5.0 = 56.9 kg. Rentang BMI sehatnya adalah 18.5 x 1.65 kuadrat = 50.4 kg hingga 24.9 x 1.65 kuadrat = 67.8 kg."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apakah rumus Devine masih digunakan saat ini?",
+    "answer": "Ya, terutama dalam kedokteran untuk dosis obat, di mana berat acuan standar dibutuhkan. Untuk tujuan kesehatan pribadi, rentang sehat berbasis BMI biasanya lebih berguna, karena mengakui bahwa berbagai berat bisa sehat untuk satu tinggi badan."
+   },
+   {
+    "question": "Bagaimana jika berat saya di atas rentang ideal?",
+    "answer": "Berada di atas rentang tidak otomatis berarti Anda tidak sehat, terutama jika Anda memiliki banyak otot. Lihat BMI, ukuran pinggang, dan tingkat aktivitas Anda secara bersamaan, dan bicarakan dengan tenaga kesehatan sebelum menetapkan target penurunan berat."
+   },
+   {
+    "question": "Apakah berat ideal berubah seiring usia?",
+    "answer": "Rumus Devine tidak memasukkan usia, tetapi dalam praktiknya berat yang sedikit lebih tinggi umum terjadi dan sering dapat diterima pada orang lanjut usia. Kehilangan otot seiring usia juga penting, jadi kekuatan dan mobilitas sama pentingnya dengan angka pada timbangan."
+   },
+   {
+    "question": "Mengapa ada rentang, bukan satu angka?",
+    "answer": "Orang dengan tinggi yang sama memiliki struktur tulang, massa otot, dan bentuk tubuh yang berbeda, jadi satu berat ideal akan menyesatkan. Rentang beberapa kilogram mencerminkan variasi alami itu dan memberi Anda target realistis untuk dicapai."
+   }
+  ],
+  "tips": [
+   "Bidik rentang sehat, bukan angka Devine tunggal, dan ingat bahwa perasaan Anda, cara Anda bergerak, serta tekanan darah dan gula darah Anda lebih penting daripada mencapai berat yang tepat. Jika Anda sedang menuju target, menurunkan setengah kilogram seminggu adalah kecepatan yang stabil dan berkelanjutan."
+  ]
+ }
+}

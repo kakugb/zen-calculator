@@ -1,0 +1,79 @@
+{
+ "title": "Kalkulator Energi Potensial",
+ "description": "Hitung energi potensial gravitasi dari massa dan tinggi.",
+ "keywords": [
+  "energi potensial",
+  "energi gravitasi",
+  "energi tersimpan"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "height",
+   "label": "Tinggi"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Energi potensial"
+  }
+ ],
+ "formulaText": "EP = massa x g x tinggi, dengan g = 9.81 m/s^2.",
+ "howItWorks": "Mengangkat benda menyimpan energi yang dilepaskan saat benda jatuh. Semakin tinggi dan semakin berat benda itu, semakin banyak energi yang tersimpan.",
+ "content": {
+  "intro": [
+   "Energi potensial adalah energi yang tersimpan, dan Kalkulator Energi Potensial ini menemukan energi gravitasi yang tersimpan dalam benda dari massa dan tingginya. Angkat buku ke rak dan Anda menyimpan energi di dalamnya; jatuhkan, dan energi yang tersimpan itu berubah menjadi gerak.",
+   "Insinyur menggunakannya untuk bendungan dan lift, guru menggunakannya untuk soal benda jatuh, dan atlet mengalaminya setiap kali mereka memanjat. Energi diukur dalam joule, dan hanya bergantung pada seberapa berat benda dan seberapa tinggi posisinya. Ini juga menjelaskan sistem sehari-hari seperti bendungan pembangkit listrik tenaga air, di mana air yang ditahan di tempat tinggi menyimpan energi yang kemudian dilepaskan turbin."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan massa benda dalam kilogram.",
+   "Langkah 2: Masukkan tingginya di atas tanah (atau tingkat acuan pilihan Anda) dalam meter.",
+   "Langkah 3: Baca energi potensial yang tersimpan dalam joule. Naikkan tinggi atau massa untuk melihat energinya tumbuh.",
+   "Langkah 4: Ingatlah tinggi diukur dari titik acuan Anda, jadi konsistenlah saat membandingkan benda.",
+   "Langkah 5: Coba gandakan tinggi sambil menjaga massa tetap, dan perhatikan energi yang tersimpan tepat menjadi dua kali lipat."
+  ],
+  "formula": [
+   "Energi potensial gravitasi sama dengan massa dikali gravitasi dikali tinggi: EP = m × g × h, dengan g = 9.81 m/s² di Bumi. Energi tumbuh sebanding langsung dengan massa dan tinggi, jadi menggandakan salah satunya menggandakan energi. Tidak ada pengkuadratan di sini, berbeda dengan energi kinetik.",
+   "Benda 5 kg pada 10 m menyimpan 5 dikali 9.81 dikali 10, yaitu 490.50 joule. Benda yang sama pada 20 m akan menyimpan 981 joule, tepat dua kali lipat. Nilai g sedikit lebih kecil di gunung dan lebih besar di permukaan laut, tetapi 9.81 adalah angka standar."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Buku 2 kg di rak setinggi 5 m",
+    "text": "Buku 2 kg berada 5 m di atas lantai. Energi potensialnya adalah 2 dikali 9.81 dikali 5, yaitu 98.10 joule. Jika buku itu jatuh, energi yang tersimpan itu akan berubah menjadi energi kinetik dalam perjalanan ke bawah."
+   },
+   {
+    "title": "Contoh 2 — Orang 70 kg memanjat 3 m",
+    "text": "Orang 70 kg memanjat 3 m ke atas tangga. Energi yang tersimpan adalah 70 dikali 9.81 dikali 3, yaitu 2,060.10 joule. Itulah energi minimum yang dibutuhkan pendakian, sebelum memperhitungkan ketidakefisienan tubuh."
+   },
+   {
+    "title": "Contoh 3 — Benda 5 kg pada 10 m",
+    "text": "Benda 5 kg yang dipegang 10 m ke atas menyimpan 5 dikali 9.81 dikali 10, yaitu 490.50 joule. Diangkat ke 20 m, benda itu akan menyimpan 981 joule, dan benda 10 kg pada 10 m yang sama juga akan menyimpan 981 joule, menunjukkan proporsi langsungnya."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa itu g, dan mengapa nilainya 9.81?",
+    "answer": "Huruf g adalah singkatan dari percepatan gravitasi di Bumi, sekitar 9.81 meter per detik kuadrat. Artinya benda yang jatuh bertambah kecepatannya 9.81 m/s setiap detik. Nilai pastinya sedikit berbeda menurut lokasi, tetapi 9.81 adalah standar yang digunakan dalam perhitungan."
+   },
+   {
+    "question": "Dari mana tinggi diukur?",
+    "answer": "Dari tingkat acuan apa pun yang Anda pilih, seperti lantai atau tanah. Hanya perubahan tinggi yang penting untuk perbedaan energi. Buku di atas meja memiliki energi potensial lebih besar relatif terhadap lantai daripada relatif terhadap permukaan meja."
+   },
+   {
+    "question": "Bisakah energi potensial bernilai negatif?",
+    "answer": "Ya, relatif terhadap titik acuan Anda. Jika benda berada di bawah tingkat nol yang dipilih, energi potensialnya negatif. Tanda negatif hanya berarti benda itu di bawah acuan; hanya perbedaan energi yang memiliki makna fisik."
+   },
+   {
+    "question": "Apa yang terjadi pada energi potensial saat benda jatuh?",
+    "answer": "Energi itu berubah menjadi energi kinetik. Saat tinggi menurun, energi yang tersimpan menjadi energi gerak, sehingga benda semakin cepat. Dengan mengabaikan hambatan udara, energi kinetik saat mendarat sama dengan energi potensial awalnya."
+   }
+  ],
+  "tips": [
+   "Anggap tinggi sebagai baterai: mengangkat air di balik bendungan menyimpan energi yang kemudian dilepaskan turbin sebagai listrik. Untuk pekerjaan rumah, selalu tuliskan tingkat acuan Anda terlebih dahulu, karena dua siswa yang menggunakan nol berbeda akan mendapatkan jawaban berbeda yang keduanya benar selama konsisten. Untuk bendungan atau waduk, rumus yang sama berlaku untuk massa air yang besar, itulah sebabnya ketinggian yang sederhana pun menyimpan energi yang sangat besar."
+  ]
+ }
+}

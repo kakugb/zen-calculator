@@ -1,0 +1,92 @@
+{
+ "title": "Kalkulator Cat",
+ "description": "Hitung berapa galon cat yang Anda butuhkan untuk dinding atau ruangan, termasuk jumlah lapisan.",
+ "keywords": [
+  "cat",
+  "cat yang dibutuhkan",
+  "galon cat",
+  "cat dinding",
+  "kalkulator cat"
+ ],
+ "inputs": [
+  {
+   "id": "area",
+   "label": "Luas yang dicat"
+  },
+  {
+   "id": "coats",
+   "label": "Jumlah lapisan"
+  },
+  {
+   "id": "coverage",
+   "label": "Daya sebar per galon"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gallons",
+   "label": "Cat yang dibutuhkan"
+  },
+  {
+   "id": "gallonsRounded",
+   "label": "Beli (dibulatkan ke atas)"
+  },
+  {
+   "id": "liters",
+   "label": "Cat yang dibutuhkan"
+  }
+ ],
+ "formulaText": "Galon = luas x lapisan / daya sebar per galon.",
+ "howItWorks": "Satu galon biasanya menutupi sekitar 350 kaki persegi. Kalikan luas Anda dengan jumlah lapisan, bagi dengan daya sebar, dan bulatkan ke atas — cat dijual dalam galon utuh.",
+ "content": {
+  "intro": [
+   "Cat dijual dalam galon, tetapi dinding diukur dalam kaki persegi, jadi menghitung berapa banyak yang harus dibeli tidak selalu jelas. Beli terlalu sedikit dan Anda kehabisan di tengah lapisan kedua; beli terlalu banyak dan Anda tersisa cat mahal yang mengering di kaleng. Kalkulator cat menjembatani kesenjangan itu dengan mengubah luas dinding, jumlah lapisan, dan daya sebar cat menjadi jumlah galon yang jelas.",
+   "Kalkulator ini berlaku untuk dinding, langit-langit, ruangan, dan bahkan permukaan eksterior. Masukkan total luas yang akan dicat, berapa lapisan yang Anda rencanakan, dan daya sebar yang tertera pada kaleng, dan kalkulator memberi tahu galon yang dibutuhkan, galon utuh yang harus dibeli, dan jumlah yang sama dalam liter."
+  ],
+  "howToUse": [
+   "Langkah 1: Ukur tinggi dan lebar setiap dinding, kalikan, dan jumlahkan hasilnya untuk total luas dalam kaki persegi. Kurangi jendela dan pintu besar jika Anda menginginkan perkiraan yang lebih ketat.",
+   "Langkah 2: Masukkan total luas, lalu pilih jumlah lapisan. Dua lapisan adalah standar untuk hasil akhir yang bagus, terutama di atas warna yang lebih gelap.",
+   "Langkah 3: Masukkan daya sebar per galon dari kaleng cat, biasanya sekitar 350 kaki persegi per galon.",
+   "Langkah 4: Baca galon yang dibutuhkan dan beli galon utuh yang dibulatkan ke atas, karena cat dijual dalam kaleng penuh."
+  ],
+  "formula": [
+   "Rumusnya sederhana: Galon = luas x lapisan / daya sebar per galon. Luas dikalikan jumlah lapisan karena setiap lapisan menutupi dinding yang sama lagi, lalu dibagi daya sebar, yaitu berapa kaki persegi yang ditutupi satu galon. Dengan 400 kaki persegi, dua lapisan, dan 350 kaki persegi per galon, itu adalah 400 x 2 / 350 = 2.29 galon.",
+   "Karena cat dijual dalam galon utuh, hasilnya dibulatkan ke atas: 2.29 galon berarti membeli 3 galon. Untuk mengubah ke liter, kalikan galon dengan 3.78541, karena satu galon AS sama dengan 3.78541 liter. Jadi 2.29 galon sekitar 8.65 liter."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Ruangan 400 kaki persegi, dua lapisan",
+    "text": "Ruangan dengan luas dinding 400 kaki persegi membutuhkan dua lapisan cat yang menutupi 350 kaki persegi per galon. Cat yang dibutuhkan adalah 400 x 2 / 350 = 2.29 galon, yaitu 2.29 x 3.78541 = 8.65 liter. Dibulatkan ke atas, Anda sebaiknya membeli 3 galon."
+   },
+   {
+    "title": "Contoh 2 — Area 600 kaki persegi, dua lapisan, daya sebar lebih rendah",
+    "text": "Pekerjaan yang lebih besar mencakup 600 kaki persegi dengan dua lapisan, menggunakan cat yang hanya menutupi 300 kaki persegi per galon. Perhitungannya adalah 600 x 2 / 300 = 4 galon tepat, atau 4 x 3.78541 = 15.14 liter. Karena hasilnya sudah bilangan bulat, Anda membeli tepat 4 galon."
+   },
+   {
+    "title": "Contoh 3 — Dinding aksen kecil 150 kaki persegi, satu lapisan",
+    "text": "Dinding aksen seluas 150 kaki persegi hanya membutuhkan satu lapisan dengan 350 kaki persegi per galon. Itu adalah 150 x 1 / 350 = 0.43 galon, atau 0.43 x 3.78541 = 1.62 liter. Karena cat dijual dalam galon utuh, Anda membeli 1 galon dan menyimpan sisanya untuk perbaikan."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Berapa kaki persegi yang ditutupi satu galon cat?",
+    "answer": "Kebanyakan cat interior menutupi sekitar 350 kaki persegi per galon untuk satu lapisan. Periksa kalengnya, karena daya sebar bervariasi menurut merek, tekstur permukaan, dan warna, dari sekitar 250 hingga 400 kaki persegi."
+   },
+   {
+    "question": "Apakah saya benar-benar membutuhkan dua lapisan?",
+    "answer": "Biasanya ya. Lapisan pertama menyegel dan mewarnai permukaan, sedangkan lapisan kedua memberikan hasil akhir yang rata dan kedalaman warna penuh. Satu lapisan sering cukup hanya saat mengecat ulang warna yang sama."
+   },
+   {
+    "question": "Haruskah saya mengurangi jendela dan pintu dari luasnya?",
+    "answer": "Anda bisa, dan itu memberikan perkiraan yang lebih ketat. Banyak tukang cat melewatkan ini karena sisa cat berguna untuk perbaikan, dan kusen jendela sering juga perlu dicat."
+   },
+   {
+    "question": "Apakah kalkulator ini berlaku untuk langit-langit?",
+    "answer": "Ya. Ukur luas langit-langit sebagai panjang dikali lebar dan masukkan dengan cara yang sama. Langit-langit sering membutuhkan dua lapisan yang sama, meskipun cat langit-langit datar mungkin menutupi sedikit lebih sedikit per galon."
+   }
+  ],
+  "tips": [
+   "Selalu beli cat dari batch yang sama untuk satu ruangan, karena kaleng dari batch yang berbeda dapat sedikit berbeda warnanya. Simpan sedikit sisa cat dalam stoples tertutup untuk perbaikan, dan aduk setiap kaleng dengan baik sebelum digunakan, karena pigmen mengendap di dasar."
+  ]
+ }
+}

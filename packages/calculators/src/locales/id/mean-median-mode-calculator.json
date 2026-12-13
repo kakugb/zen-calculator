@@ -1,0 +1,90 @@
+{
+ "title": "Kalkulator Rata-rata, Median, dan Modus",
+ "description": "Temukan rata-rata, median, dan modus dari daftar angka apa pun.",
+ "keywords": [
+  "rata-rata",
+  "median",
+  "modus",
+  "mean",
+  "nilai tengah"
+ ],
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Angka-angka (dipisah koma)",
+   "placeholder": "4, 8, 15, 16, 23, 42"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "mean",
+   "label": "Rata-rata (mean)"
+  },
+  {
+   "id": "median",
+   "label": "Nilai tengah (median)"
+  },
+  {
+   "id": "mode",
+   "label": "Modus"
+  },
+  {
+   "id": "count",
+   "label": "Jumlah data"
+  }
+ ],
+ "formulaText": "Rata-rata = jumlah / banyaknya data. Median = nilai tengah. Modus = nilai yang paling sering muncul.",
+ "howItWorks": "Rata-rata adalah rata-rata dari semua angka, median adalah nilai tengah setelah diurutkan, dan modus adalah nilai yang paling sering muncul.",
+ "content": {
+  "intro": [
+   "Rata-rata, median, dan modus adalah tiga rata-rata klasik, dan kalkulator ini menemukan ketiganya dari daftar angka apa pun. Bersama-sama, ketiganya menggambarkan kumpulan data jauh lebih baik daripada salah satunya saja, karena masing-masing menjawab pertanyaan yang sedikit berbeda tentang apa yang khas.",
+   "Rata-rata adalah rata-rata biasa, median adalah nilai tengah, dan modus adalah nilai yang paling umum. Guru menggunakannya untuk nilai ujian, bisnis menggunakannya untuk angka penjualan, dan peneliti menggunakannya untuk meringkas hampir semua kumpulan pengukuran. Ketiganya juga langkah pertama dalam hampir setiap analisis data, karena tidak ada statistik yang lebih dalam yang masuk akal sebelum Anda tahu apa yang khas."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan angka-angka Anda dipisahkan koma, misalnya 4, 8, 15, 16, 23, 42.",
+   "Langkah 2: Periksa jumlah datanya untuk memastikan semua angka Anda sudah dimasukkan.",
+   "Langkah 3: Baca rata-rata, median, dan modus berdampingan dan bandingkan ketiganya.",
+   "Langkah 4: Jika rata-rata dan median berbeda jauh, cari pencilan yang menarik rata-rata menjauh dari tengah.",
+   "Langkah 5: Tambahkan nilai ekstrem ke daftar Anda dan perhatikan rata-rata bergerak sementara median hampir tidak berubah."
+  ],
+  "formula": [
+   "Rata-rata adalah jumlah semua angka dibagi banyaknya angka. Untuk 4, 8, 15, 16, 23, dan 42, jumlahnya adalah 108 dan ada 6 angka, jadi rata-ratanya adalah 18.00. Median adalah nilai tengah setelah angka diurutkan; dengan jumlah genap, median adalah rata-rata dari dua nilai tengah.",
+   "Modus adalah nilai yang paling sering muncul. Pada 2, 4, 4, 4, 5, 5, 7, 9, modusnya adalah 4, karena muncul tiga kali. Beberapa kumpulan data tidak memiliki modus, ketika setiap nilai muncul sekali, dan beberapa memiliki dua modus."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — 4, 8, 15, 16, 23, 42",
+    "text": "Keenam angka ini berjumlah 108, jadi rata-ratanya adalah 108 dibagi 6, yaitu 18.00. Setelah diurutkan, dua nilai tengahnya adalah 15 dan 16, jadi mediannya adalah 15.50. Tidak ada nilai yang berulang, jadi tidak ada modus dalam kumpulan data ini."
+   },
+   {
+    "title": "Contoh 2 — 2, 4, 4, 4, 5, 5, 7, 9",
+    "text": "Kedelapan angka ini berjumlah 40, jadi rata-ratanya adalah 5.00. Dua nilai tengahnya adalah 4 dan 5, menghasilkan median 4.50. Nilai 4 muncul tiga kali, lebih banyak dari yang lain, jadi modusnya adalah 4.00. Di sini ketiga rata-rata berdekatan satu sama lain."
+   },
+   {
+    "title": "Contoh 3 — 3, 7, 7, 9, 12",
+    "text": "Kelima angka ini berjumlah 38, jadi rata-ratanya adalah 38 dibagi 5, yaitu 7.60. Nilai tengah dari daftar yang diurutkan adalah 7, jadi mediannya adalah 7.00. Nilai 7 muncul dua kali, jadi modusnya juga 7.00."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Kapan median lebih baik daripada rata-rata?",
+    "answer": "Ketika data memiliki pencilan. Satu gaji yang sangat besar dapat menarik rata-rata kelompok kecil jauh di atas yang benar-benar diperoleh siapa pun, sedangkan median tetap di tengah. Itulah sebabnya harga rumah dan penghasilan biasanya dilaporkan sebagai median."
+   },
+   {
+    "question": "Bagaimana jika tidak ada modus?",
+    "answer": "Maka kumpulan data itu tidak memiliki modus, yang merupakan jawaban yang sah. Ini terjadi kapan pun setiap nilai muncul dengan jumlah yang sama. Dengan pengukuran kontinu, pengulangan persis jarang terjadi, jadi modus kurang berguna daripada rata-rata atau median."
+   },
+   {
+    "question": "Bisakah kumpulan data memiliki dua modus?",
+    "answer": "Ya, ini disebut bimodal. Jika dua nilai berbeda berbagi frekuensi tertinggi, keduanya adalah modus. Data bimodal sering berarti dua kelompok berbeda tercampur, seperti nilai ujian dari dua kelas yang berbeda."
+   },
+   {
+    "question": "Apakah urutan saya memasukkan angka penting?",
+    "answer": "Tidak. Rata-rata menggunakan jumlah, dan median serta modus menggunakan nilai yang diurutkan, jadi urutan apa pun memberikan jawaban yang sama. Masukkan angka dalam urutan apa pun yang paling mudah, dipisahkan koma."
+   }
+  ],
+  "tips": [
+   "Selalu lihat ketiga rata-rata bersamaan: ketika ketiganya sepakat, datanya cukup simetris, dan ketika ketiganya tidak sepakat, bentuk data sedang memberi tahu Anda sesuatu. Rata-rata yang jauh di atas median biasanya berarti beberapa nilai besar menarik rata-rata ke atas, jadi laporkan median sebagai nilai yang khas."
+  ]
+ }
+}

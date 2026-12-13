@@ -1,0 +1,89 @@
+{
+ "title": "Kalkulator Probabilitas",
+ "description": "Hitung probabilitas suatu kejadian dari hasil yang menguntungkan dan total hasil, sebagai persentase dan sebagai peluang.",
+ "keywords": [
+  "probabilitas",
+  "peluang",
+  "kemungkinan",
+  "hasil menguntungkan",
+  "peluang menang"
+ ],
+ "inputs": [
+  {
+   "id": "favorable",
+   "label": "Hasil yang menguntungkan"
+  },
+  {
+   "id": "total",
+   "label": "Total hasil yang mungkin"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "probability",
+   "label": "Probabilitas"
+  },
+  {
+   "id": "percent",
+   "label": "Probabilitas"
+  },
+  {
+   "id": "oddsAgainst",
+   "label": "Peluang melawan (banding 1)"
+  }
+ ],
+ "formulaText": "P = hasil yang menguntungkan / total hasil.",
+ "howItWorks": "Probabilitas adalah pecahan hasil yang menguntungkan Anda. Melempar angka 6 pada dadu yang adil adalah 1 dari 6, sekitar 16.67%.",
+ "content": {
+  "intro": [
+   "Probabilitas mengukur seberapa besar kemungkinan suatu kejadian, dan Kalkulator Probabilitas ini menemukannya dari jumlah hasil yang menguntungkan dan jumlah total hasil yang mungkin. Kalkulator ini mengubah firasat tentang peluang menjadi angka yang tepat antara 0 dan 1.",
+   "Hasilnya ditampilkan sebagai desimal, persentase, dan peluang melawan, sehingga cocok untuk permainan, ujian, dan keputusan sehari-hari. Dari dadu dan kartu hingga prakiraan cuaca dan tes medis, probabilitas adalah bahasa ketidakpastian. Probabilitas juga cara yang baik untuk menguji intuisi, karena banyak peluang yang terasa besar ternyata mengejutkan kecilnya setelah dihitung dengan benar."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan jumlah hasil yang menguntungkan, hasil yang Anda inginkan, seperti 1 untuk melempar angka enam.",
+   "Langkah 2: Masukkan jumlah total hasil yang mungkin, seperti 6 untuk satu dadu.",
+   "Langkah 3: Baca probabilitas sebagai desimal dan persentase, ditambah peluang melawan kejadian itu terjadi.",
+   "Langkah 4: Periksa bahwa jumlah yang menguntungkan tidak pernah lebih besar dari total, atau jawabannya tidak akan bermakna.",
+   "Langkah 5: Coba kejadian kedua, seperti melempar dua dadu, dan bandingkan bagaimana probabilitasnya berbeda dari satu dadu."
+  ],
+  "formula": [
+   "Probabilitas adalah hasil yang menguntungkan dibagi total hasil: P = menguntungkan / total. Melempar angka enam pada dadu yang adil menghasilkan 1 dibagi 6, yaitu 0.1667, atau 16.67 persen. Setiap hasil dihitung sekali, dan dadu diasumsikan adil, jadi setiap sisi sama besar kemungkinannya.",
+   "Peluang melawan adalah hasil yang tidak menguntungkan dibagi hasil yang menguntungkan. Untuk dadu, itu adalah 5 dibagi 1, atau 5.00 banding 1, yang berarti lima cara gagal untuk setiap cara berhasil. Peluang dan probabilitas menggambarkan peluang yang sama dalam bentuk yang berbeda."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Melempar angka 6 pada dadu yang adil",
+    "text": "Ada 1 hasil yang menguntungkan dan 6 hasil yang mungkin, jadi probabilitasnya adalah 1 dibagi 6, yaitu 0.1667, atau 16.67 persen. Peluang melawannya adalah 5 dibagi 1, yaitu 5.00 banding 1."
+   },
+   {
+    "title": "Contoh 2 — Mengambil bola merah dari 10 bola",
+    "text": "Kantong berisi 3 bola merah dari total 10 bola. Probabilitas mengambil bola merah adalah 3 dibagi 10, yaitu 0.3000, atau 30.00 persen. Peluang melawannya adalah 7 dibagi 3, yaitu 2.33 banding 1."
+   },
+   {
+    "title": "Contoh 3 — Melempar koin yang adil",
+    "text": "Koin yang adil memiliki 1 hasil yang menguntungkan, kepala, dari 2 hasil yang mungkin. Probabilitasnya adalah 1 dibagi 2, yaitu 0.5000, atau 50.00 persen. Peluang melawannya adalah 1 dibagi 1, yaitu 1.00 banding 1, peluang yang seimbang."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apa perbedaan probabilitas dan peluang?",
+    "answer": "Probabilitas adalah hasil yang menguntungkan dibagi semua hasil, selalu antara 0 dan 1. Peluang membandingkan hasil yang menguntungkan dengan hasil yang tidak menguntungkan, seperti 5 banding 1 melawan. Bandar taruhan mengutip peluang; ilmuwan dan ujian biasanya menggunakan probabilitas."
+   },
+   {
+    "question": "Bisakah probabilitas lebih dari 1?",
+    "answer": "Tidak. Probabilitas 1 berarti kejadian itu pasti, dan 0 berarti mustahil. Jika perhitungan Anda menghasilkan lebih dari 1, jumlah yang menguntungkan lebih besar dari total, yang tidak mungkin terjadi, jadi periksa masukan Anda."
+   },
+   {
+    "question": "Apakah peluang 1 banding 6 berarti angka enam muncul setiap enam lemparan?",
+    "answer": "Tidak, itu adalah kekeliruan penjudi. Setiap lemparan independen, jadi enam lemparan bisa dengan mudah menghasilkan tidak ada angka enam sama sekali, atau dua angka enam. Angka 1 banding 6 menggambarkan rata-rata jangka panjang selama sangat banyak lemparan, bukan pola tetap."
+   },
+   {
+    "question": "Bagaimana cara menemukan probabilitas sesuatu tidak terjadi?",
+    "answer": "Kurangi probabilitas dari 1. Jika peluang hujan adalah 0.30, peluang tidak hujan adalah 1 dikurangi 0.30, yaitu 0.70, atau 70 persen. Kedua probabilitas itu selalu berjumlah tepat 1."
+   }
+  ],
+  "tips": [
+   "Hitung hasil dengan cermat sebelum membagi: total harus mencakup setiap hasil yang mungkin, bukan hanya hasil yang menarik. Untuk dua dadu, totalnya adalah 36 kombinasi, bukan 12 jumlah, karena beberapa kombinasi menghasilkan total yang sama. Saat kejadian independen, kalikan probabilitasnya. Untuk lotre atau undian, totalnya adalah jumlah tiket yang terjual dan jumlah yang menguntungkan adalah jumlah yang Anda pegang, jadi pembagian yang sama berlaku."
+  ]
+ }
+}

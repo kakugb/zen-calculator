@@ -1,0 +1,89 @@
+{
+ "title": "Kalkulator Hipotek",
+ "description": "Perkirakan pembayaran hipotek bulanan, total bunga, dan total biaya pinjaman rumah Anda.",
+ "keywords": [
+  "hipotek",
+  "pinjaman rumah",
+  "pembayaran hipotek bulanan",
+  "KPR",
+  "cicilan rumah"
+ ],
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Harga rumah / jumlah pinjaman"
+  },
+  {
+   "id": "rate",
+   "label": "Suku bunga tahunan"
+  },
+  {
+   "id": "years",
+   "label": "Jangka waktu pinjaman"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "monthlyPayment",
+   "label": "Pembayaran bulanan"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Total bunga"
+  },
+  {
+   "id": "totalCost",
+   "label": "Total biaya"
+  }
+ ],
+ "formulaText": "M = P x r x (1+r)^n / ((1+r)^n - 1), dengan r adalah suku bunga bulanan dan n adalah jumlah pembayaran.",
+ "howItWorks": "Pembayaran hipotek bulanan Anda menutupi bunga ditambah pokok. Perkiraan ini tidak termasuk pajak, asuransi, dan biaya — penawaran pemberi pinjaman Anda akan menambahkannya di atasnya.",
+ "content": {
+  "intro": [
+   "Hipotek biasanya pinjaman terbesar yang pernah diambil kebanyakan orang, dan pembayaran bulanan adalah angka yang membentuk anggaran rumah tangga Anda selama puluhan tahun. Sebelum Anda mengajukan penawaran untuk rumah, Anda perlu tahu berapa pembayaran itu dengan suku bunga dan jangka waktu yang ditawarkan pemberi pinjaman Anda.",
+   "Kalkulator ini memperkirakan pembayaran hipotek bulanan Anda dari jumlah pinjaman, suku bunga tahunan, dan jangka waktu pinjaman dalam tahun. Kalkulator ini juga menunjukkan total bunga yang akan Anda bayar dan total biaya pinjaman, sehingga Anda bisa melihat berapa biaya sebenarnya sebuah rumah di luar harga jualnya."
+  ],
+  "howToUse": [
+   "Langkah 1: Masukkan harga rumah atau jumlah pinjaman, misalnya $300,000.",
+   "Langkah 2: Masukkan suku bunga tahunan yang ditawarkan pemberi pinjaman, misalnya 6.5%.",
+   "Langkah 3: Masukkan jangka waktu pinjaman dalam tahun, umumnya 30 tahun atau 15 tahun.",
+   "Langkah 4: Baca pembayaran bulanan, total bunga, dan total biaya Anda, lalu bandingkan dengan anggaran bulanan Anda.",
+   "Langkah 5: Coba jangka waktu 15 tahun atau suku bunga yang lebih rendah untuk melihat berapa banyak bunga yang bisa Anda hemat selama masa pinjaman."
+  ],
+  "formula": [
+   "Rumus pembayaran hipotek adalah M = P x r x (1+r) pangkat n, dibagi (1+r) pangkat n dikurangi 1. Di sini P adalah jumlah pinjaman, r adalah suku bunga bulanan, yaitu suku bunga tahunan dibagi 12 dan dibagi 100, dan n adalah jumlah total pembayaran bulanan.",
+   "Setiap pembayaran bulanan menutupi bunga atas sisa saldo ditambah sebagian pokok. Pembayaran awal sebagian besar bunga, sedangkan pembayaran selanjutnya sebagian besar melunasi pokok. Jangka waktu yang lebih pendek menaikkan pembayaran bulanan tetapi memangkas total bunga secara dramatis."
+  ],
+  "examples": [
+   {
+    "title": "Contoh 1 — Hipotek $300,000 dengan bunga 6.5% selama 30 tahun",
+    "text": "Anda meminjam $300,000 dengan bunga tahunan 6.5% selama 30 tahun. Suku bunga bulanannya adalah 0.5417%, dan ada 360 pembayaran. Rumus menghasilkan pembayaran bulanan $1,896.20. Selama 30 tahun Anda membayar total $682,632.00, di mana $382,632.00 adalah bunga, lebih dari harga rumah itu sendiri."
+   },
+   {
+    "title": "Contoh 2 — Hipotek $200,000 dengan bunga 5% selama 20 tahun",
+    "text": "Anda meminjam $200,000 dengan bunga tahunan 5% selama 20 tahun, yang berarti 240 pembayaran bulanan. Pembayaran bulanannya adalah $1,319.91, dan total bunganya adalah $116,778.40. Jangka waktu yang lebih pendek dan suku bunga yang lebih rendah membuat total biaya jauh di bawah contoh 30 tahun, meskipun pembayaran bulanannya hanya sekitar $576 lebih sedikit."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Apakah pembayaran bulanan termasuk pajak dan asuransi?",
+    "answer": "Tidak. Kalkulator ini hanya mencakup pokok dan bunga. Kebanyakan pemberi pinjaman juga mengumpulkan pajak properti, asuransi pemilik rumah, dan kadang asuransi hipotek, yang dapat menambah beberapa ratus dolar pada pembayaran bulanan sebenarnya. Biaya tambahan itu dikumpulkan pemberi pinjaman dan dibayarkan atas nama Anda."
+   },
+   {
+    "question": "Apakah hipotek 15 tahun lebih baik daripada 30 tahun?",
+    "answer": "Hipotek 15 tahun memiliki pembayaran bulanan yang lebih tinggi tetapi total bunga yang jauh lebih sedikit, dan biasanya suku bunga yang lebih rendah. Hipotek 30 tahun lebih ringan untuk anggaran bulanan tetapi biayanya jauh lebih besar secara keseluruhan. Pilih berdasarkan apa yang dapat ditanggung penghasilan Anda dengan aman."
+   },
+   {
+    "question": "Seberapa besar pengaruh perubahan suku bunga 1%?",
+    "answer": "Sangat besar. Pada pinjaman $300,000 selama 30 tahun, setiap 1% suku bunga menambah kira-kira $190 pada pembayaran bulanan dan puluhan ribu dolar pada total bunga. Mencari suku bunga yang lebih rendah adalah salah satu cara terbaik untuk berhemat."
+   },
+   {
+    "question": "Apa itu uang muka, dan bagaimana pengaruhnya terhadap hipotek?",
+    "answer": "Uang muka adalah uang tunai yang Anda bayar di muka, sehingga hipotek hanya menutupi sisa harga. Uang muka yang lebih besar berarti pinjaman yang lebih kecil, pembayaran bulanan yang lebih rendah, dan bunga yang lebih sedikit secara keseluruhan."
+   }
+  ],
+  "tips": [
+   "Dapatkan pra-persetujuan sebelum berburu rumah agar Anda tahu anggaran sebenarnya, dan jaga pembayaran hipotek, pajak, dan asuransi di bawah sekitar 28% dari penghasilan kotor bulanan Anda. Bahkan satu pembayaran ekstra per tahun dapat memangkas bertahun-tahun dari pinjaman 30 tahun. Suku bunga tetap mengunci pembayaran Anda, sedangkan suku bunga variabel dapat naik atau turun dari waktu ke waktu."
+  ]
+ }
+}
