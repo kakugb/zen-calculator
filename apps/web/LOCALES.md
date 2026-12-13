@@ -6,25 +6,33 @@ header switches language client-side and persists the choice in
 `localStorage` under the key `zen-lng` (default `en`). `fallbackLng` is
 `'en'`, so any missing key falls back to English.
 
-## Fully translated (UI chrome + all strings)
+## Fully translated (UI chrome + all 90 calculators' content)
 
-| Locale | Code | Notes |
-| ------ | ---- | ----- |
-| English | `en` | Source language. |
-| Urdu | `ur` | Full translation, including site name, tagline, hero copy, footer and all section labels. RTL. |
+All 20 locales now have full calculator content (2026-12-13, commits
+`a2ccaf8b`, `f3ef9bac`, `ce00842b`, `2a633c17`, `21c90c54`, `601cb699`).
 
-## UI-chrome-only (short standard UI words)
-
-These 18 locales translate the same short UI strings — nav, search
-placeholder, hero title/subtitle, buttons, category names, footer text and
-section headings — to the best of our ability. No long prose is invented in
-these languages.
-
-`hi` (Hindi), `ar` (Arabic, RTL), `es` (Spanish), `fr` (French),
-`de` (German), `tr` (Turkish), `pt` (Portuguese), `ru` (Russian),
-`zh` (Chinese), `ja` (Japanese), `id` (Indonesian), `bn` (Bengali),
-`pa` (Punjabi), `fa` (Persian, RTL), `it` (Italian), `nl` (Dutch),
-`ko` (Korean), `ms` (Malay).
+| Locale | Code | Calculator words | Notes |
+| ------ | ---- | ---------------- | ----- |
+| English | `en` | 64,297 (source) | Source language. |
+| Urdu | `ur` | 72,977 | Full translation, including site name, tagline, hero copy, footer and all section labels. RTL. |
+| Hindi | `hi` | 65,122 | |
+| Arabic | `ar` | 52,129 | RTL. |
+| Spanish | `es` | 69,563 | |
+| French | `fr` | 65,758 | |
+| German | `de` | 64,560 | |
+| Turkish | `tr` | 51,330 | |
+| Portuguese | `pt` | 68,083 | |
+| Russian | `ru` | 57,176 | |
+| Chinese | `zh` | 62,416 | |
+| Japanese | `ja` | 69,970 | |
+| Indonesian | `id` | 57,381 | |
+| Bengali | `bn` | 51,318 | |
+| Punjabi | `pa` | 61,694 | Gurmukhi script. |
+| Persian | `fa` | 64,365 | RTL. |
+| Italian | `it` | 66,209 | |
+| Dutch | `nl` | 60,594 | |
+| Korean | `ko` | 49,179 | |
+| Malay | `ms` | 58,384 | |
 
 ## Calculator content (titles, descriptions, formulas, "How it works")
 
@@ -36,10 +44,16 @@ Any field missing from an overlay falls back to English. The web app renders
 the active language's content on calculator pages, cards, search results and
 category lists; the API serves it with `?lang=<lng>`.
 
-| Locale | Calculator content |
-| ------ | ------------------ |
-| Urdu (`ur`) | **Complete** — all 90 calculators fully translated: titles, descriptions, keywords, input/output labels (incl. select options and band labels), unit labels, formula text, how-it-works, and the full ~600-800-word article. Numbers, units and formula symbols stay Latin. RTL. |
-| Other 18 locales | English fallback for calculator content. UI chrome is translated (see above); translating their calculator content is a future batch — same overlay pattern as Urdu. |
+**Complete in all 20 locales** — all 90 calculators fully translated in every
+locale: titles, descriptions, keywords, input/output labels (incl. select
+options and band labels), unit labels, formula text, how-it-works, and the
+full ~500-900-word article. Numbers, units and formula symbols stay Latin.
+Verified 90/90 with `packages/calculators/scripts/check-all-translations.mjs`
+and rendered live (Hindi, Arabic RTL, Spanish spot-checked 2026-12-13).
+
+**Known issue:** statically importing all 19 locales' overlays pushed First Load
+JS on calculator pages to ~3.68 MB (measured 2026-12-13). Follow-up: lazy-load
+locale overlays per language instead of static imports.
 
 ## Flags
 
