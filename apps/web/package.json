@@ -1,1 +1,32 @@
-{"dependencies":{"@zen-calculator/calculators":"*","i18next":"^24.2.0","next":"^15.1.0","react":"^19.0.0","react-dom":"^19.0.0","react-i18next":"^15.4.0"},"description":"Zen Calculator — free online calculators. Next.js frontend.","devDependencies":{"@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","autoprefixer":"^10.4.20","eslint":"^9.39.5","eslint-config-next":"^16.5.1","postcss":"^8.4.49","tailwindcss":"^3.4.17","typescript":"^5.7.0"},"name":"@zen-calculator/web","private":true,"scripts":{"build":"next build","dev":"next dev -p 3000","lint":"next lint","start":"next start"},"version":"0.1.0"}
+{
+  "dependencies": {
+    "@zen-calculator/calculators": "*",
+    "i18next": "^24.2.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-i18next": "^15.4.0"
+  },
+  "description": "Zen Calculator \u2014 free online calculators. Next.js frontend.",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0"
+  },
+  "name": "@zen-calculator/web",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev -p 3000",
+    "lint": "next lint",
+    "start": "next start",
+    "predev": "npm run build --workspace=@zen-calculator/calculators"
+  },
+  "version": "0.1.0"
+}
