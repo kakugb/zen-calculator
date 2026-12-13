@@ -1,0 +1,82 @@
+{
+ "title": "Calculadora da Lei de Ohm",
+ "description": "Calcule tensão, corrente e resistência com a lei de Ohm, além da potência dissipada.",
+ "keywords": [
+  "lei de ohm",
+  "tensão corrente resistência",
+  "lei de ohms"
+ ],
+ "inputs": [
+  {
+   "id": "current",
+   "label": "Corrente elétrica"
+  },
+  {
+   "id": "resistance",
+   "label": "Resistência elétrica"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "voltage",
+   "label": "Tensão elétrica"
+  },
+  {
+   "id": "power",
+   "label": "Potência elétrica"
+  }
+ ],
+ "formulaText": "V = I x R. Potência = V x I.",
+ "howItWorks": "A lei de Ohm liga tensão, corrente e resistência em um circuito: aumente a resistência com a mesma corrente e a tensão aumenta junto.",
+ "content": {
+  "intro": [
+   "A lei de Ohm é a base dos circuitos elétricos, e esta calculadora da lei de Ohm a usa para encontrar a tensão a partir da corrente e da resistência, e a potência que o circuito dissipa. Com apenas dois números, você pode prever como um circuito vai se comportar antes de montá-lo.",
+   "Eletricistas, estudantes e amadores a usam todos os dias: para dimensionar um resistor para um LED, verificar um elemento de aquecedor ou descobrir por que um fusível continua queimando. A tensão é medida em volts, a corrente em ampères e a resistência em ohms. Ela também ajuda na escolha de baterias e carregadores, pois a tensão, a corrente e a resistência precisam combinar para que um circuito funcione com segurança."
+  ],
+  "howToUse": [
+   "Passo 1: informe a corrente que passa pelo circuito em ampères.",
+   "Passo 2: informe a resistência em ohms.",
+   "Passo 3: veja a tensão em volts e a potência em watts. A potência indica quanto calor o resistor vai produzir.",
+   "Passo 4: se a potência parecer alta demais para os seus componentes, aumente a resistência ou reduza a corrente."
+  ],
+  "formula": [
+   "A lei de Ohm diz que a tensão é igual à corrente vezes a resistência: V = I × R. Uma corrente de 2 ampères através de 5 ohms dá 2 vezes 5, que é 10 volts. Aumente a resistência com a mesma corrente e a tensão aumenta junto, que é exatamente como funciona um interruptor dimmer.",
+   "A potência é a tensão vezes a corrente: P = V × I. Com 10 volts e 2 ampères, a potência é 20 watts. Como a tensão em si é a corrente vezes a resistência, a potência também pode ser escrita como a corrente ao quadrado vezes a resistência, e é por isso que correntes altas causam tanto aquecimento."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — 2 A através de 5 ohms",
+    "text": "Uma corrente de 2 ampères passa por um resistor de 5 ohms. A tensão é 2 vezes 5, que é 10 volts. A potência é 10 vezes 2, que é 20 watts, portanto o resistor transforma 20 joules de energia elétrica em calor por segundo. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 2 — 3 A através de 4 ohms",
+    "text": "Uma corrente de 3 ampères passa por um resistor de 4 ohms. A tensão é 3 vezes 4, que é 12 volts. A potência é 12 vezes 3, que é 36 watts. Um resistor aqui precisaria de uma potência nominal acima de 36 watts para sobreviver. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 3 — 0.5 A através de 12 ohms",
+    "text": "Uma corrente de 0.5 ampères passa por um resistor de 12 ohms. A tensão é 0.5 vezes 12, que é 6 volts. A potência é 6 vezes 0.5, que é 3 watts, uma carga pequena como o circuito de uma lanterna. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que significam V, I e R?",
+    "answer": "V é a tensão em volts, a pressão elétrica que empurra a corrente ao redor de um circuito. I é a corrente em ampères, o fluxo de carga. R é a resistência em ohms, o quanto o circuito se opõe a esse fluxo. A lei de Ohm liga os três."
+   },
+   {
+    "question": "Por que um resistor esquenta?",
+    "answer": "Porque ele transforma energia elétrica em calor. A potência dissipada é a tensão vezes a corrente, portanto um resistor com 2 ampères a 10 volts produz 20 watts de calor. Isso é útil em um aquecedor, mas pode destruir um resistor subdimensionado."
+   },
+   {
+    "question": "O que acontece se a resistência for zero?",
+    "answer": "Em teoria, a corrente se torna enorme para qualquer tensão, o que é um curto-circuito. Na prática, os fios têm uma pequena resistência e a fonte de alimentação limita a corrente, mas os curtos-circuitos são perigosos e é contra eles que os fusíveis e disjuntores protegem."
+   },
+   {
+    "question": "Posso usar a lei de Ohm para qualquer componente?",
+    "answer": "Ela se aplica exatamente a resistores ôhmicos, em que a resistência permanece constante. Muitos componentes reais, como diodos e lâmpadas de filamento, mudam a resistência com a temperatura ou a tensão, portanto a lei de Ohm dá apenas uma resposta aproximada para eles."
+   }
+  ],
+  "tips": [
+   "Confira sempre a potência nominal, e não apenas a resistência: um resistor que suporta a tensão pode queimar se os watts forem altos demais. Trabalhe com ampères e ohms de forma consistente, convertendo miliampères dividindo por 1,000 primeiro, pois 500 mA é 0.5 A, e misturar unidades é o erro mais comum de iniciantes."
+  ]
+ }
+}

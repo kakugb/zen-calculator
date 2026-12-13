@@ -1,0 +1,106 @@
+{
+ "title": "Calculadora de Percentual de Nota",
+ "description": "Transforme a sua nota de prova em um percentual e em uma nota em letra.",
+ "keywords": [
+  "nota",
+  "nota de prova",
+  "percentual de acerto",
+  "nota em letra",
+  "percentual"
+ ],
+ "inputs": [
+  {
+   "id": "score",
+   "label": "Sua nota"
+  },
+  {
+   "id": "total",
+   "label": "Total de pontos"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "percent",
+   "label": "Percentual"
+  },
+  {
+   "id": "letter",
+   "label": "Nota em letra",
+   "bands": [
+    {
+     "max": 59,
+     "label": "F"
+    },
+    {
+     "max": 69,
+     "label": "D"
+    },
+    {
+     "max": 79,
+     "label": "C"
+    },
+    {
+     "max": 89,
+     "label": "B"
+    },
+    {
+     "max": null,
+     "label": "A"
+    }
+   ]
+  }
+ ],
+ "formulaText": "Percentual = nota / total x 100.",
+ "howItWorks": "Divida a sua nota pelo total de pontos e multiplique por 100. As notas em letra seguem a escala comum: A 90% ou mais, B 80–89%, C 70–79%, D 60–69%, F abaixo de 60%.",
+ "content": {
+  "intro": [
+   "Uma nota bruta de prova diz pouco por conta própria, e esta calculadora de percentual de nota a transforma em um percentual e em uma nota em letra. Tirar 45 de 50 e 90 de 100 é a mesma conquista, e o percentual deixa isso óbvio à primeira vista.",
+   "Professores, alunos e pais usam essa conversão para interpretar notas de forma justa em provas de tamanhos diferentes. A nota em letra segue a escala comum, em que 90 por cento ou mais é um A, 80 a 89 é um B, 70 a 79 é um C, 60 a 69 é um D e abaixo de 60 é um F. Ela também funciona para tarefas, questionários e trabalhos, em qualquer lugar em que uma nota bruta precise ser entendida como uma parte do total."
+  ],
+  "howToUse": [
+   "Passo 1: informe a sua nota, os pontos que você realmente obteve.",
+   "Passo 2: informe o total de pontos da prova.",
+   "Passo 3: veja o seu percentual e a nota em letra ao lado dele.",
+   "Passo 4: se quiser saber o que faltou para a próxima nota, trabalhe de trás para frente a partir do limite do percentual."
+  ],
+  "formula": [
+   "O percentual é a sua nota dividida pelo total, multiplicada por 100. Uma nota de 85 em 100 dá 85 dividido por 100 vezes 100, que é 85 por cento, uma nota B. O mesmo método funciona para qualquer total: a divisão remove o efeito do tamanho da prova.",
+   "As notas em letra seguem faixas fixas: A para 90 por cento ou mais, B para 80 a 89, C para 70 a 79, D para 60 a 69 e F abaixo de 60. Algumas escolas usam faixas diferentes, portanto trate a letra como um guia, e não como um resultado oficial."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — 85 de 100",
+    "text": "Uma nota de 85 em 100 dá 85 dividido por 100 vezes 100, que é 85.0 por cento, uma nota B. Este é o exemplo padrão da calculadora: um bom resultado, cinco pontos percentuais abaixo de um A. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 2 — 45 de 50",
+    "text": "Uma nota de 45 em 50 dá 45 dividido por 50 vezes 100, que é 90.0 por cento, uma nota A. A nota bruta parece pequena, mas o percentual mostra que é um resultado excelente. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 3 — 63 de 90",
+    "text": "Uma nota de 63 em 90 dá 63 dividido por 90 vezes 100, que é 70.0 por cento, uma nota C. Exatamente 70 por cento fica no limite da faixa C, portanto mais um ponto não mudaria a letra. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual percentual preciso para um A?",
+    "answer": "Na escala comum usada aqui, 90 por cento ou mais garante um A. Em uma prova de 50 pontos, isso significa pelo menos 45 pontos; em uma de 80, significa pelo menos 72. Algumas escolas fixam o limite do A em 93 por cento, portanto confira a sua própria escala de notas."
+   },
+   {
+    "question": "70 por cento é uma boa nota?",
+    "answer": "Ela garante um C na escala comum, que é uma aprovação e um resultado médio. Se é bom depende da matéria e da média da turma: 70 por cento em uma prova muito difícil pode ser uma das melhores notas da sala."
+   },
+   {
+    "question": "E se a minha nota for maior do que o total?",
+    "answer": "Isso geralmente significa que foram dados pontos extras, e o percentual passará de 100. O cálculo continua funcionando: 55 de 50 é 110 por cento. Algumas escolas limitam o resultado a 100 por cento, portanto confira a política do seu professor."
+   },
+   {
+    "question": "Qual é a diferença entre isso e um GPA?",
+    "answer": "Um percentual descreve uma prova ou tarefa, enquanto um GPA tira a média das suas notas em muitas disciplinas na escala de 4.0. Os percentuais alimentam as notas, e as notas alimentam o GPA, portanto esta calculadora cuida do primeiro passo."
+   }
+  ],
+  "tips": [
+   "Para descobrir os pontos necessários para uma nota alvo, multiplique o total pelo percentual alvo e divida por 100: para um A em uma prova de 80 pontos, você precisa de 80 vezes 90 dividido por 100, que é 72 pontos. Mire alguns pontos acima do limite, pois um único deslize pode custar uma letra inteira."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de Ritmo de Corrida",
+ "description": "Calcule o seu ritmo de corrida por quilômetro e a sua velocidade média a partir da distância e do tempo.",
+ "keywords": [
+  "ritmo de corrida",
+  "ritmo por km",
+  "velocidade de corrida"
+ ],
+ "inputs": [
+  {
+   "id": "distance",
+   "label": "Distância"
+  },
+  {
+   "id": "time",
+   "label": "Tempo"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "pace",
+   "label": "Ritmo (por km)"
+  },
+  {
+   "id": "speed",
+   "label": "Velocidade média"
+  }
+ ],
+ "formulaText": "Ritmo = Tempo / Distância. Velocidade = Distância / (Tempo em horas).",
+ "howItWorks": "O ritmo é o tempo que leva para percorrer um quilômetro, enquanto a velocidade é a distância percorrida em uma hora. Ambos descrevem a mesma corrida por lados opostos.",
+ "content": {
+  "intro": [
+   "O ritmo de corrida é o tempo que leva para percorrer um quilômetro, e é o número que os corredores acompanham mais de perto. Ao contrário do tempo total, o ritmo permite comparar corridas de distâncias diferentes, avaliar se você está melhorando e planejar uma prova — se você conhece o seu ritmo, conhece o seu tempo de chegada antes de começar.",
+   "Esta calculadora transforma qualquer distância e tempo em dois números: o seu ritmo em minutos por quilômetro e a sua velocidade média em quilômetros por hora. Eles descrevem a mesma corrida por lados opostos, e ambos são úteis — o ritmo para planos de treino e a velocidade para uma noção rápida de quão rápido você estava se movendo."
+  ],
+  "howToUse": [
+   "Passo 1: informe a distância que você correu, em quilômetros. Você pode usar qualquer coisa, de um único quilômetro a uma maratona completa.",
+   "Passo 2: informe o tempo que levou, em minutos. Por exemplo, 30 minutos para uma corrida de 5 km.",
+   "Passo 3: veja o seu ritmo em minutos por quilômetro, mostrado com duas casas decimais.",
+   "Passo 4: confira também a sua velocidade média em quilômetros por hora, o que é útil ao comparar com ciclismo ou outras atividades."
+  ],
+  "formula": [
+   "O ritmo é o tempo dividido pela distância: ritmo = tempo em minutos / distância em quilômetros. Uma corrida de 5 km em 30 minutos dá 30 / 5 = 6.00 minutos por quilômetro, que é o mesmo que dizer que cada quilômetro levou seis minutos.",
+   "A velocidade é a imagem espelhada: velocidade = distância / tempo em horas. A mesma corrida é 5 km divididos por 0.5 horas, que é 10 km/h. Ritmo e velocidade estão ligados por uma regra simples — o ritmo em minutos por quilômetro é igual a 60 dividido pela velocidade em quilômetros por hora."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma corrida de 5 km em 30 minutos",
+    "text": "Correr 5 km em 30 minutos dá um ritmo de 30 / 5 = 6.00 minutos por quilômetro. A velocidade média é 5 km divididos por 0.5 horas, que é 10.00 km/h. Um quilômetro de 6 minutos é um ritmo confortável de trote para muitos corredores recreativos."
+   },
+   {
+    "title": "Exemplo 2 — Uma corrida de 10 km em 55 minutos",
+    "text": "Correr 10 km em 55 minutos dá um ritmo de 55 / 10 = 5.50 minutos por quilômetro. A velocidade média é 10 km divididos por 55/60 horas, que é 10.91 km/h. Em uma distância de maratona de 42.2 km, esse ritmo daria um tempo de chegada de cerca de 3 horas e 52 minutos."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é um bom ritmo de corrida?",
+    "answer": "Depende da sua experiência e dos seus objetivos. Um iniciante costuma correr em torno de 7 a 8 minutos por quilômetro, um corredor regular em torno de 5 a 6 e um amador competitivo em torno de 4 a 5. O melhor ritmo é aquele que você consegue manter confortavelmente para a distância alvo."
+   },
+   {
+    "question": "O ritmo é o mesmo que a velocidade?",
+    "answer": "Eles descrevem a mesma corrida, mas em unidades opostas. O ritmo é o tempo por distância, como 6 minutos por quilômetro, enquanto a velocidade é a distância por tempo, como 10 km/h. Os corredores geralmente falam em ritmo; a maioria dos outros esportes fala em velocidade."
+   },
+   {
+    "question": "Como converto o ritmo em tempo de chegada em uma prova?",
+    "answer": "Multiplique o seu ritmo pela distância da prova. Com 6 minutos por quilômetro, uma prova de 10 km leva cerca de 60 minutos e uma meia maratona de 21.1 km leva cerca de 2 horas e 7 minutos. Isso pressupõe que você mantenha o mesmo ritmo o tempo todo, o que exige prática."
+   },
+   {
+    "question": "Devo correr no mesmo ritmo todas as vezes?",
+    "answer": "Não. Um bom treino mistura corridas lentas e fáceis, que desenvolvem a resistência, com sessões mais rápidas, como intervalos e treinos de ritmo. A maior parte da sua corrida semanal deve parecer confortável o suficiente para manter uma conversa."
+   }
+  ],
+  "tips": [
+   "Use o ritmo para definir metas de treino, e não para julgar cada corrida. Colinas, calor e cansaço deixam você mais lento, portanto compare rotas e condições semelhantes. Um ritmo que parece fácil em uma manhã plana pode ser difícil em uma tarde quente, e isso é normal."
+  ]
+ }
+}

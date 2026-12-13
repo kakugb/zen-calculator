@@ -1,0 +1,147 @@
+{
+  "title": "Conversor de Área",
+  "description": "Converta entre metros quadrados, pés quadrados, acres, hectares, jardas quadradas e muito mais.",
+  "keywords": [
+    "conversor de área",
+    "acres para metros quadrados",
+    "pés quadrados para metros quadrados",
+    "converter área",
+    "hectares"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Valor"
+    },
+    {
+      "id": "fromUnit",
+      "label": "De",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Metros quadrados"
+        },
+        {
+          "value": "km2",
+          "label": "Quilómetros quadrados"
+        },
+        {
+          "value": "ft2",
+          "label": "Pés quadrados"
+        },
+        {
+          "value": "yd2",
+          "label": "Jardas quadradas"
+        },
+        {
+          "value": "acre",
+          "label": "Acres (unidade de área)"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectares (unidade métrica)"
+        },
+        {
+          "value": "cm2",
+          "label": "Centímetros quadrados"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Para",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Metros quadrados"
+        },
+        {
+          "value": "km2",
+          "label": "Quilómetros quadrados"
+        },
+        {
+          "value": "ft2",
+          "label": "Pés quadrados"
+        },
+        {
+          "value": "yd2",
+          "label": "Jardas quadradas"
+        },
+        {
+          "value": "acre",
+          "label": "Acres (unidade de área)"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectares (unidade métrica)"
+        },
+        {
+          "value": "cm2",
+          "label": "Centímetros quadrados"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "m2": "Metros quadrados",
+    "km2": "Quilómetros quadrados",
+    "ft2": "Pés quadrados",
+    "yd2": "Jardas quadradas",
+    "acre": "Acres (unidade de área)",
+    "hectare": "Hectares (unidade métrica)",
+    "cm2": "Centímetros quadrados"
+  },
+  "formulaText": "Converta através da unidade de base: multiplique pelo fator da unidade de origem e divida pelo fator da unidade de destino.",
+  "howItWorks": "Cada unidade é convertida primeiro para metros quadrados. Por exemplo, 1 acre = 4046.86 metros quadrados.",
+  "content": {
+    "intro": [
+      "Os terrenos e as áreas de piso são medidos num número surpreendente de unidades. Um anúncio de imóvel pode indicar pés quadrados, uma quinta pode ter o preço por acre, um mapa pode usar hectares e uma planta de construção pode usar metros quadrados. Compará-los de cabeça é lento e propenso a erros, sobretudo com números grandes. Um conversor de área faz com que todas as unidades falem a mesma língua.",
+      "Este conversor trata de metros quadrados, quilómetros quadrados, pés quadrados, jardas quadradas, acres, hectares e centímetros quadrados, convertendo através dos metros quadrados como unidade de base. É útil para imóveis, agricultura, construção e qualquer documento em que uma área apareça numa unidade pouco familiar."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o valor da área que quer converter.",
+      "Passo 2: escolha a unidade em que ele está atualmente, como acres, pés quadrados ou hectares.",
+      "Passo 3: escolha a unidade para a qual quer converter.",
+      "Passo 4: leia o resultado convertido. Para áreas muito grandes, os quilómetros quadrados ou os hectares costumam dar o número mais claro."
+    ],
+    "formula": [
+      "Cada conversão passa primeiro pelos metros quadrados. Cada unidade tem um fator fixo, que é quantos metros quadrados vale uma unidade: 1 metro quadrado é 1, 1 quilómetro quadrado é 1,000,000, 1 pé quadrado é 0.092903, 1 jarda quadrada é 0.836127, 1 acre é 4,046.86, 1 hectare é 10,000 e 1 centímetro quadrado é 0.0001.",
+      "A fórmula é: resultado = valor x fator de origem / fator de destino. Para converter 5 acres em metros quadrados, multiplique 5 por 4,046.86, obtendo 20,234.30 metros quadrados. Para converter 100 pés quadrados em metros quadrados, multiplique 100 por 0.092903, obtendo 9.29 metros quadrados. O mesmo método funciona para qualquer par de unidades."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — 1 acre em metros quadrados",
+        "text": "Um acre converte-se em metros quadrados multiplicando pelo fator do acre: 1 x 4,046.86 = 4,046.86 metros quadrados. Isso é aproximadamente o tamanho de um campo de futebol sem a área envolvente, e é o valor padrão usado nas vendas de terrenos nos Estados Unidos."
+      },
+      {
+        "title": "Exemplo 2 — 5 acres em metros quadrados e 100 pés quadrados em metros quadrados",
+        "text": "Cinco acres são 5 x 4,046.86 = 20,234.30 metros quadrados, um pouco mais de dois hectares. Separadamente, uma divisão de 100 pés quadrados é 100 x 0.092903 = 9.29 metros quadrados, que é um tamanho típico de um quarto pequeno."
+      },
+      {
+        "title": "Exemplo 3 — 1 hectare em acres e 1 quilómetro quadrado em hectares",
+        "text": "Um hectare são 10,000 metros quadrados, por isso em acres é 10,000 / 4,046.86 = 2.47 acres. E um quilómetro quadrado é 1,000,000 metros quadrados, que divididos por 10,000 dão exatamente 100 hectares. Um quilómetro quadrado é, portanto, 100 hectares ou cerca de 247.11 acres."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quantos metros quadrados tem um acre?",
+        "answer": "Um acre tem 4,046.86 metros quadrados. Multiplique os acres por 4,046.86 para obter metros quadrados, ou divida os metros quadrados por 4,046.86 para obter acres."
+      },
+      {
+        "question": "Quantos acres tem um hectare?",
+        "answer": "Um hectare tem 2.47 acres, porque um hectare são 10,000 metros quadrados e 10,000 / 4,046.86 = 2.47. Um hectare é um pouco menos de dois acres e meio."
+      },
+      {
+        "question": "Quantos pés quadrados tem um metro quadrado?",
+        "answer": "Um metro quadrado tem 10.76 pés quadrados, porque 1 / 0.092903 = 10.76. Uma divisão de 250 metros quadrados é, portanto, 250 / 0.092903 = 2,690.98 pés quadrados."
+      },
+      {
+        "question": "Qual é a diferença entre um acre e um hectare?",
+        "answer": "Ambos medem terrenos, mas o hectare é métrico e maior: um hectare são 10,000 metros quadrados, enquanto um acre são 4,046.86 metros quadrados. Um hectare equivale a 2.47 acres."
+      }
+    ],
+    "tips": [
+      "Quando comparar anúncios de imóveis, converta tudo para a mesma unidade antes de comparar os preços, porque um preço por acre e um preço por hectare parecem muito diferentes para o mesmo terreno. Para ter uma noção aproximada da escala, lembre-se de que um acre são cerca de 4,047 metros quadrados, um hectare são cerca de dois acres e meio e um metro quadrado são cerca de 10.76 pés quadrados."
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+ "title": "Conversor de Comprimento",
+ "description": "Converta entre metros, quilômetros, centímetros, milhas, jardas, pés e polegadas instantaneamente.",
+ "keywords": [
+  "conversor de comprimento",
+  "conversor de unidades",
+  "metros para pés",
+  "km para milhas"
+ ],
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Valor"
+  },
+  {
+   "id": "fromUnit",
+   "label": "De",
+   "options": [
+    {
+     "value": "m",
+     "label": "Metros"
+    },
+    {
+     "value": "km",
+     "label": "Quilômetros"
+    },
+    {
+     "value": "cm",
+     "label": "Centímetros"
+    },
+    {
+     "value": "mm",
+     "label": "Milímetros"
+    },
+    {
+     "value": "mi",
+     "label": "Milhas"
+    },
+    {
+     "value": "yd",
+     "label": "Jardas"
+    },
+    {
+     "value": "ft",
+     "label": "Pés"
+    },
+    {
+     "value": "in",
+     "label": "Polegadas"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Para",
+   "options": [
+    {
+     "value": "m",
+     "label": "Metros"
+    },
+    {
+     "value": "km",
+     "label": "Quilômetros"
+    },
+    {
+     "value": "cm",
+     "label": "Centímetros"
+    },
+    {
+     "value": "mm",
+     "label": "Milímetros"
+    },
+    {
+     "value": "mi",
+     "label": "Milhas"
+    },
+    {
+     "value": "yd",
+     "label": "Jardas"
+    },
+    {
+     "value": "ft",
+     "label": "Pés"
+    },
+    {
+     "value": "in",
+     "label": "Polegadas"
+    }
+   ]
+  }
+ ],
+ "units": {
+  "m": "Metros",
+  "km": "Quilômetros",
+  "cm": "Centímetros",
+  "mm": "Milímetros",
+  "mi": "Milhas",
+  "yd": "Jardas",
+  "ft": "Pés",
+  "in": "Polegadas"
+ },
+ "formulaText": "Converta usando metros: multiplique pelo fator da unidade de origem e divida pelo fator da unidade de destino.",
+ "howItWorks": "Toda unidade é convertida primeiro através de metros. Por exemplo, 1 milha = 1609.344 metros, portanto as milhas são multiplicadas por 1609.344 e depois divididas por 0.3048 para obter pés.",
+ "content": {
+  "intro": [
+   "O comprimento é medido em unidades diferentes ao redor do mundo: metros e quilômetros na maioria dos países, milhas, jardas, pés e polegadas nos Estados Unidos, e centímetros e milímetros para coisas pequenas. Converter entre elas à mão significa lembrar fatores estranhos como 1.609344 quilômetros em uma milha, portanto os erros são fáceis.",
+   "Este conversor muda qualquer comprimento entre metros, quilômetros, centímetros, milímetros, milhas, jardas, pés e polegadas instantaneamente. Escolha a unidade que você tem e a unidade que você quer, informe o valor, e o comprimento convertido aparece, calculado através de metros como base comum. Errar uma conversão pode significar pedir o tamanho errado, portanto vale a pena ter um conversor confiável por perto."
+  ],
+  "howToUse": [
+   "Passo 1: informe o valor de comprimento que você quer converter, por exemplo 5.",
+   "Passo 2: escolha a unidade da qual você está convertendo, como quilômetros.",
+   "Passo 3: escolha a unidade para a qual você está convertendo, como milhas.",
+   "Passo 4: veja o valor convertido e inverta as unidades para converter de volta e conferir a sua resposta."
+  ],
+  "formula": [
+   "Toda conversão passa por metros. Cada unidade tem um fator que indica quantos metros ela equivale: um quilômetro é 1000 metros, uma milha é 1609.344 metros, um pé é 0.3048 metros e uma polegada é 0.0254 metros. Para converter, multiplique o valor pelo fator da unidade de origem para obter metros e depois divida pelo fator da unidade de destino.",
+   "Por exemplo, 5 quilômetros são 5 vezes 1000, que é 5000 metros, e 5000 dividido por 1609.344 dá cerca de 3.1069 milhas. A mesma regra em duas etapas funciona para cada par de unidades, portanto apenas oito fatores são necessários para todas as conversões."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Cinco quilômetros para milhas",
+    "text": "Converta 5 quilômetros para milhas. Multiplique 5 por 1000 para obter 5000 metros e depois divida 5000 por 1609.344, os metros em uma milha, o que dá 3.1069. Portanto, 5 quilômetros são cerca de 3.1069 milhas, ou aproximadamente 3.11 milhas. Uma corrida de 5 quilômetros é pouco mais de três milhas."
+   },
+   {
+    "title": "Exemplo 2 — Uma milha para pés",
+    "text": "Converta 1 milha para pés. Multiplique 1 por 1609.344 para obter 1609.344 metros e depois divida por 0.3048, os metros em um pé, o que dá 5280. Portanto, 1 milha é exatamente 5280 pés, a definição padrão usada nos Estados Unidos. Este é um número útil de lembrar."
+   },
+   {
+    "title": "Exemplo 3 — Doze polegadas para centímetros",
+    "text": "Converta 12 polegadas para centímetros. Multiplique 12 por 0.0254 para obter 0.3048 metros e depois divida por 0.01, os metros em um centímetro, o que dá 30.48. Portanto, 12 polegadas são 30.48 centímetros, e é por isso que um pé tem cerca de 30 centímetros. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Quantos pés há em uma milha?",
+    "answer": "Há exatamente 5280 pés em uma milha. Isso vem das definições: uma milha é 1609.344 metros e um pé é 0.3048 metros, e 1609.344 dividido por 0.3048 é exatamente 5280. É uma das poucas conversões imperiais exatas que vale a pena memorizar."
+   },
+   {
+    "question": "Quantos centímetros há em uma polegada?",
+    "answer": "Há exatamente 2.54 centímetros em uma polegada, porque uma polegada é definida como 0.0254 metros e um centímetro é 0.01 metros. Portanto, 12 polegadas são 30.48 centímetros e 1 centímetro é cerca de 0.3937 polegadas. O mesmo fator converte qualquer medida em polegadas para centímetros."
+   },
+   {
+    "question": "Por que converter através de metros?",
+    "answer": "Usar metros como um único passo intermediário significa que apenas oito fatores são necessários, em vez de um para cada par possível de unidades. Isso também mantém a matemática consistente: multiplique pelo fator de origem, divida pelo fator de destino, e a resposta estará sempre correta."
+   },
+   {
+    "question": "Qual é a diferença entre uma jarda e um metro?",
+    "answer": "Uma jarda é 0.9144 metros, portanto é um pouco mais curta do que um metro. Três pés formam uma jarda e um metro é cerca de 1.0936 jardas. Para estimativas aproximadas, uma jarda e um metro são próximos, mas não são iguais."
+   }
+  ],
+  "tips": [
+   "Para estimativas rápidas, lembre-se de que um quilômetro é cerca de 0.62 milhas, um metro é cerca de 3.28 pés e uma polegada é cerca de 2.54 centímetros. Quando a precisão importa, como na construção ou na engenharia, use os fatores exatos em vez dos arredondados e confira duas vezes qual unidade é a de origem e qual é a de destino."
+  ]
+ }
+}

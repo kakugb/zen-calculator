@@ -1,0 +1,88 @@
+{
+ "title": "Calculadora de Média, Mediana e Moda",
+ "description": "Encontre a média, a mediana e a moda de qualquer lista de números.",
+ "keywords": [
+  "média",
+  "mediana",
+  "moda",
+  "média aritmética"
+ ],
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Números (separados por vírgula)",
+   "placeholder": "4, 8, 15, 16, 23, 42"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "mean",
+   "label": "Média (aritmética)"
+  },
+  {
+   "id": "median",
+   "label": "Mediana"
+  },
+  {
+   "id": "mode",
+   "label": "Moda"
+  },
+  {
+   "id": "count",
+   "label": "Quantidade"
+  }
+ ],
+ "formulaText": "Média = soma / quantidade. Mediana = valor do meio. Moda = valor mais frequente.",
+ "howItWorks": "A média é a média de todos os números, a mediana é o valor do meio quando ordenados e a moda é o valor que aparece com mais frequência.",
+ "content": {
+  "intro": [
+   "Média, mediana e moda são as três médias clássicas, e esta calculadora encontra todas elas a partir de qualquer lista de números. Juntas, elas descrevem um conjunto de dados muito melhor do que qualquer uma delas sozinha, porque cada uma responde a uma pergunta um pouco diferente sobre o que é típico.",
+   "A média é a média comum, a mediana é o valor do meio e a moda é o valor mais comum. Professores as usam para notas de provas, empresas as usam para números de vendas e pesquisadores as usam para resumir quase qualquer conjunto de medições. Elas também são o primeiro passo em quase toda análise de dados, porque nenhuma estatística mais profunda faz sentido até você saber o que é típico."
+  ],
+  "howToUse": [
+   "Passo 1: informe os seus números separados por vírgulas, por exemplo 4, 8, 15, 16, 23, 42.",
+   "Passo 2: confira a quantidade para garantir que todos os seus números foram informados.",
+   "Passo 3: veja a média, a mediana e a moda lado a lado e compare-as.",
+   "Passo 4: se a média e a mediana diferirem muito, procure um valor extremo puxando a média para longe do meio."
+  ],
+  "formula": [
+   "A média é a soma de todos os números dividida pela quantidade deles. Para 4, 8, 15, 16, 23 e 42, a soma é 108 e há 6 números, portanto a média é 18.00. A mediana é o valor do meio quando os números estão ordenados; com uma quantidade par, é a média dos dois valores do meio.",
+   "A moda é o valor que aparece com mais frequência. Em 2, 4, 4, 4, 5, 5, 7, 9, a moda é 4, porque aparece três vezes. Alguns conjuntos de dados não têm moda, quando cada valor aparece uma vez, e alguns têm duas modas."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — 4, 8, 15, 16, 23, 42",
+    "text": "Esses seis números somam 108, portanto a média é 108 dividido por 6, que é 18.00. Ordenados, os dois valores do meio são 15 e 16, portanto a mediana é 15.50. Nenhum valor se repete, portanto não há moda neste conjunto de dados. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 2 — 2, 4, 4, 4, 5, 5, 7, 9",
+    "text": "Esses oito números somam 40, portanto a média é 5.00. Os dois valores do meio são 4 e 5, dando uma mediana de 4.50. O valor 4 aparece três vezes, mais do que qualquer outro, portanto a moda é 4.00. Aqui as três médias estão próximas umas das outras. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 3 — 3, 7, 7, 9, 12",
+    "text": "Esses cinco números somam 38, portanto a média é 38 dividido por 5, que é 7.60. O valor do meio da lista ordenada é 7, portanto a mediana é 7.00. O valor 7 aparece duas vezes, portanto a moda também é 7.00. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Quando a mediana é melhor do que a média?",
+    "answer": "Quando os dados têm valores extremos. Um único salário enorme pode puxar a média de um grupo pequeno para muito acima do que qualquer pessoa realmente ganha, enquanto a mediana fica no meio. É por isso que os preços de casas e as rendas geralmente são informados como medianas."
+   },
+   {
+    "question": "E se não houver moda?",
+    "answer": "Então o conjunto de dados não tem moda, o que é uma resposta válida. Isso acontece sempre que cada valor aparece o mesmo número de vezes. Com medições contínuas, repetições exatas são raras, portanto a moda é menos útil do que a média ou a mediana."
+   },
+   {
+    "question": "Um conjunto de dados pode ter duas modas?",
+    "answer": "Sim, isso se chama bimodal. Se dois valores diferentes empatam na maior frequência, ambos são modas. Dados bimodais muitas vezes significam que dois grupos diferentes estão misturados, como as notas de prova de duas turmas diferentes."
+   },
+   {
+    "question": "A ordem em que informo os números importa?",
+    "answer": "Não. A média usa a soma, e a mediana e a moda usam os valores ordenados, portanto qualquer ordem dá as mesmas respostas. Informe os números na ordem que for mais fácil, separados por vírgulas."
+   }
+  ],
+  "tips": [
+   "Olhe sempre para as três médias juntas: quando elas concordam, os dados são bastante simétricos, e quando discordam, o formato dos dados está dizendo algo a você. Uma média bem acima da mediana geralmente significa que alguns valores grandes estão puxando a média para cima, portanto informe a mediana como o valor típico."
+  ]
+ }
+}

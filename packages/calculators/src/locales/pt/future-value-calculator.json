@@ -1,0 +1,92 @@
+{
+ "title": "Calculadora de Valor Futuro",
+ "description": "Projete o valor futuro das suas economias com um depósito inicial, contribuições mensais regulares e juros compostos.",
+ "keywords": [
+  "valor futuro",
+  "crescimento de investimento",
+  "projeção de poupança",
+  "juros compostos"
+ ],
+ "inputs": [
+  {
+   "id": "initial",
+   "label": "Depósito inicial"
+  },
+  {
+   "id": "monthly",
+   "label": "Contribuição mensal"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "years",
+   "label": "Anos"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "futureValue",
+   "label": "Valor futuro"
+  },
+  {
+   "id": "totalContributions",
+   "label": "Contribuições totais"
+  },
+  {
+   "id": "interestEarned",
+   "label": "Juros ganhos"
+  }
+ ],
+ "formulaText": "VF = P(1+r)^n + PMT x ((1+r)^n - 1) / r, sendo r a taxa mensal e n o número de meses.",
+ "howItWorks": "O seu dinheiro cresce de duas formas: o depósito inicial rende juros compostos e cada contribuição mensal rende juros a partir do mês em que é aplicada. Os juros ganhos são o valor futuro menos tudo o que você pagou.",
+ "content": {
+  "intro": [
+   "O valor futuro responde a uma pergunta simples, mas poderosa: quanto o meu dinheiro vai valer um dia? Seja para a aposentadoria, a entrada de uma casa ou a educação de um filho, conhecer o valor futuro de contribuições regulares ajuda você a montar um plano realista e a segui-lo.",
+   "Esta calculadora projeta quanto as suas economias vão crescer, combinando um depósito inicial com contribuições mensais e juros compostos ao longo de um número de anos escolhido. Ela também mostra quanto você pagou no total e quanto do valor final são juros ganhos. Ver o valor futuro pode motivar você a começar agora, e não depois, porque o tempo faz a maior parte do trabalho."
+  ],
+  "howToUse": [
+   "Passo 1: informe o seu depósito inicial, o valor único com o qual você começa.",
+   "Passo 2: informe a sua contribuição mensal, o valor que você vai aplicar todos os meses.",
+   "Passo 3: informe a taxa de juros anual que você espera ganhar, como 6% para um investimento equilibrado.",
+   "Passo 4: informe o número de anos durante os quais você vai continuar poupando, por exemplo 10 ou 20 anos.",
+   "Passo 5: veja o valor futuro, as suas contribuições totais e os juros ganhos, e perceba quanto do total são juros."
+  ],
+  "formula": [
+   "O valor futuro tem duas partes. O depósito inicial cresce com juros compostos: P vezes (1+r) elevado a n, sendo r a taxa mensal e n o número de meses. Cada contribuição mensal também rende juros compostos a partir do mês em que é aplicada, usando a fórmula da anuidade PMT vezes ((1+r) elevado a n menos 1) dividido por r.",
+   "A taxa mensal é a taxa anual dividida por 12 e por 100. Como cada contribuição rende juros por um período diferente, o total cresce mais rápido do que a soma das contribuições, e a diferença aumenta quanto mais tempo você poupa."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — $5,000 agora mais $200 por mês a 6% por 10 anos",
+    "text": "Você começa com $5,000 e soma $200 todos os meses a 6% de juros ao ano por 10 anos. A taxa mensal é de 0.5% ao longo de 120 meses. O valor futuro é $41,872.85. As suas contribuições totais são $29,000, portanto os juros ganhos são $12,872.85, quase um terço do valor final."
+   },
+   {
+    "title": "Exemplo 2 — $10,000 agora mais $100 por mês a 4% por 5 anos",
+    "text": "Você começa com $10,000 e soma $100 todos os meses a 4% de juros ao ano por 5 anos. A taxa mensal é de 0.3333% ao longo de 60 meses. O valor futuro é $18,839.86. As suas contribuições totais são $16,000, portanto os juros ganhos são $2,839.86 ao longo dos cinco anos. Os juros são uma parcela menor aqui porque cinco anos é pouco tempo para os juros compostos."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre valor futuro e juros compostos?",
+    "answer": "Os juros compostos fazem um único depósito crescer, enquanto o valor futuro também soma contribuições mensais regulares. O valor futuro é a melhor ferramenta para um plano de poupança em que você continua aplicando dinheiro todos os meses."
+   },
+   {
+    "question": "Qual taxa de juros devo usar?",
+    "answer": "Use uma taxa realista de longo prazo para o seu investimento. Contas de poupança podem render de 2 a 5%, enquanto investimentos diversificados renderam historicamente cerca de 7% ao ano antes da inflação, embora com muito mais risco. Usar uma taxa menor dá uma estimativa cautelosa, enquanto uma taxa maior mostra o potencial de ganho."
+   },
+   {
+    "question": "A calculadora ajusta o valor pela inflação?",
+    "answer": "Não, o resultado está em dólares nominais, o valor real que você terá. Para ver o poder de compra, use a calculadora de inflação para descobrir quanto esse valor futuro valerá em dinheiro de hoje. Assim você avalia se o valor futuro vai realmente comprar o que você espera."
+   },
+   {
+    "question": "E se eu parar de contribuir depois de alguns anos?",
+    "answer": "O dinheiro já poupado continua rendendo juros compostos, portanto continua crescendo. Você pode calcular isso em duas etapas: calcule o valor quando parar de contribuir e depois faça esse valor crescer com a calculadora de juros compostos pelos anos restantes. O dinheiro investido continua trabalhando para você, mesmo quando você para de aplicar."
+   }
+  ],
+  "tips": [
+   "Aumentar a sua contribuição mensal em apenas $50 pode somar milhares ao valor final ao longo de uma década, graças aos juros compostos. Comece com o que você pode pagar, automatize a contribuição e aumente um pouco cada vez que a sua renda subir. Quanto mais cedo você começar, menos precisará poupar por mês para chegar ao mesmo objetivo."
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Calculadora de Distância entre Dois Pontos",
+  "description": "Encontre a distância em linha reta entre dois pontos num plano 2D.",
+  "keywords": [
+    "distância entre pontos",
+    "distância de coordenadas",
+    "distância euclidiana",
+    "calcular distância entre pontos"
+  ],
+  "inputs": [
+    {
+      "id": "x1",
+      "label": "x1"
+    },
+    {
+      "id": "y1",
+      "label": "y1"
+    },
+    {
+      "id": "x2",
+      "label": "x2"
+    },
+    {
+      "id": "y2",
+      "label": "y2"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "distance",
+      "label": "Distância"
+    }
+  ],
+  "formulaText": "Distância = raiz quadrada de ((x2 − x1)^2 + (y2 − y1)^2).",
+  "howItWorks": "Isto é o teorema de Pitágoras disfarçado: a distância é a hipotenusa de um triângulo retângulo construído a partir das diferenças em x e em y.",
+  "content": {
+    "intro": [
+      "A distância entre dois pontos é o comprimento da linha reta que os une, o caminho mais curto de um ao outro. É usada em mapas, navegação, gráficos de computador e geometria, sempre que duas posições num plano precisam de ser comparadas, desde pontos num gráfico até localizações num mapa.",
+      "Esta calculadora encontra a distância em linha reta entre quaisquer dois pontos num plano bidimensional. Introduza as coordenadas de ambos os pontos e ela devolve a distância com duas casas decimais, usando a mesma regra do teorema de Pitágoras. Mapas, jogos e gráficos reduzem-se todos a pontos num plano, por isso esta distância é uma das fórmulas mais reutilizadas da matemática."
+    ],
+    "howToUse": [
+      "Passo 1: introduza x1 e y1, as coordenadas do primeiro ponto.",
+      "Passo 2: introduza x2 e y2, as coordenadas do segundo ponto.",
+      "Passo 3: leia a distância, dada nas mesmas unidades que as coordenadas.",
+      "Passo 4: troque os pontos se quiser: a distância é a mesma em qualquer direção.",
+      "Passo 5: verifique a distância num esboço: tem de ser maior do que a maior das duas diferenças de coordenadas, mas menor do que as duas diferenças somadas, que é a desigualdade triangular em ação."
+    ],
+    "formula": [
+      "A distância é igual à raiz quadrada de (x2 menos x1) ao quadrado mais (y2 menos y1) ao quadrado. Primeiro encontre a que distância os pontos estão em x e em y, eleve ambas as diferenças ao quadrado, some-as e tire a raiz quadrada. Para os pontos (0, 0) e (3, 4), as diferenças são 3 e 4, os seus quadrados são 9 e 16, e a raiz quadrada de 25 é 5.",
+      "Isto é o teorema de Pitágoras disfarçado: as diferenças em x e em y formam os catetos de um triângulo retângulo e a distância é a sua hipotenusa. É por isso que a fórmula eleva as diferenças ao quadrado, as soma e tira a raiz quadrada, exatamente como o teorema faz."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Pontos (0, 0) e (3, 4)",
+        "text": "Calcule a distância entre (0, 0) e (3, 4). A diferença em x é 3 menos 0, que é 3, e a diferença em y é 4 menos 0, que é 4. Eleve-as ao quadrado para obter 9 e 16, some-as para obter 25 e tire a raiz quadrada de 25, que é 5. A distância é 5 unidades."
+      },
+      {
+        "title": "Exemplo 2 — Pontos (1, 2) e (4, 6)",
+        "text": "Calcule a distância entre (1, 2) e (4, 6). A diferença em x é 4 menos 1, que é 3, e a diferença em y é 6 menos 2, que é 4. Eleve-as ao quadrado para obter 9 e 16, some-as para obter 25 e tire a raiz quadrada de 25, que é 5. A distância é 5 unidades."
+      },
+      {
+        "title": "Exemplo 3 — Pontos (0, 0) e (6, 8)",
+        "text": "Calcule a distância entre (0, 0) e (6, 8). A diferença em x é 6 menos 0, que é 6, e a diferença em y é 8 menos 0, que é 8. Eleve-as ao quadrado para obter 36 e 64, some-as para obter 100 e tire a raiz quadrada de 100, que é 10. A distância é 10 unidades."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "A distância é a mesma se eu trocar os pontos?",
+        "answer": "Sim. As diferenças são elevadas ao quadrado, por isso os seus sinais não importam, e a distância do ponto A ao ponto B é exatamente a mesma que de B para A. A ordem dos pontos nunca muda a resposta."
+      },
+      {
+        "question": "Qual é a distância entre um ponto e ele próprio?",
+        "answer": "É zero. Se ambos os pontos tiverem as mesmas coordenadas, as diferenças em x e em y são ambas zero, os seus quadrados são zero e a raiz quadrada de zero é zero. Um ponto está a zero de distância de si próprio."
+      },
+      {
+        "question": "Isto dá a distância ao longo de uma estrada?",
+        "answer": "Não. Esta é a distância em linha reta, a voo de pássaro, num plano. A distância por estrada é maior, porque as estradas dobram e viram, e as distâncias na Terra curva precisam de uma fórmula diferente para viagens longas."
+      },
+      {
+        "question": "As coordenadas podem ser negativas?",
+        "answer": "Sim. As coordenadas negativas funcionam exatamente da mesma forma, porque as diferenças são elevadas ao quadrado antes de serem somadas. A distância entre (0, 0) e (menos 3, menos 4) continua a ser 5, visto que os quadrados de menos 3 e menos 4 são 9 e 16."
+      }
+    ],
+    "tips": [
+      "Esboce os dois pontos e o triângulo retângulo entre eles quando a resposta parecer surpreendente: os intervalos horizontal e vertical são os catetos e a distância é a hipotenusa. Mantenha ambas as coordenadas nas mesmas unidades e lembre-se de que elevar ao quadrado retira o sinal, por isso a ordem dos pontos não importa."
+    ]
+  }
+}

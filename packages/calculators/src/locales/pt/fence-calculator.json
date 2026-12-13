@@ -1,0 +1,83 @@
+{
+  "title": "Calculadora de Vedação",
+  "description": "Estime os painéis e os postes de vedação necessários para um troço reto de vedação.",
+  "keywords": [
+    "calculadora de vedação",
+    "painéis de vedação",
+    "postes de vedação",
+    "calcular vedação"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Comprimento da vedação"
+    },
+    {
+      "id": "panelLength",
+      "label": "Comprimento do painel"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "panels",
+      "label": "Painéis necessários"
+    },
+    {
+      "id": "posts",
+      "label": "Postes necessários"
+    }
+  ],
+  "formulaText": "Painéis = arredondar para cima (Comprimento / Comprimento do painel). Postes = Painéis + 1.",
+  "howItWorks": "Cada painel precisa de um poste em ambas as extremidades, por isso um troço de painéis precisa sempre de mais um poste do que painéis.",
+  "content": {
+    "intro": [
+      "Uma vedação é uma linha de painéis suportados por postes, por isso planear uma significa contar ambos. Os painéis vêm em comprimentos fixos e cada troço precisa de um poste em cada extremidade, o que é fácil de esquecer quando se está no pátio da madeira. Uma calculadora de vedação calcula os painéis e os postes a partir de uma única medida: o comprimento do troço.",
+      "Esta calculadora divide o comprimento da sua vedação pelo comprimento do painel e arredonda para cima, e depois soma um poste para a extremidade extra. É ideal para um limite de jardim reto, um retorno lateral ou um canil, e dá-lhe uma lista de compras clara antes de encomendar."
+    ],
+    "howToUse": [
+      "Passo 1: meça o comprimento total do troço de vedação em metros, do poste inicial ao poste final, seguindo o terreno.",
+      "Passo 2: introduza o comprimento do painel em metros. Os comprimentos comuns de painel são 1.8 metros, cerca de 6 pés, e 2 metros, mas confirme com o seu fornecedor.",
+      "Passo 3: leia o número de painéis necessários, arredondado para cima, e o número de postes, que é sempre mais um do que os painéis.",
+      "Passo 4: se o seu limite virar um canto, calcule cada troço reto separadamente, visto que cada troço precisa do seu próprio poste de extremidade."
+    ],
+    "formula": [
+      "A fórmula é: Painéis = arredondar para cima (comprimento / comprimento do painel). Dividir o troço pelo comprimento do painel diz-lhe quantos painéis completos cabem, e arredondar para cima cobre a distância restante, porque um painel parcial ainda tem de ser comprado e cortado. Para um troço de 30 metros com painéis de 1.8 metros, isso é 30 / 1.8 = 16.67, arredondado para cima para 17 painéis.",
+      "Os postes seguem uma regra simples: Postes = painéis + 1. Cada painel precisa de um poste em ambas as extremidades e os painéis vizinhos partilham o poste entre eles, por isso um troço de 17 painéis precisa de 18 postes. O último painel é normalmente cortado para caber no intervalo restante, por isso meça com cuidado e guarde o retalho."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Uma vedação de 30 m com painéis de 1.8 m",
+        "text": "Um troço reto de vedação de 30 metros usa painéis com 1.8 metros de comprimento. Dividir dá 30 / 1.8 = 16.67, arredondado para cima para 17 painéis. Os postes necessários são 17 + 1 = 18 postes. O painel final é cortado para caber nos últimos 1.2 metros do troço."
+      },
+      {
+        "title": "Exemplo 2 — Um limite de 50 m com painéis de 2 m",
+        "text": "Um limite de 50 metros usa painéis com 2 metros de comprimento. Dividir dá 50 / 2 = 25 painéis exatos, sem necessidade de corte. Os postes são 25 + 1 = 26 postes. Um encaixe exato como este vale a pena planear, porque poupa cortes e desperdício."
+      },
+      {
+        "title": "Exemplo 3 — Um pequeno retorno lateral de 12 m com painéis de 1.8 m",
+        "text": "Um retorno lateral de 12 metros com painéis de 1.8 metros precisa de 12 / 1.8 = 6.67, arredondado para cima para 7 painéis. Os postes são 7 + 1 = 8 postes. O sétimo painel é cortado para 1.2 metros para terminar o troço com acabamento."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Porque preciso de mais um poste do que painéis?",
+        "answer": "Cada painel precisa de um poste em cada extremidade e os painéis partilham os postes entre eles. Um troço de 5 painéis tem 6 postes: um no início, um entre cada par e um no fim."
+      },
+      {
+        "question": "E se a minha vedação virar um canto?",
+        "answer": "Calcule cada troço reto separadamente. Cada troço precisa dos seus próprios painéis e do seu próprio poste de extremidade, e o canto em si precisa normalmente de um poste de canto mais robusto partilhado por ambos os troços."
+      },
+      {
+        "question": "Qual é o comprimento padrão de um painel de vedação?",
+        "answer": "O comprimento de painel mais comum é 1.8 metros, cerca de 6 pés, mas também se vendem painéis de 2 metros e de 1.5 metros. Verifique sempre o tamanho real do painel, porque varia consoante o fornecedor e o país."
+      },
+      {
+        "question": "A calculadora inclui portões?",
+        "answer": "Não. Um portão substitui um ou mais painéis e precisa dos seus próprios postes de portão e dobradiças. Meça os troços de vedação de cada lado do portão separadamente e some o portão como um item próprio."
+      }
+    ],
+    "tips": [
+      "Fixe os postes em betão e deixe-os assentar por completo antes de pendurar os painéis, ou a vedação vai inclinar-se com o primeiro vento forte. Verifique a linha do limite com o seu vizinho antes de escavar e lembre-se de que o lado acabado de um painel fica normalmente virado para fora, por costume local."
+    ]
+  }
+}

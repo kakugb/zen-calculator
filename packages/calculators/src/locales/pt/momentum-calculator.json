@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de Momento Linear",
+ "description": "Calcule o momento de um objeto em movimento a partir da sua massa e velocidade.",
+ "keywords": [
+  "momento",
+  "momento linear",
+  "quantidade de movimento"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "velocity",
+   "label": "Velocidade"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "momentum",
+   "label": "Momento (quantidade de movimento)"
+  }
+ ],
+ "formulaText": "Momento = Massa x Velocidade.",
+ "howItWorks": "O momento mede o quanto é difícil parar um objeto em movimento. Um objeto pesado e lento pode ter o mesmo momento que um objeto leve e rápido.",
+ "content": {
+  "intro": [
+   "O momento mede o quanto é difícil parar um objeto em movimento, e esta calculadora de momento o encontra multiplicando a massa pela velocidade. Um caminhão pesado rolando devagar e uma bala leve voando rápido podem carregar um grande momento, por motivos opostos.",
+   "O momento importa em colisões, no esporte e na segurança dos transportes. Ele se conserva nas colisões, e é por isso que investigadores de acidentes e engenheiros o estudam com tanta atenção. A unidade é quilograma metro por segundo, escrita kg m/s. Ele também é central no projeto de segurança de veículos, pois as zonas de deformação e os airbags funcionam espalhando a mudança de momento por mais tempo."
+  ],
+  "howToUse": [
+   "Passo 1: informe a massa do objeto em quilogramas.",
+   "Passo 2: informe a sua velocidade em metros por segundo.",
+   "Passo 3: veja o momento em kg m/s. Compare objetos para ver qual seria mais difícil de parar.",
+   "Passo 4: lembre-se de que o momento tem direção, como a velocidade, portanto direções opostas dão sinais opostos."
+  ],
+  "formula": [
+   "O momento é igual à massa vezes a velocidade: p = m × v. Um objeto de 4 kg movendo-se a 3 m/s tem 4 vezes 3, que é 12 kg m/s de momento. Ao contrário da energia cinética, não há elevação ao quadrado, portanto dobrar a massa ou a velocidade dobra exatamente o momento.",
+   "Essa proporção simples leva a uma conclusão útil: um objeto pesado e lento pode se igualar a um leve e rápido. Um objeto de 100 kg a 2 m/s e um objeto de 10 kg a 20 m/s têm ambos 200 kg m/s de momento, e ambos são igualmente difíceis de parar."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma bola de 2 kg a 5 m/s",
+    "text": "Uma bola de 2 kg se move a 5 m/s. O seu momento é 2 vezes 5, que é 10 kg m/s. Pegá-la significa remover esse momento, e é por isso que uma bola rápida machuca mais as mãos do que uma lenta. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 2 — Um corredor de 80 kg a 6 m/s",
+    "text": "Um corredor de 80 kg se move a 6 m/s. O momento é 80 vezes 6, que é 480 kg m/s. Parar em um segundo exigiria uma força de 480 newtons, e é por isso que os velocistas se inclinam ao parar. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 3 — Um carro de 1,500 kg a 20 m/s",
+    "text": "Um carro de 1,500 kg viaja a 20 m/s, cerca de 72 km/h. O seu momento é 1,500 vezes 20, que é 30,000 kg m/s. Esse momento enorme é a razão pela qual os acidentes de carro são tão destrutivos e por que os freios precisam ser potentes. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre momento e energia cinética?",
+    "answer": "Ambos dependem da massa e da velocidade, mas o momento é a massa vezes a velocidade, enquanto a energia cinética é metade da massa vezes a velocidade ao quadrado. O momento é um vetor com direção e se conserva nas colisões; a energia cinética é um escalar e pode se transformar em calor e som."
+   },
+   {
+    "question": "O que significa conservação do momento?",
+    "answer": "Em um sistema fechado sem forças externas, o momento total antes de uma colisão é igual ao momento total depois dela. É por isso que uma bola em movimento pode colocar uma bola parada em movimento: o momento passa de uma para a outra sem desaparecer."
+   },
+   {
+    "question": "Por que o momento é um vetor?",
+    "answer": "Porque a velocidade tem direção, e o momento herda essa direção. Dois objetos movendo-se um em direção ao outro têm momentos em direções opostas, que se cancelam parcialmente. Essa direção importa em todo cálculo de colisão, porque dois momentos indo um contra o outro se cancelam em parte, enquanto dois indo na mesma direção se somam."
+   },
+   {
+    "question": "O momento pode ser zero?",
+    "answer": "Sim, quando o objeto está em repouso, porque a sua velocidade é zero. O momento total de um sistema também pode ser zero se momentos iguais em direções opostas se cancelarem. Um sistema em repouso não tem movimento algum, portanto cada velocidade é zero e o momento total é zero."
+   }
+  ],
+  "tips": [
+   "Use o momento para pensar em segurança: dobrar a velocidade de um veículo dobra o seu momento, portanto os freios precisam trabalhar duas vezes mais para pará-lo na mesma distância. No esporte, um jogador mais pesado e um jogador mais leve e rápido podem ser igualmente difíceis de derrubar quando os momentos deles se igualam. Em uma colisão, o momento total antes do impacto é igual ao momento total depois, e é assim que os investigadores reconstroem o que aconteceu a partir dos destroços."
+  ]
+ }
+}

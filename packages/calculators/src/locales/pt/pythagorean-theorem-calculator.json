@@ -1,0 +1,83 @@
+{
+ "title": "Calculadora do Teorema de Pitágoras",
+ "description": "Encontre a hipotenusa de um triângulo retângulo a partir dos seus dois catetos usando o teorema de Pitágoras.",
+ "keywords": [
+  "pitágoras",
+  "hipotenusa",
+  "triângulo retângulo",
+  "a ao quadrado mais b ao quadrado"
+ ],
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Lado a (cateto)"
+  },
+  {
+   "id": "b",
+   "label": "Lado b (cateto)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "c",
+   "label": "Hipotenusa (c)"
+  },
+  {
+   "id": "area",
+   "label": "Área do triângulo"
+  }
+ ],
+ "formulaText": "c = raiz quadrada de (a^2 + b^2)",
+ "howItWorks": "Em um triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos outros dois lados. Para um triângulo 3-4-5, a hipotenusa é 5.",
+ "content": {
+  "intro": [
+   "O teorema de Pitágoras é um dos fatos mais úteis de toda a geometria. Em qualquer triângulo retângulo, o quadrado da hipotenusa, o lado oposto ao ângulo reto, é igual à soma dos quadrados dos outros dois lados. Construtores, agrimensores e navegadores confiam nele há milhares de anos para encontrar distâncias que não podem medir diretamente.",
+   "Esta calculadora encontra a hipotenusa a partir dos dois lados mais curtos, chamados catetos, e também dá a área do triângulo. Informe os dois catetos e ela retorna a hipotenusa com duas casas decimais, pronta para usar em um canteiro de obras, em uma sala de aula ou em um projeto."
+  ],
+  "howToUse": [
+   "Passo 1: informe o lado a, o comprimento de um cateto do triângulo retângulo.",
+   "Passo 2: informe o lado b, o comprimento do outro cateto.",
+   "Passo 3: veja a hipotenusa, rotulada como c, que é o lado mais longo do triângulo.",
+   "Passo 4: confira a área do triângulo abaixo, que é a metade de a vezes b."
+  ],
+  "formula": [
+   "O teorema afirma que a ao quadrado mais b ao quadrado é igual a c ao quadrado, sendo c a hipotenusa. Para encontrar c, eleve os dois catetos ao quadrado, some os quadrados e tire a raiz quadrada do total. Para catetos de 3 e 4, isso é 9 mais 16, que é 25, e a raiz quadrada de 25 é 5.",
+   "A área do triângulo retângulo é bem mais simples: é a metade de a vezes b, porque o triângulo cobre exatamente a metade do retângulo construído sobre os seus dois catetos. Para catetos de 3 e 4, a área é a metade de 12, que é 6 unidades quadradas."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — O clássico triângulo 3-4-5",
+    "text": "Um triângulo retângulo tem catetos de 3 e 4. Eleve-os ao quadrado para obter 9 e 16, some-os para obter 25 e tire a raiz quadrada de 25, que é 5. A hipotenusa é 5. A área é a metade de 3 vezes 4, que é 6 unidades quadradas."
+   },
+   {
+    "title": "Exemplo 2 — Catetos de 5 e 12",
+    "text": "Um triângulo retângulo tem catetos de 5 e 12. Eleve-os ao quadrado para obter 25 e 144, some-os para obter 169 e tire a raiz quadrada de 169, que é 13. A hipotenusa é 13. A área é a metade de 5 vezes 12, que é 30 unidades quadradas."
+   },
+   {
+    "title": "Exemplo 3 — Catetos de 6 e 8",
+    "text": "Um triângulo retângulo tem catetos de 6 e 8. Eleve-os ao quadrado para obter 36 e 64, some-os para obter 100 e tire a raiz quadrada de 100, que é 10. A hipotenusa é 10. A área é a metade de 6 vezes 8, que é 24 unidades quadradas. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é a hipotenusa?",
+    "answer": "A hipotenusa é o lado mais longo de um triângulo retângulo e fica oposta ao ângulo reto. Ela é sempre mais longa do que qualquer cateto, porque o seu quadrado é igual à soma dos quadrados dos dois catetos, o que vale a pena lembrar."
+   },
+   {
+    "question": "O teorema funciona para qualquer triângulo?",
+    "answer": "Não, ele funciona apenas para triângulos retângulos, que têm um ângulo de exatamente 90 graus. Para outros triângulos, você precisa da lei dos cossenos, que é uma regra mais geral que se reduz a este teorema quando o ângulo é de 90 graus."
+   },
+   {
+    "question": "O que é um terno pitagórico?",
+    "answer": "Um terno pitagórico é um conjunto de três números inteiros que satisfazem o teorema, como 3, 4 e 5, ou 5, 12 e 13. Dobrar um terno dá outro terno: 6, 8 e 10 também funciona, pois 36 mais 64 é igual a 100."
+   },
+   {
+    "question": "Como os construtores usam este teorema?",
+    "answer": "Os construtores verificam se um canto está em esquadro usando a regra 3-4-5: marque 3 unidades ao longo de uma parede e 4 ao longo da outra, e a diagonal entre as marcas deve ser exatamente 5. Se não for 5, o canto não é um ângulo reto."
+   }
+  ],
+  "tips": [
+   "Identifique sempre a hipotenusa primeiro: ela é o lado oposto ao ângulo reto e o único lado que aparece sozinho em um lado da equação. Mantenha os três comprimentos nas mesmas unidades e confira a sua resposta elevando a hipotenusa ao quadrado e confirmando que ela é igual à soma dos quadrados dos catetos."
+  ]
+ }
+}

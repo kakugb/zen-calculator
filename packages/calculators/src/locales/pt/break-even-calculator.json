@@ -1,0 +1,84 @@
+{
+  "title": "Calculadora de Ponto de Equilíbrio",
+  "description": "Descubra quantas unidades tem de vender para cobrir os seus custos — o ponto de equilíbrio de um negócio.",
+  "keywords": [
+    "ponto de equilíbrio",
+    "break even",
+    "custos do negócio",
+    "calcular ponto de equilíbrio"
+  ],
+  "inputs": [
+    {
+      "id": "fixed",
+      "label": "Custos fixos"
+    },
+    {
+      "id": "price",
+      "label": "Preço por unidade"
+    },
+    {
+      "id": "variable",
+      "label": "Custo variável por unidade"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "units",
+      "label": "Unidades de equilíbrio"
+    },
+    {
+      "id": "revenue",
+      "label": "Receita no ponto de equilíbrio"
+    }
+  ],
+  "formulaText": "Unidades de equilíbrio = Custos fixos / (Preço por unidade − Custo variável por unidade).",
+  "howItWorks": "Cada venda contribui com o preço menos o seu custo variável para os custos fixos. Quando as vendas passam o ponto de equilíbrio, cada venda extra é lucro.",
+  "content": {
+    "intro": [
+      "Todo o negócio precisa de conhecer o seu ponto de equilíbrio: o número de unidades que tem de vender antes de começar a lucrar. Abaixo desse ponto, o negócio perde dinheiro, e acima dele cada venda extra soma ao lucro. É um dos primeiros números que um negócio novo deve calcular.",
+      "Esta calculadora encontra o ponto de equilíbrio a partir dos seus custos fixos, do preço por unidade e do custo variável por unidade. Também mostra a receita no ponto de equilíbrio, para que possa ver quanto dinheiro tem de entrar antes de o negócio dar lucro. Transforma uma ideia de negócio vaga numa meta de vendas concreta em torno da qual pode planear."
+    ],
+    "howToUse": [
+      "Passo 1: introduza os seus custos fixos, como a renda e os salários, por exemplo $10,000.",
+      "Passo 2: introduza o preço que cobra por unidade, por exemplo $50.",
+      "Passo 3: introduza o custo variável por unidade, o que cada unidade lhe custa a produzir ou a comprar.",
+      "Passo 4: leia as unidades de equilíbrio e a receita no ponto de equilíbrio.",
+      "Passo 5: experimente um preço mais alto ou um custo variável mais baixo para ver como o ponto de equilíbrio desce e quanto mais cedo o negócio dá lucro."
+    ],
+    "formula": [
+      "As unidades de equilíbrio são iguais aos custos fixos divididos pela margem de contribuição, que é o preço por unidade menos o custo variável por unidade. Com custos fixos de $10,000, um preço de $50 e um custo variável de $30, a margem é $20, e $10,000 divididos por $20 são 500 unidades.",
+      "A receita no ponto de equilíbrio é as unidades de equilíbrio vezes o preço por unidade, por isso 500 unidades a $50 são $25,000. Cada venda contribui com a sua margem para os custos fixos e, quando as vendas passam o ponto de equilíbrio, cada venda extra é lucro."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Custos fixos de $10,000, preço de $50, custo variável de $30",
+        "text": "Os seus custos fixos são $10,000 por mês, vende cada unidade por $50 e cada unidade custa $30 a produzir. A margem de contribuição é $50 menos $30, que é $20. O ponto de equilíbrio é $10,000 divididos por $20, que são 500 unidades. A receita no ponto de equilíbrio é 500 vezes $50, que são $25,000."
+      },
+      {
+        "title": "Exemplo 2 — Custos fixos de $12,000, preço de $40, custo variável de $25",
+        "text": "Os seus custos fixos são $12,000, vende cada unidade por $40 e cada unidade custa $25 a produzir. A margem de contribuição é $40 menos $25, que é $15. O ponto de equilíbrio é $12,000 divididos por $15, que são 800 unidades. A receita no ponto de equilíbrio é 800 vezes $40, que são $32,000."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que são custos fixos?",
+        "answer": "Os custos fixos mantêm-se iguais independentemente do que vende, como a renda, os salários, os seguros e as subscrições de software. Os custos variáveis mudam com cada unidade vendida, como os materiais, a embalagem e a entrega. Saber quais os custos fixos e quais os variáveis é o primeiro passo do cálculo."
+      },
+      {
+        "question": "E se o preço for mais baixo do que o custo variável?",
+        "answer": "Então cada venda perde dinheiro e não há ponto de equilíbrio nenhum. O negócio nunca consegue cobrir os custos fixos, por isso o preço tem de subir ou o custo variável tem de descer antes de o negócio poder funcionar. Nesse caso, o próprio modelo de negócio precisa de mudar."
+      },
+      {
+        "question": "Como posso baixar o meu ponto de equilíbrio?",
+        "answer": "Aumente o preço, reduza o custo variável por unidade ou diminua os custos fixos. Mesmo um pequeno aumento de preço ajuda muito quando a margem é fina, porque todo o aumento vai para cobrir os custos fixos. Uma margem maior significa que cada venda cobre os custos fixos mais depressa, por isso são precisas menos vendas."
+      },
+      {
+        "question": "O ponto de equilíbrio é o mesmo que lucrar?",
+        "answer": "Não, o ponto de equilíbrio é o ponto em que o lucro é exatamente zero: a receita cobre todos os custos, mas não sobra nada. O lucro real só começa depois de vender mais do que o número de unidades de equilíbrio. É a linha de partida do lucro, e não a linha de chegada."
+      }
+    ],
+    "tips": [
+      "Recalcule o seu ponto de equilíbrio sempre que os custos ou os preços mudarem, porque uma pequena mudança na margem pode deslocá-lo em centenas de unidades. Use-o para definir metas de vendas e para testar se um novo produto ou uma mudança de preço vale mesmo a pena, e reveja-o antes de lançar qualquer produto ou serviço novo."
+    ]
+  }
+}

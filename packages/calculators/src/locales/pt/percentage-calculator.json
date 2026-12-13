@@ -1,0 +1,83 @@
+{
+ "title": "Calculadora de Percentual",
+ "description": "Calcule X por cento de um número e descubra que percentual um número é de outro.",
+ "keywords": [
+  "percentual",
+  "por cento",
+  "por cento de",
+  "porcentagem"
+ ],
+ "inputs": [
+  {
+   "id": "percent",
+   "label": "Percentual"
+  },
+  {
+   "id": "number",
+   "label": "Do número"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "result",
+   "label": "Resultado"
+  },
+  {
+   "id": "remainder",
+   "label": "Valor restante"
+  }
+ ],
+ "formulaText": "Resultado = percentual / 100 x número.",
+ "howItWorks": "Um percentual é apenas uma fração de 100. Converta o percentual em decimal dividindo por 100 e depois multiplique pelo número.",
+ "content": {
+  "intro": [
+   "Os percentuais transformam frações complicadas em números que todos entendem à primeira vista. Um percentual significa simplesmente partes de cem, portanto 20 por cento é o mesmo que 20 de cada 100, ou um quinto. As lojas usam percentuais para descontos, os bancos os usam para juros e os professores os usam para notas, e é por isso que uma ferramenta rápida de percentual economiza tempo repetidas vezes.",
+   "Esta calculadora encontra um percentual de qualquer número em segundos. Informe o percentual e o número ao qual ele se aplica, e ela retorna o resultado mais o valor que resta. Esse segundo número é útil quando você quer saber o que sobra depois que um desconto, um imposto ou uma gorjeta foi retirado. Seja uma promoção, uma nota ou um orçamento, os percentuais transformam números brutos em comparações que qualquer pessoa entende em segundos."
+  ],
+  "howToUse": [
+   "Passo 1: informe o percentual que você quer calcular, por exemplo 20 para 20 por cento.",
+   "Passo 2: informe o número ao qual o percentual se aplica, como um preço de 150.",
+   "Passo 3: veja o resultado, que é o valor do percentual, e o valor restante mostrado abaixo.",
+   "Passo 4: mude qualquer um dos valores para testar outro cenário, como um desconto maior ou um total diferente."
+  ],
+  "formula": [
+   "O cálculo é simples quando você lembra que por cento significa por cem. Primeiro divida o percentual por 100 para transformá-lo em decimal e depois multiplique esse decimal pelo número. Para 20 por cento de 150, isso é 20 dividido por 100, que é 0.20, vezes 150, o que dá 30. Os mesmos passos funcionam para quaisquer números que você informar.",
+   "O valor restante é apenas o número original menos o resultado. No mesmo exemplo, 150 menos 30 deixa 120. Isso funciona para qualquer percentual, incluindo valores acima de 100, que simplesmente dão um resultado maior do que o número original."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um desconto de 20 por cento",
+    "text": "Uma jaqueta custa 150 e tem um desconto de 20 por cento. Divida 20 por 100 para obter 0.20 e depois multiplique 0.20 por 150, o que dá 30. O desconto é 30, portanto o preço de venda é 150 menos 30, que é 120. Você economiza 30 e paga 120."
+   },
+   {
+    "title": "Exemplo 2 — Uma gorjeta de 15 por cento",
+    "text": "Uma refeição custa 80 e você quer deixar uma gorjeta de 15 por cento. Divida 15 por 100 para obter 0.15 e depois multiplique 0.15 por 80, o que dá 12. A gorjeta é 12, portanto a conta total passa a ser 80 mais 12, que é 92. A calculadora mostra a gorjeta como 12.00."
+   },
+   {
+    "title": "Exemplo 3 — Um quarto de um total",
+    "text": "Você precisa de 25 por cento de 200 para um depósito. Divida 25 por 100 para obter 0.25 e depois multiplique 0.25 por 200, o que dá 50. O depósito é 50 e o valor restante é 200 menos 50, que é 150. Um quarto é sempre 25 por cento. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que significa por cento, na verdade?",
+    "answer": "Por cento significa por cem, do latim per centum. Assim, 20 por cento significa 20 partes de 100. Como fração, é 20 sobre 100, que se simplifica para um quinto, e como decimal é 0.20, o que vale a pena lembrar."
+   },
+   {
+    "question": "Como descubro que percentual um número é de outro?",
+    "answer": "Divida a parte pelo todo e multiplique por 100. Por exemplo, 30 de 150 é 30 dividido por 150, que é 0.20, vezes 100, o que dá 20 por cento. Esta calculadora encontra um percentual de um número, e não essa pergunta inversa."
+   },
+   {
+    "question": "Um percentual pode ser maior que 100?",
+    "answer": "Sim. Um percentual acima de 100 significa simplesmente que o resultado é maior do que o número original. Por exemplo, 150 por cento de 200 é 300, porque 1.50 vezes 200 é igual a 300. Isso acontece com crescimento, margens e comparações, o que vale a pena lembrar."
+   },
+   {
+    "question": "Qual é a diferença entre por cento e pontos percentuais?",
+    "answer": "Uma mudança de 20 por cento para 25 por cento é um aumento de 5 pontos percentuais, mas um aumento relativo de 25 por cento, pois 5 dividido por 20 é 0.25. As duas expressões descrevem coisas diferentes, portanto mantenha-as separadas nos relatórios."
+   }
+  ],
+  "tips": [
+   "Use percentuais para comparar coisas de tamanhos diferentes de forma justa, como notas de provas ou aumentos de preços. Confira sempre se um percentual se aplica ao preço original ou a um preço já com desconto, porque os dois dão respostas diferentes. Arredondar para duas casas decimais mantém os cálculos de dinheiro organizados. Quando um desconto se aplica depois de outro desconto, aplique-os um de cada vez, em vez de somar os percentuais."
+  ]
+ }
+}

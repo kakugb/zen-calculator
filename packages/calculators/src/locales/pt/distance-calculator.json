@@ -1,0 +1,84 @@
+{
+  "title": "Calculadora de Distância",
+  "description": "Calcule a distância que percorre a partir da sua velocidade e do tempo.",
+  "keywords": [
+    "distância",
+    "a que distância",
+    "velocidade tempo distância",
+    "calcular distância"
+  ],
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Velocidade"
+    },
+    {
+      "id": "time",
+      "label": "Tempo"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "distanceKm",
+      "label": "Distância em quilómetros"
+    },
+    {
+      "id": "distanceMi",
+      "label": "Distância em milhas"
+    }
+  ],
+  "formulaText": "Distância = velocidade x tempo.",
+  "howItWorks": "Multiplique a sua velocidade pelo tempo de viagem. A 60 km/h durante 2 horas percorre 120 km.",
+  "content": {
+    "intro": [
+      "A distância é a distância que percorre, e esta Calculadora de Distância encontra-a a partir da sua velocidade e do tempo que se mantém em movimento. É a ferramenta a que deve recorrer quando sabe aproximadamente a que velocidade vai e quanto tempo tem, mas não a que distância isso o levará.",
+      "Os condutores usam-na para planear paragens de combustível, os corredores usam-na para desenhar rotas de treino e os viajantes usam-na para avaliar se um destino é alcançável num dia. O resultado é apresentado em quilómetros e em milhas, por isso funciona onde quer que esteja. Também ajuda a comparar opções: duas rotas com velocidades e tempos diferentes podem ser avaliadas de forma justa quando ambas as distâncias são conhecidas."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a sua velocidade em quilómetros por hora, por exemplo 60 km/h para uma condução constante numa estrada principal.",
+      "Passo 2: introduza o tempo que vai viajar em horas, usando decimais para partes de hora, como 2.5 para duas horas e meia.",
+      "Passo 3: leia a distância em quilómetros e milhas. Ajuste a velocidade ou o tempo para ver como um ritmo mais rápido ou uma viagem mais longa mudam o resultado.",
+      "Passo 4: para uma viagem real, preveja tempo extra para paragens, visto que este cálculo assume que se move à mesma velocidade durante todo o tempo.",
+      "Passo 5: experimente um segundo conjunto de valores para comparar viagens, como uma rota de autoestrada mais rápida contra uma estrada panorâmica mais lenta."
+    ],
+    "formula": [
+      "A distância é a velocidade multiplicada pelo tempo. A 60 km/h durante 2 horas percorre 60 vezes 2, que são 120 quilómetros. A fórmula só funciona quando as unidades correspondem: quilómetros por hora com horas dão quilómetros e milhas por hora com horas dão milhas.",
+      "Para converter a resposta em milhas, divida os quilómetros por 1.60934. Assim, 120 km são 74.56 milhas e 200 km são 124.27 milhas. A calculadora faz esta conversão automaticamente, por isso pode ler ambos os valores de uma só vez. Lembre-se de que a velocidade na fórmula é a velocidade média de toda a viagem, e não a velocidade mais rápida que atinge em qualquer momento."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Conduzir a 60 km/h durante 2 horas",
+        "text": "Um condutor mantém 60 km/h durante 2 horas. A distância é 60 vezes 2, que são 120 km. Em milhas, isso é 120 dividido por 1.60934, ou 74.56 milhas. Isto corresponde à regra familiar de que uma hora a 60 km/h cobre 60 km."
+      },
+      {
+        "title": "Exemplo 2 — Conduzir a 80 km/h durante 2.5 horas",
+        "text": "Um condutor mantém 80 km/h durante 2.5 horas. A distância é 80 vezes 2.5, que são 200 km, ou 124.27 milhas. Se o condutor parasse 30 minutos, o tempo em movimento seria 2 horas e a distância cairia para 160 km, por isso as pausas importam."
+      },
+      {
+        "title": "Exemplo 3 — Pedalar a 25 km/h durante 3 horas",
+        "text": "Um ciclista pedala a 25 km/h durante 3 horas. A distância é 25 vezes 3, que são 75 km. Em milhas, isso é 75 dividido por 1.60934, ou 46.60 milhas. Um ritmo constante como este é uma meta sólida para um passeio de treino de fim de semana."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "E se a minha velocidade mudar durante a viagem?",
+        "answer": "Use a sua velocidade média de toda a viagem. Se conduzir depressa numa autoestrada e devagar em localidades, estime a média de toda a viagem. Dividir a viagem em secções e somar as distâncias dá um total mais exato."
+      },
+      {
+        "question": "Como introduzo 30 minutos como tempo?",
+        "answer": "Divida os minutos por 60: 30 minutos são 0.5 horas, 15 minutos são 0.25 horas e 45 minutos são 0.75 horas. Some esse decimal às horas inteiras antes de introduzir o tempo."
+      },
+      {
+        "question": "Posso usar milhas por hora em vez de km/h?",
+        "answer": "Introduza a velocidade em km/h para obter o resultado mais direto. Para converter mph em km/h, multiplique por 1.60934. Por exemplo, 50 mph são cerca de 80.47 km/h, e a essa velocidade durante 2 horas percorre cerca de 160.93 km."
+      },
+      {
+        "question": "A calculadora inclui paragens?",
+        "answer": "Não. Assume que se move à velocidade introduzida durante todo o tempo. Se planear uma pausa de 30 minutos, subtraia-a primeiro do tempo de viagem, ou a distância sairá demasiado alta."
+      }
+    ],
+    "tips": [
+      "Planeie as paragens de combustível e de descanso a partir da distância, e não apenas do tempo: um troço de 200 km a 80 km/h leva 2.5 horas de condução, por isso programe uma pausa por volta do ponto médio. Os corredores também podem inverter a ideia, escolhendo primeiro a distância da rota e depois calculando o tempo que levará ao seu ritmo habitual."
+    ]
+  }
+}

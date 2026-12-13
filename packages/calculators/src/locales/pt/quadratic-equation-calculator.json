@@ -1,0 +1,90 @@
+{
+ "title": "Calculadora de Equação Quadrática",
+ "description": "Resolva uma equação quadrática ax^2 + bx + c = 0 e encontre as suas raízes e o discriminante.",
+ "keywords": [
+  "equação quadrática",
+  "fórmula quadrática",
+  "resolver equação quadrática"
+ ],
+ "inputs": [
+  {
+   "id": "a",
+   "label": "a (coeficiente de x²)"
+  },
+  {
+   "id": "b",
+   "label": "b (coeficiente de x)"
+  },
+  {
+   "id": "c",
+   "label": "c (constante)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "discriminant",
+   "label": "Discriminante"
+  },
+  {
+   "id": "root1",
+   "label": "Raiz 1"
+  },
+  {
+   "id": "root2",
+   "label": "Raiz 2"
+  }
+ ],
+ "formulaText": "Discriminante = b^2 - 4ac. Raízes = (-b +/- raiz quadrada do discriminante) / 2a.",
+ "howItWorks": "O discriminante indica quantas raízes reais existem: positivo significa duas raízes, zero significa uma raiz repetida e negativo significa nenhuma raiz real.",
+ "content": {
+  "intro": [
+   "Uma equação quadrática tem a forma a vezes x ao quadrado mais b vezes x mais c igual a zero, e ela aparece no movimento de projéteis, em problemas de área, em otimização e em qualquer lugar em que uma quantidade dependa de um quadrado. As suas soluções, chamadas raízes, são os valores de x que tornam a equação verdadeira.",
+   "Esta calculadora resolve uma equação quadrática a partir dos seus três coeficientes a, b e c. Ela dá o discriminante, que revela quantas raízes existem, e as próprias raízes, cada uma com duas casas decimais, usando a fórmula quadrática. As quadráticas descrevem qualquer coisa que acelera ou desacelera suavemente, de uma bola lançada a uma empresa buscando o seu melhor preço."
+  ],
+  "howToUse": [
+   "Passo 1: informe a, o coeficiente de x ao quadrado. Ele não pode ser zero, ou a equação não é quadrática.",
+   "Passo 2: informe b, o coeficiente de x, e c, o termo constante.",
+   "Passo 3: veja o discriminante, que indica quantas raízes reais existem.",
+   "Passo 4: veja as duas raízes, que são os valores de x que satisfazem a equação."
+  ],
+  "formula": [
+   "O discriminante é b ao quadrado menos 4 vezes a vezes c. Se ele for positivo, há duas raízes reais diferentes; se for zero, há uma raiz repetida; se for negativo, não há raízes reais. Para a igual a 1, b igual a menos 3 e c igual a 2, o discriminante é 9 menos 8, que é 1, portanto há duas raízes.",
+   "As raízes vêm da fórmula quadrática: x é igual a menos b mais ou menos a raiz quadrada do discriminante, tudo dividido por 2 vezes a. Para a mesma equação, as raízes são (3 mais 1) dividido por 2, que é 2, e (3 menos 1) dividido por 2, que é 1."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — x ao quadrado menos 3x mais 2",
+    "text": "Resolva x ao quadrado menos 3x mais 2 igual a 0, portanto a é 1, b é menos 3 e c é 2. O discriminante é 9 menos 8, que é 1, portanto há duas raízes. As raízes são (3 mais 1) dividido por 2, que é 2, e (3 menos 1) dividido por 2, que é 1. Tanto 2 quanto 1 satisfazem a equação."
+   },
+   {
+    "title": "Exemplo 2 — x ao quadrado menos 5x mais 6",
+    "text": "Resolva x ao quadrado menos 5x mais 6 igual a 0, portanto a é 1, b é menos 5 e c é 6. O discriminante é 25 menos 24, que é 1, portanto há duas raízes. As raízes são (5 mais 1) dividido por 2, que é 3, e (5 menos 1) dividido por 2, que é 2."
+   },
+   {
+    "title": "Exemplo 3 — Uma raiz repetida",
+    "text": "Resolva x ao quadrado mais 2x mais 1 igual a 0, portanto a é 1, b é 2 e c é 1. O discriminante é 4 menos 4, que é 0, portanto há uma raiz repetida. A raiz é menos 2 dividido por 2, que é menos 1, contada duas vezes. A equação é (x mais 1) ao quadrado igual a 0. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que o discriminante me diz?",
+    "answer": "O discriminante, b ao quadrado menos 4ac, indica quantas raízes reais existem antes de você calculá-las. Um valor positivo significa duas raízes diferentes, zero significa uma raiz repetida e um valor negativo significa nenhuma raiz real, apenas raízes complexas."
+   },
+   {
+    "question": "E se a for zero?",
+    "answer": "Então a equação não é quadrática: o termo x ao quadrado desaparece e resta uma equação linear, b vezes x mais c igual a zero, que tem a única solução x igual a menos c dividido por b. Esta calculadora espera que a seja diferente de zero."
+   },
+   {
+    "question": "Como confiro uma raiz?",
+    "answer": "Coloque a raiz de volta na equação original e confirme que o resultado é zero. Para x ao quadrado menos 3x mais 2 com raiz 2, isso é 4 menos 6 mais 2, que é 0. Se o resultado não for zero, a raiz está errada."
+   },
+   {
+    "question": "O que são raízes complexas?",
+    "answer": "Quando o discriminante é negativo, a raiz quadrada na fórmula não tem resposta real, e as raízes são números complexos envolvendo a unidade imaginária i. Elas ainda existem na matemática avançada, mas não são pontos na reta numérica comum."
+   }
+  ],
+  "tips": [
+   "Escreva sempre a equação na forma padrão a vezes x ao quadrado mais b vezes x mais c igual a zero antes de ler a, b e c, e preste atenção aos sinais: um sinal de menos na frente de um termo torna o seu coeficiente negativo. Confira o discriminante primeiro, pois ele indica que tipo de resposta esperar, e depois verifique cada raiz por substituição."
+  ]
+ }
+}

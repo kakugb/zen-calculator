@@ -1,0 +1,84 @@
+{
+  "title": "Calculadora de Idade",
+  "description": "Calcule a sua idade exata em anos, meses e dias a partir da sua data de nascimento.",
+  "keywords": [
+    "idade",
+    "calculadora de idade",
+    "quantos anos tenho",
+    "data de nascimento",
+    "calcular idade"
+  ],
+  "inputs": [
+    {
+      "id": "birthDate",
+      "label": "Data de nascimento"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "years",
+      "label": "Idade em anos"
+    },
+    {
+      "id": "months",
+      "label": "Idade em meses"
+    },
+    {
+      "id": "days",
+      "label": "Idade em dias"
+    }
+  ],
+  "formulaText": "Idade = hoje − data de nascimento, contada em anos, meses e dias completos.",
+  "howItWorks": "A sua idade é o tempo desde a sua data de nascimento até hoje. Os anos contam apenas os aniversários já completados, por isso o resultado é a sua idade atual exata.",
+  "content": {
+    "intro": [
+      "A idade parece simples até ser preciso sabê-la ao certo. Os formulários pedem a idade em anos, os médicos querem-na em meses no caso de um bebé e algumas candidaturas pedem o número total de dias vividos. Contar isso à mão obriga a lidar com anos bissextos e meses de durações diferentes, o que é lento e fácil de errar. Uma calculadora de idade faz isso num instante a partir da sua data de nascimento.",
+      "Esta calculadora usa a sua data de nascimento e a data de hoje e devolve a sua idade em anos, em meses totais e em dias totais. Conta apenas os aniversários já completados, por isso o valor em anos é a sua idade atual exata, e não a idade que vai fazer a seguir."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a sua data de nascimento com o seletor de datas ou escreva-a na ordem ano, mês e dia.",
+      "Passo 2: confirme se a data está correta, sobretudo o ano, porque um único dígito errado muda todo o resultado.",
+      "Passo 3: leia a sua idade em anos, que conta apenas os aniversários que já teve.",
+      "Passo 4: use os valores em meses e em dias quando um formulário pedir o total de meses vividos ou o total de dias vividos."
+    ],
+    "formula": [
+      "A idade é o tempo desde a data de nascimento até hoje, contado em anos, meses e dias completos. O valor em anos é o ano atual menos o ano de nascimento, menos um se o aniversário ainda não tiver acontecido este ano. Assim, uma pessoa nascida a 15 de junho de 1995 tem 31 anos a 13 de dezembro de 2026, porque o seu 31.º aniversário já passou em junho.",
+      "O valor em meses conta todos os meses de calendário completos desde o nascimento, e o valor em dias conta cada dia, incluindo os dias bissextos. A mesma pessoa viveu 377 meses completos e 11,504 dias até 13 de dezembro de 2026. Os anos bissextos acrescentam um dia extra de quatro em quatro anos, e é por isso que a contagem de dias não se obtém multiplicando os anos por 365."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Nascido a 15 de junho de 1995, em 13 de dezembro de 2026",
+        "text": "Uma pessoa nascida a 15 de junho de 1995 tem 31 anos a 13 de dezembro de 2026, porque o seu 31.º aniversário foi em junho. Em meses totais, são 377 meses completos, e em dias totais são 11,504 dias. Por extenso, a idade é 31 anos, 5 meses e 28 dias."
+      },
+      {
+        "title": "Exemplo 2 — Nascido a 1 de janeiro de 2000, em 13 de dezembro de 2026",
+        "text": "Uma pessoa nascida a 1 de janeiro de 2000 tem 26 anos a 13 de dezembro de 2026, com o 27.º aniversário ainda a duas semanas de distância. Isso corresponde a 323 meses completos no total e a 9,843 dias vividos. Por extenso, são 26 anos, 11 meses e 12 dias."
+      },
+      {
+        "title": "Exemplo 3 — Nascido a 20 de março de 2010, em 13 de dezembro de 2026",
+        "text": "Uma criança nascida a 20 de março de 2010 tem 16 anos a 13 de dezembro de 2026. Em meses totais, são 200 meses completos, e em dias totais são 6,112 dias. Por extenso, são 16 anos, 8 meses e 23 dias, que é o valor que uma escola ou um médico normalmente quer saber."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Porque é que a calculadora diz que tenho 31 anos se faço 32 no próximo ano?",
+        "answer": "A idade conta apenas os aniversários já completados. Faz 32 anos no seu próximo aniversário, por isso até esse dia tem 31. A calculadora dá sempre a sua idade atual, e não a próxima."
+      },
+      {
+        "question": "Qual é a diferença entre meses totais e anos e meses?",
+        "answer": "Os meses totais são a contagem completa desde o nascimento, por exemplo 377 meses. Anos e meses é a mesma idade repartida, por exemplo 31 anos e 5 meses, que também somam 377 meses."
+      },
+      {
+        "question": "A calculadora conta os anos bissextos?",
+        "answer": "Sim. Os dias bissextos, como 29 de fevereiro de 2024, são contados como dias reais, por isso o total de dias é exato. É por isso que multiplicar os anos por 365 dá um resultado ligeiramente errado."
+      },
+      {
+        "question": "Posso calcular a idade de um bebé em meses?",
+        "answer": "Sim, o valor em meses totais é ideal para bebés e crianças pequenas. Um bebé nascido há seis meses aparece como 0 anos mas 6 meses, que é como os médicos e os profissionais de saúde costumam registar."
+      }
+    ],
+    "tips": [
+      "Confirme o ano de nascimento antes de confiar no resultado, porque um erro de digitação aí muda a idade em anos, e não em dias. Se precisar da idade para um formulário, use o valor em anos, mas para fins médicos ou legais indique também a data de nascimento exata para não haver dúvidas."
+    ]
+  }
+}

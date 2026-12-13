@@ -1,0 +1,87 @@
+{
+ "title": "Calculadora de Probabilidade",
+ "description": "Calcule a probabilidade de um evento a partir de resultados favoráveis e totais, como percentual e como odds.",
+ "keywords": [
+  "probabilidade",
+  "odds",
+  "chance",
+  "resultados favoráveis"
+ ],
+ "inputs": [
+  {
+   "id": "favorable",
+   "label": "Resultados favoráveis"
+  },
+  {
+   "id": "total",
+   "label": "Total de resultados possíveis"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "probability",
+   "label": "Probabilidade"
+  },
+  {
+   "id": "percent",
+   "label": "Probabilidade (%)"
+  },
+  {
+   "id": "oddsAgainst",
+   "label": "Probabilidade contra (para 1)"
+  }
+ ],
+ "formulaText": "P = resultados favoráveis / total de resultados.",
+ "howItWorks": "A probabilidade é a fração de resultados a seu favor. Tirar um 6 em um dado justo é 1 em 6, cerca de 16.67%.",
+ "content": {
+  "intro": [
+   "A probabilidade mede a chance de um evento acontecer, e esta calculadora de probabilidade a encontra a partir do número de resultados favoráveis e do número total de resultados possíveis. Ela transforma uma intuição sobre o acaso em um número preciso entre 0 e 1.",
+   "O resultado é mostrado como decimal, como percentual e como odds contra, portanto serve para jogos, provas e decisões do dia a dia. De dados e cartas a previsões do tempo e exames médicos, a probabilidade é a linguagem da incerteza. Também é uma boa forma de testar a intuição, pois muitas chances que parecem prováveis acabam sendo surpreendentemente pequenas quando contadas corretamente."
+  ],
+  "howToUse": [
+   "Passo 1: informe o número de resultados favoráveis, os resultados que você quer, como 1 para tirar um seis.",
+   "Passo 2: informe o número total de resultados possíveis, como 6 para um único dado.",
+   "Passo 3: veja a probabilidade como decimal e como percentual, além das odds contra o evento acontecer.",
+   "Passo 4: confira se a contagem de favoráveis nunca é maior do que o total, ou a resposta não terá sentido."
+  ],
+  "formula": [
+   "A probabilidade é os resultados favoráveis divididos pelo total de resultados: P = favoráveis / total. Tirar um seis em um dado justo dá 1 dividido por 6, que é 0.1667, ou 16.67 por cento. Cada resultado é contado uma vez, e o dado é considerado justo, portanto cada face tem a mesma chance.",
+   "As odds contra são os resultados desfavoráveis divididos pelos favoráveis. Para o dado, isso é 5 dividido por 1, ou 5.00 para 1, ou seja, cinco formas de falhar para cada forma de acertar. Odds e probabilidade descrevem a mesma chance de formas diferentes."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Tirar um 6 em um dado justo",
+    "text": "Há 1 resultado favorável e 6 resultados possíveis, portanto a probabilidade é 1 dividido por 6, que é 0.1667, ou 16.67 por cento. As odds contra são 5 dividido por 1, que é 5.00 para 1. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 2 — Tirar uma bola vermelha de 10 bolas",
+    "text": "Um saco contém 3 bolas vermelhas de um total de 10 bolas. A probabilidade de tirar uma vermelha é 3 dividido por 10, que é 0.3000, ou 30.00 por cento. As odds contra são 7 dividido por 3, que é 2.33 para 1. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 3 — Lançar uma moeda justa",
+    "text": "Uma moeda justa tem 1 resultado favorável, cara, de 2 resultados possíveis. A probabilidade é 1 dividido por 2, que é 0.5000, ou 50.00 por cento. As odds contra são 1 dividido por 1, que é 1.00 para 1, uma chance par. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre probabilidade e odds?",
+    "answer": "A probabilidade é os resultados favoráveis divididos por todos os resultados, sempre entre 0 e 1. As odds comparam os resultados favoráveis com os desfavoráveis, como 5 para 1 contra. As casas de apostas citam odds; os cientistas e as provas geralmente usam a probabilidade."
+   },
+   {
+    "question": "A probabilidade pode ser maior que 1?",
+    "answer": "Não. Uma probabilidade de 1 significa que o evento é certo, e 0 significa que é impossível. Se o seu cálculo der mais de 1, a contagem de favoráveis é maior do que o total, o que não pode acontecer, portanto confira os seus dados."
+   },
+   {
+    "question": "Uma chance de 1 em 6 significa que um seis sai a cada seis lançamentos?",
+    "answer": "Não, isso é a falácia do jogador. Cada lançamento é independente, portanto seis lançamentos podem facilmente não produzir nenhum seis, ou produzir dois seis. O número de 1 em 6 descreve a média de longo prazo ao longo de muitos lançamentos, e não um padrão fixo."
+   },
+   {
+    "question": "Como descubro a probabilidade de algo não acontecer?",
+    "answer": "Subtraia a probabilidade de 1. Se a chance de chuva é 0.30, a chance de não chover é 1 menos 0.30, que é 0.70, ou 70 por cento. As duas probabilidades sempre somam exatamente 1."
+   }
+  ],
+  "tips": [
+   "Conte os resultados com cuidado antes de dividir: o total precisa incluir todos os resultados possíveis, e não apenas os interessantes. Para dois dados, o total é 36 combinações, e não 12 somas, porque várias combinações dão o mesmo total. Quando os eventos são independentes, multiplique as probabilidades deles. Para uma loteria ou rifa, o total é o número de bilhetes vendidos e a contagem de favoráveis é o número que você tem, portanto a mesma divisão se aplica."
+  ]
+ }
+}

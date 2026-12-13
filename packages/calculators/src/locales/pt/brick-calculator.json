@@ -1,0 +1,91 @@
+{
+  "title": "Calculadora de Tijolos",
+  "description": "Estime quantos tijolos precisa para uma parede, incluindo a margem de desperdício para cortes e quebras.",
+  "keywords": [
+    "calculadora de tijolos",
+    "quantos tijolos",
+    "tijolos para parede",
+    "calcular tijolos"
+  ],
+  "inputs": [
+    {
+      "id": "wallLength",
+      "label": "Comprimento da parede"
+    },
+    {
+      "id": "wallHeight",
+      "label": "Altura da parede"
+    },
+    {
+      "id": "brickLength",
+      "label": "Comprimento do tijolo"
+    },
+    {
+      "id": "brickHeight",
+      "label": "Altura do tijolo"
+    },
+    {
+      "id": "waste",
+      "label": "Margem de desperdício"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bricks",
+      "label": "Tijolos necessários"
+    }
+  ],
+  "formulaText": "Tijolos = Área da parede / Área da face do tijolo x (1 + desperdício %).",
+  "howItWorks": "Divida a área da parede pela área da face de um tijolo e depois some uma margem de desperdício (normalmente 10%) para cortes e tijolos partidos.",
+  "content": {
+    "intro": [
+      "Construir uma parede de tijolos começa por saber quantos tijolos encomendar. Se forem poucos, o trabalho para enquanto espera por uma entrega, e os tijolos novos podem não combinar exatamente com os antigos. Se forem demais, pagou por uma palete de tijolos que vai ficar no jardim. Uma calculadora de tijolos transforma o tamanho da sua parede e o tamanho dos seus tijolos numa contagem fiável.",
+      "Esta calculadora divide a área da parede pela área da face de um tijolo e depois soma uma margem de desperdício para cortes e quebras. Funciona para muros de jardim, paredes de casas e ampliações, e usa metros para a parede e centímetros para o tijolo, tal como ambos costumam ser medidos."
+    ],
+    "howToUse": [
+      "Passo 1: meça o comprimento e a altura da parede em metros, de uma ponta à outra e do chão até ao topo da parede.",
+      "Passo 2: introduza o comprimento e a altura do tijolo em centímetros. A face de um tijolo padrão tem muitas vezes 20 cm por 10 cm, mas confirme os seus tijolos reais.",
+      "Passo 3: defina a margem de desperdício. Dez por cento é um bom valor predefinido para uma parede reta.",
+      "Passo 4: leia o número de tijolos necessários e encomende essa quantidade, arredondando para pacotes ou paletes completos se o seu fornecedor os vender assim."
+    ],
+    "formula": [
+      "O número de tijolos é a área da parede dividida pela área da face de um tijolo, multiplicada por um mais a percentagem de desperdício: Tijolos = área da parede / área da face do tijolo x (1 + desperdício %). As dimensões do tijolo estão em centímetros, por isso cada uma é dividida por 100 para passar a metros antes de multiplicar. Um tijolo de 20 cm por 10 cm tem, portanto, uma área de face de 0.20 x 0.10 = 0.02 metros quadrados.",
+      "Para uma parede com 5 metros de comprimento e 3 metros de altura, a área da parede é 15 metros quadrados. Dividir por 0.02 dá 750 tijolos, e somar 10 por cento de desperdício dá 750 x 1.10 = 825 tijolos. A fórmula conta apenas a face de cada tijolo, por isso lembre-se de que as juntas de argamassa já estão incluídas no tamanho padrão do tijolo usado aqui."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um muro de jardim de 5 m por 3 m, 10% de desperdício",
+        "text": "Um muro de jardim com 5 metros de comprimento e 3 metros de altura tem uma área de 5 x 3 = 15 metros quadrados. Um tijolo de 20 cm por 10 cm tem uma área de face de 0.20 x 0.10 = 0.02 metros quadrados. Dividir dá 15 / 0.02 = 750 tijolos, e somar 10 por cento de desperdício dá 750 x 1.10 = 825 tijolos."
+      },
+      {
+        "title": "Exemplo 2 — Uma parede de 10 m por 2.5 m, 10% de desperdício",
+        "text": "Uma parede mais comprida, de 10 metros por 2.5 metros, tem uma área de 25 metros quadrados. Com os mesmos tijolos de 20 cm por 10 cm, isso é 25 / 0.02 = 1,250 tijolos antes do desperdício. Somar 10 por cento de desperdício dá 1,250 x 1.10 = 1,375 tijolos a encomendar."
+      },
+      {
+        "title": "Exemplo 3 — Uma parede de 4 m por 3 m com 5% de desperdício",
+        "text": "Uma parede de 4 metros por 3 metros tem uma área de 12 metros quadrados. Dividir pela face do tijolo de 0.02 metros quadrados dá 12 / 0.02 = 600 tijolos. Com uma margem de desperdício menor, de 5 por cento, o total é 600 x 1.05 = 630 tijolos."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quantos tijolos há num metro quadrado?",
+        "answer": "Com tijolos padrão de 20 cm por 10 cm, há 50 tijolos por metro quadrado, porque a face de um tijolo é 0.02 metros quadrados e 1 / 0.02 = 50. Tijolos maiores reduzem esse número."
+      },
+      {
+        "question": "Quanto desperdício devo prever?",
+        "answer": "Preveja 10 por cento para uma parede reta. Some mais, até 15 por cento, para paredes com cantos, aberturas, curvas ou alvenaria decorativa, onde mais tijolos precisam de ser cortados."
+      },
+      {
+        "question": "A calculadora inclui as juntas de argamassa?",
+        "answer": "Os tamanhos padrão de tijolo usados aqui já incluem uma junta de argamassa típica de 10 mm nas dimensões da face, por isso a contagem é realista para alvenaria normal. Se os seus tijolos tiverem um tamanho invulgar, meça-os incluindo a junta."
+      },
+      {
+        "question": "Devo subtrair as janelas e as portas?",
+        "answer": "Sim, subtraia primeiro a área de quaisquer aberturas da área da parede, ou a contagem ficará demasiado alta. Meça a parede como um retângulo e depois subtraia a área de cada abertura antes de introduzir o tamanho."
+      }
+    ],
+    "tips": [
+      "Encomende todos os seus tijolos de um só lote para que a cor combine em toda a parede, e guarde-os numa superfície plana e seca, debaixo de uma cobertura. Compre alguns tijolos extra além do total calculado, porque é difícil encontrar um tijolo igual mais tarde se um rachar ou lascar."
+    ]
+  }
+}

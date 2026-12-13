@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de Energia Potencial",
+ "description": "Calcule a energia potencial gravitacional a partir da massa e da altura.",
+ "keywords": [
+  "energia potencial",
+  "energia gravitacional",
+  "energia armazenada"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "height",
+   "label": "Altura"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Energia potencial"
+  }
+ ],
+ "formulaText": "EP = massa x g x altura, com g = 9.81 m/s^2.",
+ "howItWorks": "Levantar um objeto armazena energia que é liberada quando ele cai. Quanto mais alto e mais pesado ele for, mais energia fica armazenada.",
+ "content": {
+  "intro": [
+   "A energia potencial é energia armazenada, e esta calculadora de energia potencial encontra a energia gravitacional armazenada em um objeto a partir da sua massa e altura. Levante um livro para uma prateleira e você armazena energia nele; solte-o, e essa energia armazenada se transforma em movimento.",
+   "Os engenheiros a usam para barragens e elevadores, os professores a usam para problemas de objetos em queda e os atletas a encontram toda vez que escalam. A energia é medida em joules e depende apenas de quão pesado é o objeto e de quão alto ele está. Ela também explica sistemas do dia a dia, como as barragens hidrelétricas, em que a água retida em altura armazena energia que as turbinas depois liberam."
+  ],
+  "howToUse": [
+   "Passo 1: informe a massa do objeto em quilogramas.",
+   "Passo 2: informe a sua altura acima do chão (ou do seu nível de referência escolhido) em metros.",
+   "Passo 3: veja a energia potencial armazenada em joules. Aumente a altura ou a massa para ver a energia crescer.",
+   "Passo 4: lembre-se de que a altura é medida a partir do seu ponto de referência, portanto seja consistente ao comparar objetos."
+  ],
+  "formula": [
+   "A energia potencial gravitacional é igual à massa vezes a gravidade vezes a altura: EP = m × g × h, com g = 9.81 m/s² na Terra. A energia cresce em proporção direta tanto à massa quanto à altura, portanto dobrar qualquer uma delas dobra a energia. Não há elevação ao quadrado aqui, ao contrário da energia cinética.",
+   "Um objeto de 5 kg a 10 m armazena 5 vezes 9.81 vezes 10, que é 490.50 joules. O mesmo objeto a 20 m armazenaria 981 joules, exatamente o dobro. O valor de g é um pouco menor em uma montanha e maior ao nível do mar, mas 9.81 é o valor padrão."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um livro de 2 kg em uma prateleira de 5 m",
+    "text": "Um livro de 2 kg está a 5 m acima do chão. A sua energia potencial é 2 vezes 9.81 vezes 5, que é 98.10 joules. Se o livro caísse, essa energia armazenada se converteria em energia cinética no caminho para baixo. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 2 — Uma pessoa de 70 kg subindo 3 m",
+    "text": "Uma pessoa de 70 kg sobe 3 m por uma escada. A energia armazenada é 70 vezes 9.81 vezes 3, que é 2,060.10 joules. Essa é a energia mínima que a subida exigiu, antes de considerar a ineficiência do corpo. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 3 — Um objeto de 5 kg a 10 m",
+    "text": "Um objeto de 5 kg segurado a 10 m de altura armazena 5 vezes 9.81 vezes 10, que é 490.50 joules. Levantado para 20 m, ele armazenaria 981 joules, e um objeto de 10 kg na mesma altura de 10 m também armazenaria 981 joules, mostrando a proporção direta. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é g e por que é 9.81?",
+    "answer": "A letra g representa a aceleração devida à gravidade na Terra, cerca de 9.81 metros por segundo ao quadrado. Ela significa que um objeto em queda ganha 9.81 m/s de velocidade a cada segundo. O valor exato varia um pouco com o local, mas 9.81 é o padrão usado nos cálculos."
+   },
+   {
+    "question": "De onde a altura é medida?",
+    "answer": "De qualquer nível de referência que você escolher, como o chão ou o solo. Apenas a mudança de altura importa para as diferenças de energia. Um livro sobre uma mesa tem mais energia potencial em relação ao chão do que em relação ao tampo da mesa."
+   },
+   {
+    "question": "A energia potencial pode ser negativa?",
+    "answer": "Sim, em relação ao seu ponto de referência. Se um objeto está abaixo do nível zero escolhido, a sua energia potencial é negativa. O sinal negativo apenas significa que ele está abaixo da referência; apenas as diferenças de energia têm significado físico."
+   },
+   {
+    "question": "O que acontece com a energia potencial quando um objeto cai?",
+    "answer": "Ela se converte em energia cinética. À medida que a altura diminui, a energia armazenada se torna energia de movimento, portanto o objeto acelera. Ignorando a resistência do ar, a energia cinética ao pousar é igual à energia potencial com a qual ele começou."
+   }
+  ],
+  "tips": [
+   "Pense na altura como uma bateria: levantar água atrás de uma barragem armazena energia que uma turbina depois libera como eletricidade. Para o dever de casa, escreva sempre o seu nível de referência primeiro, porque dois alunos usando zeros diferentes obterão respostas diferentes que são ambas corretas, desde que sejam consistentes. Para uma barragem ou um reservatório, a mesma fórmula se aplica a enormes massas de água, e é por isso que até uma altura modesta armazena uma quantidade enorme de energia."
+  ]
+ }
+}

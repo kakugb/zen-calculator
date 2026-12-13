@@ -1,0 +1,80 @@
+{
+ "title": "Calculadora de GPA",
+ "description": "Calcule a sua média de notas (GPA) a partir das notas das suas disciplinas na escala de 4.0.",
+ "keywords": [
+  "gpa",
+  "média de notas",
+  "calculadora de gpa",
+  "notas"
+ ],
+ "inputs": [
+  {
+   "id": "grades",
+   "label": "Notas das disciplinas (escala de 0 a 4, separadas por vírgula)",
+   "placeholder": "3.7, 4.0, 3.3, 3.0"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gpa",
+   "label": "Seu GPA"
+  },
+  {
+   "id": "courses",
+   "label": "Disciplinas contadas"
+  }
+ ],
+ "formulaText": "GPA = soma dos pontos das notas / número de disciplinas.",
+ "howItWorks": "Informe cada nota da disciplina na escala de 4.0 (A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0), separadas por vírgulas. O GPA é a média de todas as notas.",
+ "content": {
+  "intro": [
+   "A sua média de notas, ou GPA, resume o seu desempenho acadêmico em um único número, e esta calculadora de GPA o calcula a partir das notas das suas disciplinas na escala padrão de 4.0. Faculdades, empregadores e comitês de bolsas leem esse número como uma medida rápida da consistência do seu desempenho.",
+   "Na escala de 4.0, um A vale 4.0, um B vale 3.0, um C vale 2.0, um D vale 1.0 e um F vale 0. A calculadora tira a média dos pontos das notas de todas as disciplinas, portanto um período forte pode elevar o resultado e uma disciplina fraca pode puxá-lo para baixo. Ela também ajuda no planejamento, porque você pode testar quais notas precisa no próximo período para alcançar o GPA que deseja."
+  ],
+  "howToUse": [
+   "Passo 1: liste as notas das suas disciplinas como pontos na escala de 4.0, por exemplo 3.7, 4.0, 3.3, 3.0.",
+   "Passo 2: separe as notas com vírgulas e informe-as no campo de notas.",
+   "Passo 3: veja o seu GPA em uma escala de 4.0 e o número de disciplinas contadas.",
+   "Passo 4: para testar um resultado futuro, some a nota que você espera em uma nova disciplina e veja como o GPA muda."
+  ],
+  "formula": [
+   "O GPA é a soma dos seus pontos de nota dividida pelo número de disciplinas. Com notas de 3.7, 4.0, 3.3 e 3.0, a soma é 14.0, e dividir por 4 disciplinas dá um GPA de 3.50. Cada disciplina conta igualmente nesta média simples.",
+   "Observe que esta calculadora usa uma média sem ponderação: cada disciplina contribui com o mesmo peso, sejam quais forem as suas horas de crédito. Algumas escolas ponderam as disciplinas pelos créditos, de modo que uma disciplina de quatro créditos conta o dobro de uma de dois créditos. Confira o método da sua escola antes de comparar resultados. Como cada disciplina conta igualmente aqui, uma única nota ruim prejudica mais quando você fez poucas disciplinas até agora."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Notas 3.7, 4.0, 3.3, 3.0",
+    "text": "Quatro disciplinas com notas 3.7, 4.0, 3.3 e 3.0 somam 14.0 pontos. Dividir por 4 disciplinas dá um GPA de 3.50 em uma escala de 4.0. Esse é um resultado forte, aproximadamente uma mistura de notas A e B. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 2 — Notas 4.0, 3.0, 3.0, 2.0",
+    "text": "Quatro disciplinas com notas 4.0, 3.0, 3.0 e 2.0 somam 12.0 pontos. Dividir por 4 dá um GPA de 3.00. A única nota C puxa a média meio ponto para baixo em relação a um resultado só de notas A. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 3 — Notas 4.0, 4.0, 3.7",
+    "text": "Três disciplinas com notas 4.0, 4.0 e 3.7 somam 11.7 pontos. Dividir por 3 dá um GPA de 3.90. Com menos disciplinas, cada nota tem mais peso, portanto uma única nota B-plus ainda deixa um GPA muito alto. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é um bom GPA?",
+    "answer": "Na escala de 4.0, 3.5 ou mais geralmente é forte, 3.0 é uma média sólida de B, e muitos programas competitivos procuram 3.7 ou mais. Os padrões variam por escola e por país, portanto compare o seu GPA com as médias da sua própria instituição, e não com um único limite global."
+   },
+   {
+    "question": "Como as notas em letras se convertem em pontos?",
+    "answer": "Na escala comum, A é 4.0, B é 3.0, C é 2.0, D é 1.0 e F é 0. Muitas escolas também usam notas com mais e menos, como A-minus em 3.7 e B-plus em 3.3. Confira a tabela da sua escola, porque esses valores podem variar."
+   },
+   {
+    "question": "Esta calculadora pondera as disciplinas por créditos?",
+    "answer": "Não, ela dá o mesmo peso a cada disciplina, que é o GPA simples sem ponderação. Se as suas disciplinas têm cargas horárias diferentes, use uma média ponderada: multiplique cada nota pelos seus créditos antes de dividir pelo total de créditos."
+   },
+   {
+    "question": "Posso aumentar o meu GPA com mais uma disciplina?",
+    "answer": "Sim, mas o efeito diminui à medida que você soma disciplinas. Com 4 disciplinas em 3.50, mais um A em 4.0 eleva você para 3.60. Com 20 disciplinas, o mesmo A move você apenas um pouco, portanto a melhora constante em muitas disciplinas é o que mais importa."
+   }
+  ],
+  "tips": [
+   "Acompanhe o seu GPA a cada período, e não uma vez por ano, para que uma nota em queda seja percebida cedo, enquanto ainda há tempo para recuperar. Se a sua escola usa notas com mais e menos, informe os pontos exatos da tabela dela, pois um A-minus em 3.7 e um A em 4.0 mudam a média de forma perceptível."
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora do Volume do Cubo",
+  "description": "Calcule o volume e a área de superfície de um cubo a partir do comprimento do seu lado.",
+  "keywords": [
+    "volume do cubo",
+    "volume de cubo",
+    "área de superfície do cubo",
+    "calcular volume cubo"
+  ],
+  "inputs": [
+    {
+      "id": "side",
+      "label": "Comprimento do lado"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume (unidades cúbicas)"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Área de superfície"
+    }
+  ],
+  "formulaText": "Volume = lado^3. Área de superfície = 6 x lado^2.",
+  "howItWorks": "Um cubo tem seis faces quadradas idênticas. O seu volume é o comprimento do lado multiplicado por si próprio três vezes.",
+  "content": {
+    "intro": [
+      "Um cubo é a forma tridimensional mais simples: seis faces quadradas idênticas, doze arestas iguais e oito cantos. Os dados, as caixas e os cubos de gelo são todos cubos, e o seu volume é a quantidade de espaço que contêm por dentro. Como cada aresta tem o mesmo comprimento, todo o cálculo precisa de apenas uma medida.",
+      "Esta calculadora encontra o volume e a área de superfície de um cubo a partir do comprimento do seu lado. Introduza o lado e ela devolve o volume em unidades cúbicas e a área de superfície em unidades quadradas, cada um com duas casas decimais. Caixas, divisões e recipientes de armazenamento são muitas vezes próximos de cubos, por isso este cálculo rápido ajuda na embalagem e no planeamento."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o comprimento do lado, o comprimento de qualquer aresta do cubo.",
+      "Passo 2: leia o volume, dado em unidades cúbicas.",
+      "Passo 3: leia a área de superfície por baixo, dada em unidades quadradas.",
+      "Passo 4: altere o comprimento do lado para ver como o volume cresce rapidamente quando o lado aumenta.",
+      "Passo 5: verifique o volume elevando o lado ao cubo novamente de cabeça para números pequenos: um lado de 4 tem de dar 64, um lado de 5 tem de dar 125, e duplicar o lado tem de multiplicar o volume por oito."
+    ],
+    "formula": [
+      "O volume é igual ao comprimento do lado ao cubo, escrito V = s^3. Isso significa multiplicar o lado por si próprio três vezes: comprimento vezes largura vezes altura, em que os três são iguais. Para um lado de 4, isso é 4 vezes 4 vezes 4, que é 64 unidades cúbicas.",
+      "A área de superfície é igual a 6 vezes o lado ao quadrado, escrito A = 6 s^2. Um cubo tem seis faces quadradas, cada uma com área s^2, por isso o total é seis vezes isso. Para um lado de 4, cada face tem 16 unidades quadradas e seis faces dão 96 unidades quadradas."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Lado 4",
+        "text": "Calcule o volume e a área de superfície de um cubo com lado 4. O volume é 4 ao cubo, que é 4 vezes 4 vezes 4, dando 64 unidades cúbicas. A área de superfície é 6 vezes 4 ao quadrado, que é 6 vezes 16, dando 96 unidades quadradas. Este é o exemplo predefinido da calculadora."
+      },
+      {
+        "title": "Exemplo 2 — Lado 3",
+        "text": "Calcule o volume e a área de superfície de um cubo com lado 3. O volume é 3 ao cubo, que é 3 vezes 3 vezes 3, dando 27 unidades cúbicas. A área de superfície é 6 vezes 3 ao quadrado, que é 6 vezes 9, dando 54 unidades quadradas. Um dado com lado 3 contém 27 unidades cúbicas."
+      },
+      {
+        "title": "Exemplo 3 — Lado 5",
+        "text": "Calcule o volume e a área de superfície de um cubo com lado 5. O volume é 5 ao cubo, que é 5 vezes 5 vezes 5, dando 125 unidades cúbicas. A área de superfície é 6 vezes 5 ao quadrado, que é 6 vezes 25, dando 150 unidades quadradas. Aumentar o lado de 4 para 5 quase duplicou o volume."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é a diferença entre um cubo e um quadrado?",
+        "answer": "Um quadrado é plano e bidimensional, com uma área, enquanto um cubo é sólido e tridimensional, com um volume e uma área de superfície. Um cubo é feito de seis quadrados e o seu volume é o lado ao cubo."
+      },
+      {
+        "question": "Como encontro o lado se souber o volume?",
+        "answer": "Tire a raiz cúbica do volume. Se um cubo tem um volume de 64 unidades cúbicas, o seu lado é a raiz cúbica de 64, que é 4, porque 4 vezes 4 vezes 4 é 64. A raiz cúbica desfaz a elevação ao cubo."
+      },
+      {
+        "question": "Porque é que duplicar o lado multiplica o volume por oito?",
+        "answer": "Porque o volume depende do lado ao cubo, e 2 ao cubo é 8. Cada uma das três dimensões duplica, por isso o volume cresce 2 vezes 2 vezes 2. A área de superfície, que depende do lado ao quadrado, cresce apenas quatro vezes."
+      },
+      {
+        "question": "Para que serve a área de superfície?",
+        "answer": "A área de superfície diz-lhe quanto material cobre o cubo, como papel de embrulho, tinta ou cartão. Para um cubo de lado 4, precisa de 96 unidades quadradas de material para cobrir as seis faces, antes de prever sobreposições."
+      }
+    ],
+    "tips": [
+      "Uma medida basta, visto que cada aresta de um cubo tem o mesmo comprimento. Mantenha o lado e as respostas em unidades correspondentes e lembre-se de que o volume é cúbico enquanto a área de superfície é quadrada. Quando comparar caixas, compare os volumes, e não os comprimentos dos lados: um lado de 5 contém quase o dobro do volume de um lado de 4."
+    ]
+  }
+}

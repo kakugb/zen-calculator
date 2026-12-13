@@ -1,0 +1,79 @@
+{
+  "title": "Calculadora de Ingestão de Hidratos de Carbono",
+  "description": "Descubra quantos gramas de hidratos de carbono deve comer por dia a partir das suas calorias e da percentagem de hidratos.",
+  "keywords": [
+    "ingestão de hidratos de carbono",
+    "hidratos diários",
+    "necessidades de hidratos",
+    "carboidratos por dia"
+  ],
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Calorias diárias"
+    },
+    {
+      "id": "percent",
+      "label": "Percentagem de hidratos"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "carbs",
+      "label": "Hidratos de carbono diários"
+    },
+    {
+      "id": "carbCalories",
+      "label": "Calorias dos hidratos"
+    }
+  ],
+  "formulaText": "Hidratos (g) = Calorias diárias x percentagem de hidratos / 4 (cada grama de hidrato de carbono tem 4 calorias).",
+  "howItWorks": "Os hidratos de carbono fornecem 4 calorias por grama. Se metade das suas calorias vier de hidratos, uma dieta de 2000 calorias significa cerca de 250 g de hidratos por dia.",
+  "content": {
+    "intro": [
+      "Os hidratos de carbono são o principal combustível do corpo — alimentam o seu cérebro, os seus músculos e a sua atividade diária. Mas quantos gramas precisa depende de quantas calorias come e de que parte delas deve vir dos hidratos. Esta calculadora transforma esses dois números numa meta diária em gramas com a qual pode realmente planear as refeições.",
+      "A orientação habitual é que 45 a 65 por cento das calorias devem vir dos hidratos de carbono, com o restante dividido entre proteína e gordura. Os atletas e as pessoas muito ativas tendem para o limite superior, enquanto as pessoas que querem perder peso ficam muitas vezes mais abaixo."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a sua meta de calorias diárias em quilocalorias — as suas calorias de manutenção ou a meta que está a comer.",
+      "Passo 2: introduza a parte dessas calorias que quer obter dos hidratos de carbono, em percentagem. O valor predefinido é 50 por cento.",
+      "Passo 3: leia a sua meta diária de hidratos de carbono em gramas por dia.",
+      "Passo 4: veja também as calorias dos hidratos, para poder ver como a repartição se encaixa com as suas metas de proteína e gordura."
+    ],
+    "formula": [
+      "O cálculo usa o facto de cada grama de hidrato de carbono fornecer 4 calorias. Primeiro, calculam-se as calorias dos hidratos: calorias diárias x percentagem de hidratos / 100. Depois, divide-se por 4 para obter os gramas. Assim, hidratos em gramas = calorias x percentagem / 100 / 4.",
+      "Por exemplo, numa dieta de 2,000 calorias com metade das calorias dos hidratos, as calorias dos hidratos são 1,000, e 1,000 dividido por 4 dá 250 gramas. Se aumentar a percentagem para 60 por cento, a mesma dieta dá 300 gramas."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — 2,000 calorias com 50% de hidratos",
+        "text": "Numa dieta de 2,000 calorias com 50% das calorias dos hidratos, as calorias dos hidratos são 2,000 x 50 / 100 = 1,000 kcal. Dividir por 4 calorias por grama dá 1,000 / 4 = 250 gramas de hidratos de carbono por dia."
+      },
+      {
+        "title": "Exemplo 2 — 2,500 calorias com 45% de hidratos",
+        "text": "Numa dieta de 2,500 calorias com 45% das calorias dos hidratos, as calorias dos hidratos são 2,500 x 45 / 100 = 1,125 kcal. Dividir por 4 dá 1,125 / 4 = 281.25, que arredonda para 281 gramas de hidratos de carbono por dia."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Que percentagem das calorias deve vir dos hidratos?",
+        "answer": "A maioria das orientações alimentares sugere 45 a 65 por cento das calorias dos hidratos de carbono. As pessoas ativas e os atletas precisam muitas vezes do limite superior, enquanto quem está a cortar calorias pode ficar mais abaixo. A repartição exata importa menos do que comer proteína suficiente e escolher sobretudo alimentos integrais e não processados."
+      },
+      {
+        "question": "Todos os hidratos de carbono são iguais?",
+        "answer": "Não. Os cereais integrais, a fruta, os legumes e as leguminosas trazem fibra, vitaminas e minerais juntamente com os seus hidratos, enquanto os refrigerantes açucarados, os doces e a farinha branca oferecem energia rápida com pouca nutrição. Duas dietas podem ter os mesmos gramas de hidratos mas efeitos de saúde muito diferentes."
+      },
+      {
+        "question": "Os hidratos fazem engordar?",
+        "answer": "Não por si só. O ganho de peso vem de comer mais calorias do que queima, seja qual for a fonte. Os hidratos são fáceis de comer em excesso porque estão em muitos alimentos saborosos, mas uma dieta controlada em calorias com muitos hidratos pode ainda levar à perda de peso."
+      },
+      {
+        "question": "Quantos hidratos precisam os atletas?",
+        "answer": "Os atletas de resistência precisam muitas vezes de 5 a 10 gramas de hidratos de carbono por quilograma de peso corporal por dia, e por vezes mais durante treinos pesados. Para um corredor de 70 kg, isso é 350 a 700 gramas por dia — muito acima das necessidades da população em geral, porque o seu gasto de energia é muito maior."
+      }
+    ],
+    "tips": [
+      "Construa a sua meta de hidratos em torno de alimentos integrais — aveia, arroz, batatas, pão, fruta e feijão — em vez de snacks açucarados. Se treinar intensamente, coma a maior parte dos seus hidratos à volta dos treinos, quando os seus músculos estão mais prontos para os usar."
+    ]
+  }
+}

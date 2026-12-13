@@ -1,0 +1,87 @@
+{
+ "title": "Calculadora de Hipoteca",
+ "description": "Estime o pagamento mensal da sua hipoteca, os juros totais e o custo total de um empréstimo imobiliário.",
+ "keywords": [
+  "hipoteca",
+  "empréstimo imobiliário",
+  "pagamento mensal de hipoteca",
+  "financiamento de casa"
+ ],
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Preço do imóvel / valor do empréstimo"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "years",
+   "label": "Prazo do empréstimo"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "monthlyPayment",
+   "label": "Prestação mensal"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Juros totais"
+  },
+  {
+   "id": "totalCost",
+   "label": "Custo total"
+  }
+ ],
+ "formulaText": "M = P x r x (1+r)^n / ((1+r)^n - 1), sendo r a taxa mensal e n o número de pagamentos.",
+ "howItWorks": "O pagamento mensal da sua hipoteca cobre juros mais principal. Esta estimativa exclui impostos, seguro e taxas — a cotação do seu credor vai somar esses valores.",
+ "content": {
+  "intro": [
+   "Uma hipoteca geralmente é o maior empréstimo que a maioria das pessoas toma, e o pagamento mensal é o número que molda o orçamento da casa por décadas. Antes de fazer uma oferta por um imóvel, você precisa saber qual será esse pagamento com a taxa de juros e o prazo que o seu credor oferece.",
+   "Esta calculadora estima o pagamento mensal da sua hipoteca a partir do valor do empréstimo, da taxa de juros anual e do prazo do empréstimo em anos. Ela também mostra os juros totais que você vai pagar e o custo total do empréstimo, para que você veja quanto uma casa realmente custa além do preço de etiqueta."
+  ],
+  "howToUse": [
+   "Passo 1: informe o preço do imóvel ou o valor do empréstimo, por exemplo $300,000.",
+   "Passo 2: informe a taxa de juros anual oferecida pelo credor, como 6.5%.",
+   "Passo 3: informe o prazo do empréstimo em anos, geralmente 30 anos ou 15 anos.",
+   "Passo 4: veja o seu pagamento mensal, os juros totais e o custo total, e compare-os com o seu orçamento mensal."
+  ],
+  "formula": [
+   "A fórmula do pagamento da hipoteca é M = P x r x (1+r) elevado a n, dividido por (1+r) elevado a n menos 1. Aqui, P é o valor do empréstimo, r é a taxa de juros mensal, que é a taxa anual dividida por 12 e por 100, e n é o número total de pagamentos mensais.",
+   "Cada pagamento mensal cobre os juros sobre o saldo restante mais uma parte do principal. Os primeiros pagamentos são principalmente juros, enquanto os últimos pagam principalmente o principal. Um prazo mais curto aumenta o pagamento mensal, mas reduz drasticamente os juros totais."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma hipoteca de $300,000 a 6.5% por 30 anos",
+    "text": "Você toma $300,000 emprestados a 6.5% de juros ao ano por 30 anos. A taxa mensal é 0.5417% e há 360 pagamentos. A fórmula dá um pagamento mensal de $1,896.20. Ao longo de 30 anos, você paga $682,632.00 no total, dos quais $382,632.00 são juros, mais do que o preço do próprio imóvel."
+   },
+   {
+    "title": "Exemplo 2 — Uma hipoteca de $200,000 a 5% por 20 anos",
+    "text": "Você toma $200,000 emprestados a 5% de juros ao ano por 20 anos, o que significa 240 pagamentos mensais. O pagamento mensal é $1,319.91 e os juros totais são $116,778.40. O prazo mais curto e a taxa mais baixa mantêm o custo total bem abaixo do exemplo de 30 anos, mesmo que o pagamento mensal seja apenas cerca de $576 menor."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O pagamento mensal inclui impostos e seguro?",
+    "answer": "Não. Esta calculadora cobre apenas principal e juros. A maioria dos credores também cobra imposto sobre a propriedade, seguro residencial e, às vezes, seguro de hipoteca, o que pode somar várias centenas de dólares ao pagamento mensal real. Esses extras são cobrados pelo credor e pagos em seu nome."
+   },
+   {
+    "question": "Uma hipoteca de 15 anos é melhor do que uma de 30 anos?",
+    "answer": "Uma hipoteca de 15 anos tem um pagamento mensal maior, mas juros totais muito menores e geralmente uma taxa menor. Uma hipoteca de 30 anos é mais leve no orçamento mensal, mas custa muito mais no total. Escolha com base no que a sua renda pode suportar com segurança."
+   },
+   {
+    "question": "Quanto importa uma mudança de 1% na taxa?",
+    "answer": "Muito. Em um empréstimo de $300,000 por 30 anos, cada 1% de taxa soma cerca de $190 ao pagamento mensal e dezenas de milhares aos juros totais. Pesquisar uma taxa menor é uma das melhores formas de economizar."
+   },
+   {
+    "question": "O que é uma entrada e como ela afeta a hipoteca?",
+    "answer": "Uma entrada é o dinheiro que você paga à vista, de modo que a hipoteca cobre apenas o restante do preço. Uma entrada maior significa um empréstimo menor, um pagamento mensal menor e menos juros no total. Ela também significa um pagamento mensal menor e menos juros ao longo da vida do empréstimo."
+   }
+  ],
+  "tips": [
+   "Obtenha uma pré-aprovação antes de procurar uma casa, para conhecer o seu orçamento real, e mantenha o pagamento da hipoteca, os impostos e o seguro abaixo de cerca de 28% da sua renda mensal bruta. Até um pagamento extra por ano pode cortar anos de um empréstimo de 30 anos. Uma taxa fixa trava o seu pagamento, enquanto uma taxa variável pode subir ou cair com o tempo."
+  ]
+ }
+}

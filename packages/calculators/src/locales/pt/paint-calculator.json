@@ -1,0 +1,91 @@
+{
+ "title": "Calculadora de Tinta",
+ "description": "Descubra quantos galões de tinta você precisa para uma parede ou cômodo, incluindo o número de demãos.",
+ "keywords": [
+  "tinta",
+  "tinta necessária",
+  "galões de tinta",
+  "tinta para parede"
+ ],
+ "inputs": [
+  {
+   "id": "area",
+   "label": "Área a pintar"
+  },
+  {
+   "id": "coats",
+   "label": "Número de demãos"
+  },
+  {
+   "id": "coverage",
+   "label": "Cobertura por galão"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gallons",
+   "label": "Tinta necessária"
+  },
+  {
+   "id": "gallonsRounded",
+   "label": "Comprar (arredondado para cima)"
+  },
+  {
+   "id": "liters",
+   "label": "Tinta necessária (litros)"
+  }
+ ],
+ "formulaText": "Galões = área x demãos / cobertura por galão.",
+ "howItWorks": "Um galão cobre normalmente cerca de 350 pés quadrados. Multiplique a sua área pelo número de demãos, divida pela cobertura e arredonde para cima — a tinta é vendida em galões inteiros.",
+ "content": {
+  "intro": [
+   "A tinta é vendida em galões, mas as paredes são medidas em pés quadrados, portanto calcular quanto comprar nem sempre é óbvio. Compre pouco demais e você fica sem tinta no meio da segunda demão; compre demais e sobra uma tinta cara que seca na lata. Uma calculadora de tinta resolve essa diferença transformando a área da parede, o número de demãos e a cobertura da tinta em um número claro de galões.",
+   "Esta calculadora serve para paredes, tetos, cômodos e até superfícies externas. Informe a área total a pintar, quantas demãos você planeja e a cobertura impressa na lata, e ela mostra os galões necessários, os galões inteiros a comprar e a mesma quantidade em litros."
+  ],
+  "howToUse": [
+   "Passo 1: meça a altura e a largura de cada parede, multiplique-as e some os resultados para obter a área total em pés quadrados. Subtraia janelas e portas grandes se quiser uma estimativa mais precisa.",
+   "Passo 2: informe a área total e escolha o número de demãos. Duas demãos é o padrão para um bom acabamento, especialmente sobre uma cor mais escura.",
+   "Passo 3: informe a cobertura por galão indicada na lata de tinta, geralmente cerca de 350 pés quadrados por galão.",
+   "Passo 4: veja os galões necessários e compre os galões inteiros arredondados para cima, pois a tinta é vendida em latas cheias."
+  ],
+  "formula": [
+   "A fórmula é simples: Galões = área x demãos / cobertura por galão. A área é multiplicada pelo número de demãos porque cada demão cobre a mesma parede novamente, e depois dividida pela cobertura, que é quantos pés quadrados um galão cobre. Com 400 pés quadrados, duas demãos e 350 pés quadrados por galão, isso é 400 x 2 / 350 = 2.29 galões.",
+   "Como a tinta é vendida em galões inteiros, o resultado é arredondado para cima: 2.29 galões significa comprar 3 galões. Para converter para litros, multiplique os galões por 3.78541, pois um galão americano equivale a 3.78541 litros. Assim, 2.29 galões são cerca de 8.65 litros."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um cômodo de 400 pés quadrados, duas demãos",
+    "text": "Um cômodo com 400 pés quadrados de área de parede precisa de duas demãos de tinta que cobre 350 pés quadrados por galão. A tinta necessária é 400 x 2 / 350 = 2.29 galões, que é 2.29 x 3.78541 = 8.65 litros. Arredondando para cima, você deve comprar 3 galões."
+   },
+   {
+    "title": "Exemplo 2 — Uma área de 600 pés quadrados, duas demãos, cobertura menor",
+    "text": "Um trabalho maior cobre 600 pés quadrados com duas demãos, usando uma tinta que cobre apenas 300 pés quadrados por galão. O cálculo é 600 x 2 / 300 = 4 galões exatamente, ou 4 x 3.78541 = 15.14 litros. Como o resultado já é um número inteiro, você compra exatamente 4 galões."
+   },
+   {
+    "title": "Exemplo 3 — Uma pequena parede de destaque de 150 pés quadrados, uma demão",
+    "text": "Uma parede de destaque de 150 pés quadrados precisa de apenas uma demão a 350 pés quadrados por galão. Isso é 150 x 1 / 350 = 0.43 galões, ou 0.43 x 3.78541 = 1.62 litros. Como a tinta é vendida em galões inteiros, você compra 1 galão e guarda o restante para retoques."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Quantos pés quadrados cobre um galão de tinta?",
+    "answer": "A maioria das tintas de interior cobre cerca de 350 pés quadrados por galão em uma demão. Confira a lata, porque a cobertura varia por marca, textura da superfície e cor, de cerca de 250 a 400 pés quadrados."
+   },
+   {
+    "question": "Preciso mesmo de duas demãos?",
+    "answer": "Geralmente sim. A primeira demão sela e colore a superfície, enquanto a segunda demão dá um acabamento uniforme e toda a profundidade da cor. Uma demão costuma ser suficiente apenas ao repintar com a mesma cor."
+   },
+   {
+    "question": "Devo subtrair janelas e portas da área?",
+    "answer": "Você pode, e isso dá uma estimativa mais precisa. Muitos pintores pulam essa etapa porque a tinta que sobra é útil para retoques, e as molduras das janelas muitas vezes também precisam de pintura."
+   },
+   {
+    "question": "A calculadora funciona para tetos?",
+    "answer": "Sim. Meça a área do teto como comprimento vezes largura e informe da mesma forma. Os tetos geralmente precisam das mesmas duas demãos, embora uma tinta fosca para teto possa cobrir um pouco menos por galão."
+   }
+  ],
+  "tips": [
+   "Compre sempre a tinta do mesmo lote para um cômodo, porque latas de lotes diferentes podem variar um pouco no tom. Guarde uma pequena quantidade de tinta que sobrou em um pote fechado para retoques e mexa bem cada lata antes de usar, pois o pigmento se deposita no fundo."
+  ]
+ }
+}

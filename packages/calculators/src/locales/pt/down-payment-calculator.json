@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora de Entrada Inicial",
+  "description": "Calcule a entrada inicial e o montante do empréstimo para a compra de uma casa ou de um carro.",
+  "keywords": [
+    "entrada inicial",
+    "entrada para casa",
+    "entrada para carro",
+    "calcular entrada inicial"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Preço de compra"
+    },
+    {
+      "id": "percent",
+      "label": "Entrada inicial"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "downPayment",
+      "label": "Entrada inicial"
+    },
+    {
+      "id": "loanAmount",
+      "label": "Montante do empréstimo"
+    }
+  ],
+  "formulaText": "Entrada inicial = Preço x entrada inicial %. Montante do empréstimo = Preço − Entrada inicial.",
+  "howItWorks": "A entrada inicial é a parte que paga à cabeça; o resto é emprestado. Uma entrada inicial maior significa um empréstimo menor e menos juros no total.",
+  "content": {
+    "intro": [
+      "Uma entrada inicial é o dinheiro que paga à cabeça quando compra uma casa ou um carro, e o resto do preço é coberto por um empréstimo. O tamanho da entrada inicial molda tudo o que se segue: uma maior significa um empréstimo menor, pagamentos mensais mais baixos e menos juros ao longo da vida do empréstimo.",
+      "Esta calculadora calcula a entrada inicial a partir do preço de compra e da percentagem que planeia pagar, e mostra o montante do empréstimo de que vai precisar. Use-a quando estiver a poupar para uma casa, a comparar carros ou a calcular de quanto precisa antes de poder comprar."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o preço de compra, por exemplo $400,000 para uma casa.",
+      "Passo 2: introduza a entrada inicial como uma percentagem do preço, por exemplo 20%.",
+      "Passo 3: leia a entrada inicial em dólares e o montante restante do empréstimo, que é o tamanho da hipoteca ou do empréstimo para o carro.",
+      "Passo 4: experimente uma percentagem diferente para ver como o montante do empréstimo muda.",
+      "Passo 5: compare o montante do empréstimo com o seu orçamento mensal para garantir que as prestações são acessíveis."
+    ],
+    "formula": [
+      "A entrada inicial é o preço de compra multiplicado pela percentagem de entrada inicial e dividido por 100. Uma entrada inicial de 20% numa casa de $400,000 é $400,000 vezes 20 dividido por 100, que é $80,000. O montante do empréstimo é o preço menos a entrada inicial, por isso $400,000 menos $80,000 é $320,000.",
+      "Uma entrada inicial de 20% é uma meta comum para uma casa, porque muitos credores dispensam o seguro hipotecário privado a esse nível. Para um carro, 10 a 20% é típico, e uma entrada inicial maior protege-o de dever mais do que o carro vale."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Uma casa de $400,000 com uma entrada inicial de 20%",
+        "text": "Compra uma casa por $400,000 e paga 20% à cabeça. A entrada inicial é $400,000 vezes 20 dividido por 100, que é $80,000. O montante do empréstimo é $400,000 menos $80,000, que é $320,000. Com 20% de entrada, a maioria dos credores não cobrará seguro hipotecário privado, o que poupa dinheiro todos os meses."
+      },
+      {
+        "title": "Exemplo 2 — Um carro de $30,000 com uma entrada inicial de 15%",
+        "text": "Compra um carro por $30,000 e paga 15% à cabeça. A entrada inicial é $30,000 vezes 15 dividido por 100, que é $4,500. O montante do empréstimo é $30,000 menos $4,500, que é $25,500. Quanto maior a entrada inicial, menor o pagamento mensal do carro e menos juros paga."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "De quanta entrada inicial preciso para uma casa?",
+        "answer": "Depende do tipo de empréstimo. Os empréstimos convencionais permitem muitas vezes 3 a 5% de entrada, mas 20% evitam o seguro hipotecário privado. Alguns empréstimos apoiados pelo governo permitem apenas 0 a 3.5% de entrada para compradores elegíveis. Pergunte ao seu credor a que tipos de empréstimo se qualifica antes de começar a procurar casa."
+      },
+      {
+        "question": "O que é o seguro hipotecário privado?",
+        "answer": "O seguro hipotecário privado, ou PMI, é um encargo mensal extra que os credores somam quando a entrada inicial é inferior a 20%. Protege o credor, e não a si, e custa normalmente 0.3 a 1.5% do montante do empréstimo por ano. Quando atinge 20% de capital próprio, pode normalmente pedir ao credor que o remova."
+      },
+      {
+        "question": "Posso usar dinheiro de oferta para a entrada inicial?",
+        "answer": "Muitas vezes sim, sobretudo da família, mas o credor pedirá normalmente uma carta de oferta a declarar que o dinheiro não precisa de ser devolvido. As regras variam consoante o tipo de empréstimo, por isso confirme com o seu credor antes de contar com isso. Guarde um registo escrito, porque o credor vai querer ver de onde veio o dinheiro."
+      },
+      {
+        "question": "Uma entrada inicial maior é sempre melhor?",
+        "answer": "Normalmente, mas nem sempre. Uma entrada inicial maior reduz o empréstimo e os juros, mas também prende dinheiro de que pode precisar para custos de mudança, reparações ou um fundo de emergência. Guarde uma reserva de dinheiro depois de comprar. Um fundo de emergência vale mais do que um empréstimo ligeiramente menor no primeiro ano."
+      }
+    ],
+    "tips": [
+      "Poupe a sua entrada inicial numa conta de poupança separada com juros altos para não ser tentado a gastá-la, e verifique se se qualifica para um programa de primeiro comprador ou um subsídio de apoio à entrada inicial na sua área. Quanto mais poupar antes de comprar, menos pede emprestado e menos juros paga no total."
+    ]
+  }
+}

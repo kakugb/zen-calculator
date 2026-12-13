@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de Potência",
+ "description": "Calcule a potência a partir do trabalho realizado e do tempo gasto.",
+ "keywords": [
+  "calculadora de potência",
+  "watts",
+  "trabalho e tempo"
+ ],
+ "inputs": [
+  {
+   "id": "work",
+   "label": "Trabalho"
+  },
+  {
+   "id": "time",
+   "label": "Tempo"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "power",
+   "label": "Potência"
+  }
+ ],
+ "formulaText": "Potência = Trabalho / Tempo.",
+ "howItWorks": "A potência é a rapidez com que o trabalho é feito. Fazer 100 joules de trabalho em 5 segundos exige 20 watts; fazê-lo em 1 segundo exige 100 watts.",
+ "content": {
+  "intro": [
+   "A potência é a rapidez com que o trabalho é feito, e esta calculadora de potência a encontra dividindo o trabalho realizado pelo tempo gasto. Duas pessoas podem fazer o mesmo trabalho, mas aquela que termina mais rápido entrega mais potência.",
+   "A potência é medida em watts, a unidade que você vê em cada lâmpada e eletrodoméstico. Ela importa para escolher motores, entender contas de eletricidade e comparar atletas: um velocista e um maratonista podem fazer um trabalho total semelhante, mas a potência do velocista é muito maior. Ela também explica por que duas máquinas que fazem o mesmo trabalho podem ter potências nominais muito diferentes quando uma termina muito antes."
+  ],
+  "howToUse": [
+   "Passo 1: informe o trabalho realizado em joules.",
+   "Passo 2: informe o tempo gasto em segundos.",
+   "Passo 3: veja a potência em watts. Fazer o mesmo trabalho na metade do tempo dobra a potência.",
+   "Passo 4: para comparar com eletrodomésticos, lembre-se de que 1,000 watts é um quilowatt, a unidade das contas de eletricidade."
+  ],
+  "formula": [
+   "A potência é igual ao trabalho dividido pelo tempo: P = W / t. Fazer 100 joules de trabalho em 5 segundos leva 100 dividido por 5, que é 20 watts. Fazer os mesmos 100 joules em 1 segundo leva 100 watts, cinco vezes mais potência.",
+   "Um watt é um joule por segundo. Essa definição simples liga as três grandezas: se você conhece duas quaisquer entre potência, trabalho e tempo, pode encontrar a terceira. A calculadora cuida da divisão, portanto você só precisa do trabalho e do tempo. A mesma relação funciona ao contrário: multiplique a potência pelo tempo para encontrar o trabalho total realizado."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — 100 J de trabalho em 5 segundos",
+    "text": "Fazer 100 joules de trabalho em 5 segundos leva 100 dividido por 5, que é 20 watts de potência. Este é o exemplo padrão da calculadora. Uma pequena lâmpada de LED usa cerca dessa potência, portanto o esforço é modesto. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 2 — 500 J de trabalho em 10 segundos",
+    "text": "Fazer 500 joules de trabalho em 10 segundos leva 500 dividido por 10, que é 50 watts. Os mesmos 500 joules feitos em 5 segundos exigiriam 100 watts, mostrando que a rapidez, e não apenas o trabalho total, decide a potência. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   },
+   {
+    "title": "Exemplo 3 — 1,000 J de trabalho em 4 segundos",
+    "text": "Fazer 1,000 joules de trabalho em 4 segundos leva 1,000 dividido por 4, que é 250 watts. Isso é cerca da potência de um ciclista forte em um sprint, e aproximadamente um quarto de quilowatt. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre potência e energia?",
+    "answer": "A energia é a quantidade total de trabalho realizado, medida em joules. A potência é a rapidez com que essa energia é usada, medida em watts. Uma lâmpada de 100 watts ligada por uma hora usa muito mais energia do que uma chaleira de 1,000 watts ligada por um minuto."
+   },
+   {
+    "question": "O que é um watt?",
+    "answer": "Um watt é um joule por segundo. Uma lâmpada de 60 watts usa 60 joules a cada segundo em que está ligada. Mil watts são um quilowatt, e a eletricidade geralmente é cobrada em quilowatts-hora, que é a potência multiplicada pelo tempo."
+   },
+   {
+    "question": "A potência pode ser zero?",
+    "answer": "Sim, quando nenhum trabalho é feito ou o tempo é infinitamente longo. Segurar um peso parado não realiza trabalho, portanto a potência é zero. A potência só aparece quando o trabalho está realmente sendo feito ao longo do tempo. Se o trabalho for zero, o numerador é zero, portanto a potência é zero, não importa quanto tempo passe."
+   },
+   {
+    "question": "Como os atletas usam a potência?",
+    "answer": "Ciclistas e remadores medem a potência em watts para acompanhar o treino, porque ela mostra o esforço diretamente. Um ciclista mantendo 250 watts está trabalhando muito mais do que um mantendo 150 watts, seja qual for a velocidade dele em uma estrada específica."
+   }
+  ],
+  "tips": [
+   "Ao comprar eletrodomésticos, os watts indicam o custo de funcionamento: um aquecedor de 2,000 watts usa o dobro de eletricidade por hora do que um de 1,000 watts. Para o exercício, a potência é uma medida mais justa do que a velocidade sozinha, porque leva em conta colinas, vento e peso corporal, que a velocidade ignora. Para um treino, divida o trabalho que você fez pelos segundos que levou para obter a sua potência média em watts, uma forma justa de comparar sessões."
+  ]
+ }
+}

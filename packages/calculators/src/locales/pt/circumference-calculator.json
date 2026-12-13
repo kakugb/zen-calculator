@@ -1,0 +1,84 @@
+{
+  "title": "Calculadora de Circunferência",
+  "description": "Encontre a circunferência, a área e o diâmetro de um círculo a partir do seu raio.",
+  "keywords": [
+    "circunferência",
+    "perímetro do círculo",
+    "pi d",
+    "calcular circunferência"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Raio"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "circumference",
+      "label": "Circunferência"
+    },
+    {
+      "id": "area",
+      "label": "Área"
+    },
+    {
+      "id": "diameter",
+      "label": "Diâmetro"
+    }
+  ],
+  "formulaText": "Circunferência = 2 x pi x r",
+  "howItWorks": "A circunferência é a distância à volta de um círculo. É igual a duas vezes pi vezes o raio — ou pi vezes o diâmetro.",
+  "content": {
+    "intro": [
+      "A circunferência é a distância à volta de um círculo, o comprimento que percorreria se seguisse a sua borda. É o equivalente circular de um perímetro e aparece sempre que precisa de uma correia, de uma vedação à volta de uma piscina redonda ou da distância que uma roda percorre numa volta.",
+      "Esta calculadora encontra a circunferência a partir do raio e também indica a área e o diâmetro. Introduza o raio e os três valores aparecem de uma só vez, cada um com duas casas decimais, por isso uma entrada responde às três perguntas mais comuns sobre círculos. Desde medir um tronco de árvore com uma fita até dimensionar uma correia para uma máquina, a circunferência é o número de que realmente precisa."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o raio, a distância do centro do círculo até à sua borda.",
+      "Passo 2: leia a circunferência, a distância à volta do círculo.",
+      "Passo 3: leia a área e o diâmetro apresentados por baixo.",
+      "Passo 4: se só souber o diâmetro, divida-o ao meio para obter o raio antes de o introduzir.",
+      "Passo 5: verifique a circunferência: deve ser um pouco mais de seis vezes o raio, visto que 2 vezes pi é cerca de 6.28, e tem de ser mais curta do que o perímetro do quadrado desenhado à volta do círculo."
+    ],
+    "formula": [
+      "A circunferência é igual a 2 vezes pi vezes o raio, escrito C = 2 pi r. Pi é cerca de 3.14159. Para um raio de 5, isso é 2 vezes 3.14159 vezes 5, que é 31.42. O mesmo resultado obtém-se com pi vezes o diâmetro, visto que o diâmetro é o dobro do raio.",
+      "A área usa o mesmo raio: pi vezes o raio ao quadrado. Para um raio de 5, isso é pi vezes 25, que é 78.54 unidades quadradas. O diâmetro é simplesmente o dobro do raio, por isso para um raio de 5 é 10."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Raio 5",
+        "text": "Calcule a circunferência de um círculo com raio 5. Multiplique 2 por pi e por 5, o que dá 31.42. A circunferência é 31.42 unidades, a área é pi vezes 25, que é 78.54 unidades quadradas, e o diâmetro é 10. Este é o exemplo predefinido da calculadora."
+      },
+      {
+        "title": "Exemplo 2 — Raio 7",
+        "text": "Calcule a circunferência de um círculo com raio 7. Multiplique 2 por pi e por 7, o que dá 43.98. A circunferência é 43.98 unidades, a área é pi vezes 49, que é 153.94 unidades quadradas, e o diâmetro é 14. Uma roda deste tamanho percorre 43.98 unidades por volta."
+      },
+      {
+        "title": "Exemplo 3 — Raio 2",
+        "text": "Calcule a circunferência de um círculo com raio 2. Multiplique 2 por pi e por 2, o que dá 12.57. A circunferência é 12.57 unidades, a área é pi vezes 4, que também é 12.57 unidades quadradas, e o diâmetro é 4. O raio 2 é o único tamanho em que os dois números coincidem."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é a diferença entre circunferência e perímetro?",
+        "answer": "São a mesma ideia: a distância à volta de uma forma. Perímetro é a palavra geral, usada para polígonos, enquanto circunferência é o nome especial da distância à volta de um círculo. Ambas são medidas em unidades de comprimento comuns."
+      },
+      {
+        "question": "Que distância percorre uma roda numa volta?",
+        "answer": "Exatamente uma circunferência. Uma roda com raio 5 percorre 31.42 unidades por volta, por isso ao fim de 10 voltas cobriu 314.2 unidades. É assim que os conta-quilómetros convertem as rotações das rodas em distância percorrida."
+      },
+      {
+        "question": "Posso usar o diâmetro em vez do raio?",
+        "answer": "Sim. A circunferência é igual a pi vezes o diâmetro, que é a mesma fórmula, visto que o diâmetro é o dobro do raio. Se o diâmetro for 10, a circunferência é pi vezes 10, que é 31.42. Dividir o diâmetro ao meio primeiro também funciona se preferir usar o raio."
+      },
+      {
+        "question": "Porque é que pi aparece na fórmula?",
+        "answer": "Pi é definido como a razão entre a circunferência de um círculo e o seu diâmetro, por isso está embutido em todos os círculos. Essa razão é a mesma, cerca de 3.14159, para todos os círculos, grandes ou pequenos, e é isso que faz a fórmula funcionar."
+      }
+    ],
+    "tips": [
+      "Lembre-se de que a circunferência cresce em passo com o raio, enquanto a área cresce com o seu quadrado: duplicar o raio duplica a circunferência, mas quadruplica a área. Para vedações ou rebordos, some um pouco extra à circunferência para juntas e desperdício. Mantenha sempre o raio e a circunferência nas mesmas unidades."
+    ]
+  }
+}

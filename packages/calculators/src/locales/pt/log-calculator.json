@@ -1,0 +1,79 @@
+{
+ "title": "Calculadora de Log (Logaritmo)",
+ "description": "Calcule o logaritmo de um número com qualquer base — base 10, logaritmo natural ou uma base da sua escolha.",
+ "keywords": [
+  "log",
+  "logaritmo",
+  "ln",
+  "logaritmo natural"
+ ],
+ "inputs": [
+  {
+   "id": "number",
+   "label": "Número"
+  },
+  {
+   "id": "base",
+   "label": "Base (b)"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "result",
+   "label": "Logaritmo"
+  }
+ ],
+ "formulaText": "log_b(x) = ln(x) / ln(b), usando logaritmos naturais.",
+ "howItWorks": "Um logaritmo responde à pergunta: a que potência a base deve ser elevada para obter este número? log10(100) = 2 porque 10^2 = 100.",
+ "content": {
+  "intro": [
+   "Um logaritmo responde a uma pergunta simples: a que potência uma base deve ser elevada para obter este número? O logaritmo de 100 com base 10 é 2, porque 10 elevado a 2 é 100. Os logaritmos transformam multiplicação em adição, e é por isso que eles estão por trás da escala Richter, dos decibéis, do pH e do crescimento composto.",
+   "Esta calculadora encontra o logaritmo de qualquer número positivo com qualquer base. Use a base 10 para logaritmos comuns, a base e para logaritmos naturais ou a base 2 para computação, e ela retorna a resposta com quatro casas decimais. Como os logaritmos comprimem intervalos enormes em números pequenos, eles são a linguagem natural das escalas que abrangem muitas ordens de grandeza."
+  ],
+  "howToUse": [
+   "Passo 1: informe o número do qual você quer o logaritmo, por exemplo 100.",
+   "Passo 2: informe a base, como 10 para um logaritmo comum ou 2 para um logaritmo binário.",
+   "Passo 3: veja o resultado, mostrado com quatro casas decimais.",
+   "Passo 4: confira elevando a base a essa potência: a resposta deve devolver o seu número original."
+  ],
+  "formula": [
+   "O logaritmo é definido invertendo uma potência. Se a base b elevada à potência y é igual a x, então o logaritmo de x com base b é y. A calculadora usa a regra de mudança de base: o logaritmo de x na base b é igual ao logaritmo natural de x dividido pelo logaritmo natural de b. Isso permite calcular qualquer base a partir de logaritmos naturais.",
+   "Para a base 10, a resposta é fácil de estimar: o logaritmo de 1000 na base 10 é 3, porque 10 ao cubo é 1000, e o logaritmo de 10 na base 10 é 1. O logaritmo natural, escrito ln, usa a base e, cerca de 2.71828, e o logaritmo natural de 10 é cerca de 2.3026."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Logaritmo de 100 na base 10",
+    "text": "Encontre o logaritmo de 100 na base 10. Precisamos da potência que transforma 10 em 100. Como 10 ao quadrado é 10 vezes 10, que é 100, a potência é 2. Portanto, o logaritmo de 100 na base 10 é 2. Este é o exemplo padrão da calculadora. Voltar da resposta aos números iniciais devolve os números de partida."
+   },
+   {
+    "title": "Exemplo 2 — Logaritmo de 32 na base 2",
+    "text": "Encontre o logaritmo de 32 na base 2. Precisamos da potência que transforma 2 em 32. Multiplicar 2 por si mesmo cinco vezes dá 2, 4, 8, 16 e 32, portanto a potência é 5. Assim, o logaritmo de 32 na base 2 é 5, um resultado usado constantemente na computação. A calculadora dá o mesmo resultado em um único passo."
+   },
+   {
+    "title": "Exemplo 3 — Logaritmo natural de 10",
+    "text": "Encontre o logaritmo natural de 10, que é o logaritmo de 10 na base e. Usando a regra de mudança de base, o ln de 10 dividido pelo ln de e é cerca de 2.3026 dividido por 1, que é 2.3026. Conferindo, e elevado a 2.3026 é cerca de 10. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre log e ln?",
+    "answer": "Log geralmente significa base 10, enquanto ln significa o logaritmo natural com base e, cerca de 2.71828. Eles diferem apenas por um fator constante: o ln de x é igual ao logaritmo de x na base 10 vezes cerca de 2.3026. Esta calculadora lida com ambos através da base que você escolher."
+   },
+   {
+    "question": "Posso calcular o logaritmo de zero ou de um número negativo?",
+    "answer": "Não, pelo menos não com números reais. Os logaritmos só são definidos para números positivos, porque nenhuma potência real de uma base positiva pode dar zero ou um resultado negativo. A calculadora exige um número maior que zero. A base em si é sempre positiva, portanto nenhuma potência dela pode chegar a zero."
+   },
+   {
+    "question": "Qual é o logaritmo de 1000 na base 10?",
+    "answer": "É 3, porque 10 elevado a 3 é 1000. Em geral, o logaritmo na base 10 conta os zeros: o logaritmo de 10 na base 10 é 1, de 100 é 2, de 1000 é 3 e de um milhão é 6."
+   },
+   {
+    "question": "Por que os logaritmos são usados para terremotos e som?",
+    "answer": "Porque essas grandezas abrangem um intervalo enorme, e um logaritmo as comprime em números manejáveis. Cada passo inteiro na escala Richter significa cerca de 32 vezes mais energia, e cada 10 decibéis significa dez vezes mais intensidade sonora, o que vale a pena lembrar."
+   }
+  ],
+  "tips": [
+   "Para conferir um logaritmo, eleve a base à resposta e confirme que você obtém o número original de volta. Lembre-se de que o logaritmo de 1 é sempre 0, qualquer que seja a base, porque qualquer número elevado a 0 é 1. Quando estiver em dúvida, use a base 10 para escalas do dia a dia e a base e para crescimento, cálculo e ciência."
+  ]
+ }
+}

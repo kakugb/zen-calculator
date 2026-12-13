@@ -1,0 +1,128 @@
+{
+  "title": "Calculadora de Necessidades Calóricas",
+  "description": "Estime as suas necessidades calóricas diárias totais (GET) a partir da sua TMB e do nível de atividade — para manter, perder ou ganhar peso.",
+  "keywords": [
+    "necessidades calóricas",
+    "get",
+    "calorias diárias",
+    "calorias de manutenção",
+    "calcular calorias diárias"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Sexo",
+      "options": [
+        {
+          "value": "male",
+          "label": "Masculino"
+        },
+        {
+          "value": "female",
+          "label": "Feminino"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Peso"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    },
+    {
+      "id": "age",
+      "label": "Idade"
+    },
+    {
+      "id": "activity",
+      "label": "Nível de atividade",
+      "options": [
+        {
+          "value": 1.2,
+          "label": "Sedentário (pouco ou nenhum exercício)"
+        },
+        {
+          "value": 1.375,
+          "label": "Pouco ativo (1–3 dias/semana)"
+        },
+        {
+          "value": 1.55,
+          "label": "Moderadamente ativo (3–5 dias/semana)"
+        },
+        {
+          "value": 1.725,
+          "label": "Muito ativo (6–7 dias/semana)"
+        },
+        {
+          "value": 1.9,
+          "label": "Extremamente ativo (trabalho físico + treino)"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "tdee",
+      "label": "Calorias diárias para manter o peso"
+    },
+    {
+      "id": "loseWeight",
+      "label": "Para perder ~0.5 kg/semana"
+    },
+    {
+      "id": "gainWeight",
+      "label": "Para ganhar ~0.5 kg/semana"
+    }
+  ],
+  "formulaText": "GET = TMB (Mifflin-St Jeor) x fator de atividade.",
+  "howItWorks": "Primeiro calcula-se a sua TMB e depois multiplica-se por um fator de atividade. Comer cerca de 500 calorias a menos por dia leva normalmente a cerca de 0.5 kg de perda de peso por semana.",
+  "content": {
+    "intro": [
+      "As suas necessidades calóricas diárias totais — muitas vezes chamadas GET, de gasto energético total — são o número de calorias que queima num dia típico, incluindo tudo, desde respirar e digerir comida até andar, trabalhar e fazer exercício. Comer essa quantidade mantém o seu peso mais ou menos estável; comer menos faz perder peso; comer mais faz ganhar.",
+      "Esta calculadora primeiro calcula a sua taxa metabólica basal com a equação de Mifflin-St Jeor e depois multiplica-a por um fator de atividade. Também mostra o que seria comer 500 calorias a menos ou a mais por dia, que é a regra clássica para mudar o peso em cerca de meio quilograma por semana."
+    ],
+    "howToUse": [
+      "Passo 1: selecione o seu sexo e introduza o seu peso em quilogramas, a sua altura em centímetros e a sua idade em anos.",
+      "Passo 2: escolha o nível de atividade que melhor corresponde à sua semana típica, de sedentário a extremamente ativo.",
+      "Passo 3: leia as suas calorias de manutenção — a quantidade que deve manter o seu peso estável.",
+      "Passo 4: veja os dois valores extra: cerca de 500 calorias a menos por dia para perder aproximadamente 0.5 kg por semana, ou 500 a mais para ganhar a um ritmo semelhante."
+    ],
+    "formula": [
+      "O cálculo tem duas fases. Primeiro, a TMB é calculada com a equação de Mifflin-St Jeor: para os homens, 10 x peso + 6.25 x altura − 5 x idade + 5; para as mulheres, os mesmos termos com −161 em vez de +5. Depois, a TMB é multiplicada por um fator de atividade: 1.2 para sedentário, 1.375 para pouco ativo, 1.55 para moderadamente ativo, 1.725 para muito ativo e 1.9 para extremamente ativo.",
+      "O ajuste de 500 calorias vem do facto de um quilograma de gordura corporal armazenar cerca de 7,700 calorias, por isso um défice diário de 500 calorias soma cerca de 3,500 calorias por semana — perto de meio quilograma. Na prática, o corpo adapta-se, por isso os resultados reais variam e o valor é uma orientação, e não uma garantia."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um homem moderadamente ativo",
+        "text": "Um homem de 30 anos com 70 kg de peso e 175 cm de altura tem uma TMB de 10 x 70 + 6.25 x 175 − 5 x 30 + 5 = 1,649 calorias. Moderadamente ativo significa multiplicar por 1.55, dando 2,556 calorias por dia para manter o peso. Para perder cerca de 0.5 kg por semana, teria como meta 2,056, e para ganhar, 3,056."
+      },
+      {
+        "title": "Exemplo 2 — Uma mulher sedentária",
+        "text": "Uma mulher de 25 anos com 60 kg de peso e 165 cm de altura tem uma TMB de 10 x 60 + 6.25 x 165 − 5 x 25 − 161 = 1,345 calorias. Sedentária significa multiplicar por 1.2, dando 1,614 calorias por dia para manter o peso, ou cerca de 1,114 calorias por dia para um défice de 500 calorias."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que significa GET?",
+        "answer": "GET significa gasto energético total — todas as calorias que queima num dia, incluindo o seu metabolismo em repouso, a digestão, o andar e o exercício. É o número mais útil para planear a perda, a manutenção ou o ganho de peso."
+      },
+      {
+        "question": "Como escolho o meu nível de atividade com honestidade?",
+        "answer": "Seja realista em vez de otimista. Um trabalho de secretária com três sessões de ginásio por semana é pouco ativo, e não muito ativo. Se não tiver a certeza, escolha o nível mais baixo e ajuste ao fim de duas ou três semanas com base no facto de o seu peso estar realmente a mudar."
+      },
+      {
+        "question": "Um défice de 500 calorias é seguro?",
+        "answer": "Para a maioria dos adultos saudáveis, sim, e é a recomendação padrão para perder cerca de 0.5 kg por semana. Défices maiores podem funcionar a curto prazo, mas são mais difíceis de manter e podem deixá-lo cansado ou com fome. Se tiver uma condição médica, fale primeiro com um médico."
+      },
+      {
+        "question": "Porque não estou a perder peso com as minhas calorias calculadas?",
+        "answer": "As fórmulas são estimativas e as necessidades calóricas reais variam em várias centenas de calorias entre pessoas. Os rótulos dos alimentos e os tamanhos das porções também são fáceis de subestimar. Acompanhe a sua ingestão com cuidado durante duas semanas e, se nada mudar, reduza a sua meta em 100 a 200 calorias e tente novamente."
+      }
+    ],
+    "tips": [
+      "Use o seu valor de manutenção como ponto de partida e deixe que a balança seja o juiz. Pese-se algumas vezes por semana nas mesmas condições e ajuste as suas calorias para cima ou para baixo em 100 a 200 de cada vez, até o seu peso se mover ao ritmo que quer."
+    ]
+  }
+}

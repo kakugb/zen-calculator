@@ -1,0 +1,98 @@
+{
+  "title": "Calculadora de Percentagem de Gordura Corporal",
+  "description": "Estime a sua percentagem de gordura corporal com o método da Marinha dos EUA usando as medidas da cintura, do pescoço, da anca e da altura.",
+  "keywords": [
+    "gordura corporal",
+    "percentagem de gordura corporal",
+    "método da marinha",
+    "gordura",
+    "calcular gordura corporal"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Sexo",
+      "options": [
+        {
+          "value": "male",
+          "label": "Masculino"
+        },
+        {
+          "value": "female",
+          "label": "Feminino"
+        }
+      ]
+    },
+    {
+      "id": "waist",
+      "label": "Circunferência da cintura"
+    },
+    {
+      "id": "neck",
+      "label": "Circunferência do pescoço"
+    },
+    {
+      "id": "hip",
+      "label": "Circunferência da anca (só mulheres)"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bodyFat",
+      "label": "Gordura corporal"
+    }
+  ],
+  "formulaText": "Método da Marinha dos EUA: usa medidas logarítmicas da cintura, do pescoço, da anca e da altura.",
+  "howItWorks": "A fórmula da Marinha dos EUA estima a gordura corporal a partir de medidas de circunferência. É uma estimativa — os exames DEXA e outros métodos clínicos são mais precisos.",
+  "content": {
+    "intro": [
+      "A percentagem de gordura corporal diz-lhe que parte do seu peso é gordura, e não músculo, osso e água. Duas pessoas podem pesar o mesmo e ter percentagens de gordura corporal muito diferentes, e é por isso que este número é muitas vezes mais útil do que o peso sozinho quando está a acompanhar a forma física ou uma mudança na forma do corpo.",
+      "Esta calculadora usa o método da Marinha dos EUA, desenvolvido para as forças armadas americanas. Só precisa de uma fita métrica — as circunferências da cintura, do pescoço e da anca e a sua altura — e é uma das formas mais práticas de estimar a gordura corporal em casa sem equipamento caro."
+    ],
+    "howToUse": [
+      "Passo 1: selecione o seu sexo. Os homens precisam das medidas da cintura e do pescoço; as mulheres também precisam da medida da anca.",
+      "Passo 2: meça a cintura no ponto mais estreito, normalmente logo acima do umbigo, e o pescoço logo abaixo da maçã de Adão. Mantenha a fita nivelada e justa, sem apertar.",
+      "Passo 3: as mulheres devem também medir a parte mais larga das ancas. Introduza a sua altura em centímetros.",
+      "Passo 4: leia a sua percentagem estimada de gordura corporal. Lembre-se de que é uma estimativa, normalmente exata dentro de alguns pontos percentuais."
+    ],
+    "formula": [
+      "A fórmula da Marinha dos EUA usa logaritmos das suas circunferências. Para os homens, é 495 / (1.0324 − 0.19077 x log10(cintura − pescoço) + 0.15456 x log10(altura)) − 450. Para as mulheres, cintura + anca − pescoço substitui cintura − pescoço, com constantes diferentes: 495 / (1.29579 − 0.35004 x log10(cintura + anca − pescoço) + 0.221 x log10(altura)) − 450.",
+      "A ideia é simples: uma cintura maior em relação ao pescoço sugere mais gordura abdominal, enquanto a altura põe as medidas em proporção. Os logaritmos comprimem os números para que alguns centímetros de diferença movam o resultado numa quantidade realista."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um homem com um resultado de 16.9%",
+        "text": "Um homem com uma cintura de 85 cm, um pescoço de 38 cm e uma altura de 175 cm: a cintura menos o pescoço é 47. Inserindo os números na fórmula da Marinha, obtém-se 495 / (1.0324 − 0.19077 x log10(47) + 0.15456 x log10(175)) − 450, o que dá 16.9% de gordura corporal."
+      },
+      {
+        "title": "Exemplo 2 — Uma mulher com um resultado de 29.9%",
+        "text": "Uma mulher com uma cintura de 75 cm, ancas de 100 cm, um pescoço de 32 cm e uma altura de 165 cm: a cintura mais a anca menos o pescoço é 143. Usando a fórmula da Marinha para mulheres, 495 / (1.29579 − 0.35004 x log10(143) + 0.221 x log10(165)) − 450 dá 29.9% de gordura corporal."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quão exato é o método da Marinha?",
+        "answer": "Normalmente é exato dentro de cerca de 3 a 4 pontos percentuais de um exame DEXA, que é o padrão clínico. Isso é suficiente para acompanhar mudanças ao longo do tempo, mas uma única leitura deve ser encarada como uma orientação aproximada, e não como um valor exato."
+      },
+      {
+        "question": "O que é uma percentagem de gordura corporal saudável?",
+        "answer": "As orientações gerais colocam os intervalos saudáveis em cerca de 10 a 20% para os homens e 18 a 28% para as mulheres, com valores mais altos normais para adultos mais velhos. Os atletas ficam mais abaixo. São orientações gerais, e um médico pode aconselhar sobre o que é saudável para si pessoalmente."
+      },
+      {
+        "question": "Porque é que as mulheres precisam da medida da anca?",
+        "answer": "As mulheres normalmente acumulam mais gordura à volta das ancas e das coxas, por isso a medida da anca ajuda a fórmula a ter em conta esse padrão. Sem ela, a estimativa seria menos exata para as mulheres, cuja distribuição de gordura difere da dos homens."
+      },
+      {
+        "question": "Devo medir antes ou depois de comer?",
+        "answer": "Meça de manhã antes de comer, depois de ir à casa de banho, e expire naturalmente. Medir depois de uma refeição pode acrescentar um centímetro ou dois à cintura, o que alteraria o resultado. A consistência importa mais do que a hora do dia."
+      }
+    ],
+    "tips": [
+      "Tire cada medida duas vezes e use a média, mantendo a fita nivelada e justa, mas sem apertar a pele. Acompanhe a tendência ao longo de semanas em vez de se preocupar com uma única leitura, e combine o resultado com o seu peso e o tamanho da cintura para ter uma imagem mais completa do seu progresso."
+    ]
+  }
+}

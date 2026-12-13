@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora de Expoentes",
+  "description": "Eleve um número base a qualquer expoente — positivo, negativo ou fracionário.",
+  "keywords": [
+    "expoente",
+    "potência",
+    "base elevada",
+    "calcular potência"
+  ],
+  "inputs": [
+    {
+      "id": "base",
+      "label": "Base (número base)"
+    },
+    {
+      "id": "exponent",
+      "label": "Expoente"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "result",
+      "label": "Resultado"
+    }
+  ],
+  "formulaText": "Resultado = base ^ expoente.",
+  "howItWorks": "Um expoente diz-lhe quantas vezes multiplicar a base por si própria. Um expoente negativo dá o recíproco, por exemplo 2^-2 = 1/4 = 0.25.",
+  "content": {
+    "intro": [
+      "Um expoente diz-lhe quantas vezes multiplicar um número por si próprio. Em 2 elevado a 10, a base é 2 e o expoente é 10, por isso multiplica 2 por si próprio dez vezes para obter 1024. As potências aparecem nos juros compostos, na memória dos computadores, no crescimento populacional e na notação científica, onde mantêm os números enormes e minúsculos geríveis.",
+      "Esta calculadora eleva qualquer base a qualquer expoente, incluindo expoentes negativos e fracionários. Um expoente negativo dá um recíproco e um expoente fracionário dá uma raiz, por isso uma ferramenta cobre potências, recíprocos e raízes em conjunto. Quando souber lidar com potências, consegue ler notação científica, compreender os juros compostos e perceber como os computadores medem a memória."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a base, o número que será multiplicado por si próprio.",
+      "Passo 2: introduza o expoente, quantas vezes a base é multiplicada por si própria.",
+      "Passo 3: leia o resultado, apresentado com quatro casas decimais.",
+      "Passo 4: experimente um expoente negativo para ver um recíproco, ou um expoente fracionário como 0.5 para ver uma raiz quadrada.",
+      "Passo 5: verifique o tamanho da resposta: um expoente positivo deve tornar uma base acima de 1 maior, um expoente negativo deve torná-la menor do que 1 e um expoente zero deve dar sempre exatamente 1."
+    ],
+    "formula": [
+      "Para um expoente inteiro, a regra é a multiplicação repetida. Assim, 3 elevado a 4 significa 3 vezes 3 vezes 3 vezes 3, que é 81. Um expoente de 1 deixa a base inalterada e um expoente de 0 dá sempre 1, desde que a base não seja zero.",
+      "Um expoente negativo inverte o resultado numa fração: 2 elevado a menos 2 é igual a 1 dividido por 2 ao quadrado, que é 1 sobre 4, ou 0.25. Um expoente fracionário significa uma raiz: uma potência de 0.5 é a raiz quadrada e uma potência de um terço é a raiz cúbica."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Dois elevado a dez",
+        "text": "Calcule 2 elevado a 10. Multiplique 2 por si próprio dez vezes: 2 vezes 2 é 4, vezes 2 é 8, e continuando obtém-se 16, 32, 64, 128, 256, 512 e finalmente 1024. Assim, 2 elevado a 10 é 1024, e é por isso que um kilobyte são 1024 bytes."
+      },
+      {
+        "title": "Exemplo 2 — Três elevado a quatro",
+        "text": "Calcule 3 elevado a 4. Multiplique 3 por si próprio quatro vezes: 3 vezes 3 é 9 e 9 vezes 9 é 81. Assim, 3 elevado a 4 é 81. A verificar ao contrário, 81 dividido por 3 quatro vezes volta a 1, o que confirma a resposta."
+      },
+      {
+        "title": "Exemplo 3 — Um expoente negativo",
+        "text": "Calcule 2 elevado a menos 2. Um expoente negativo significa o recíproco, por isso isto é 1 dividido por 2 ao quadrado. Dois ao quadrado é 4 e 1 dividido por 4 é 0.25. Assim, 2 elevado a menos 2 é 0.25."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que é qualquer número elevado a zero?",
+        "answer": "Qualquer número diferente de zero elevado a zero é 1. Isto resulta das regras dos expoentes: dividir uma potência por si própria tem de dar 1 e os expoentes subtraem-se para zero. Zero elevado a zero é indefinido."
+      },
+      {
+        "question": "O que significa um expoente fracionário?",
+        "answer": "Um expoente fracionário significa uma raiz. Um expoente de 0.5, ou um meio, é a raiz quadrada, por isso 9 elevado a 0.5 é 3. Um expoente de um terço é a raiz cúbica, por isso 8 elevado a um terço é 2."
+      },
+      {
+        "question": "A base pode ser negativa?",
+        "answer": "Sim, mas o resultado depende do expoente. Uma base negativa elevada a um expoente inteiro par dá uma resposta positiva, enquanto um expoente ímpar dá uma negativa. Por exemplo, menos 2 ao quadrado é 4, mas menos 2 ao cubo é menos 8."
+      },
+      {
+        "question": "Porque é que os expoentes crescem tão depressa?",
+        "answer": "Cada passo extra multiplica novamente todo o total acumulado, por isso o crescimento é composto. É por isso que 2 elevado a 10 é 1024, mas 2 elevado a 20 já é 1,048,576. Pequenas mudanças no expoente fazem uma diferença muito grande."
+      }
+    ],
+    "tips": [
+      "Aprenda as potências de 2 até 1024 e as potências de 10, visto que ambas aparecem constantemente na computação e na ciência. Ao estimar, lembre-se de que multiplicar por 10 soma um ao expoente de 10, por isso 10 elevado a 6 é um milhão. Use os parênteses com cuidado, porque um sinal de menos fora de uma potência comporta-se de forma diferente de um dentro."
+    ]
+  }
+}

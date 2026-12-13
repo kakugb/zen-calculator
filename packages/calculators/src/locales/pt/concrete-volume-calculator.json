@@ -1,0 +1,92 @@
+{
+  "title": "Calculadora de Volume de Betão",
+  "description": "Estime quanto betão precisa para uma laje em pés cúbicos, jardas cúbicas e sacos de 60 lb.",
+  "keywords": [
+    "betão",
+    "volume de betão",
+    "jardas cúbicas",
+    "laje",
+    "calcular betão"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Comprimento"
+    },
+    {
+      "id": "width",
+      "label": "Largura"
+    },
+    {
+      "id": "depth",
+      "label": "Espessura (profundidade)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cubicFeet",
+      "label": "Volume em pés cúbicos"
+    },
+    {
+      "id": "cubicYards",
+      "label": "Volume em jardas cúbicas"
+    },
+    {
+      "id": "bags60",
+      "label": "Sacos de 60 lb necessários"
+    }
+  ],
+  "formulaText": "Volume = comprimento x largura x espessura (em pés). 1 jarda cúbica = 27 pés cúbicos.",
+  "howItWorks": "A espessura em polegadas é primeiro convertida para pés. Um saco de betão de 60 lb rende cerca de 0.45 pés cúbicos, por isso a contagem de sacos é arredondada para cima — encomende sempre um pouco extra para o desperdício.",
+  "content": {
+    "intro": [
+      "O betão é encomendado por volume, por isso a primeira pergunta em qualquer trabalho de laje, pátio, entrada ou fundação é quanto precisa realmente. Encomendar pouco de mais e a betonagem para a meio; encomendar demasiado e paga por betão que não consegue usar. Uma calculadora de volume de betão elimina essa incerteza ao transformar três medidas simples em pés cúbicos, jardas cúbicas e o número de sacos de 60 lb necessários.",
+      "Esta calculadora usa o comprimento e a largura da sua laje em pés e a sua espessura em polegadas e depois calcula o volume. É útil para pátios de bricolage e bases de abrigos, bem como para trabalhos maiores, porque o betão pronto é vendido por jarda cúbica e o betão em saco por saco."
+    ],
+    "howToUse": [
+      "Passo 1: meça o comprimento da área em pés e a largura em pés, de borda a borda.",
+      "Passo 2: decida a espessura da laje e introduza-a em polegadas. Um pátio tem muitas vezes 4 polegadas de espessura, enquanto uma entrada tem normalmente 6 polegadas.",
+      "Passo 3: leia o volume em pés cúbicos e jardas cúbicas, mais o número de sacos de 60 lb necessários.",
+      "Passo 4: encomende um pouco extra, cerca de 5 a 10 por cento a mais, para cobrir o terreno irregular, derrames e cofragem ligeiramente maior do que o planeado."
+    ],
+    "formula": [
+      "O volume é o comprimento vezes a largura vezes a profundidade, com todas as medidas na mesma unidade. Como a profundidade é introduzida em polegadas, é primeiro dividida por 12 para passar a pés: Volume (pés cúbicos) = comprimento (pés) x largura (pés) x profundidade (polegadas) / 12. Uma laje de 10 pés por 10 pés e 4 polegadas de espessura é, portanto, 10 x 10 x 4 / 12 = 33.33 pés cúbicos.",
+      "O betão pronto é vendido por jarda cúbica e uma jarda cúbica equivale a 27 pés cúbicos, por isso divida os pés cúbicos por 27. Para o betão em saco, um saco de 60 lb rende cerca de 0.45 pés cúbicos, por isso a contagem de sacos é o volume dividido por 0.45 e arredondado para cima, visto que não se pode comprar parte de um saco."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um pátio de 10 pés por 10 pés, 4 polegadas de espessura",
+        "text": "Um pátio com 10 pés de comprimento e 10 pés de largura e 4 polegadas de profundidade precisa de 10 x 10 x 4 / 12 = 33.33 pés cúbicos de betão. Isso é 33.33 / 27 = 1.23 jardas cúbicas. Em sacos de 60 lb, 33.33 / 0.45 = 74.07, arredondado para cima para 75 sacos."
+      },
+      {
+        "title": "Exemplo 2 — Uma secção de entrada de 20 pés por 12 pés, 6 polegadas de espessura",
+        "text": "Uma secção de entrada com 20 pés por 12 pés e 6 polegadas de espessura precisa de 20 x 12 x 6 / 12 = 120 pés cúbicos. Isso equivale a 120 / 27 = 4.44 jardas cúbicas, por isso encomendaria cerca de 4.5 jardas cúbicas de betão pronto. Em sacos, seriam 120 / 0.45 = 266.67, arredondado para cima para 267 sacos."
+      },
+      {
+        "title": "Exemplo 3 — Uma pequena base de abrigo de 8 pés por 6 pés, 3 polegadas de espessura",
+        "text": "Uma base de abrigo com 8 pés por 6 pés e 3 polegadas de espessura precisa de 8 x 6 x 3 / 12 = 12 pés cúbicos de betão. Isso é 12 / 27 = 0.44 jardas cúbicas, o que é demasiado pequeno para um camião de betão pronto, por isso os sacos fazem sentido: 12 / 0.45 = 26.67, arredondado para cima para 27 sacos de betão de 60 lb."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quantos pés cúbicos há numa jarda cúbica?",
+        "answer": "Há 27 pés cúbicos numa jarda cúbica, porque uma jarda são 3 pés e 3 x 3 x 3 = 27. Divida os pés cúbicos por 27 para obter jardas cúbicas."
+      },
+      {
+        "question": "Qual deve ser a espessura de um pátio de betão?",
+        "answer": "Um pátio ou caminho pedonal tem normalmente 4 polegadas de espessura. As entradas precisam de 6 polegadas porque suportam veículos, e uma base de abrigo pode ter 3 a 4 polegadas de espessura."
+      },
+      {
+        "question": "Porque é que a calculadora arredonda a contagem de sacos para cima?",
+        "answer": "Os sacos só são vendidos inteiros, por isso um resultado de 74.07 sacos significa que tem de comprar 75. Arredondar para cima também dá uma pequena margem de segurança para derrames e terreno irregular."
+      },
+      {
+        "question": "Devo encomendar betão extra?",
+        "answer": "Sim, encomende 5 a 10 por cento extra. O terreno raramente é perfeitamente plano, a cofragem pode ceder ligeiramente para fora e ficar sem betão a meio da betonagem deixa uma junta fria fraca na laje."
+      }
+    ],
+    "tips": [
+      "Verifique a profundidade da sua cofragem com uma fita métrica antes de encomendar, porque uma laje com meia polegada a mais do que o planeado usa muito mais betão do que o esperado. Para trabalhos pequenos com menos de cerca de uma jarda cúbica, o betão em saco costuma ser mais barato do que uma entrega de betão pronto, que muitas vezes tem uma carga mínima."
+    ]
+  }
+}

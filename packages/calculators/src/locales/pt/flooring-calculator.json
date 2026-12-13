@@ -1,0 +1,87 @@
+{
+  "title": "Calculadora de Pavimento",
+  "description": "Calcule o material de pavimento e quantas caixas precisa, incluindo uma margem de desperdício.",
+  "keywords": [
+    "calculadora de pavimento",
+    "pavimento laminado",
+    "caixas de pavimento",
+    "calcular pavimento"
+  ],
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Área do piso"
+    },
+    {
+      "id": "waste",
+      "label": "Margem de desperdício"
+    },
+    {
+      "id": "boxCoverage",
+      "label": "Cobertura por caixa"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "boxes",
+      "label": "Caixas necessárias"
+    },
+    {
+      "id": "totalArea",
+      "label": "Material total necessário"
+    }
+  ],
+  "formulaText": "Caixas = arredondar para cima (Área do piso x (1 + desperdício %) / Cobertura por caixa).",
+  "howItWorks": "Compre sempre pavimento extra para cortes à volta de bordas e portas — 10% de desperdício é uma regra comum e as caixas são arredondadas para cima.",
+  "content": {
+    "intro": [
+      "O pavimento é vendido por caixa e cada caixa cobre uma área fixa, por isso a pergunta é sempre quantas caixas o seu piso precisa. Encomende poucas de mais e fica sem material antes da última fila, possivelmente de um lote que já esgotou. Encomende demasiadas e pagou por caixas que ficam seladas na garagem. Uma calculadora de pavimento transforma a área do seu piso numa contagem exata de caixas.",
+      "Esta calculadora usa a área do seu piso, soma uma margem de desperdício para cortes à volta de bordas e portas e divide pela cobertura de uma caixa. O resultado diz-lhe quantas caixas comprar e a área total de material, para que possa comparar orçamentos e verificar a entrega em relação à sua encomenda."
+    ],
+    "howToUse": [
+      "Passo 1: meça a área do piso em pés quadrados. Multiplique o comprimento pela largura para uma divisão retangular, ou divida uma forma irregular em retângulos e some as áreas.",
+      "Passo 2: introduza a margem de desperdício. Dez por cento é o padrão para uma disposição reta de tábuas e 15 por cento é mais seguro para padrões diagonais ou em espinha.",
+      "Passo 3: introduza a cobertura por caixa indicada no rótulo do produto, muitas vezes cerca de 20 pés quadrados por caixa.",
+      "Passo 4: compre o número de caixas indicado. As caixas são arredondadas para cima, porque não se pode comprar parte de uma caixa."
+    ],
+    "formula": [
+      "A fórmula é: Caixas = arredondar para cima (área do piso x (1 + desperdício %) / cobertura por caixa). Primeiro, a área do piso é aumentada pela margem de desperdício, porque cortar tábuas para caber à volta de paredes e portas usa sempre material extra. Depois, esse total é dividido pela cobertura de uma caixa e o resultado é arredondado para a caixa inteira seguinte.",
+      "Por exemplo, um piso de 200 pés quadrados com 10 por cento de desperdício precisa de 200 x 1.10 = 220 pés quadrados de material. Se uma caixa cobre 20 pés quadrados, isso é 220 / 20 = 11 caixas exatas. O valor do material total é útil para comparar preços, visto que o pavimento é muitas vezes cotado por pé quadrado, bem como por caixa."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Uma divisão de 200 pés quadrados, 10% de desperdício, 20 pés quadrados por caixa",
+        "text": "Uma divisão de 200 pés quadrados com 10 por cento de desperdício precisa de 200 x 1.10 = 220 pés quadrados de pavimento. Cada caixa cobre 20 pés quadrados, por isso 220 / 20 = 11 caixas. Deve comprar 11 caixas e guardar os retalhos para reparações futuras."
+      },
+      {
+        "title": "Exemplo 2 — Uma divisão de 350 pés quadrados, 15% de desperdício, 25 pés quadrados por caixa",
+        "text": "Uma divisão maior de 350 pés quadrados com uma disposição diagonal precisa de 15 por cento de desperdício, dando 350 x 1.15 = 402.5 pés quadrados de material. Com 25 pés quadrados por caixa, isso é 402.5 / 25 = 16.1 caixas, arredondado para cima para 17 caixas."
+      },
+      {
+        "title": "Exemplo 3 — Um quarto de 120 pés quadrados, 10% de desperdício, 15 pés quadrados por caixa",
+        "text": "Um quarto de 120 pés quadrados com 10 por cento de desperdício precisa de 120 x 1.10 = 132 pés quadrados de material. Cada caixa cobre 15 pés quadrados, por isso 132 / 15 = 8.8 caixas, arredondado para cima para 9 caixas. As tábuas extra são úteis se uma se danificar mais tarde."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quanto desperdício devo prever para o pavimento?",
+        "answer": "Preveja 10 por cento para disposições retas de tábuas ou azulejos. Para disposições diagonais, em espinha ou divisões com muitas portas e cantos, preveja 15 por cento, porque muito mais tábuas precisam de ser cortadas."
+      },
+      {
+        "question": "O que é a cobertura por caixa?",
+        "answer": "É a área de piso que uma caixa selada cobre, impressa na caixa ou na página do produto. As caixas de laminado e vinil cobrem muitas vezes 15 a 25 pés quadrados, mas verifique sempre o seu produto exato."
+      },
+      {
+        "question": "Porque é que as caixas são arredondadas para cima?",
+        "answer": "O pavimento é vendido em caixas inteiras, por isso 8.8 caixas significa que tem de comprar 9. As tábuas extra não são desperdiçadas: guarde-as para reparações, visto que o mesmo tom pode não estar disponível mais tarde."
+      },
+      {
+        "question": "Devo medir a divisão inteira ou subtrair os móveis?",
+        "answer": "Meça o piso inteiro, incluindo debaixo de móveis e eletrodomésticos. O pavimento vai de parede a parede e os guarda-roupas ou os móveis de cozinha podem mudar um dia, expondo o piso por baixo."
+      }
+    ],
+    "tips": [
+      "Aclimatize as caixas na divisão durante pelo menos 48 horas antes da instalação, para que as tábuas se ajustem à temperatura e à humidade da divisão e não encolham nem expandam depois. Abra várias caixas de uma vez e misture as tábuas, porque os tons podem variar ligeiramente entre caixas."
+    ]
+  }
+}

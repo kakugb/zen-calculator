@@ -1,0 +1,83 @@
+{
+  "title": "Calculadora do Volume do Cilindro",
+  "description": "Calcule o volume e a área de superfície de um cilindro a partir do seu raio e da sua altura.",
+  "keywords": [
+    "volume do cilindro",
+    "volume de cilindro",
+    "calcular volume cilindro"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Raio"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume (unidades cúbicas)"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Área de superfície"
+    }
+  ],
+  "formulaText": "Volume = pi x r^2 x altura. Área de superfície = 2 x pi x r x (r + altura).",
+  "howItWorks": "O volume de um cilindro é a área da sua base circular vezes a sua altura. A área de superfície soma as duas extremidades circulares ao lado curvo.",
+  "content": {
+    "intro": [
+      "Um cilindro é a forma das latas, dos canos, dos tanques e dos tambores: duas extremidades circulares unidas por um lado curvo. O seu volume é a quantidade que pode conter e a sua área de superfície é a quantidade de material necessária para o fabricar. Ambos resultam de apenas duas medidas, o raio da base circular e a altura.",
+      "Esta calculadora encontra o volume e a área de superfície de um cilindro a partir do seu raio e da sua altura. Introduza os dois valores e ela devolve o volume em unidades cúbicas e a área de superfície em unidades quadradas, cada um com duas casas decimais. Tanques, canos e latas são cilindros, por isso este cálculo está por trás de inúmeros trabalhos de canalização, cozinha e engenharia."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o raio da base circular do cilindro.",
+      "Passo 2: introduza a altura, a distância entre as duas extremidades circulares.",
+      "Passo 3: leia o volume, dado em unidades cúbicas.",
+      "Passo 4: leia a área de superfície por baixo, dada em unidades quadradas.",
+      "Passo 5: verifique o volume imaginando a base: é a área do círculo vezes a altura, por isso um cilindro mais alto com a mesma base tem de conter proporcionalmente mais, e duplicar o raio quadruplica o volume."
+    ],
+    "formula": [
+      "O volume é igual a pi vezes o raio ao quadrado vezes a altura, escrito V = pi r^2 h. Isso é simplesmente a área da base circular vezes a altura, como se empilhasse discos. Para um raio de 2 e uma altura de 5, a área da base é pi vezes 4, que é 12.57, e vezes 5 dá 62.83 unidades cúbicas.",
+      "A área de superfície é igual a 2 vezes pi vezes o raio vezes o raio mais a altura. Isso cobre as duas extremidades circulares mais o lado curvo, que se desenrola num retângulo. Para o mesmo cilindro, isso é 2 vezes pi vezes 2 vezes 7, que é 87.96 unidades quadradas."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Raio 2, altura 5",
+        "text": "Calcule o volume e a área de superfície de um cilindro com raio 2 e altura 5. O volume é pi vezes 4 vezes 5, que é 62.83 unidades cúbicas. A área de superfície é 2 vezes pi vezes 2 vezes 7, que é 87.96 unidades quadradas. Este é o exemplo predefinido da calculadora."
+      },
+      {
+        "title": "Exemplo 2 — Raio 3, altura 10",
+        "text": "Calcule o volume e a área de superfície de um cilindro com raio 3 e altura 10. O volume é pi vezes 9 vezes 10, que é 282.74 unidades cúbicas. A área de superfície é 2 vezes pi vezes 3 vezes 13, que é 245.04 unidades quadradas. Este tanque alto contém cerca de 282.74 unidades cúbicas."
+      },
+      {
+        "title": "Exemplo 3 — Raio 1, altura 4",
+        "text": "Calcule o volume e a área de superfície de um cilindro com raio 1 e altura 4. O volume é pi vezes 1 vezes 4, que é 12.57 unidades cúbicas. A área de superfície é 2 vezes pi vezes 1 vezes 5, que é 31.42 unidades quadradas. Um cano deste tamanho contém 12.57 unidades cúbicas por cada 4 unidades de comprimento."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é o volume de um cilindro em litros?",
+        "answer": "Um litro são 1000 centímetros cúbicos, por isso divida um volume em centímetros cúbicos por 1000 para obter litros. Um cilindro com um volume de 62.83 centímetros cúbicos contém 0.06283 litros, enquanto um de 62,830 centímetros cúbicos contém 62.83 litros."
+      },
+      {
+        "question": "A área de superfície inclui as extremidades?",
+        "answer": "Sim. A área de superfície indicada aqui é a área de superfície total, incluindo ambas as extremidades circulares e o lado curvo. Se precisar de um tanque aberto no topo, subtraia uma extremidade circular, pi vezes o raio ao quadrado, do total."
+      },
+      {
+        "question": "Como encontro a altura se souber o volume?",
+        "answer": "Divida o volume pela área da base, pi vezes o raio ao quadrado. Se um cilindro tem um volume de 62.83 unidades cúbicas e um raio de 2, a área da base é 12.57, e 62.83 dividido por 12.57 é 5, por isso a altura é 5."
+      },
+      {
+        "question": "Porque é que a área da base é pi r ao quadrado?",
+        "answer": "Porque a base é um círculo e a área de um círculo é pi vezes o raio ao quadrado. Empilhar essa área circular ao longo da altura dá o volume, e é por isso que a fórmula do cilindro é apenas a área do círculo vezes a altura."
+      }
+    ],
+    "tips": [
+      "Meça o raio, e não o diâmetro, e divida o diâmetro ao meio se for tudo o que tem. Mantenha o raio e a altura nas mesmas unidades, ou o volume sairá errado. Para tanques e canos, converta o volume em litros dividindo os centímetros cúbicos por 1000 e lembre-se de que um metro cúbico contém 1000 litros."
+    ]
+  }
+}

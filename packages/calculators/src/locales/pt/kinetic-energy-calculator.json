@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de Energia Cinética",
+ "description": "Calcule a energia cinética de um objeto em movimento a partir da sua massa e velocidade.",
+ "keywords": [
+  "energia cinética",
+  "energia do movimento",
+  "joules"
+ ],
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "velocity",
+   "label": "Velocidade"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Energia cinética"
+  }
+ ],
+ "formulaText": "EC = 1/2 x massa x velocidade^2.",
+ "howItWorks": "A energia do movimento cresce com o quadrado da velocidade: dobrar a velocidade quadruplica a energia cinética, enquanto dobrar a massa apenas a dobra.",
+ "content": {
+  "intro": [
+   "A energia cinética é a energia que um objeto tem por estar em movimento, e esta calculadora de energia cinética a encontra a partir da massa e da velocidade do objeto. Uma bola rolando, um carro em movimento e uma pedra lançada carregam energia cinética, e quanto mais rápido se movem, mais energia carregam.",
+   "O resultado importa na segurança no trânsito, no esporte e na engenharia: ele explica por que um pequeno aumento de velocidade torna um acidente muito mais violento e por que parar um veículo pesado exige tanto esforço de frenagem. A energia é medida em joules, a unidade padrão de energia. Também é uma ferramenta útil de ensino, porque mudar um dado de cada vez mostra claramente qual fator importa mais."
+  ],
+  "howToUse": [
+   "Passo 1: informe a massa do objeto em quilogramas.",
+   "Passo 2: informe a sua velocidade em metros por segundo.",
+   "Passo 3: veja a energia cinética em joules. Tente dobrar a velocidade para ver a energia quadruplicar.",
+   "Passo 4: compare objetos diferentes, como uma bola leve e rápida e uma pesada e lenta, para ver qual carrega mais energia."
+  ],
+  "formula": [
+   "A energia cinética é igual à metade vezes a massa vezes a velocidade ao quadrado: EC = 1/2 × m × v². A velocidade ao quadrado é o ponto principal. Dobre a velocidade e a energia se multiplica por quatro; triplique-a e a energia se multiplica por nove. Dobrar a massa, por outro lado, apenas dobra a energia.",
+   "Pegue um objeto de 10 kg movendo-se a 4 m/s: metade de 10 é 5, 4 ao quadrado é 16, e 5 vezes 16 é 80 joules. Um carro de 1,500 kg a 20 m/s carrega 300,000 joules, o que mostra como os números crescem rápido para veículos reais."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um objeto de 10 kg a 4 m/s",
+    "text": "Um objeto de 10 kg se move a 4 m/s. A sua energia cinética é 0.5 vezes 10 vezes 4 ao quadrado. Quatro ao quadrado é 16, portanto o resultado é 5 vezes 16, que é 80 joules. Essa é uma quantidade modesta de energia, semelhante à de uma bola lançada com força. Os mesmos passos funcionam para quaisquer valores que você informar, então teste os seus próprios números e confira o resultado à mão."
+   },
+   {
+    "title": "Exemplo 2 — Um carro de 1,500 kg a 20 m/s",
+    "text": "Um carro de 1,500 kg viaja a 20 m/s, cerca de 72 km/h. A sua energia cinética é 0.5 vezes 1,500 vezes 400, que é 300,000 joules. Se o carro dobrasse a velocidade para 40 m/s, a energia quadruplicaria para 1,200,000 joules, e é por isso que a velocidade importa tanto nos acidentes. Este exemplo é fácil de conferir à mão, o que o torna um bom teste de que você está usando a fórmula corretamente."
+   },
+   {
+    "title": "Exemplo 3 — Dobrar a velocidade quadruplica a energia",
+    "text": "Uma bola de 2 kg a 3 m/s tem 0.5 vezes 2 vezes 9, que é 9 joules. A 6 m/s, a mesma bola tem 0.5 vezes 2 vezes 36, que é 36 joules. Dobrar a velocidade multiplicou a energia por quatro, de 9 para 36 joules. Observe como cada passo segue diretamente da fórmula, sem nenhuma informação extra para chegar à resposta."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Por que a velocidade é elevada ao quadrado na fórmula?",
+    "answer": "Porque o trabalho feito para acelerar um objeto cresce com o quadrado da velocidade. Empurrar um objeto duas vezes mais rápido exige quatro vezes mais trabalho, pois tanto a distância da força quanto a velocidade aumentam. O termo ao quadrado capta essa física com exatidão."
+   },
+   {
+    "question": "O que é um joule?",
+    "answer": "Um joule é a unidade padrão de energia. Um joule é o trabalho feito por uma força de um newton ao mover algo por um metro. Uma lâmpada de 100 watts usa 100 joules por segundo, portanto 300,000 joules poderiam alimentá-la por 50 minutos."
+   },
+   {
+    "question": "Um objeto pesado e lento tem mais energia do que um leve e rápido?",
+    "answer": "Depende dos números. A energia cresce linearmente com a massa, mas com o quadrado da velocidade, portanto a velocidade geralmente vence. Um objeto de 10 kg a 10 m/s tem 500 joules, enquanto um objeto de 100 kg a 2 m/s tem apenas 200 joules."
+   },
+   {
+    "question": "A energia cinética pode ser negativa?",
+    "answer": "Não. A massa é positiva e a velocidade é elevada ao quadrado, portanto o resultado é sempre zero ou positivo. Um objeto em repouso tem energia cinética zero, e qualquer movimento lhe dá um valor positivo. Em repouso, a velocidade é zero, portanto o termo ao quadrado é zero e todo o resultado também é zero."
+   }
+  ],
+  "tips": [
+   "Use esta calculadora para entender os limites de velocidade: um carro a 100 km/h carrega muito mais do que o dobro da energia de um a 50 km/h, porque a energia cresce com o quadrado da velocidade. No esporte, a mesma ideia explica por que um saque rápido de tênis é muito mais difícil de devolver do que um saque lento, mesmo quando a bola pesa o mesmo."
+  ]
+ }
+}

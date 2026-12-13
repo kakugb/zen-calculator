@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora do Coeficiente de Variação",
+  "description": "Calcule o coeficiente de variação (CV) — a variabilidade relativa como percentagem da média.",
+  "keywords": [
+    "coeficiente de variação",
+    "cv",
+    "variabilidade relativa",
+    "calcular cv"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Números (separados por vírgulas)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cv",
+      "label": "Coeficiente de variação"
+    }
+  ],
+  "formulaText": "CV = (Desvio padrão / Média) x 100.",
+  "howItWorks": "O CV expressa a dispersão em relação à média, para que possa comparar a variabilidade entre conjuntos de dados com escalas muito diferentes.",
+  "content": {
+    "intro": [
+      "O coeficiente de variação, ou CV, mede a dispersão em relação à média, e esta calculadora encontra-o como uma percentagem. Responde a uma pergunta que o desvio padrão sozinho não consegue: este conjunto de dados é mais variável do que aquele, quando os dois têm escalas muito diferentes?",
+      "Os investidores comparam com ele a volatilidade de ações baratas e caras, os cientistas comparam medições em unidades diferentes e as equipas de qualidade comparam linhas de produção. Por ser uma percentagem, funciona em conjuntos de dados de qualquer tamanho. Também é usado na medicina e na indústria, onde um resultado tem de ser avaliado em relação ao tamanho da quantidade medida."
+    ],
+    "howToUse": [
+      "Passo 1: introduza os seus números separados por vírgulas, por exemplo 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Passo 2: leia o coeficiente de variação como uma percentagem.",
+      "Passo 3: uma percentagem pequena significa que os valores se agrupam bem em torno da média; uma percentagem grande significa que estão muito dispersos.",
+      "Passo 4: compare o CV de dois conjuntos de dados para avaliar qual é relativamente mais variável, mesmo que as suas médias difiram muito.",
+      "Passo 5: compare o CV de dois conjuntos de dados com médias muito diferentes para ver qual é relativamente mais variável."
+    ],
+    "formula": [
+      "O coeficiente de variação é o desvio padrão dividido pela média, multiplicado por 100. Para 2, 4, 4, 4, 5, 5, 7, 9, a média é 5 e o desvio padrão populacional é 2, por isso o CV é 2 dividido por 5 vezes 100, que é 40.00 por cento.",
+      "Como a divisão cancela as unidades, o CV é um número puro. Um conjunto de dados de alturas em centímetros e um conjunto de dados de pesos em quilogramas podem ser comparados diretamente, o que é impossível apenas com o desvio padrão. A ideia-chave é a divisão pela média: ela retira a escala, deixando apenas o tamanho relativo da dispersão."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "Este conjunto de dados tem uma média de 5.00 e um desvio padrão populacional de 2.00. O CV é 2 dividido por 5 vezes 100, que é 40.00 por cento. A dispersão é grande em relação à média, o que faz sentido para valores que vão de 2 a 9."
+      },
+      {
+        "title": "Exemplo 2 — 10, 20, 30, 40, 50",
+        "text": "Estes cinco números têm uma média de 30.00 e um desvio padrão populacional de 14.14. O CV é 14.14 dividido por 30 vezes 100, que é 47.14 por cento. Este conjunto de dados é relativamente mais variável do que o primeiro exemplo, apesar dos seus valores maiores."
+      },
+      {
+        "title": "Exemplo 3 — 100, 102, 98, 101, 99",
+        "text": "Estes cinco números têm uma média de 100.00 e um desvio padrão populacional de 1.41. O CV é 1.41 dividido por 100 vezes 100, que é 1.41 por cento. Os valores são muito consistentes, por isso a dispersão relativa é minúscula."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que é um bom coeficiente de variação?",
+        "answer": "Não há um limite universal, porque depende da área. No trabalho laboratorial, um CV abaixo de 5 por cento é muitas vezes considerado preciso, enquanto nas finanças um CV de 40 por cento pode ser normal. Compare o seu resultado com conjuntos de dados semelhantes em vez de uma regra fixa."
+      },
+      {
+        "question": "O coeficiente de variação pode ser negativo?",
+        "answer": "Pode, se a média for negativa, porque o desvio padrão é sempre positivo e o sinal vem da média. Na prática, o CV é usado com dados positivos, como medições e preços, em que é sempre positivo."
+      },
+      {
+        "question": "O que acontece se a média for zero?",
+        "answer": "O CV é indefinido, porque não se pode dividir por zero. Uma média perto de zero também faz o CV explodir para valores enormes que significam muito pouco. Nesses casos, use o desvio padrão por si só."
+      },
+      {
+        "question": "Porque não usar apenas o desvio padrão?",
+        "answer": "Porque o desvio padrão mantém as unidades originais, por isso uma dispersão de 2 metros não pode ser comparada com uma dispersão de 2 quilogramas. O CV retira as unidades ao dividir pela média, permitindo comparar a variabilidade entre quaisquer conjuntos de dados."
+      }
+    ],
+    "tips": [
+      "Use o CV quando comparar duas coisas em escalas diferentes, como a consistência de duas máquinas que produzem peças de tamanhos muito diferentes. Não o use quando a média está perto de zero, visto que a percentagem se torna então instável e enganadora; o desvio padrão simples é a escolha mais segura nesse caso."
+    ]
+  }
+}

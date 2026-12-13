@@ -1,0 +1,92 @@
+{
+ "title": "Calculadora de Custo de Combustível",
+ "description": "Estime o combustível necessário e o custo de uma viagem, a partir da distância, do consumo do veículo e do preço do combustível.",
+ "keywords": [
+  "custo de combustível",
+  "gasto com gasolina",
+  "custo de viagem",
+  "consumo por galão",
+  "mpg"
+ ],
+ "inputs": [
+  {
+   "id": "distance",
+   "label": "Distância da viagem"
+  },
+  {
+   "id": "mpg",
+   "label": "Eficiência de combustível"
+  },
+  {
+   "id": "price",
+   "label": "Preço do combustível"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "gallons",
+   "label": "Combustível necessário"
+  },
+  {
+   "id": "cost",
+   "label": "Custo da viagem"
+  },
+  {
+   "id": "costPerMile",
+   "label": "Custo por milha"
+  }
+ ],
+ "formulaText": "Galões = distância / mpg; custo = galões x preço por galão.",
+ "howItWorks": "Divida a distância da viagem pelo consumo do veículo em milhas por galão para saber o combustível necessário e multiplique pelo preço por galão para obter o custo total.",
+ "content": {
+  "intro": [
+   "O combustível costuma ser o maior custo de uma viagem de carro, e é difícil estimá-lo apenas pela distância. Um carro que faz 30 milhas por galão custa metade para rodar do que um que faz 15, e uma pequena variação no preço do combustível se acumula ao longo de centenas de milhas. Uma calculadora de custo de combustível transforma a sua viagem em um número claro de galões, um custo total e um custo por milha.",
+   "Esta calculadora divide a distância da viagem pela eficiência de combustível do seu veículo para encontrar o combustível necessário e depois multiplica pelo preço por galão. É útil para planejar o orçamento de uma viagem de férias, comparar dois carros ou decidir se dirigir vale mais a pena do que voar em um fim de semana."
+  ],
+  "howToUse": [
+   "Passo 1: informe a distância da viagem em milhas. Para uma viagem de ida e volta, dobre a distância de ida ou informe a distância total da viagem completa.",
+   "Passo 2: informe a eficiência de combustível do seu veículo em milhas por galão. Você pode encontrá-la no manual ou calculá-la a partir de um tanque cheio e das milhas rodadas.",
+   "Passo 3: informe o preço atual do combustível por galão, em dólares.",
+   "Passo 4: veja os galões necessários, o custo total da viagem e o custo por milha, que é útil para comparar carros."
+  ],
+  "formula": [
+   "A primeira fórmula é: Galões = distância / milhas por galão. Uma viagem de 300 milhas em um carro que faz 30 milhas por galão precisa de 300 / 30 = 10 galões de combustível. O custo total é: Custo = galões x preço por galão, portanto, a $3.50 por galão, essa viagem custa 10 x $3.50 = $35.",
+   "O custo por milha é: Custo por milha = preço por galão / milhas por galão. A $3.50 por galão e 30 milhas por galão, isso dá $3.50 / 30 = $0.12 por milha, arredondado para duas casas decimais. Esse número é a forma mais justa de comparar carros, porque não depende da duração de uma viagem específica."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma viagem de 300 milhas a 30 mpg e $3.50 por galão",
+    "text": "Uma viagem de 300 milhas em um carro que faz 30 milhas por galão precisa de 300 / 30 = 10 galões de combustível. A $3.50 por galão, a viagem custa 10 x $3.50 = $35. O custo por milha é $3.50 / 30 = $0.12 por milha, portanto uma viagem de 100 milhas no mesmo carro custa cerca de $12."
+   },
+   {
+    "title": "Exemplo 2 — Uma viagem de 450 milhas a 25 mpg e $4.00 por galão",
+    "text": "Uma viagem de 450 milhas em um carro que faz 25 milhas por galão precisa de 450 / 25 = 18 galões. A $4.00 por galão, o custo total é 18 x $4.00 = $72. O custo por milha é $4.00 / 25 = $0.16, portanto cada 100 milhas a mais acrescentam cerca de $16 à viagem."
+   },
+   {
+    "title": "Exemplo 3 — Uma viagem de 120 milhas a 40 mpg e $3.50 por galão",
+    "text": "Uma viagem curta de 120 milhas em um carro eficiente que faz 40 milhas por galão precisa de 120 / 40 = 3 galões de combustível. A $3.50 por galão, isso custa 3 x $3.50 = $10.50. O custo por milha é $3.50 / 40 = $0.09, aproximadamente metade do custo do carro do exemplo anterior."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é milhas por galão?",
+    "answer": "Milhas por galão, ou mpg, é a distância que um carro percorre com um galão de combustível. Um carro que faz 30 mpg percorre 30 milhas por galão, portanto um mpg maior significa dirigir mais barato."
+   },
+   {
+    "question": "Como descubro o mpg do meu carro?",
+    "answer": "Encha o tanque, zere o hodômetro parcial, dirija normalmente e depois encha o tanque novamente. Divida as milhas rodadas pelos galões usados. Muitos carros modernos também mostram o mpg médio no painel."
+   },
+   {
+    "question": "A calculadora inclui pedágios e estacionamento?",
+    "answer": "Não, ela cobre apenas o combustível. Some pedágios, estacionamento, alimentação e eventuais pernoites separadamente para obter o custo total da viagem."
+   },
+   {
+    "question": "Por que o meu custo real de combustível é maior do que a estimativa?",
+    "answer": "Os números oficiais de mpg são medidos em condições ideais. Dirigir na cidade, usar o ar-condicionado, levar cargas pesadas, usar bagageiro de teto e acelerar com força gastam mais combustível do que o valor do manual."
+   }
+  ],
+  "tips": [
+   "Confira o preço do combustível ao longo da sua rota antes de sair, porque os preços podem variar em um dólar por galão entre cidades. Dirigir com velocidade constante na estrada, manter os pneus calibrados e remover o bagageiro de teto quando não precisar dele podem reduzir bastante o seu custo por milha."
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Calculadora de Área de Retângulo",
+ "description": "Calcule a área e o perímetro de um retângulo a partir do seu comprimento e largura.",
+ "keywords": [
+  "área de retângulo",
+  "área do retângulo",
+  "perímetro de retângulo"
+ ],
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento"
+  },
+  {
+   "id": "width",
+   "label": "Largura"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área"
+  },
+  {
+   "id": "perimeter",
+   "label": "Perímetro"
+  }
+ ],
+ "formulaText": "Área = Comprimento x Largura. Perímetro = 2 x (Comprimento + Largura).",
+ "howItWorks": "A área mede a superfície coberta pelo retângulo; o perímetro é a distância ao redor da sua borda. Ambos vêm diretamente do comprimento e da largura.",
+ "content": {
+  "intro": [
+   "Um retângulo é o formato da maioria dos cômodos, campos, telas e folhas de papel, portanto a sua área é uma das medidas mais usadas na vida cotidiana. A área indica quanta superfície o retângulo cobre, o que decide quanta tinta, piso, grama ou tecido você precisa e quanto o trabalho vai custar.",
+   "Esta calculadora encontra a área e o perímetro de um retângulo a partir do seu comprimento e largura. Informe os dois lados e ela retorna a área em unidades quadradas e o perímetro, a distância ao redor da borda, em unidades comuns. Pisos, tintas e tecidos são todos vendidos por área, portanto este é um dos cálculos mais práticos que você vai usar."
+  ],
+  "howToUse": [
+   "Passo 1: informe o comprimento, o lado mais longo do retângulo.",
+   "Passo 2: informe a largura, o lado mais curto do retângulo.",
+   "Passo 3: veja a área, dada em unidades quadradas.",
+   "Passo 4: veja o perímetro abaixo, que é a distância total ao redor do retângulo."
+  ],
+  "formula": [
+   "A área é igual ao comprimento vezes a largura. Um retângulo de 5 unidades de comprimento e 4 unidades de largura cobre 5 vezes 4, que é 20 unidades quadradas. Você pode imaginá-lo como 5 colunas de 4 quadrados unitários, ou 20 quadrados unitários no total, que é exatamente o que a multiplicação conta.",
+   "O perímetro é igual a duas vezes o comprimento mais a largura, escrito como 2 vezes (comprimento mais largura). Para o mesmo retângulo, isso é 2 vezes 9, que é 18 unidades. O perímetro é um comprimento, portanto é medido em unidades comuns, e não em unidades quadradas."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um retângulo de 5 por 4",
+    "text": "Encontre a área e o perímetro de um retângulo de 5 unidades de comprimento e 4 unidades de largura. A área é 5 vezes 4, que é 20 unidades quadradas. O perímetro é 2 vezes (5 mais 4), que é 2 vezes 9, que é 18 unidades."
+   },
+   {
+    "title": "Exemplo 2 — Um cômodo de 10 por 3",
+    "text": "Encontre a área e o perímetro de um cômodo de 10 metros de comprimento e 3 metros de largura. A área é 10 vezes 3, que é 30 metros quadrados, portanto você precisa de 30 metros quadrados de piso. O perímetro é 2 vezes (10 mais 3), que é 26 metros de rodapé."
+   },
+   {
+    "title": "Exemplo 3 — Um quadrado de 7 por 7",
+    "text": "Encontre a área e o perímetro de um quadrado com lados de 7. Um quadrado é um retângulo especial, portanto a área é 7 vezes 7, que é 49 unidades quadradas. O perímetro é 2 vezes (7 mais 7), que é 28 unidades. Os quatro lados são iguais, portanto o perímetro também é 4 vezes 7. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Em que unidades a área é medida?",
+    "answer": "A área é medida em unidades quadradas correspondentes aos comprimentos dos lados. Se os lados estão em metros, a área está em metros quadrados; se estão em centímetros, a área está em centímetros quadrados. O perímetro permanece nas unidades originais de comprimento."
+   },
+   {
+    "question": "Um quadrado é um retângulo?",
+    "answer": "Sim. Um quadrado é um retângulo com os quatro lados iguais, portanto as mesmas fórmulas se aplicam. A sua área é o lado ao quadrado e o seu perímetro é quatro vezes o lado. Um retângulo não precisa ser um quadrado, mas todo quadrado é um retângulo."
+   },
+   {
+    "question": "Dois retângulos podem ter a mesma área, mas perímetros diferentes?",
+    "answer": "Sim. Um quadrado de 4 por 4 tem área 16 e perímetro 16, enquanto um retângulo de 2 por 8 também tem área 16, mas um perímetro de 20. Formas longas e finas têm mais perímetro para a mesma área, o que importa ao comprar acabamento ou cerca."
+   },
+   {
+    "question": "Como descubro a largura se conheço a área e o comprimento?",
+    "answer": "Divida a área pelo comprimento. Se um retângulo tem uma área de 20 unidades quadradas e um comprimento de 5, a largura é 20 dividido por 5, que é 4. O mesmo rearranjo funciona ao contrário, o que vale a pena lembrar."
+   }
+  ],
+  "tips": [
+   "Meça os dois lados nas mesmas unidades antes de começar e converta se necessário: 1 metro é 100 centímetros. Para pisos ou tinta, some cerca de 10 por cento a mais à área para cortes e desperdício. Lembre-se de que a área está em unidades quadradas e o perímetro em unidades simples, portanto nunca confunda os dois números."
+  ]
+ }
+}

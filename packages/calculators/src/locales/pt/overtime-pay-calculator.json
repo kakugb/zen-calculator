@@ -1,0 +1,86 @@
+{
+ "title": "Calculadora de Pagamento de Horas Extras",
+ "description": "Calcule o pagamento semanal incluindo horas extras a uma vez e meia (1.5x) a sua taxa horária.",
+ "keywords": [
+  "horas extras",
+  "pagamento de horas extras",
+  "pagamento semanal"
+ ],
+ "inputs": [
+  {
+   "id": "rate",
+   "label": "Taxa por hora"
+  },
+  {
+   "id": "regularHours",
+   "label": "Horas normais"
+  },
+  {
+   "id": "overtimeHours",
+   "label": "Horas extras"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "totalPay",
+   "label": "Pagamento semanal total"
+  },
+  {
+   "id": "regularPay",
+   "label": "Pagamento normal"
+  },
+  {
+   "id": "overtimePay",
+   "label": "Pagamento de horas extras"
+  }
+ ],
+ "formulaText": "Pagamento total = taxa horária x horas normais + 1.5 x taxa horária x horas extras.",
+ "howItWorks": "As horas extras geralmente são pagas a 1.5 vezes a taxa horária normal. Esta calculadora separa o pagamento normal do adicional de horas extras para que você veja os dois.",
+ "content": {
+  "intro": [
+   "O pagamento de horas extras é o dinheiro extra que você ganha por trabalhar além das suas horas normais e, em muitos países, ele é pago com um adicional, geralmente uma vez e meia. Algumas horas extras por semana podem somar uma quantia significativa ao seu pagamento, mas nem sempre fica claro quanto até o dia do pagamento.",
+   "Esta calculadora calcula o seu pagamento semanal total a partir da sua taxa horária, das suas horas normais e das suas horas extras. Ela separa o pagamento normal do pagamento de horas extras, para que você veja exatamente o que essas horas a mais valem. Ela também ajuda você a conferir o seu contracheque e garantir que as horas extras foram pagas corretamente."
+  ],
+  "howToUse": [
+   "Passo 1: informe a sua taxa horária, por exemplo $20.",
+   "Passo 2: informe as suas horas normais da semana, geralmente 40 para uma jornada em tempo integral.",
+   "Passo 3: informe as suas horas extras, as horas trabalhadas além das normais, na mesma semana.",
+   "Passo 4: veja o seu pagamento normal, o pagamento de horas extras e o pagamento semanal total."
+  ],
+  "formula": [
+   "O pagamento total é a taxa horária vezes as horas normais, mais 1.5 vezes a taxa horária vezes as horas extras. O multiplicador 1.5 é uma vez e meia: cada hora extra paga uma vez e meia a taxa normal, portanto, a $20 por hora, uma hora extra vale $30.",
+   "O pagamento normal é simplesmente a taxa vezes as horas normais. Para 40 horas normais a $20 por hora, isso é $800. O pagamento de horas extras é 1.5 vezes a taxa vezes as horas extras, portanto 10 horas extras somam $300, totalizando $1,100."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — $20 por hora, 40 horas normais, 10 horas extras",
+    "text": "A sua taxa é $20 por hora, você trabalha 40 horas normais e 10 horas extras. O pagamento normal é $20 vezes 40, que é $800. O pagamento de horas extras é $20 vezes 1.5 vezes 10, que é $300. O seu pagamento semanal total é $1,100. As 10 horas extras valem tanto quanto 15 horas normais."
+   },
+   {
+    "title": "Exemplo 2 — $25 por hora, 40 horas normais, 8 horas extras",
+    "text": "A sua taxa é $25 por hora, você trabalha 40 horas normais e 8 horas extras. O pagamento normal é $25 vezes 40, que é $1,000. O pagamento de horas extras é $25 vezes 1.5 vezes 8, que é $300. O seu pagamento semanal total é $1,300. Trabalhar essas 8 horas a mais soma quase um terço ao pagamento semanal normal."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é uma vez e meia?",
+    "answer": "Uma vez e meia significa 1.5 vezes a sua taxa horária normal. A $20 por hora, uma hora extra paga $30. Alguns empregos pagam o dobro, 2 vezes a taxa, aos domingos ou feriados. O dobro é 2 vezes a taxa e às vezes é pago em feriados."
+   },
+   {
+    "question": "Quando as horas extras começam?",
+    "answer": "Depende do seu contrato e da lei local. Nos Estados Unidos, as horas extras geralmente começam depois de 40 horas em uma semana, enquanto em alguns lugares começam depois de 8 horas em um dia. Confira o seu contrato de trabalho para saber a regra exata."
+   },
+   {
+    "question": "O pagamento de horas extras é tributado de forma diferente?",
+    "answer": "Não, ele é tributado como renda comum, mas um contracheque maior pode empurrar você para uma faixa de imposto mais alta naquele período. Alguns sistemas de folha de pagamento retêm imposto extra sobre as horas extras, o que geralmente é corrigido quando você declara o imposto de renda."
+   },
+   {
+    "question": "Devo aceitar horas extras ou folga?",
+    "answer": "Depende das suas prioridades. As horas extras somam renda, mas as horas a mais podem levar à fadiga e a menos tempo com a família. Se lhe oferecerem folga em vez de pagamento, compare o valor dela com o pagamento das horas extras antes de escolher. Se a folga valer mais para você do que o dinheiro extra, aceite a folga."
+   }
+  ],
+  "tips": [
+   "Registre as suas horas com cuidado, incluindo os horários de início e término, para que o seu pagamento corresponda às horas que você realmente trabalhou. Se a sua taxa de horas extras não for uma vez e meia, confira o seu contrato, porque alguns empregos pagam um adicional diferente ou uma taxa fixa. Mantenha um registro simples das suas horas a cada semana, para que qualquer erro de pagamento seja fácil de identificar e comprovar."
+  ]
+ }
+}

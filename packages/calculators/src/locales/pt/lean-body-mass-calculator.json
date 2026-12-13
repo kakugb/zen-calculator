@@ -1,0 +1,93 @@
+{
+ "title": "Calculadora de Massa Corporal Magra",
+ "description": "Estime a sua massa corporal magra (tudo exceto gordura) com a fórmula de Boer.",
+ "keywords": [
+  "massa corporal magra",
+  "lbm",
+  "massa livre de gordura",
+  "fórmula de boer"
+ ],
+ "inputs": [
+  {
+   "id": "gender",
+   "label": "Gênero",
+   "options": [
+    {
+     "value": "male",
+     "label": "Masculino"
+    },
+    {
+     "value": "female",
+     "label": "Feminino"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Peso corporal"
+  },
+  {
+   "id": "height",
+   "label": "Altura"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "lbm",
+   "label": "Massa corporal magra"
+  },
+  {
+   "id": "fatMass",
+   "label": "Massa de gordura corporal"
+  }
+ ],
+ "formulaText": "Homens: MCM = 0.407 x peso + 0.267 x altura - 19.2. Mulheres: MCM = 0.252 x peso + 0.473 x altura - 48.3.",
+ "howItWorks": "A massa corporal magra é o seu peso menos a gordura corporal — músculos, ossos, água e órgãos. A fórmula de Boer a estima a partir do peso, da altura e do sexo.",
+ "content": {
+  "intro": [
+   "A massa corporal magra é tudo no seu corpo que não é gordura — os seus músculos, ossos, órgãos, pele e a água dentro deles. É a parte de você que faz o trabalho: ela queima calorias, movimenta você e mantém você forte. Conhecê-la ajuda você a definir metas melhores do que o peso sozinho jamais poderia.",
+   "Esta calculadora usa a fórmula de Boer, que estima a massa corporal magra a partir do seu peso, altura e sexo. Ela também mostra a sua massa de gordura, que é simplesmente o seu peso total menos a sua massa magra, para que você veja a divisão entre as duas."
+  ],
+  "howToUse": [
+   "Passo 1: selecione o seu gênero, pois homens e mulheres têm constantes diferentes na fórmula de Boer.",
+   "Passo 2: informe o seu peso corporal em quilogramas e a sua altura em centímetros.",
+   "Passo 3: veja a sua massa corporal magra em quilogramas, mostrada com uma casa decimal.",
+   "Passo 4: confira também a sua massa de gordura — o seu peso menos a sua massa magra — para ver quanto do seu peso é gordura."
+  ],
+  "formula": [
+   "A fórmula de Boer para homens é: MCM = 0.407 x peso (kg) + 0.267 x altura (cm) - 19.2. Para mulheres é: MCM = 0.252 x peso (kg) + 0.473 x altura (cm) - 48.3. As constantes diferentes refletem que as mulheres, em média, carregam uma proporção maior de gordura corporal com o mesmo peso e altura.",
+   "A massa de gordura é então calculada por subtração: massa de gordura = peso total - massa corporal magra. Dividir a massa de gordura pelo peso total dá uma estimativa do percentual de gordura corporal, embora a fórmula de Boer tenha sido criada para a massa magra em si, portanto esse percentual é um guia aproximado, e não uma medida precisa."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um homem de 80 kg e 180 cm de altura",
+    "text": "Para um homem de 80 kg e 180 cm de altura: 0.407 x 80 é 32.56, 0.267 x 180 é 48.06, portanto 32.56 + 48.06 - 19.2 = 61.4 kg de massa corporal magra. A massa de gordura dele é 80 - 61.4 = 18.6 kg, que é cerca de 23% do seu peso."
+   },
+   {
+    "title": "Exemplo 2 — Uma mulher de 60 kg e 165 cm de altura",
+    "text": "Para uma mulher de 60 kg e 165 cm de altura: 0.252 x 60 é 15.12, 0.473 x 165 é 78.05, portanto 15.12 + 78.05 - 48.3 = 44.9 kg de massa corporal magra. A massa de gordura dela é 60 - 44.9 = 15.1 kg, que é cerca de 25% do seu peso."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual é a diferença entre massa corporal magra e massa muscular?",
+    "answer": "A massa corporal magra inclui tudo exceto gordura — músculos, ossos, órgãos, pele e água. A massa muscular é apenas a parte de músculo disso. A massa corporal magra é mais fácil de estimar a partir da altura e do peso, enquanto a massa muscular verdadeira precisa de um exame ou de uma medição especializada."
+   },
+   {
+    "question": "Por que eu acompanharia a massa corporal magra?",
+    "answer": "Quando você perde peso, quer perder gordura, e não músculo. Se o seu peso cai, mas a sua massa magra se mantém estável, a perda é principalmente de gordura, o que é ideal. Se a massa magra também cair, talvez você precise de mais proteína ou de treino de força para proteger os seus músculos."
+   },
+   {
+    "question": "Qual é a precisão da fórmula de Boer?",
+    "answer": "É uma estimativa razoável para a maioria dos adultos, mas foi desenvolvida a partir de um grupo específico de pessoas e pode ser menos precisa para indivíduos muito musculosos, muito magros ou muito altos. Para acompanhar mudanças em você ao longo do tempo, a tendência é mais útil do que o número absoluto."
+   },
+   {
+    "question": "Como posso aumentar a minha massa corporal magra?",
+    "answer": "O treino de força é o principal motor, além de proteína suficiente — cerca de 1.4 a 2.2 gramas por quilograma de peso corporal por dia — e calorias totais suficientes para sustentar o crescimento muscular. Os ganhos são lentos, normalmente um ou dois quilogramas de músculo em vários meses para um iniciante."
+   }
+  ],
+  "tips": [
+   "Use a massa corporal magra para julgar a sua perda de peso com honestidade. Se a balança cair, mas a sua massa magra também estiver caindo, some treino de força e proteína em vez de cortar mais calorias — manter os músculos é o que mantém o seu metabolismo e a sua força."
+  ]
+ }
+}

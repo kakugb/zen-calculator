@@ -1,0 +1,94 @@
+{
+  "title": "Calculadora de TMB",
+  "description": "Calcule a sua Taxa Metabólica Basal (TMB) — as calorias que o seu corpo queima em repouso por dia — usando a equação de Mifflin-St Jeor.",
+  "keywords": [
+    "tmb",
+    "taxa metabólica basal",
+    "metabolismo",
+    "calorias em repouso",
+    "calculadora de tmb"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Sexo",
+      "options": [
+        {
+          "value": "male",
+          "label": "Masculino"
+        },
+        {
+          "value": "female",
+          "label": "Feminino"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Peso"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    },
+    {
+      "id": "age",
+      "label": "Idade"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bmr",
+      "label": "A sua TMB"
+    }
+  ],
+  "formulaText": "Homens: TMB = 10 x peso + 6.25 x altura − 5 x idade + 5. Mulheres: TMB = 10 x peso + 6.25 x altura − 5 x idade − 161.",
+  "howItWorks": "A equação de Mifflin-St Jeor estima a energia de que o seu corpo precisa em repouso completo. Multiplique a sua TMB por um fator de atividade para estimar as suas necessidades calóricas diárias totais.",
+  "content": {
+    "intro": [
+      "A Taxa Metabólica Basal, ou TMB, é o número de calorias que o seu corpo queima num dia se não fizer absolutamente nada — apenas deitado, a respirar, a manter o coração a bater e o corpo quente. Para a maioria das pessoas, representa bem mais de metade de todas as calorias que usam por dia, por isso é a base de qualquer plano de calorias.",
+      "Conhecer a sua TMB ajuda-o a definir metas alimentares sensatas. Comer cerca das suas necessidades diárias totais mantém o peso estável; comer abaixo delas faz perder peso; comer acima faz ganhar. Esta calculadora usa a equação de Mifflin-St Jeor, que os investigadores consideram a fórmula simples mais fiável para adultos saudáveis."
+    ],
+    "howToUse": [
+      "Passo 1: selecione o seu sexo, visto que homens e mulheres têm constantes diferentes na fórmula.",
+      "Passo 2: introduza o seu peso em quilogramas e a sua altura em centímetros, com a maior exatidão possível.",
+      "Passo 3: introduza a sua idade em anos. A TMB diminui lentamente com a idade, por isso a idade importa para o resultado.",
+      "Passo 4: leia a sua TMB em calorias por dia. Lembre-se de que esta é apenas a sua queima em repouso — as suas necessidades diárias totais são maiores quando se soma a atividade."
+    ],
+    "formula": [
+      "A equação de Mifflin-St Jeor é: para os homens, TMB = 10 x peso (kg) + 6.25 x altura (cm) − 5 x idade (anos) + 5; para as mulheres, usam-se os mesmos termos, mas a constante final é −161 em vez de +5. O peso soma calorias, a altura soma um pouco e a idade subtrai um pouco em cada ano.",
+      "Cada termo reflete o funcionamento do corpo: mais massa corporal precisa de mais energia para se manter, as pessoas mais altas têm mais tecido para sustentar e o metabolismo abranda gradualmente com a idade. O resultado é uma estimativa, normalmente dentro de cerca de dez por cento de uma medição laboratorial para a maioria dos adultos saudáveis."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um homem de 30 anos",
+        "text": "Um homem de 30 anos com 70 kg de peso e 175 cm de altura: 10 x 70 é 700, 6.25 x 175 é 1,093.75 e 5 x 30 é 150. Assim, 700 + 1,093.75 − 150 + 5 = 1,648.75, que arredonda para 1,649 calorias por dia em repouso completo."
+      },
+      {
+        "title": "Exemplo 2 — Uma mulher de 40 anos",
+        "text": "Uma mulher de 40 anos com 60 kg de peso e 165 cm de altura: 10 x 60 é 600, 6.25 x 165 é 1,031.25 e 5 x 40 é 200. Assim, 600 + 1,031.25 − 200 − 161 = 1,270.25, que arredonda para 1,270 calorias por dia em repouso."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é a diferença entre TMB e GET?",
+        "answer": "A TMB é as calorias que queima em repouso completo. O GET, gasto energético total, é a sua TMB multiplicada por um fator de atividade, cobrindo tudo o que faz num dia. O GET é o número que importa para perder ou ganhar peso, enquanto a TMB é o seu ponto de partida."
+      },
+      {
+        "question": "A equação de Mifflin-St Jeor é exata?",
+        "answer": "Para a maioria dos adultos saudáveis, é a mais exata das fórmulas comuns, normalmente dentro de cerca de dez por cento dos valores medidos. É menos fiável para pessoas muito musculadas, idosos ou pessoas com certas condições médicas, casos em que uma medição clínica é melhor."
+      },
+      {
+        "question": "Porque é que a minha TMB é mais baixa do que a do meu amigo?",
+        "answer": "A TMB depende principalmente do peso, da altura, da idade e do sexo. Um homem mais pesado, mais alto e mais jovem costuma ter uma TMB mais alta do que uma mulher mais leve, mais baixa e mais velha. O músculo também queima mais energia do que a gordura, por isso a composição corporal desempenha um papel que a fórmula não consegue ver."
+      },
+      {
+        "question": "Devo comer exatamente as calorias da minha TMB?",
+        "answer": "Não. A sua TMB é o que queimaria deitado na cama o dia todo, por isso comer apenas isso enquanto vive normalmente cria um grande défice. Use as suas necessidades diárias totais, incluindo a atividade, como guia, e altere-as gradualmente em vez de drasticamente."
+      }
+    ],
+    "tips": [
+      "Encare a sua TMB como uma linha de base, e não como uma meta. Multiplique-a por um fator de atividade — cerca de 1.2 se for sedentário até 1.9 se for muito ativo — para estimar as suas calorias diárias totais, e ajuste esse valor ao longo de algumas semanas com base na forma como o seu peso realmente muda."
+    ]
+  }
+}

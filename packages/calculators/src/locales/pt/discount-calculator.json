@@ -1,0 +1,81 @@
+{
+  "title": "Calculadora de Descontos",
+  "description": "Encontre o preço de venda após um desconto e veja exatamente quanto poupa.",
+  "keywords": [
+    "desconto",
+    "preço de venda",
+    "percentagem de desconto",
+    "poupança",
+    "calcular desconto"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Preço original"
+    },
+    {
+      "id": "discountPercent",
+      "label": "Desconto"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "savings",
+      "label": "Poupa"
+    },
+    {
+      "id": "finalPrice",
+      "label": "Preço de venda"
+    }
+  ],
+  "formulaText": "Desconto = preço x desconto % / 100; preço de venda = preço − desconto.",
+  "howItWorks": "Multiplique o preço pela percentagem de desconto para encontrar a sua poupança e depois subtraia-a do preço original.",
+  "content": {
+    "intro": [
+      "Os cartazes de saldos são feitos para que uma oferta pareça maior do que é. Um desconto de 30% parece generoso, mas o que é que isso realmente poupa em dólares e o que vai pagar de facto na caixa? As respostas nem sempre são óbvias à primeira vista.",
+      "Esta calculadora usa o preço original e a percentagem de desconto e mostra exatamente quanto poupa e qual é o preço final de venda. Use-a enquanto faz compras para comparar ofertas, verificar se um preço de saldo está correto ou decidir se um desconto vale a pena. Funciona para roupa, eletrónica, mobiliário e qualquer outro artigo com desconto percentual."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o preço original do artigo antes de qualquer desconto, por exemplo $250.",
+      "Passo 2: introduza a percentagem de desconto, como 30% de desconto, exatamente como está no cartaz de saldos.",
+      "Passo 3: leia quanto poupa e o preço final de venda, e compare a poupança com o preço original.",
+      "Passo 4: repita com um desconto diferente para comparar duas ofertas do mesmo artigo.",
+      "Passo 5: verifique o preço final em relação ao seu orçamento antes de decidir se a oferta vale a pena."
+    ],
+    "formula": [
+      "O montante do desconto é o preço original multiplicado pela percentagem de desconto e dividido por 100. Um desconto de 30% num artigo de $250 é $250 x 30 / 100, que é $75. O preço de venda é o preço original menos o desconto, por isso $250 menos $75 é $175.",
+      "Uma percentagem de desconto significa sempre a mesma fração do preço, seja qual for o preço. É por isso que um desconto de 50% reduz o preço para metade e um desconto de 25% deixa-o a pagar três quartos do montante original. É por isso que comparar o preço final, e não a percentagem, é a forma honesta de avaliar uma oferta."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um casaco de $250 com 30% de desconto",
+        "text": "Um casaco custa $250 e a loja oferece 30% de desconto. A poupança é $250 x 30 / 100, que é $75.00. O preço de venda é $250 menos $75, que é $175.00. Se o mesmo casaco tivesse 40% de desconto, pouparia $100.00 e pagaria $150.00. Isso é uma poupança real, mas apenas se precisasse mesmo do casaco."
+      },
+      {
+        "title": "Exemplo 2 — Um artigo de $80 com 25% de desconto",
+        "text": "Um artigo custa $80 com um desconto de 25%. A poupança é $80 x 25 / 100, que é $20.00, por isso o preço de venda é $60.00. Um quarto de desconto significa que paga três quartos do preço, e $60 são exatamente três quartos de $80. A mesma matemática funciona para qualquer preço e qualquer percentagem de desconto."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que significa 30% de desconto?",
+        "answer": "Significa que o preço é reduzido em 30%, por isso paga 70% do preço original. Num artigo de $100, 30% de desconto poupam-lhe $30 e o preço de venda é $70. Paga os restantes 70%, e é por isso que a poupança é fácil de calcular."
+      },
+      {
+        "question": "Como calculo dois descontos seguidos?",
+        "answer": "Aplique-os um de cada vez. Um desconto de 20% seguido de outro de 10% não são 30% de desconto: o segundo desconto aplica-se ao preço já reduzido, por isso a poupança total é 28%, e não 30%. Aplique sempre cada desconto ao novo preço, mais baixo, para obter a resposta certa."
+      },
+      {
+        "question": "Um desconto maior é sempre uma melhor oferta?",
+        "answer": "Não necessariamente. Compare os preços finais, e não as percentagens. Um desconto de 40% num artigo com preço inflacionado pode ainda custar mais do que um desconto de 20% no mesmo artigo numa loja mais justa. O preço final que paga é o único número que realmente importa."
+      },
+      {
+        "question": "Posso usar isto para um preço de venda que já conheço?",
+        "answer": "Sim, ao contrário. Se um artigo agora custa $60 após um desconto de 25%, o preço original era $60 dividido por 0.75, que é $80. Pode confirmá-lo introduzindo $80 e 25% aqui. Este cálculo inverso é útil quando uma loja só mostra o preço de venda."
+      }
+    ],
+    "tips": [
+      "Tenha cuidado com preços originais inflacionados: algumas lojas aumentam o preço antes de um saldo para que o desconto pareça maior. Verifique o histórico de preços ou compare o mesmo artigo noutro lugar antes de decidir que uma oferta é realmente uma boa compra. Uma pechincha genuína é aquela em que o preço final é mais baixo do que o do mesmo artigo noutro lugar."
+    ]
+  }
+}

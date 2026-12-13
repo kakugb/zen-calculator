@@ -1,0 +1,83 @@
+{
+  "title": "Calculadora de Placas de Gesso",
+  "description": "Estime quantas placas de gesso precisa para cobrir uma parede ou um teto.",
+  "keywords": [
+    "calculadora de placas de gesso",
+    "placas de gesso",
+    "gesso cartonado",
+    "calcular placas gesso"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Comprimento da parede"
+    },
+    {
+      "id": "height",
+      "label": "Altura da parede"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "sheets",
+      "label": "Placas de gesso necessárias"
+    },
+    {
+      "id": "wallArea",
+      "label": "Área da parede"
+    }
+  ],
+  "formulaText": "Placas = arredondar para cima (Área da parede / 2.88), para placas padrão de 1.2 m x 2.4 m.",
+  "howItWorks": "Uma placa padrão de gesso cobre 2.88 metros quadrados. Divida a área da parede por esse valor e arredonde para cima — não se pode comprar parte de uma placa.",
+  "content": {
+    "intro": [
+      "O gesso cartonado, também chamado placa de gesso, é vendido em placas grandes, por isso a pergunta-chave em qualquer trabalho de parede ou teto é quantas placas precisa. Se adivinhar por baixo, perde um dia a ir buscar mais; se adivinhar por cima, pagou por placas que acabam como retalhos. Uma calculadora de placas de gesso dá-lhe a contagem exata de placas a partir de apenas duas medidas.",
+      "Esta calculadora divide a área da sua parede pela área de uma placa padrão, 1.2 metros por 2.4 metros, e arredonda para cima. Funciona para paredes individuais, divisões inteiras e tetos, e também mostra a área total da parede para que possa verificar a matemática."
+    ],
+    "howToUse": [
+      "Passo 1: meça o comprimento da parede em metros, de uma ponta à outra.",
+      "Passo 2: meça a altura da parede em metros, do chão ao teto.",
+      "Passo 3: introduza ambos os números. A calculadora mostra a área da parede e o número de placas necessárias, arredondado para cima.",
+      "Passo 4: para uma divisão inteira, repita para cada parede e some as contagens de placas, ou some primeiro as áreas e calcule uma só vez."
+    ],
+    "formula": [
+      "A fórmula é: Placas = arredondar para cima (área da parede / 2.88). A área da parede é o comprimento vezes a altura, e 2.88 metros quadrados é a área de uma placa padrão de gesso, que mede 1.2 metros por 2.4 metros (1.2 x 2.4 = 2.88). Uma parede com 5 metros de comprimento e 4 metros de altura tem uma área de 20 metros quadrados, por isso 20 / 2.88 = 6.94 placas.",
+      "O resultado é sempre arredondado para o número inteiro seguinte, porque não se pode comprar parte de uma placa. Assim, 6.94 placas tornam-se 7 placas. Arredondar para cima também dá uma pequena margem de retalhos para erros e cantos difíceis, embora paredes muito grandes ou de forma estranha possam ainda precisar de uma placa extra."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Uma parede de 5 m por 4 m",
+        "text": "Uma parede com 5 metros de comprimento e 4 metros de altura tem uma área de 5 x 4 = 20 metros quadrados. Uma placa padrão cobre 2.88 metros quadrados, por isso 20 / 2.88 = 6.94 placas. Arredondado para cima, precisa de 7 placas de gesso."
+      },
+      {
+        "title": "Exemplo 2 — Uma parede de 6 m por 3 m",
+        "text": "Uma parede com 6 metros de comprimento e 3 metros de altura tem uma área de 6 x 3 = 18 metros quadrados. Dividir por 2.88 dá 18 / 2.88 = 6.25 placas, que arredondam para cima para 7 placas. O retalho da sétima placa pode cobrir um pequeno remendo ou o vão de uma janela."
+      },
+      {
+        "title": "Exemplo 3 — Uma parede de 10 m por 3 m",
+        "text": "Uma parede comprida com 10 metros por 3 metros tem uma área de 10 x 3 = 30 metros quadrados. Dividir por 2.88 dá 30 / 2.88 = 10.42 placas, arredondado para cima para 11 placas. Para uma parede tão comprida, verifique se as placas cabem pelas portas antes de encomendar."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é o tamanho de uma placa padrão de gesso?",
+        "answer": "Uma placa padrão tem 1.2 metros por 2.4 metros, cobrindo 2.88 metros quadrados. Existem placas maiores de 1.2 por 3 metros, mas a calculadora usa o tamanho comum de 2.4 metros."
+      },
+      {
+        "question": "Porque é que a calculadora arredonda para cima?",
+        "answer": "O gesso só é vendido em placas inteiras, por isso 6.94 placas significa que tem de comprar 7. A parte extra da placa é útil para retalhos, remendos e erros."
+      },
+      {
+        "question": "Posso usar isto para um teto?",
+        "answer": "Sim. Introduza o comprimento e a largura do teto em vez do comprimento e da altura da parede. A matemática da área é idêntica, embora os tetos precisem normalmente de placas mais grossas e de duas pessoas para as levantar em segurança."
+      },
+      {
+        "question": "Devo subtrair portas e janelas?",
+        "answer": "Para uma estimativa aproximada, pode deixá-las, visto que os retalhos são úteis. Para uma encomenda exata num trabalho grande, subtraia primeiro a área das aberturas para evitar comprar demasiadas placas."
+      }
+    ],
+    "tips": [
+      "Planeie a disposição das placas antes de cortar, para que as juntas caiam sobre os montantes e desperdice o mínimo possível. Transporte as placas de lado com um ajudante, porque uma placa completa é grande e desajeitada, e guarde-as planas num lugar seco para não empenarem antes de as instalar."
+    ]
+  }
+}

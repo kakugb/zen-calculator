@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora da Área do Círculo",
+  "description": "Calcule a área de um círculo a partir do seu raio.",
+  "keywords": [
+    "área do círculo",
+    "área de círculo",
+    "pi r ao quadrado",
+    "calcular área círculo"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Raio"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Área"
+    },
+    {
+      "id": "diameter",
+      "label": "Diâmetro"
+    }
+  ],
+  "formulaText": "Área = pi x r^2",
+  "howItWorks": "Multiplique pi (cerca de 3.14159) pelo quadrado do raio. O diâmetro é simplesmente o dobro do raio.",
+  "content": {
+    "intro": [
+      "A área de um círculo é a quantidade de espaço plano que ele cobre, e depende apenas do raio, a distância do centro até à borda. Como o raio é elevado ao quadrado, um pequeno aumento do raio faz a área crescer depressa: duplicar o raio torna a área quatro vezes maior. Esse facto importa para tamanhos de pizza, canteiros de jardim e canos.",
+      "Esta calculadora encontra a área de um círculo a partir do seu raio e também indica o diâmetro, que é o dobro do raio. Introduza o raio em qualquer unidade e a área sai nas unidades quadradas correspondentes, com duas casas decimais."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o raio, a distância do centro do círculo até à sua borda.",
+      "Passo 2: leia a área, dada em unidades quadradas que correspondem às unidades do raio.",
+      "Passo 3: leia o diâmetro logo abaixo, que é simplesmente o dobro do raio.",
+      "Passo 4: se só souber o diâmetro, divida-o ao meio primeiro para obter o raio e depois introduza esse valor.",
+      "Passo 5: verifique a área: deve ser um pouco mais de três vezes o raio ao quadrado, visto que pi é cerca de 3.14, e duplicar o raio deve multiplicar a área por quatro."
+    ],
+    "formula": [
+      "A área é igual a pi vezes o raio ao quadrado, escrito A = pi r^2. Pi é cerca de 3.14159, a razão entre a circunferência de qualquer círculo e o seu diâmetro. Para um raio de 5, o raio ao quadrado é 25, e 25 vezes pi é cerca de 78.54, por isso a área é 78.54 unidades quadradas.",
+      "O diâmetro é o dobro do raio, por isso para um raio de 5 o diâmetro é 10. Se souber o diâmetro, divida-o ao meio para obter o raio antes de elevar ao quadrado. Um erro comum é elevar o diâmetro ao quadrado, o que dá uma área quatro vezes maior do que a correta."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Raio 5",
+        "text": "Calcule a área de um círculo com raio 5. Eleve o raio ao quadrado para obter 25 e depois multiplique por pi, cerca de 3.14159, o que dá 78.54. A área é 78.54 unidades quadradas e o diâmetro é o dobro de 5, ou seja, 10. Este é o exemplo predefinido da calculadora."
+      },
+      {
+        "title": "Exemplo 2 — Raio 3",
+        "text": "Calcule a área de um círculo com raio 3. Eleve o raio ao quadrado para obter 9 e depois multiplique por pi, o que dá 28.27. A área é 28.27 unidades quadradas e o diâmetro é o dobro de 3, ou seja, 6. Um círculo de raio 3 cobre cerca de 28 unidades quadradas."
+      },
+      {
+        "title": "Exemplo 3 — Raio 10",
+        "text": "Calcule a área de um círculo com raio 10. Eleve o raio ao quadrado para obter 100 e depois multiplique por pi, o que dá 314.16. A área é 314.16 unidades quadradas e o diâmetro é o dobro de 10, ou seja, 20. Duplicar o raio de 5 para 10 multiplicou a área por quatro."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é a diferença entre raio e diâmetro?",
+        "answer": "O raio vai do centro até à borda, enquanto o diâmetro atravessa todo o círculo passando pelo centro. O diâmetro é exatamente o dobro do raio, por isso um círculo com raio 5 tem um diâmetro de 10."
+      },
+      {
+        "question": "Porque é que o raio é elevado ao quadrado na fórmula?",
+        "answer": "A área é bidimensional, por isso cresce com o quadrado de qualquer comprimento. Elevar o raio ao quadrado capta isso: duplicar o raio multiplica a área por quatro e triplicar o raio multiplica a área por nove."
+      },
+      {
+        "question": "Que valor de pi devo usar?",
+        "answer": "Use 3.14159 para a maioria dos trabalhos, o que é exato até cinco casas decimais. A calculadora usa internamente um valor mais longo, cerca de 3.14159265358979, e arredonda a resposta para duas casas decimais. Usar 3.14 serve para estimativas aproximadas."
+      },
+      {
+        "question": "Como encontro a área se só souber a circunferência?",
+        "answer": "Primeiro encontre o raio dividindo a circunferência por 2 vezes pi e depois use a fórmula da área. Para uma circunferência de 31.42, o raio é 31.42 dividido por 6.2832, que é 5, e a área é 78.54 unidades quadradas."
+      }
+    ],
+    "tips": [
+      "Eleve sempre o raio ao quadrado, e não o diâmetro, e mantenha o raio e a resposta em unidades correspondentes: centímetros dão centímetros quadrados. Quando comparar objetos redondos, compare as áreas, e não os diâmetros: uma pizza de 10 polegadas tem cerca de 78.54 polegadas quadradas, enquanto uma de 14 polegadas tem cerca de 153.94, quase o dobro. Para uma estimativa rápida, use 3.14 para pi e depois refine a resposta com a calculadora quando a precisão importar."
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+ "title": "Calculadora de EMI de Empréstimo",
+ "description": "Calcule a sua parcela mensal fixa (EMI) de um empréstimo, além dos juros totais e do valor total que você vai pagar.",
+ "keywords": [
+  "emi",
+  "emi de empréstimo",
+  "parcela mensal",
+  "pagamento de empréstimo"
+ ],
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Valor do empréstimo"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "months",
+   "label": "Prazo do empréstimo"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "emi",
+   "label": "EMI mensal"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Juros totais"
+  },
+  {
+   "id": "totalPayment",
+   "label": "Pagamento total"
+  }
+ ],
+ "formulaText": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), sendo r a taxa de juros mensal.",
+ "howItWorks": "A EMI é o valor mensal fixo que quita o seu empréstimo ao longo do prazo escolhido. Os primeiros pagamentos cobrem principalmente juros; os pagamentos posteriores reduzem principalmente o principal.",
+ "content": {
+  "intro": [
+   "Uma parcela mensal fixa, ou EMI, é o valor fixo que você paga todos os meses até que um empréstimo seja totalmente quitado. Seja para um carro, uma casa ou uma despesa pessoal, conhecer a sua EMI antes de assinar diz exatamente quanto o empréstimo vai custar por mês e se esse pagamento cabe confortavelmente no seu orçamento.",
+   "Esta calculadora calcula a sua EMI mensal a partir do valor do empréstimo, da taxa de juros anual e do prazo do empréstimo. Ela também mostra os juros totais que você vai pagar ao longo da vida do empréstimo e o valor total que você vai devolver, para que você possa comparar credores e prazos lado a lado antes de se comprometer."
+  ],
+  "howToUse": [
+   "Passo 1: informe o valor do empréstimo que você planeja tomar, por exemplo $100,000 para um empréstimo de carro.",
+   "Passo 2: digite a taxa de juros anual informada pelo credor, como 10%.",
+   "Passo 3: defina o prazo do empréstimo em meses, usando 12 meses para um empréstimo de um ano ou 60 meses para cinco anos.",
+   "Passo 4: veja a sua EMI mensal, os juros totais e o valor total a pagar instantaneamente, e depois ajuste o prazo ou a taxa para comparar as opções."
+  ],
+  "formula": [
+   "A fórmula da EMI distribui o empréstimo e os seus juros de forma uniforme por todos os meses do prazo. Primeiro, a taxa anual é dividida por 12 para obter a taxa mensal. Essa taxa mensal é então usada para calcular um pagamento fixo que cobre juros e principal todos os meses, de modo que o saldo chegue exatamente a zero com o último pagamento.",
+   "Como os juros são cobrados sobre o saldo restante, os primeiros pagamentos cobrem principalmente juros, enquanto os pagamentos posteriores reduzem principalmente o principal. Um prazo maior reduz a EMI mensal, mas aumenta os juros totais, e é por isso que comparar o valor total a pagar importa tanto quanto o valor mensal."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um empréstimo de $100,000 por um ano",
+    "text": "Você toma $100,000 emprestados a 10% de juros ao ano por 12 meses. A taxa mensal é 10% dividido por 12, ou 0.8333%. Aplicando esses números na fórmula da EMI, obtém-se um pagamento mensal de $8,791.59. Ao longo de 12 meses, você paga $105,499.08 no total, dos quais $5,499.08 são juros. Um prazo mais curto mantém os juros baixos, mas o pagamento mensal é alto."
+   },
+   {
+    "title": "Exemplo 2 — Um empréstimo de $20,000 por dois anos",
+    "text": "Você toma $20,000 emprestados a 8% de juros ao ano por 24 meses. A fórmula da EMI dá um pagamento mensal de $904.55. O valor total a pagar é $21,709.20, portanto o empréstimo custa $1,709.20 em juros. Em comparação com o empréstimo de um ano acima, o valor menor e a taxa mais baixa mantêm o pagamento mensal abaixo de $1,000. Estender o prazo para 36 meses reduziria ainda mais o pagamento, mas aumentaria os juros totais."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é uma EMI?",
+    "answer": "Uma EMI, ou parcela mensal fixa, é um pagamento mensal fixo que quita um empréstimo ao longo de um prazo definido. Cada pagamento cobre parte dos juros e parte do principal, de modo que o saldo do empréstimo chega a zero no último pagamento."
+   },
+   {
+    "question": "Um prazo de empréstimo maior sempre custa mais?",
+    "answer": "Sim, em juros totais. Um prazo maior reduz a sua EMI mensal, o que pode fazer o empréstimo parecer acessível, mas os juros continuam se acumulando por mais meses. Compare sempre o valor total a pagar, e não apenas o pagamento mensal, antes de escolher um prazo."
+   },
+   {
+    "question": "Posso reduzir a minha EMI depois de tomar o empréstimo?",
+    "answer": "Você pode reduzir os juros totais fazendo pagamentos extras para o principal, o que encurta o empréstimo. Alguns credores também permitem refinanciar a uma taxa menor ou estender o prazo, mas estender o prazo geralmente aumenta os juros totais que você paga."
+   },
+   {
+    "question": "Por que a primeira EMI é quase só juros?",
+    "answer": "Os juros são cobrados sobre o saldo devedor, que é maior no início do empréstimo. À medida que você quita o principal mês a mês, o saldo diminui, portanto menos de cada pagamento posterior vai para juros e mais vai para reduzir o que você deve."
+   }
+  ],
+  "tips": [
+   "Compare pelo menos três credores antes de tomar um empréstimo, porque uma diferença de taxa de até 1% pode mudar os juros totais em milhares em um empréstimo grande. Mantenha a EMI abaixo de cerca de 40% da sua renda mensal para que você ainda tenha espaço para poupança e despesas inesperadas. Um prazo mais curto custa mais por mês, mas economiza muitos juros no total."
+  ]
+ }
+}

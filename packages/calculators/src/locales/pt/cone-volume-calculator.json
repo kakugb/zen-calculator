@@ -1,0 +1,79 @@
+{
+  "title": "Calculadora do Volume do Cone",
+  "description": "Calcule o volume de um cone a partir do seu raio e da sua altura.",
+  "keywords": [
+    "volume do cone",
+    "volume de cone",
+    "calcular volume cone"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Raio"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume (unidades cúbicas)"
+    }
+  ],
+  "formulaText": "Volume = 1/3 x pi x r^2 x altura.",
+  "howItWorks": "Um cone contém exatamente um terço do volume de um cilindro com a mesma base e altura.",
+  "content": {
+    "intro": [
+      "Um cone é a forma de um cone de gelado, de um funil, de um cone de trânsito e de um vulcão: uma base circular que se estreita até um único ponto. O seu volume é a quantidade que pode conter, e é exatamente um terço do cilindro que caberia à sua volta com a mesma base e altura, um facto elegante que torna a fórmula fácil de lembrar.",
+      "Esta calculadora encontra o volume de um cone a partir do seu raio e da sua altura. Introduza as duas medidas e ela devolve o volume em unidades cúbicas, com duas casas decimais, pronto para uma estimativa de capacidade ou uma resposta de trabalho de casa."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o raio da base circular do cone.",
+      "Passo 2: introduza a altura, a distância vertical da base até à ponta.",
+      "Passo 3: leia o volume, dado em unidades cúbicas.",
+      "Passo 4: lembre-se de que a altura é medida a direito para cima, e não ao longo do lado inclinado.",
+      "Passo 5: verifique a resposta com o cilindro correspondente: o cone tem de conter exatamente um terço dele, por isso multiplicar o seu volume por 3 deve dar pi vezes o raio ao quadrado vezes a altura."
+    ],
+    "formula": [
+      "O volume é igual a um terço vezes pi vezes o raio ao quadrado vezes a altura, escrito V = 1/3 pi r^2 h. É a fórmula do cilindro com um terço à frente, porque um cone enche exatamente um terço do seu cilindro correspondente. Para um raio de 3 e uma altura de 4, isso é um terço de pi vezes 9 vezes 4, que é 37.70 unidades cúbicas.",
+      "A altura tem de ser a altura perpendicular da base até à ponta. O lado inclinado, chamado altura inclinada, é mais comprido do que a altura vertical, por isso usá-lo na fórmula sobrestimaria o volume. Se souber a altura inclinada, use o teorema de Pitágoras para encontrar primeiro a altura vertical."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Raio 3, altura 4",
+        "text": "Calcule o volume de um cone com raio 3 e altura 4. Multiplique pi por 9 e por 4 para obter 113.10 e depois divida por 3, o que dá 37.70. O volume é 37.70 unidades cúbicas. Este é o exemplo predefinido, e o cilindro correspondente conteria 113.10 unidades cúbicas."
+      },
+      {
+        "title": "Exemplo 2 — Raio 2, altura 6",
+        "text": "Calcule o volume de um cone com raio 2 e altura 6. Multiplique pi por 4 e por 6 para obter 75.40 e depois divida por 3, o que dá 25.13. O volume é 25.13 unidades cúbicas. Um funil deste tamanho contém cerca de 25.13 unidades cúbicas."
+      },
+      {
+        "title": "Exemplo 3 — Raio 5, altura 12",
+        "text": "Calcule o volume de um cone com raio 5 e altura 12. Multiplique pi por 25 e por 12 para obter 942.48 e depois divida por 3, o que dá 314.16. O volume é 314.16 unidades cúbicas. Este cone contém exatamente um terço do seu cilindro correspondente."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Porque é que há um terço na fórmula do cone?",
+        "answer": "Porque um cone contém exatamente um terço do volume de um cilindro com a mesma base e altura. Três cones de areia enchem um cilindro desses. O mesmo terço aparece na fórmula da pirâmide pela mesma razão."
+      },
+      {
+        "question": "Qual é a diferença entre altura e altura inclinada?",
+        "answer": "A altura é a distância vertical da base até à ponta, medida em ângulo reto com a base. A altura inclinada corre ao longo do lado inclinado e é mais comprida. A fórmula do volume usa apenas a altura vertical."
+      },
+      {
+        "question": "Como encontro o volume de um tronco de cone?",
+        "answer": "Um tronco de cone é um cone com a ponta cortada. O seu volume é o volume do cone completo menos o volume do cone pequeno que foi removido. Precisa de ambos os raios e da altura do tronco para o calcular."
+      },
+      {
+        "question": "Em que unidades é medido o volume?",
+        "answer": "O volume é medido em unidades cúbicas que correspondem ao raio e à altura. Se estiverem em centímetros, o volume é em centímetros cúbicos; divida por 1000 para converter centímetros cúbicos em litros. Mantenha ambas as entradas nas mesmas unidades."
+      }
+    ],
+    "tips": [
+      "Use sempre a altura vertical, e não a altura inclinada, e divida o diâmetro ao meio se for tudo o que souber. Como verificação, o cilindro correspondente contém três vezes mais, por isso multiplique o volume do seu cone por 3 e confirme que é igual a pi vezes o raio ao quadrado vezes a altura. Para funis, o volume indica a capacidade, e não a taxa de escoamento."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora de Área de Superfície Corporal",
+  "description": "Calcule a área de superfície corporal (ASC) com a fórmula de Mosteller — usada para doses de medicamentos e avaliação médica.",
+  "keywords": [
+    "área de superfície corporal",
+    "asc",
+    "mosteller",
+    "superfície corporal",
+    "calcular asc"
+  ],
+  "inputs": [
+    {
+      "id": "height",
+      "label": "Altura"
+    },
+    {
+      "id": "weight",
+      "label": "Peso"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bsa",
+      "label": "Área de superfície corporal"
+    }
+  ],
+  "formulaText": "ASC = raiz quadrada de (Altura (cm) x Peso (kg) / 3600) — a fórmula de Mosteller.",
+  "howItWorks": "A área de superfície corporal é usada na medicina para ajustar as doses de medicamentos. A fórmula de Mosteller é a mais usada porque só precisa da altura e do peso.",
+  "content": {
+    "intro": [
+      "A área de superfície corporal, ou ASC, é a área total da sua pele, medida em metros quadrados. Parece uma curiosidade, mas na medicina é um dos números mais importantes que existem: as doses de medicamentos, sobretudo para quimioterapia e alguns medicamentos do coração, são muitas vezes ajustadas à ASC em vez de apenas ao peso.",
+      "Esta calculadora usa a fórmula de Mosteller, o método mais usado porque só precisa da sua altura e do seu peso. O adulto médio tem uma ASC de cerca de 1.7 a 1.9 metros quadrados, e o número aumenta com a altura e com o peso."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a sua altura em centímetros.",
+      "Passo 2: introduza o seu peso em quilogramas.",
+      "Passo 3: leia a sua área de superfície corporal em metros quadrados, apresentada com duas casas decimais.",
+      "Passo 4: lembre-se de que esta é uma estimativa clínica. É útil para compreender a dosagem de medicamentos e avaliações médicas, mas as doses devem ser sempre decididas por um médico ou farmacêutico."
+    ],
+    "formula": [
+      "A fórmula de Mosteller é: ASC = raiz quadrada de (altura em cm x peso em kg / 3600). O 3600 é uma constante que faz com que as unidades resultem em metros quadrados. A raiz quadrada existe porque a área cresce mais lentamente do que o peso — duplicar o seu peso não duplica a sua área de superfície.",
+      "Por exemplo, uma pessoa com 175 cm de altura e 70 kg de peso dá 175 x 70 = 12,250, dividido por 3600 é 3.40, e a raiz quadrada de 3.40 é 1.84 metros quadrados. A fórmula é simples, e é por isso que é a escolha padrão nos hospitais de todo o mundo."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — 175 cm e 70 kg",
+        "text": "Uma pessoa com 175 cm de altura e 70 kg de peso: 175 x 70 = 12,250, e 12,250 / 3,600 = 3.40. A raiz quadrada de 3.40 é 1.84, por isso a sua área de superfície corporal é 1.84 metros quadrados — perto da média de um adulto."
+      },
+      {
+        "title": "Exemplo 2 — 180 cm e 80 kg",
+        "text": "Uma pessoa com 180 cm de altura e 80 kg de peso: 180 x 80 = 14,400, e 14,400 / 3,600 = 4.00. A raiz quadrada de 4.00 é 2.00, por isso a sua área de superfície corporal é exatamente 2.00 metros quadrados."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Para que serve a área de superfície corporal?",
+        "answer": "Principalmente na medicina, para ajustar doses de medicamentos — sobretudo quimioterapia, em que a dose tem de corresponder de perto ao tamanho do doente. Também é usada para avaliar a função renal, o débito cardíaco e lesões por queimadura, e em alguns cálculos de fitness e nutrição."
+      },
+      {
+        "question": "Porque é que a fórmula de Mosteller é a mais popular?",
+        "answer": "Porque é simples e suficientemente exata para uso clínico. Só precisa da altura e do peso, ao contrário de fórmulas mais antigas que eram mais difíceis de calcular. Estudos concluíram que concorda de perto com métodos mais complexos para a maioria dos adultos."
+      },
+      {
+        "question": "O que é uma área de superfície corporal normal?",
+        "answer": "O adulto médio ronda 1.7 metros quadrados nas mulheres e 1.9 nos homens, com um intervalo típico de cerca de 1.5 a 2.2. As crianças são muito mais baixas — um recém-nascido ronda 0.25 — e adultos muito altos ou pesados podem ultrapassar 2.5 metros quadrados."
+      },
+      {
+        "question": "Posso usar a ASC para calcular doses de medicamentos?",
+        "answer": "Não. A ASC é um dado que um médico ou farmacêutico usa, juntamente com o seu diagnóstico, outros medicamentos, a função renal e hepática e muito mais. Nunca calcule nem ajuste uma dose de medicamento por conta própria — siga sempre a receita e pergunte a um profissional se tiver dúvidas."
+      }
+    ],
+    "tips": [
+      "A ASC é sobretudo um número clínico, por isso a maioria das pessoas vai usá-la por curiosidade ou para compreender uma conversa médica. Se um médico mencionar a sua ASC, normalmente significa que está a ajustar um tratamento ao seu tamanho — um bom sinal de que a dose está a ser personalizada."
+    ]
+  }
+}

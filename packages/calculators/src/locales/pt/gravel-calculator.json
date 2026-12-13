@@ -1,0 +1,87 @@
+{
+ "title": "Calculadora de Brita",
+ "description": "Calcule quanta brita você precisa por volume e por peso para uma entrada de garagem, um caminho ou uma base.",
+ "keywords": [
+  "calculadora de brita",
+  "volume de brita",
+  "peso de brita",
+  "pedra britada"
+ ],
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento"
+  },
+  {
+   "id": "width",
+   "label": "Largura"
+  },
+  {
+   "id": "depth",
+   "label": "Profundidade"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume (m³)"
+  },
+  {
+   "id": "weight",
+   "label": "Peso"
+  }
+ ],
+ "formulaText": "Volume = Comprimento x Largura x Profundidade. Peso = Volume x 1.6 toneladas por m^3.",
+ "howItWorks": "A brita é vendida por peso ou por volume. A brita solta pesa cerca de 1.6 toneladas por metro cúbico, portanto o volume vezes 1.6 dá o peso do pedido.",
+ "content": {
+  "intro": [
+   "A brita é pedida por peso ou por volume, e os fornecedores cotam das duas formas, o que facilita pedir a quantidade errada. Uma entrada de garagem um pouco mais funda do que o planejado pode precisar de toneladas a mais do que o esperado, enquanto uma camada fina deixa o chão aparecendo. Uma calculadora de brita transforma três medidas em um volume em metros cúbicos e um peso em toneladas.",
+   "Esta calculadora multiplica comprimento, largura e profundidade para obter o volume e depois o converte em peso usando a densidade da brita solta, cerca de 1.6 toneladas por metro cúbico. Ela serve para entradas de garagem, caminhos, pátios e canteiros, e ajuda você a comparar um orçamento cobrado por tonelada com um cobrado por metro cúbico."
+  ],
+  "howToUse": [
+   "Passo 1: meça o comprimento da área em metros.",
+   "Passo 2: meça a largura em metros.",
+   "Passo 3: defina a profundidade em metros. Uma entrada de garagem geralmente precisa de 0.1 metros, cerca de 10 cm, enquanto um caminho leve de jardim pode precisar de apenas 0.05 metros.",
+   "Passo 4: veja o volume em metros cúbicos e o peso em toneladas, e peça essa quantidade, arredondando para a carga mínima do fornecedor, se necessário."
+  ],
+  "formula": [
+   "A fórmula do volume é: Volume = comprimento x largura x profundidade, com todas as medidas em metros. Uma área de 5 metros de comprimento, 4 metros de largura e 0.1 metros de profundidade precisa, portanto, de 5 x 4 x 0.1 = 2 metros cúbicos de brita. A profundidade é o que mais importa, porque dobrar a profundidade dobra todo o pedido.",
+   "O peso vem da densidade da brita solta, cerca de 1.6 toneladas por metro cúbico: Peso = volume x 1.6. Assim, 2 metros cúbicos pesam 2 x 1.6 = 3.2 toneladas. A brita molhada é mais pesada e os diferentes tipos de pedra variam um pouco, portanto trate o peso como uma estimativa e confirme com o seu fornecedor."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma entrada de 5 m por 4 m, com 0.1 m de profundidade",
+    "text": "Uma entrada de garagem de 5 metros de comprimento e 4 metros de largura, com brita de 0.1 metros de profundidade, precisa de 5 x 4 x 0.1 = 2 metros cúbicos. Com 1.6 toneladas por metro cúbico, isso pesa 2 x 1.6 = 3.2 toneladas. A maioria dos fornecedores entrega por tonelada, portanto você pediria cerca de 3.5 toneladas para compensar o assentamento."
+   },
+   {
+    "title": "Exemplo 2 — Um caminho de 10 m por 3 m, com 0.15 m de profundidade",
+    "text": "Um caminho de 10 metros de comprimento e 3 metros de largura, com 0.15 metros de profundidade, precisa de 10 x 3 x 0.15 = 4.5 metros cúbicos de brita. O peso é 4.5 x 1.6 = 7.2 toneladas. Um caminhão basculante padrão carrega cerca de 20 toneladas, portanto esta é uma entrega pequena e única."
+   },
+   {
+    "title": "Exemplo 3 — Um canteiro de 6 m por 2.5 m, com 0.2 m de profundidade",
+    "text": "Um canteiro de 6 metros por 2.5 metros com uma camada funda de 0.2 metros precisa de 6 x 2.5 x 0.2 = 3 metros cúbicos. Isso pesa 3 x 1.6 = 4.8 toneladas. Apenas para uma camada decorativa no topo, uma profundidade de 0.05 metros precisaria de apenas um quarto dessa quantidade."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual deve ser a profundidade da brita em uma entrada de garagem?",
+    "answer": "Uma entrada de garagem precisa de cerca de 0.1 metros, ou 10 cm, de brita sobre uma base compactada. Qualquer camada mais fina deixa o chão aparecer e se desloca sob os pneus, enquanto uma camada muito mais grossa desperdiça dinheiro."
+   },
+   {
+    "question": "Quantas toneladas há em um metro cúbico de brita?",
+    "answer": "A brita solta pesa cerca de 1.6 toneladas por metro cúbico. Multiplique o seu volume em metros cúbicos por 1.6 para obter o peso em toneladas."
+   },
+   {
+    "question": "A brita é vendida por peso ou por volume?",
+    "answer": "Depende do fornecedor. A brita a granel geralmente é vendida por tonelada, enquanto a brita ensacada é vendida por volume ou por saco. Esta calculadora fornece os dois números para que você possa comparar."
+   },
+   {
+    "question": "Devo pedir brita extra?",
+    "answer": "Sim, peça cerca de 10 por cento a mais. A brita assenta e compacta depois de colocada, as bordas se espalham e o chão por baixo raramente é perfeitamente plano."
+   }
+  ],
+  "tips": [
+   "Coloque uma manta contra ervas daninhas sob a brita e compacte o chão primeiro, ou as pedras afundarão no solo macio e as ervas crescerão por entre elas. Delimite a área com madeira ou pedra para que a brita fique no lugar e reponha uma vez por ano, porque a brita fica mais fina com o uso e o clima."
+  ]
+ }
+}

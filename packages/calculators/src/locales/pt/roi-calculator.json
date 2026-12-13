@@ -1,0 +1,78 @@
+{
+ "title": "Calculadora de ROI",
+ "description": "Calcule o retorno sobre o investimento (ROI) como um percentual, além do lucro líquido de um investimento.",
+ "keywords": [
+  "roi",
+  "retorno sobre o investimento",
+  "retorno de investimento"
+ ],
+ "inputs": [
+  {
+   "id": "cost",
+   "label": "Investimento inicial"
+  },
+  {
+   "id": "gain",
+   "label": "Valor final"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "roi",
+   "label": "Retorno sobre o investimento"
+  },
+  {
+   "id": "profit",
+   "label": "Lucro líquido"
+  }
+ ],
+ "formulaText": "ROI = (Valor final - Custo) / Custo x 100.",
+ "howItWorks": "O ROI indica quanto lucro você obteve em relação ao que investiu. Um ROI de 50% significa que você ganhou metade do seu investimento de volta como lucro.",
+ "content": {
+  "intro": [
+   "O retorno sobre o investimento, ou ROI, é a forma mais simples de avaliar se um investimento valeu a pena. Ele expressa o seu lucro como um percentual do que você investiu, portanto um lucro de $500 sobre $1,000 parece muito diferente do mesmo lucro de $500 sobre $100,000. É o primeiro número que a maioria dos investidores calcula, porque transforma qualquer ganho ou perda em um único percentual comparável.",
+   "Esta calculadora calcula o ROI a partir do custo inicial e do valor final, e mostra o lucro líquido em dólares. Use-a para comparar ações, imóveis, uma pequena empresa ou até uma campanha de marketing, na mesma escala simples."
+  ],
+  "howToUse": [
+   "Passo 1: informe o investimento inicial, o valor total que você aplicou.",
+   "Passo 2: informe o valor final, quanto o investimento vale agora ou por quanto você o vendeu.",
+   "Passo 3: veja o ROI como um percentual e o lucro líquido em dólares, e avalie se o lucro valeu o risco.",
+   "Passo 4: repita para outro investimento para comparar os dois lado a lado."
+  ],
+  "formula": [
+   "A fórmula do ROI é (Valor final menos Custo) dividido pelo Custo, multiplicado por 100. O lucro é o valor final menos o custo. Se você investe $1,000 e vende por $1,500, o lucro é $500, e o ROI é $500 dividido por $1,000 vezes 100, que é 50%.",
+   "Um ROI positivo significa que você ganhou dinheiro, e um ROI negativo significa que você perdeu dinheiro. O ROI não leva em conta o tempo, portanto um retorno de 50% em um ano é muito melhor do que os mesmos 50% em dez anos, e é por isso que os investidores também olham o retorno anualizado."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Investir $1,000, vender por $1,500",
+    "text": "Você investe $1,000 em ações e depois as vende por $1,500. O lucro é $1,500 menos $1,000, que é $500. O ROI é $500 dividido por $1,000 vezes 100, que é 50%. Cada dólar que você investiu retornou $1.50, portanto o investimento rendeu metade do seu custo novamente como lucro. Esse é um retorno forte para um único investimento."
+   },
+   {
+    "title": "Exemplo 2 — Investir $5,000, vender por $6,800",
+    "text": "Você investe $5,000 em uma pequena empresa e depois vende a sua participação por $6,800. O lucro é $6,800 menos $5,000, que é $1,800. O ROI é $1,800 dividido por $5,000 vezes 100, que é 36%. Embora o lucro em dólares seja maior do que no primeiro exemplo, o ROI é menor, porque mais dinheiro estava em risco."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que é um bom ROI?",
+    "answer": "Depende do risco e do tempo envolvido. O mercado de ações retornou historicamente cerca de 7 a 10% ao ano, em média. Um ROI de 50% é excelente em um ano, mas comum em dez anos. Investimentos de alto risco devem oferecer um ROI esperado maior para valer a aposta."
+   },
+   {
+    "question": "O ROI pode ser negativo?",
+    "answer": "Sim. Se você vende por menos do que pagou, o lucro é negativo e o ROI também é. Vender um investimento de $2,000 por $1,600 dá uma perda de $400, que é um ROI de menos 20%. Um ROI negativo é uma perda, e o tamanho da perda é medido pela mesma fórmula."
+   },
+   {
+    "question": "Devo incluir taxas e impostos no custo?",
+    "answer": "Sim, para um resultado honesto. Taxas de corretagem, custos de compra e impostos fazem parte do que você pagou, portanto inclua-os no investimento inicial para evitar exagerar o seu retorno. Deixá-los de fora faz o retorno parecer melhor do que realmente foi."
+   },
+   {
+    "question": "O ROI leva em conta o tempo?",
+    "answer": "Não, e essa é a sua principal fraqueza. Um ROI de 36% em um ano e o mesmo ROI de 36% em cinco anos são resultados muito diferentes. Para comparar tempos, calcule também o retorno anualizado. Anualizar o retorno, dividindo-o pelos anos em que foi mantido, dá uma comparação mais justa."
+   }
+  ],
+  "tips": [
+   "Use o ROI para comparar investimentos de tamanhos diferentes em pé de igualdade, mas anote sempre o período e o risco envolvidos. Um ROI alto em uma aposta arriscada não é o mesmo que um ROI modesto em um investimento seguro, portanto nunca julgue um investimento apenas pelo ROI. E lembre-se de que retornos passados nunca garantem resultados futuros."
+  ]
+ }
+}

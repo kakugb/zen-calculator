@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora de Força",
+  "description": "Calcule a força com a segunda lei de Newton, F = massa x aceleração.",
+  "keywords": [
+    "calculadora de força",
+    "segunda lei de newton",
+    "f ma",
+    "calcular força"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "acceleration",
+      "label": "Aceleração"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "force",
+      "label": "Força"
+    }
+  ],
+  "formulaText": "F = massa x aceleração (segunda lei de Newton).",
+  "howItWorks": "A força é o que faz a massa acelerar. Empurre um objeto de 5 kg com 10 newtons e ele acelera a 2 metros por segundo ao quadrado.",
+  "content": {
+    "intro": [
+      "A força é um empurrão ou um puxão, e esta Calculadora de Força encontra-a usando a segunda lei de Newton: a força é igual à massa vezes a aceleração. É o ponto de partida para compreender como os objetos aceleram, abrandam e mudam de direção.",
+      "Os engenheiros usam-na para dimensionar motores e travões, os professores usam-na nas aulas de física e os atletas encontram-na sempre que aceleram. A resposta é dada em newtons, a unidade com o nome de Isaac Newton, cuja segunda lei liga força, massa e aceleração numa regra simples. Também ajuda a dimensionar coisas do dia a dia, desde o empurrão necessário para mover móveis até ao impulso que um pequeno motor de foguetão tem de produzir."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a massa do objeto em quilogramas.",
+      "Passo 2: introduza a aceleração em metros por segundo ao quadrado (m/s²).",
+      "Passo 3: leia a força em newtons. Uma massa maior ou uma aceleração maior aumentam ambas a força.",
+      "Passo 4: para abrandar, a mesma fórmula dá a força de travagem, com a aceleração como o tamanho positivo da desaceleração.",
+      "Passo 5: experimente duplicar a massa mantendo a aceleração fixa e observe a força necessária duplicar exatamente. Compare o resultado com o peso do objeto para ter uma noção do seu tamanho."
+    ],
+    "formula": [
+      "A segunda lei de Newton diz F = m × a. Um objeto de 5 kg a acelerar a 2 m/s² precisa de 5 vezes 2, que são 10 newtons de força. A relação é direta: duplique a massa e precisa do dobro da força para a mesma aceleração, e duplique a aceleração e precisa do dobro da força.",
+      "Um newton é a força necessária para acelerar um quilograma em um metro por segundo ao quadrado. Essa definição faz com que as unidades funcionem bem: quilogramas vezes m/s² dão newtons, sem nenhum fator de conversão extra. A mesma lei funciona ao contrário também: se souber a força e a massa, dividir a força pela massa dá a aceleração."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Empurrar um objeto de 5 kg a 2 m/s²",
+        "text": "Um objeto de 5 kg acelera a 2 m/s². A força é 5 vezes 2, que são 10 newtons. Este é o exemplo predefinido da calculadora: um empurrão suave, aproximadamente o peso de um saco de um quilograma segurado na mão."
+      },
+      {
+        "title": "Exemplo 2 — Empurrar uma caixa de 10 kg a 3 m/s²",
+        "text": "Uma caixa de 10 kg acelera a 3 m/s². A força é 10 vezes 3, que são 30 newtons. Na prática, precisaria de um pouco mais, porque o atrito entre a caixa e o chão também tem de ser vencido."
+      },
+      {
+        "title": "Exemplo 3 — Acelerar um carro de 1,000 kg a 2.5 m/s²",
+        "text": "Um carro de 1,000 kg acelera a 2.5 m/s². A força é 1,000 vezes 2.5, que são 2,500 newtons. Um motor real tem de fornecer isto mais força extra para combater a resistência do ar e o atrito de rolamento."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que é um newton?",
+        "answer": "Um newton é a unidade de força. Um newton acelera uma massa de um quilograma em um metro por segundo ao quadrado. Para ter uma escala, o peso de uma maçã pequena é cerca de um newton e um adulto médio pesa cerca de 700 newtons."
+      },
+      {
+        "question": "Qual é a diferença entre massa e peso?",
+        "answer": "A massa é a quantidade de matéria que um objeto contém, medida em quilogramas, e nunca muda. O peso é a força que a gravidade exerce sobre essa massa, medida em newtons. Na Terra, o peso é a massa vezes 9.81; na Lua é muito menor."
+      },
+      {
+        "question": "Posso usar isto para a força de travagem?",
+        "answer": "Sim. Introduza o tamanho da desaceleração como uma aceleração positiva. Um carro de 1,000 kg a abrandar a 5 m/s² precisa de uma força de travagem de 5,000 newtons. A direção é oposta ao movimento, mas o tamanho é o mesmo."
+      },
+      {
+        "question": "E se o objeto não estiver a acelerar?",
+        "answer": "Então a força resultante é zero, porque a aceleração é zero. O objeto pode ainda ter forças a atuar sobre ele, como a gravidade e uma superfície de apoio, mas elas equilibram-se. Esta calculadora dá a força resultante que causa a aceleração."
+      }
+    ],
+    "tips": [
+      "Ao estimar, lembre-se de que a força cresce com a massa e com a aceleração, por isso um objeto pesado que tem de parar depressa precisa de uma força muito grande. É por isso que os travões dos camiões são muito maiores do que os dos carros. Nos trabalhos de casa, verifique sempre primeiro as unidades: massa em quilogramas e aceleração em m/s² dão newtons diretamente."
+    ]
+  }
+}

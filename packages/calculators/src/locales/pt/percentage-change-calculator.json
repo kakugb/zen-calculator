@@ -1,0 +1,83 @@
+{
+ "title": "Calculadora de Aumento / Redução Percentual",
+ "description": "Encontre a variação percentual entre dois valores — quanto algo aumentou ou diminuiu em por cento.",
+ "keywords": [
+  "aumento percentual",
+  "redução percentual",
+  "variação percentual",
+  "crescimento"
+ ],
+ "inputs": [
+  {
+   "id": "oldValue",
+   "label": "Valor antigo"
+  },
+  {
+   "id": "newValue",
+   "label": "Valor novo"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "change",
+   "label": "Variação percentual"
+  },
+  {
+   "id": "difference",
+   "label": "Diferença"
+  }
+ ],
+ "formulaText": "Variação % = (novo - antigo) / antigo x 100. Um resultado positivo é um aumento e um negativo é uma redução.",
+ "howItWorks": "Subtraia o valor antigo do valor novo, divida pelo valor antigo e multiplique por 100. O sinal indica se subiu ou desceu.",
+ "content": {
+  "intro": [
+   "Uma variação percentual mostra quanto algo cresceu ou encolheu em comparação com o ponto de partida. Um aumento de preço de 100 para 120 é um aumento de 20 por cento, enquanto uma queda de 100 para 80 é uma redução de 20 por cento. O percentual facilita a comparação da mudança, mesmo quando os valores iniciais são muito diferentes.",
+   "Esta calculadora calcula a variação percentual entre quaisquer dois valores. Informe o valor antigo e o valor novo, e ela retorna a mudança como um percentual mais a diferença simples. Uma resposta positiva significa um aumento e uma resposta negativa significa uma redução."
+  ],
+  "howToUse": [
+   "Passo 1: informe o valor antigo, o número inicial com o qual você está comparando.",
+   "Passo 2: informe o valor novo, o número posterior que você quer comparar.",
+   "Passo 3: veja a variação percentual. Um resultado positivo é um aumento e um resultado negativo é uma redução.",
+   "Passo 4: confira a diferença abaixo, que é o valor novo menos o valor antigo em unidades comuns."
+  ],
+  "formula": [
+   "Primeiro subtraia o valor antigo do valor novo para encontrar a diferença. Depois divida essa diferença pelo valor antigo, o que coloca a mudança em proporção ao ponto de partida. Por fim, multiplique por 100 para expressá-la como um percentual. Para 100 subindo para 120, a diferença é 20, dividido por 100 é 0.20, vezes 100 dá 20 por cento.",
+   "O sinal da resposta carrega o significado. Um resultado positivo significa que o valor subiu, um resultado negativo significa que ele desceu e zero significa que nada mudou. Observe que o valor antigo não pode ser zero, pois dividir por zero não tem resposta."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um aumento de preço",
+    "text": "Uma assinatura sobe de 100 para 120. Subtraia 100 de 120 para obter uma diferença de 20. Divida 20 por 100 para obter 0.20 e depois multiplique por 100 para obter 20 por cento. O preço aumentou 20 por cento e a diferença é 20. A calculadora mostra 20.00 por cento."
+   },
+   {
+    "title": "Exemplo 2 — Uma redução de preço",
+    "text": "Um telefone cai de preço de 80 para 60. Subtraia 80 de 60 para obter uma diferença de menos 20. Divida menos 20 por 80 para obter menos 0.25 e depois multiplique por 100 para obter menos 25 por cento. O preço caiu 25 por cento e a diferença é menos 20."
+   },
+   {
+    "title": "Exemplo 3 — Crescimento forte",
+    "text": "Uma pequena empresa cresce de 50 clientes por dia para 75. Subtraia 50 de 75 para obter uma diferença de 25. Divida 25 por 50 para obter 0.50 e depois multiplique por 100 para obter 50 por cento. O número de clientes cresceu 50 por cento e a diferença é 25. Tente o mesmo método com os seus próprios números para praticar."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "O que significa uma variação percentual negativa?",
+    "answer": "Um resultado negativo significa que o valor novo é menor do que o valor antigo, portanto algo diminuiu. Por exemplo, menos 25 por cento significa que o valor caiu um quarto. O tamanho do número indica o quanto foi a queda."
+   },
+   {
+    "question": "Por que dividir pelo valor antigo e não pelo novo?",
+    "answer": "A variação percentual sempre mede a mudança em relação ao ponto de partida, portanto o valor antigo é a referência. Dividir pelo valor novo responderia a uma pergunta diferente e daria um percentual diferente e enganoso. Usar o valor novo responderia a uma pergunta totalmente diferente."
+   },
+   {
+    "question": "A variação percentual pode ser maior que 100 por cento?",
+    "answer": "Sim. Se um valor mais do que dobra, o aumento é superior a 100 por cento. Um aumento de 50 para 150 é um aumento de 200 por cento, porque a diferença de 100 é o dobro do valor inicial de 50. Triplicar um valor é um aumento de 200 por cento, pelo mesmo motivo."
+   },
+   {
+    "question": "E se o valor antigo for zero?",
+    "answer": "A variação percentual não pode ser calculada a partir de zero, porque dividir por zero é indefinido. Se algo começa em zero e se torna positivo, descreva a mudança em números simples, como subir de 0 para 40. Um aumento a partir de zero é melhor informado como uma diferença simples."
+   }
+  ],
+  "tips": [
+   "Use a variação percentual para comparar o crescimento de empresas, investimentos ou preços de tamanhos muito diferentes. Lembre-se de que uma queda de 50 por cento seguida de um aumento de 50 por cento não volta ao início: 100 cai para 50 e depois sobe para apenas 75. Informe sempre o valor inicial junto com o percentual."
+  ]
+ }
+}

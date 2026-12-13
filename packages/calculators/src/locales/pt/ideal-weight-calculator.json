@@ -1,0 +1,93 @@
+{
+ "title": "Calculadora de Peso Ideal",
+ "description": "Encontre a sua faixa de peso corporal ideal usando a fórmula de Devine e uma faixa saudável de BMI para a sua altura.",
+ "keywords": [
+  "peso ideal",
+  "peso saudável",
+  "fórmula de devine",
+  "faixa de peso"
+ ],
+ "inputs": [
+  {
+   "id": "gender",
+   "label": "Gênero",
+   "options": [
+    {
+     "value": "male",
+     "label": "Masculino"
+    },
+    {
+     "value": "female",
+     "label": "Feminino"
+    }
+   ]
+  },
+  {
+   "id": "height",
+   "label": "Altura"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "idealWeight",
+   "label": "Peso ideal (Devine)"
+  },
+  {
+   "id": "lowEnd",
+   "label": "Faixa saudável — mínima (BMI 18.5)"
+  },
+  {
+   "id": "highEnd",
+   "label": "Faixa saudável — máxima (BMI 24.9)"
+  }
+ ],
+ "formulaText": "Devine: homens 50 kg + 2.3 kg por polegada acima de 5 pés; mulheres 45.5 kg + 2.3 kg por polegada acima de 5 pés.",
+ "howItWorks": "A fórmula de Devine dá um único peso ideal para a sua altura e gênero. A faixa saudável vem do intervalo de BMI de 18.5–24.9, que serve para a maioria dos adultos melhor do que um único número.",
+ "content": {
+  "intro": [
+   "O peso ideal é uma ideia simples com uma realidade complicada: não existe um único peso perfeito para uma pessoa, apenas uma faixa que combina com a sua altura, constituição e saúde. Esta calculadora oferece duas visões — um único alvo da fórmula de Devine e uma faixa saudável baseada no BMI — para que você possa mirar em uma faixa, e não em um número mágico.",
+   "A fórmula de Devine data dos anos 1970, quando foi criada para ajudar os médicos a dosar medicamentos. Ela continua popular porque é fácil de entender, enquanto a faixa de BMI de 18.5 a 24.9 reflete a faixa de peso ligada aos menores riscos de saúde para a maioria dos adultos."
+  ],
+  "howToUse": [
+   "Passo 1: selecione o seu gênero, pois a fórmula de Devine parte de um peso base diferente para homens e mulheres.",
+   "Passo 2: informe a sua altura em centímetros. A fórmula a converte internamente para polegadas, porque foi escrita em unidades imperiais.",
+   "Passo 3: veja o seu peso ideal pela fórmula de Devine, mostrado em quilogramas com uma casa decimal.",
+   "Passo 4: veja também a faixa saudável — os pesos que colocariam o seu BMI entre 18.5 e 24.9. A maioria das pessoas acha uma faixa mais útil do que um único número."
+  ],
+  "formula": [
+   "A fórmula de Devine parte de um peso base aos cinco pés de altura: 50 kg para homens e 45.5 kg para mulheres. Para cada polegada acima de cinco pés, ela soma 2.3 kg. Em símbolos, para homens: peso ideal = 50 + 2.3 x (altura em polegadas - 60), e para mulheres a base é 45.5 kg.",
+   "A faixa saudável vem do BMI. O limite inferior é 18.5 x altura em metros ao quadrado, e o limite superior é 24.9 x altura em metros ao quadrado. Essa faixa geralmente abrange vários quilogramas, o que é realista — um peso saudável depende dos músculos, da estrutura óssea e da idade, além da altura."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um homem de 175 cm",
+    "text": "Um homem com 175 cm de altura tem cerca de 68.9 polegadas, ou seja, 8.9 polegadas acima de cinco pés. A fórmula de Devine dá 50 + 2.3 x 8.9 = 70.5 kg. A sua faixa saudável de BMI é 18.5 x 1.75 ao quadrado = 56.7 kg até 24.9 x 1.75 ao quadrado = 76.3 kg."
+   },
+   {
+    "title": "Exemplo 2 — Uma mulher de 165 cm",
+    "text": "Uma mulher com 165 cm de altura tem cerca de 65.0 polegadas, ou seja, 5.0 polegadas acima de cinco pés. A fórmula de Devine dá 45.5 + 2.3 x 5.0 = 56.9 kg. A sua faixa saudável de BMI é 18.5 x 1.65 ao quadrado = 50.4 kg até 24.9 x 1.65 ao quadrado = 67.8 kg."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "A fórmula de Devine ainda é usada hoje?",
+    "answer": "Sim, principalmente na medicina para dosar medicamentos, quando é necessário um peso de referência padrão. Para metas pessoais de saúde, a faixa saudável baseada no BMI geralmente é mais útil, porque aceita que vários pesos podem ser saudáveis para uma mesma altura."
+   },
+   {
+    "question": "E se o meu peso estiver acima da faixa ideal?",
+    "answer": "Estar acima da faixa não significa automaticamente que você não é saudável, especialmente se você tem muita massa muscular. Veja o seu BMI, o tamanho da cintura e o nível de atividade juntos e converse com um profissional de saúde antes de definir uma meta de perda de peso."
+   },
+   {
+    "question": "O peso ideal muda com a idade?",
+    "answer": "A fórmula de Devine não inclui a idade, mas na prática um peso um pouco maior é comum e muitas vezes aceitável em adultos mais velhos. A perda de massa muscular com a idade também importa, portanto força e mobilidade contam pelo menos tanto quanto o número na balança."
+   },
+   {
+    "question": "Por que há uma faixa, e não um único número?",
+    "answer": "Pessoas da mesma altura têm estruturas ósseas, massa muscular e formatos de corpo diferentes, portanto um único peso ideal seria enganoso. Uma faixa de vários quilogramas reflete essa variação natural e dá a você uma meta realista."
+   }
+  ],
+  "tips": [
+   "Mire na faixa saudável, e não no número único de Devine, e lembre-se de que como você se sente, como você se move, a sua pressão arterial e o seu açúcar no sangue importam mais do que atingir um peso exato. Se você está trabalhando para alcançar uma meta, perder meio quilograma por semana é um ritmo constante e sustentável."
+  ]
+ }
+}

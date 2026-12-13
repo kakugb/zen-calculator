@@ -1,0 +1,98 @@
+{
+  "title": "Calculadora da Relação Dívida-Rendimento",
+  "description": "Calcule a sua relação dívida-rendimento (DTI) — a parte do seu rendimento mensal bruto que vai para pagamentos de dívidas.",
+  "keywords": [
+    "dti",
+    "relação dívida rendimento",
+    "capacidade de empréstimo",
+    "calcular dti"
+  ],
+  "inputs": [
+    {
+      "id": "debt",
+      "label": "Total de pagamentos mensais de dívidas"
+    },
+    {
+      "id": "income",
+      "label": "Rendimento mensal bruto"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "dti",
+      "label": "Relação dívida-rendimento"
+    },
+    {
+      "id": "rating",
+      "label": "Classificação",
+      "bands": [
+        {
+          "max": 20,
+          "label": "Excelente"
+        },
+        {
+          "max": 35,
+          "label": "Boa"
+        },
+        {
+          "max": 43,
+          "label": "Aceitável"
+        },
+        {
+          "max": null,
+          "label": "Alta"
+        }
+      ]
+    }
+  ],
+  "formulaText": "DTI = Pagamentos mensais de dívidas / Rendimento mensal bruto x 100.",
+  "howItWorks": "Os credores usam a DTI para avaliar a capacidade de pagamento: abaixo de 35% é geralmente confortável, enquanto acima de 43% torna os novos empréstimos difíceis de obter. Quanto mais baixa, melhor.",
+  "content": {
+    "intro": [
+      "A sua relação dívida-rendimento, ou DTI, é a parte do seu rendimento mensal bruto que vai para pagamentos de dívidas. Os credores analisam-na antes de aprovar uma hipoteca, um empréstimo para carro ou um cartão de crédito, porque mostra quanto espaço tem para um novo pagamento. É uma verificação rápida da saúde das suas finanças e vale a pena conhecê-la antes de pedir qualquer empréstimo novo.",
+      "Esta calculadora calcula a sua DTI a partir do total dos seus pagamentos mensais de dívidas e do seu rendimento mensal bruto, e classifica o resultado. Uma relação mais baixa significa mais margem financeira e uma melhor hipótese de aprovação de empréstimo. Conhecer o seu número antecipadamente permite-lhe corrigir problemas antes de um credor os ver."
+    ],
+    "howToUse": [
+      "Passo 1: some todos os seus pagamentos mensais de dívidas, incluindo a renda ou hipoteca, empréstimos para carro, empréstimos estudantis e pagamentos mínimos de cartões, bem como quaisquer outros pagamentos regulares de empréstimos que faça todos os meses.",
+      "Passo 2: introduza o seu rendimento mensal bruto, o seu salário antes de impostos.",
+      "Passo 3: leia a sua DTI como uma percentagem e a sua classificação.",
+      "Passo 4: experimente um valor de dívida mais baixo para ver como pagar um empréstimo melhoraria a sua relação.",
+      "Passo 5: repita o cálculo depois de pagar uma dívida para ver quanto a sua relação melhora."
+    ],
+    "formula": [
+      "A fórmula da DTI é os pagamentos mensais de dívidas divididos pelo rendimento mensal bruto, multiplicado por 100. Se pagar $1,500 por mês em dívidas e ganhar $5,000 por mês antes de impostos, a sua DTI é $1,500 divididos por $5,000 vezes 100, que é 30%.",
+      "As faixas de classificação são: 20% ou menos é Excelente, até 35% é Boa, até 43% é Aceitável e acima de 43% é Alta. A maioria dos credores hipotecários prefere uma DTI abaixo de 43% e muitos querem-na abaixo de 36%. Os credores também analisam o seu historial de crédito e a estabilidade do seu rendimento, e não apenas a relação."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — $1,500 de dívida com um rendimento de $5,000",
+        "text": "Os seus pagamentos mensais de dívidas totalizam $1,500 e o seu rendimento mensal bruto é $5,000. A sua DTI é $1,500 divididos por $5,000 vezes 100, que é 30.0%. Isso cai na faixa Boa, visto que está entre 20% e 35%. Tem margem para um novo empréstimo, embora manter as dívidas mais baixas seja sempre melhor."
+      },
+      {
+        "title": "Exemplo 2 — $2,200 de dívida com um rendimento de $6,000",
+        "text": "Os seus pagamentos mensais de dívidas totalizam $2,200 e o seu rendimento mensal bruto é $6,000. A sua DTI é $2,200 divididos por $6,000 vezes 100, que é 36.7%. Isso cai na faixa Aceitável, visto que está entre 35% e 43%. Um credor pode ainda aprovar um empréstimo, mas a margem é pequena, por isso pagar primeiro uma dívida ajudaria."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Que dívidas contam num cálculo de DTI?",
+        "answer": "Inclua a renda ou hipoteca, empréstimos para carro, empréstimos estudantis, pagamentos mínimos de cartão de crédito e quaisquer outros pagamentos regulares de empréstimos. Os gastos quotidianos, como comida, serviços e subscrições, não são contados como dívida. Mercearias, transportes e entretenimento são custos de vida, e não dívidas, por isso ficam de fora."
+      },
+      {
+        "question": "Usa-se o rendimento bruto ou o líquido?",
+        "answer": "O rendimento bruto, o seu salário antes de impostos e deduções. Os credores usam o rendimento bruto porque é padrão e fácil de verificar a partir de recibos de vencimento e declarações de impostos."
+      },
+      {
+        "question": "O que é uma boa relação DTI?",
+        "answer": "Abaixo de 20% é excelente e abaixo de 35% é bom e confortável para a maioria dos credores. Entre 35% e 43% é aceitável, mas apertado, enquanto acima de 43% torna os novos empréstimos difíceis de obter. Ficar bem abaixo do limite dá-lhe margem para despesas inesperadas e empréstimos futuros."
+      },
+      {
+        "question": "Como posso baixar a minha DTI?",
+        "answer": "Ou pagando dívidas ou aumentando o seu rendimento. Pagar completamente um empréstimo pequeno retira o seu pagamento do cálculo, o que muitas vezes melhora a relação mais do que fazer pagamentos extra num empréstimo grande. Um rendimento mais alto também ajuda, mas pagar dívidas é normalmente o caminho mais rápido."
+      }
+    ],
+    "tips": [
+      "Verifique a sua DTI antes de pedir um empréstimo e evite contrair novas dívidas nos meses anteriores. Se a sua relação estiver acima de 43%, concentre-se em liquidar primeiro as dívidas mais pequenas para a baixar rapidamente. Uma DTI baixa também lhe dá margem para lidar com emergências sem contrair novas dívidas caras."
+    ]
+  }
+}

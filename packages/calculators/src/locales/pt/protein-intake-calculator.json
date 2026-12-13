@@ -1,0 +1,96 @@
+{
+ "title": "Calculadora de Ingestão de Proteína",
+ "description": "Estime as suas necessidades diárias de proteína a partir do seu peso corporal e do nível de atividade.",
+ "keywords": [
+  "ingestão de proteína",
+  "proteína diária",
+  "necessidades de proteína"
+ ],
+ "inputs": [
+  {
+   "id": "weight",
+   "label": "Peso corporal"
+  },
+  {
+   "id": "activity",
+   "label": "Nível de atividade",
+   "options": [
+    {
+     "value": 0.8,
+     "label": "Sedentário (0.8 g/kg)"
+    },
+    {
+     "value": 1.0,
+     "label": "Levemente ativo (1.0 g/kg)"
+    },
+    {
+     "value": 1.4,
+     "label": "Moderadamente ativo (1.4 g/kg)"
+    },
+    {
+     "value": 1.8,
+     "label": "Muito ativo (1.8 g/kg)"
+    },
+    {
+     "value": 2.2,
+     "label": "Atleta (2.2 g/kg)"
+    }
+   ]
+  }
+ ],
+ "outputs": [
+  {
+   "id": "protein",
+   "label": "Proteína diária"
+  }
+ ],
+ "formulaText": "Proteína diária = Peso corporal (kg) x fator de proteína (0.8-2.2 g/kg por atividade).",
+ "howItWorks": "As pessoas ativas precisam de mais proteína para reparar e construir músculos. O fator aumenta com a atividade, de 0.8 g por kg de peso corporal até 2.2 g para atletas.",
+ "content": {
+  "intro": [
+   "A proteína é o material de construção do corpo. Ela repara os músculos após o exercício, apoia o seu sistema imunológico e mantém você saciado após uma refeição. No entanto, as necessidades de proteína variam muito — um trabalhador de escritório sedentário precisa de muito menos do que um levantador de peso, e a maioria dos conselhos gerais é escrita para apenas um deles.",
+   "Esta calculadora ajusta a sua proteína diária ao seu peso corporal e ao seu nível de atividade, de 0.8 gramas por quilograma para pessoas sedentárias até 2.2 gramas por quilograma para atletas. O resultado é uma meta diária em gramas que você pode distribuir pelas suas refeições."
+  ],
+  "howToUse": [
+   "Passo 1: informe o seu peso corporal em quilogramas.",
+   "Passo 2: escolha o nível de atividade que combina com você, de sedentário com 0.8 g/kg até atleta com 2.2 g/kg.",
+   "Passo 3: veja a sua meta diária de proteína em gramas por dia.",
+   "Passo 4: divida o total pelas suas refeições — por exemplo, uma meta de 100 g dá cerca de 25 g em cada uma de quatro refeições."
+  ],
+  "formula": [
+   "A fórmula é uma multiplicação simples: a proteína diária em gramas é igual ao seu peso corporal em quilogramas multiplicado por um fator de proteína. O fator depende da atividade: 0.8 para sedentário, 1.0 para levemente ativo, 1.4 para moderadamente ativo, 1.8 para muito ativo e 2.2 para atletas.",
+   "Os fatores refletem quanto reparo muscular o seu corpo precisa fazer. Pessoas sedentárias precisam de proteína suficiente para manter os tecidos, enquanto pessoas que treinam pesado quebram mais músculo e precisam de mais matéria-prima para reconstruí-lo. O mínimo amplamente citado de 0.8 g/kg vem da recomendação de ingestão diária para adultos."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Uma pessoa moderadamente ativa de 70 kg",
+    "text": "Uma pessoa de 70 kg que é moderadamente ativa usa um fator de 1.4 g/kg. Portanto, 70 x 1.4 = 98 gramas de proteína por dia. Distribuídas em três refeições, isso é cerca de 33 gramas por refeição — aproximadamente uma porção de frango ou peixe do tamanho da palma da mão em cada refeição."
+   },
+   {
+    "title": "Exemplo 2 — Uma pessoa muito ativa de 85 kg",
+    "text": "Uma pessoa de 85 kg que é muito ativa usa um fator de 1.8 g/kg. Portanto, 85 x 1.8 = 153 gramas de proteína por dia. Essa é uma meta alta que geralmente exige alimentos ricos em proteína em cada refeição, como ovos, laticínios, carne, peixe, lentilhas ou um shake de proteína."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "De quanta proteína eu realmente preciso?",
+    "answer": "A maioria dos adultos precisa de 0.8 a 1.0 g por quilograma de peso corporal, enquanto pessoas que treinam regularmente precisam de 1.4 a 2.2 g por quilograma. Mais nem sempre é melhor — acima de cerca de 2.2 g/kg há pouco benefício extra para a construção muscular na maioria das pessoas."
+   },
+   {
+    "question": "Posso comer toda a minha proteína em uma refeição?",
+    "answer": "O seu corpo consegue usar uma grande dose única, mas distribuir a proteína ao longo do dia funciona melhor para o reparo muscular. Procure 20 a 40 gramas em cada refeição, incluindo o café da manhã, que é a refeição em que a maioria das pessoas come menos proteína."
+   },
+   {
+    "question": "Proteína demais faz mal?",
+    "answer": "Para pessoas saudáveis, ingestões de até cerca de 2.2 g/kg geralmente são consideradas seguras, embora ingestões muito altas possam ser difíceis para os rins de pessoas com doença renal. Se você tem uma doença renal, pergunte ao seu médico antes de aumentar a sua ingestão de proteína."
+   },
+   {
+    "question": "Quais são boas fontes de proteína?",
+    "answer": "As fontes animais incluem carne, peixe, ovos e laticínios; as fontes vegetais incluem lentilhas, grão-de-bico, feijão, tofu, nozes e sementes. As proteínas animais são completas, contendo todos os aminoácidos essenciais, enquanto combinar diferentes alimentos vegetais ao longo do dia cobre o mesmo terreno."
+   }
+  ],
+  "tips": [
+   "Faça o café da manhã valer a pena — some ovos, iogurte grego ou queijo cottage em vez de depender apenas de cereal. Se você tem dificuldade para atingir a sua meta com alimentos, um shake de proteína após o treino é uma forma prática de fechar a diferença sem comer demais."
+  ]
+ }
+}

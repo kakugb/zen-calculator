@@ -1,0 +1,98 @@
+{
+  "title": "Calculadora de IMC",
+  "description": "Calcule o seu Índice de Massa Corporal (IMC) a partir do seu peso e da sua altura e veja em que categoria de peso saudável se encontra.",
+  "keywords": [
+    "imc",
+    "índice de massa corporal",
+    "peso",
+    "peso saudável",
+    "calculadora de imc"
+  ],
+  "inputs": [
+    {
+      "id": "weight",
+      "label": "Peso"
+    },
+    {
+      "id": "height",
+      "label": "Altura"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bmi",
+      "label": "O seu IMC"
+    },
+    {
+      "id": "category",
+      "label": "Categoria",
+      "bands": [
+        {
+          "max": 18.5,
+          "label": "Abaixo do peso"
+        },
+        {
+          "max": 25,
+          "label": "Peso saudável"
+        },
+        {
+          "max": 30,
+          "label": "Excesso de peso"
+        },
+        {
+          "max": null,
+          "label": "Obesidade"
+        }
+      ]
+    }
+  ],
+  "formulaText": "IMC = peso (kg) / altura (m)^2",
+  "howItWorks": "O IMC divide o seu peso em quilogramas pelo quadrado da sua altura em metros. Um IMC de 18.5–24.9 é geralmente considerado um peso saudável para a maioria dos adultos.",
+  "content": {
+    "intro": [
+      "O Índice de Massa Corporal, ou IMC, é o número de triagem de peso mais usado no mundo. Ele pega no seu peso e na sua altura e transforma-os num único número, para que possa ver de relance se o seu peso está no intervalo geralmente considerado saudável para a sua altura. Médicos, ginásios e inquéritos de saúde em todo o mundo usam-no porque é rápido, gratuito e não precisa de equipamento especial.",
+      "O IMC é uma ferramenta de triagem, e não um diagnóstico. Não consegue distinguir músculo de gordura, por isso uma pessoa muito musculada pode ter um valor alto sem ter gordura em excesso. Mesmo assim, é um ponto de partida útil: um resultado fora do intervalo saudável é uma boa razão para olhar com mais atenção para a sua alimentação, atividade e saúde em geral, de preferência com um profissional de saúde."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o seu peso em quilogramas. Use uma pesagem recente, feita de manhã antes de comer, para obter o resultado mais consistente.",
+      "Passo 2: introduza a sua altura em centímetros. Fique descalço contra uma parede e meça do chão até ao topo da cabeça.",
+      "Passo 3: leia o seu IMC, apresentado com uma casa decimal, juntamente com a sua categoria: abaixo do peso, peso saudável, excesso de peso ou obesidade.",
+      "Passo 4: compare o seu resultado com as faixas de categoria e, se estiver fora do intervalo saudável, encare-o como um convite a uma análise mais atenta, e não como uma sentença por si só."
+    ],
+    "formula": [
+      "O IMC é o seu peso em quilogramas dividido pelo quadrado da sua altura em metros. Como a altura é introduzida em centímetros, a calculadora primeiro converte-a em metros dividindo por 100 e depois eleva-a ao quadrado. A fórmula é IMC = peso (kg) / altura (m) ao quadrado.",
+      "As faixas de categoria são fixas: abaixo de 18.5 é abaixo do peso, 18.5 a 24.9 é peso saudável, 25 a 29.9 é excesso de peso e 30 ou mais é obesidade. Estes limites vêm da Organização Mundial da Saúde e aplicam-se à maioria dos adultos, embora sejam menos fiáveis para crianças, grávidas e atletas de elite."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um adulto com peso saudável",
+        "text": "Uma pessoa com 70 kg de peso e 175 cm de altura tem uma altura de 1.75 m. Elevar 1.75 ao quadrado dá 3.0625, e 70 dividido por 3.0625 é 22.9. O seu IMC é 22.9, que se encontra na faixa de peso saudável de 18.5 a 24.9."
+      },
+      {
+        "title": "Exemplo 2 — Um resultado de excesso de peso",
+        "text": "Uma pessoa com 85 kg de peso e 170 cm de altura tem uma altura de 1.70 m. Elevar 1.70 ao quadrado dá 2.89, e 85 dividido por 2.89 é 29.4. O seu IMC é 29.4, que se encontra na faixa de excesso de peso de 25 a 29.9, mesmo abaixo do limiar de obesidade de 30."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que é um IMC saudável?",
+        "answer": "Para a maioria dos adultos, um IMC entre 18.5 e 24.9 é geralmente considerado saudável. Abaixo de 18.5 é classificado como abaixo do peso e 25 ou mais como excesso de peso. São orientações ao nível da população, e não diagnósticos pessoais, por isso um resultado perto de um limite não é, por si só, motivo de alarme."
+      },
+      {
+        "question": "O IMC é exato para pessoas musculadas?",
+        "answer": "Nem sempre. O IMC não consegue distinguir músculo de gordura, por isso atletas e pessoas com muito músculo podem ser classificados como tendo excesso de peso ou até obesidade apesar de terem pouca gordura corporal. Nesse caso, o tamanho da cintura, a percentagem de gordura corporal e a avaliação de um médico dão uma imagem mais completa."
+      },
+      {
+        "question": "O IMC funciona para crianças?",
+        "answer": "O IMC das crianças é avaliado em relação a tabelas de crescimento específicas da idade e do sexo, e não às faixas de adultos de 18.5 a 24.9. Esta calculadora usa as faixas de adultos, por isso não deve ser usada para avaliar o peso de uma criança. Pergunte a um pediatra se estiver preocupado com uma criança."
+      },
+      {
+        "question": "Com que frequência devo verificar o meu IMC?",
+        "answer": "Verificar de poucos em poucos meses é suficiente. O peso flutua naturalmente de dia para dia, por isso uma única leitura importa menos do que a tendência ao longo do tempo. Pese-se sempre nas mesmas condições, por exemplo de manhã antes do pequeno-almoço."
+      }
+    ],
+    "tips": [
+      "Use o IMC como um sinal entre vários. Combine-o com a medida da sua cintura, o nível de atividade que sente e o caimento da sua roupa, e acompanhe a tendência ao longo de meses em vez de perseguir um único número. Se o seu IMC estiver bem fora do intervalo saudável, um médico ou nutricionista pode ajudá-lo a definir os próximos passos sensatos."
+    ]
+  }
+}

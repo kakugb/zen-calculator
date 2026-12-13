@@ -1,0 +1,88 @@
+{
+  "title": "Calculadora de Quitação de Cartão de Crédito",
+  "description": "Descubra quanto tempo demora a pagar o saldo de um cartão de crédito com um pagamento mensal fixo e os juros totais.",
+  "keywords": [
+    "quitação de cartão de crédito",
+    "pagar dívida",
+    "juros do cartão de crédito",
+    "calcular quitação cartão"
+  ],
+  "inputs": [
+    {
+      "id": "balance",
+      "label": "Saldo do cartão"
+    },
+    {
+      "id": "apr",
+      "label": "Taxa anual (APR)"
+    },
+    {
+      "id": "payment",
+      "label": "Pagamento mensal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "months",
+      "label": "Meses para quitar"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Total pago"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Juros totais"
+    }
+  ],
+  "formulaText": "Meses = −ln(1 − S x r / P) / ln(1 + r), com r a taxa mensal e P o pagamento fixo.",
+  "howItWorks": "Pagar apenas o mínimo estende o pagamento por anos porque os juros continuam a somar-se. Um pagamento fixo maior reduz drasticamente o tempo e os juros totais.",
+  "content": {
+    "intro": [
+      "A dívida do cartão de crédito é cara porque a taxa de juro é alta e o saldo continua a crescer enquanto o vai pagando. Pagar apenas o mínimo todos os meses pode transformar um saldo modesto em anos de pagamentos e centenas ou milhares de dólares em juros. Quanto mais tempo o saldo durar, mais do seu dinheiro vai para o banco em vez de ficar consigo.",
+      "Esta calculadora mostra quanto tempo levará a pagar o saldo de um cartão com um pagamento mensal fixo e quantos juros pagará no total. É a forma mais clara de ver porque é que pagar mais do que o mínimo importa tanto."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o saldo do seu cartão, por exemplo $5,000.",
+      "Passo 2: introduza a APR, a taxa de juro anual do cartão, por exemplo 18%.",
+      "Passo 3: introduza o pagamento mensal fixo que planeia fazer, por exemplo $200.",
+      "Passo 4: leia quantos meses levará, o total que pagará e os juros totais, e depois decida se o plano é acessível.",
+      "Passo 5: experimente um pagamento mensal maior para ver quanto tempo e quantos juros poupa no total."
+    ],
+    "formula": [
+      "Os meses para quitar são calculados com uma fórmula logarítmica: menos o logaritmo natural de (1 menos o saldo vezes a taxa mensal dividido pelo pagamento), dividido pelo logaritmo natural de (1 mais a taxa mensal). A taxa mensal é a APR dividida por 12 e por 100, por isso 18% de APR são 1.5% por mês.",
+      "O total pago é o pagamento mensal vezes o número de meses, e os juros totais são o total pago menos o saldo original. Se o pagamento mensal não for maior do que o encargo mensal de juros, o saldo nunca diminui e o cartão nunca pode ser pago."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — Um saldo de $5,000 a 18% de APR, pagando $200 por mês",
+        "text": "O seu saldo é $5,000, a APR é 18% e paga $200 por mês. A taxa mensal é 1.5%. A fórmula dá 31.57 meses para quitar o cartão. O total pago é $6,314.00, por isso os juros são $1,314.00. Isso é mais de seis pagamentos mensais extra só para juros."
+      },
+      {
+        "title": "Exemplo 2 — O mesmo saldo, pagando $300 por mês",
+        "text": "Com o mesmo saldo de $5,000 a 18% de APR, aumenta o pagamento para $300 por mês. O tempo para quitar cai para 19.32 meses e o total pago é $5,796.00, por isso os juros são $796.00. Pagar mais $100 por mês poupa mais de um ano de pagamentos e $518.00 em juros."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "O que é a armadilha do pagamento mínimo?",
+        "answer": "Os pagamentos mínimos são normalmente apenas 1 a 3% do saldo, por isso a maior parte do pagamento vai para juros e o saldo quase não diminui. Num saldo de $5,000 a 18%, um pagamento mínimo pode demorar mais de 20 anos a liquidar."
+      },
+      {
+        "question": "Porque é que o saldo nunca diminui se o meu pagamento for demasiado pequeno?",
+        "answer": "Porque os juros são somados todos os meses. Com 18% de APR, um saldo de $5,000 ganha $75 de juros por mês. Se o seu pagamento for $75 ou menos, só cobre os juros e o saldo nunca encolhe. Mesmo um pagamento alguns dólares acima do encargo de juros vai encolher o saldo lentamente."
+      },
+      {
+        "question": "Devo pagar primeiro o cartão com a taxa mais alta?",
+        "answer": "Sim, essa é normalmente a estratégia mais barata, chamada método da avalanche. Pague o mínimo em todos os cartões e depois ponha cada dólar extra no cartão com a APR mais alta até ele desaparecer. O método da bola de neve, pagar primeiro o saldo mais pequeno, é uma alternativa que algumas pessoas acham mais motivadora."
+      },
+      {
+        "question": "A calculadora inclui compras novas?",
+        "answer": "Não. Assume que deixa de usar o cartão e faz apenas o pagamento mensal fixo. Compras novas somam-se ao saldo e prolongam o tempo de quitação, por isso pare de gastar no cartão enquanto o paga. Congelar o cartão, literal ou figurativamente, pode ajudá-lo a manter o plano."
+      }
+    ],
+    "tips": [
+      "Pague mais do que o mínimo todos os meses, mesmo que sejam apenas mais $25, porque cada dólar extra vai diretamente para o capital. Se a APR for muito alta, peça à empresa do cartão uma taxa mais baixa ou considere uma transferência de saldo para um cartão com uma taxa mais baixa, e deixe de usar o cartão até o saldo estar totalmente liquidado."
+    ]
+  }
+}

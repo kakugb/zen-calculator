@@ -1,0 +1,110 @@
+{
+  "title": "Calculadora de Juros Compostos",
+  "description": "Veja como as suas poupanças ou o seu investimento crescem com juros compostos ao longo do tempo.",
+  "keywords": [
+    "juros compostos",
+    "crescimento do investimento",
+    "crescimento das poupanças",
+    "calcular juros compostos"
+  ],
+  "inputs": [
+    {
+      "id": "principal",
+      "label": "Montante principal"
+    },
+    {
+      "id": "rate",
+      "label": "Taxa de juro anual"
+    },
+    {
+      "id": "years",
+      "label": "Período de tempo"
+    },
+    {
+      "id": "timesPerYear",
+      "label": "Capitalização",
+      "options": [
+        {
+          "value": 1,
+          "label": "Anual"
+        },
+        {
+          "value": 2,
+          "label": "Semestral"
+        },
+        {
+          "value": 4,
+          "label": "Trimestral"
+        },
+        {
+          "value": 12,
+          "label": "Mensal"
+        },
+        {
+          "value": 365,
+          "label": "Diária"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "finalAmount",
+      "label": "Montante final"
+    },
+    {
+      "id": "interestEarned",
+      "label": "Juros ganhos"
+    }
+  ],
+  "formulaText": "A = P (1 + r/n)^(nt) — montante final com juros compostos",
+  "howItWorks": "Os juros compostos rendem juros tanto sobre o seu capital como sobre os juros já ganhos. Quanto mais vezes capitalizam e quanto mais tempo deixar o dinheiro, mais depressa ele cresce.",
+  "content": {
+    "intro": [
+      "Os juros compostos são o motor por trás da poupança e do investimento a longo prazo. Ao contrário dos juros simples, que só pagam sobre o seu depósito original, os juros compostos pagam juros sobre os seus juros também. Isso significa que o seu dinheiro cresce mais depressa a cada ano, porque em cada ano os juros são calculados sobre um saldo cada vez maior.",
+      "Esta calculadora mostra quanto valerá um depósito ao fim de um certo número de anos a uma determinada taxa anual e com que frequência os juros capitalizam. Use-a para comparar contas de poupança, planear a reforma ou ver como começar alguns anos mais cedo pode valer milhares. Pequenas diferenças na taxa ou no horizonte temporal podem mudar o resultado em milhares de dólares."
+    ],
+    "howToUse": [
+      "Passo 1: introduza o seu capital, o montante que investe ou deposita no início.",
+      "Passo 2: introduza a taxa de juro anual, por exemplo 5% para uma conta de poupança típica.",
+      "Passo 3: escolha quantos anos vai deixar o dinheiro investido.",
+      "Passo 4: selecione a frequência com que os juros capitalizam: anual, semestral, trimestral, mensal ou diária.",
+      "Passo 5: leia o montante final e os juros ganhos, depois experimente um período mais longo para ver a capitalização em ação e compare a capitalização anual com a mensal."
+    ],
+    "formula": [
+      "A fórmula dos juros compostos é A = P (1 + r/n) elevado à potência de n vezes t. Aqui, P é o capital, r é a taxa anual em decimal, n é quantas vezes por ano os juros capitalizam e t é o número de anos. Cada período de capitalização soma juros ao saldo, por isso o período seguinte rende juros sobre um montante maior.",
+      "Capitalizar mais vezes dá um retorno ligeiramente maior, mas o tempo importa muito mais do que a frequência. Duplicar os anos de investimento faz crescer o montante final muito mais do que passar da capitalização anual para a mensal, e é por isso que começar cedo é a jogada mais poderosa na poupança."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — $10,000 a 5% durante 10 anos",
+        "text": "Investe $10,000 a 5% de juro anual, capitalizados uma vez por ano, durante 10 anos. A fórmula dá um montante final de $16,288.95, por isso ganha $6,288.95 em juros. Com juros simples, o mesmo depósito ganharia apenas $5,000, o que mostra como a capitalização acrescenta mais $1,288.95 ao longo da década. Começar apenas cinco anos mais cedo acrescentaria mais milhares."
+      },
+      {
+        "title": "Exemplo 2 — $5,000 a 6% capitalizados mensalmente durante 5 anos",
+        "text": "Deposita $5,000 a 6% de juro anual, capitalizados mensalmente, durante 5 anos. A taxa mensal é 0.5%, aplicada 60 vezes. O montante final é $6,744.25, por isso os juros ganhos são $1,744.25. Capitalizar mensalmente em vez de anualmente acrescenta alguns dólares extra, e o efeito cresce em períodos mais longos."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual é a diferença entre juros compostos e juros simples?",
+        "answer": "Os juros simples são calculados apenas sobre o capital original, por isso crescem no mesmo montante todos os anos. Os juros compostos são calculados sobre o capital mais todos os juros ganhos até aqui, por isso o crescimento acelera com o tempo. A diferença entre os dois aumenta a cada ano que passa."
+      },
+      {
+        "question": "Capitalizar diariamente faz uma grande diferença?",
+        "answer": "Apenas uma pequena. A capitalização diária supera a anual em alguns dólares num depósito típico. A taxa de juro e o número de anos importam muito mais do que a frequência com que os juros são somados. Ao longo de um período longo, porém, mesmo pequenas diferenças de frequência somam dinheiro real."
+      },
+      {
+        "question": "O que acontece se a taxa de juro mudar?",
+        "answer": "Esta calculadora assume uma taxa fixa durante todo o período. Na vida real, as taxas de poupança mudam, por isso encare o resultado como uma estimativa. Pode repetir o cálculo com uma taxa mais baixa para ver um resultado conservador. Uma taxa mais baixa dá uma estimativa mais segura e conservadora para planear."
+      },
+      {
+        "question": "Os juros compostos podem trabalhar contra mim?",
+        "answer": "Sim. A mesma matemática aplica-se a empréstimos e dívidas de cartão de crédito, em que os juros não pagos são somados ao saldo e depois rendem mais juros. É por isso que manter um saldo de cartão durante anos se torna tão caro. Pagar o saldo integral todos os meses evita essa armadilha por completo."
+      }
+    ],
+    "tips": [
+      "Comece cedo, mesmo com montantes pequenos, porque o tempo é o maior fator na capitalização. Reinvista os juros em vez de os levantar e compare as contas pela taxa anual efetiva, que já inclui o efeito da frequência de capitalização. Verifique a taxa que o seu banco realmente paga, porque as taxas anunciadas podem mudar, e mude o seu dinheiro se aparecer uma conta melhor."
+    ]
+  }
+}

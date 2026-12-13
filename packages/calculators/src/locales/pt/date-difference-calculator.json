@@ -1,0 +1,83 @@
+{
+  "title": "Calculadora de Diferença entre Datas",
+  "description": "Encontre o número de dias e semanas entre duas datas.",
+  "keywords": [
+    "diferença entre datas",
+    "dias entre datas",
+    "quantos dias",
+    "calcular dias entre datas"
+  ],
+  "inputs": [
+    {
+      "id": "startDate",
+      "label": "Data de início"
+    },
+    {
+      "id": "endDate",
+      "label": "Data de fim"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "days",
+      "label": "Dias entre as datas"
+    },
+    {
+      "id": "weeks",
+      "label": "Semanas entre as datas"
+    }
+  ],
+  "formulaText": "Dias = dias da data de início até hoje menos dias da data de fim até hoje.",
+  "howItWorks": "A calculadora conta os dias de cada data até hoje e subtrai-os, o que deixa exatamente o intervalo entre as duas datas.",
+  "content": {
+    "intro": [
+      "Contar os dias entre duas datas parece fácil até tentar fazê-lo à mão. Os meses têm durações diferentes, fevereiro muda nos anos bissextos e um intervalo que atravessa a fronteira de um ano é difícil de somar sem um calendário. Uma calculadora de diferença entre datas dá-lhe o intervalo exato em dias e semanas em segundos.",
+      "Esta calculadora subtrai uma data da outra, para que possa descobrir quanto falta para umas férias, quantos dias durou um projeto ou há quanto tempo aconteceu um evento. Conta os dias da data de início até à data de fim e também mostra o mesmo intervalo em semanas."
+    ],
+    "howToUse": [
+      "Passo 1: introduza a data de início com o seletor de datas, por exemplo o dia em que um projeto começou.",
+      "Passo 2: introduza a data de fim, por exemplo hoje, um prazo ou o dia em que o projeto terminou.",
+      "Passo 3: leia o número de dias entre as duas datas.",
+      "Passo 4: veja também o valor em semanas, que é os dias divididos por 7, útil para planear em semanas em vez de dias."
+    ],
+    "formula": [
+      "A calculadora conta os dias de cada data até hoje e subtrai-os, o que deixa exatamente o intervalo entre as duas datas: Dias = dias da data de início até hoje menos dias da data de fim até hoje. Na prática, isto é o mesmo que subtrair a data de início da data de fim num calendário. De 1 de janeiro de 2026 a 11 de janeiro de 2026 são 10 dias, porque 11 menos 1 é 10.",
+      "As semanas são os dias divididos por 7: Semanas = dias / 7. Assim, 10 dias são 10 / 7 = 1.43 semanas e 45 dias são 45 / 7 = 6.43 semanas. Note que a contagem exclui a data de início e inclui a data de fim, que é a forma padrão de medir um intervalo, por isso a mesma data duas vezes dá zero dias."
+    ],
+    "examples": [
+      {
+        "title": "Exemplo 1 — 1 de janeiro de 2026 a 11 de janeiro de 2026",
+        "text": "De 1 de janeiro de 2026 a 11 de janeiro de 2026 há 10 dias, porque 11 menos 1 é 10. Em semanas, isso é 10 / 7 = 1.43 semanas. Este é o exemplo predefinido da calculadora e mostra que o intervalo conta os dias após a data de início até à data de fim."
+      },
+      {
+        "title": "Exemplo 2 — 1 de março de 2026 a 15 de abril de 2026",
+        "text": "De 1 de março de 2026 a 15 de abril de 2026 há 45 dias: março tem 31 dias, por isso restam 30 dias em março após o dia 1, mais 15 dias em abril. Em semanas, isso é 45 / 7 = 6.43 semanas, o que é útil para planear um projeto de seis semanas e meia."
+      },
+      {
+        "title": "Exemplo 3 — 1 de junho de 2026 a 25 de dezembro de 2026, e uma verificação de ano bissexto",
+        "text": "De 1 de junho de 2026 a 25 de dezembro de 2026 há 207 dias, ou 207 / 7 = 29.57 semanas. Os anos bissextos também importam: de 28 de fevereiro de 2024 a 1 de março de 2024 são 2 dias, e não 1, porque 2024 é um ano bissexto e 29 de fevereiro cai no meio."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "A contagem inclui a data de início?",
+        "answer": "Não. A contagem mede os dias após a data de início até à data de fim. De 1 de janeiro a 11 de janeiro são 10 dias, e a mesma data introduzida duas vezes dá zero dias."
+      },
+      {
+        "question": "Como são tratados os anos bissextos?",
+        "answer": "Os anos bissextos são tratados automaticamente. Um intervalo que atravessa 29 de fevereiro num ano bissexto inclui esse dia extra, por isso de 28 de fevereiro a 1 de março de 2024 são 2 dias, e não 1."
+      },
+      {
+        "question": "A data de fim pode ser anterior à data de início?",
+        "answer": "A calculadora foi concebida para uma data de fim posterior à data de início. Se introduzir as datas ao contrário, troque-as de modo que a data mais antiga seja a data de início e a data mais recente seja a data de fim."
+      },
+      {
+        "question": "Para que serve o valor em semanas?",
+        "answer": "As semanas são os dias divididos por 7, apresentados com duas casas decimais. É útil para o planeamento de projetos, o acompanhamento da gravidez e contagens decrescentes de férias, em que as pessoas pensam muitas vezes em semanas em vez de dias."
+      }
+    ],
+    "tips": [
+      "Quando fizer a contagem decrescente para um evento, introduza hoje como data de início e o evento como data de fim, e verifique o resultado sempre da mesma forma para que a contagem se mantenha consistente. Para contratos e prazos, confirme se a outra parte conta o dia de início, porque uma diferença de um dia pode importar para um prazo legal."
+    ]
+  }
+}

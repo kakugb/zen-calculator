@@ -1,0 +1,83 @@
+{
+ "title": "Calculadora de Inflação",
+ "description": "Veja como a inflação muda os preços ao longo do tempo — quanto algo vai custar no futuro.",
+ "keywords": [
+  "inflação",
+  "preço futuro",
+  "poder de compra",
+  "aumento de preços"
+ ],
+ "inputs": [
+  {
+   "id": "price",
+   "label": "Preço atual"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de inflação anual"
+  },
+  {
+   "id": "years",
+   "label": "Anos"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "futurePrice",
+   "label": "Preço futuro"
+  },
+  {
+   "id": "increase",
+   "label": "Aumento total"
+  }
+ ],
+ "formulaText": "Preço futuro = Preço atual x (1 + taxa de inflação)^anos.",
+ "howItWorks": "Até uma inflação modesta se acumula: a 3% ao ano, os preços sobem cerca de um terço em uma década. Esta calculadora aplica a taxa de inflação ano a ano, com juros compostos.",
+ "content": {
+  "intro": [
+   "A inflação encolhe silenciosamente o que o seu dinheiro pode comprar. Um café que custa $3 hoje não vai custar $3 daqui a dez anos, e um salário que nunca aumenta é, na prática, um corte de salário todos os anos. Até uma taxa de inflação modesta de 3% se transforma em uma grande mudança ao longo de uma década, com juros compostos.",
+   "Esta calculadora mostra quanto um preço vai custar depois de um número de anos, a uma dada taxa de inflação anual. Use-a para planejar a aposentadoria, para ver quanto as suas economias precisam crescer apenas para acompanhar os preços ou para entender por que os preços pareciam muito mais baixos quando você era mais jovem. Ela também mostra quanto a sua renda precisa subir apenas para ficar no mesmo lugar."
+  ],
+  "howToUse": [
+   "Passo 1: informe o preço atual do item, por exemplo $100.",
+   "Passo 2: informe a taxa de inflação anual, como 3%, com base em médias recentes ou na meta do seu banco central.",
+   "Passo 3: informe o número de anos no futuro.",
+   "Passo 4: veja o preço futuro e o aumento total, e compare o preço futuro com o que você paga hoje."
+  ],
+  "formula": [
+   "O preço futuro é o preço atual multiplicado por (1 + taxa de inflação) elevado ao número de anos. Com 3% de inflação por 10 anos, um item de $100 se torna $100 vezes 1.03 elevado a 10, que é $134.39. O aumento é o preço futuro menos o preço atual, aqui $34.39.",
+   "A inflação é composta, portanto o efeito acelera com o tempo. A 3% ao ano, os preços sobem cerca de um terço em uma década e aproximadamente dobram em 24 anos, e é por isso que quem poupa a longo prazo precisa de investimentos que superem a inflação."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — Um item de $100 com 3% de inflação por 10 anos",
+    "text": "Um item custa $100 hoje e a inflação é de 3% ao ano. Depois de 10 anos, o preço é $100 vezes 1.03 elevado a 10, que é $134.39. O aumento total é $34.39. Em outras palavras, $100 daqui a dez anos só comprarão o que cerca de $74.41 compram hoje."
+   },
+   {
+    "title": "Exemplo 2 — Um item de $250 com 5% de inflação por 5 anos",
+    "text": "Um item custa $250 hoje e a inflação é de 5% ao ano. Depois de 5 anos, o preço é $250 vezes 1.05 elevado a 5, que é $319.07. O aumento total é $69.07. Com 5% de inflação, os preços sobem mais de um quarto em apenas cinco anos."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual taxa de inflação devo usar?",
+    "answer": "Os bancos centrais de muitos países têm como meta cerca de 2% ao ano, e as médias de longo prazo costumam ser de 2 a 3%. Para um plano de aposentadoria cauteloso, muitas pessoas testam 3% para garantir que as economias continuem valendo. Testar uma taxa maior mostra se o seu plano sobrevive caso a inflação dispare."
+   },
+   {
+    "question": "A inflação afeta as minhas economias?",
+    "answer": "Sim. Se as suas economias rendem 2% enquanto a inflação é de 3%, o seu dinheiro perde 1% do poder de compra por ano, mesmo que o saldo cresça. Os investimentos precisam superar a inflação para aumentar de verdade a sua riqueza. É por isso que o dinheiro parado em uma conta de baixa rentabilidade perde valor real lentamente ao longo do tempo."
+   },
+   {
+    "question": "Por que os preços não sobem de forma uniforme?",
+    "answer": "A inflação é uma média de muitos bens e serviços. Algumas coisas, como eletrônicos, costumam ficar mais baratas, enquanto moradia, saúde e educação costumam subir mais rápido do que a taxa média. A sua inflação pessoal depende do que você realmente gasta."
+   },
+   {
+    "question": "Como a inflação afeta um salário fixo?",
+    "answer": "Um salário que fica igual perde poder de compra todos os anos. Com 3% de inflação, um salário de $50,000 vale apenas cerca de $37,000 em poder de compra atual depois de 10 anos, e é por isso que os aumentos de salário precisam ao menos acompanhar a inflação."
+   }
+  ],
+  "tips": [
+   "Ao planejar o futuro, pense sempre em termos reais, depois da inflação, e não apenas em dólares nominais. Um fundo de aposentadoria que parece grande daqui a 30 anos pode comprar muito menos do que você espera quando décadas de inflação são levadas em conta. Salários, aposentadorias e economias precisam crescer pelo menos tão rápido quanto a inflação para manter o seu valor."
+  ]
+ }
+}

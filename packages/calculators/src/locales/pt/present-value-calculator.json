@@ -1,0 +1,82 @@
+{
+ "title": "Calculadora de Valor Presente",
+ "description": "Descubra quanto uma quantia futura vale hoje, a uma dada taxa de desconto.",
+ "keywords": [
+  "valor presente",
+  "valor descontado",
+  "valor do dinheiro no tempo"
+ ],
+ "inputs": [
+  {
+   "id": "future",
+   "label": "Valor futuro"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de desconto"
+  },
+  {
+   "id": "years",
+   "label": "Anos"
+  }
+ ],
+ "outputs": [
+  {
+   "id": "presentValue",
+   "label": "Valor presente"
+  },
+  {
+   "id": "discount",
+   "label": "Desconto"
+  }
+ ],
+ "formulaText": "VP = VF / (1 + r)^n.",
+ "howItWorks": "O dinheiro no futuro vale menos hoje porque poderia estar rendendo juros nesse meio-tempo. O valor presente desconta o valor futuro de volta à taxa escolhida.",
+ "content": {
+  "intro": [
+   "Um dólar hoje vale mais do que um dólar daqui a dez anos, porque o dinheiro de hoje pode ser investido e render juros. O valor presente é a ferramenta que dá um preço a essa ideia: ele diz quanto uma quantia futura vale agora. É uma das ideias mais úteis das finanças e sustenta a forma como títulos, empréstimos e investimentos são precificados.",
+   "Esta calculadora desconta um valor futuro de volta para hoje a uma taxa escolhida. Os investidores a usam para avaliar se um pagamento futuro vale o preço, as empresas a usam para comparar projetos e os poupadores a usam para descobrir quanto precisam investir hoje para alcançar uma meta futura."
+  ],
+  "howToUse": [
+   "Passo 1: informe o valor futuro, a quantia que você espera receber.",
+   "Passo 2: informe a taxa de desconto, o retorno que você poderia ganhar em outro lugar, como 5% ao ano.",
+   "Passo 3: informe o número de anos até você receber o dinheiro.",
+   "Passo 4: veja o valor presente e o desconto, que é quanto valor o tempo tira do valor futuro."
+  ],
+  "formula": [
+   "A fórmula do valor presente é VP = VF dividido por (1 + r) elevado a n. Aqui, VF é o valor futuro, r é a taxa de desconto como decimal e n é o número de anos. O denominador cresce tanto com a taxa quanto com o tempo, portanto um valor distante ou muito descontado vale muito menos hoje.",
+   "O desconto é simplesmente o valor futuro menos o valor presente. Por exemplo, $20,000 devidos em 10 anos a 5% valem $12,278.27 hoje, portanto o desconto é $7,721.73. Quanto mais longe o dinheiro estiver, maior se torna esse desconto."
+  ],
+  "examples": [
+   {
+    "title": "Exemplo 1 — $20,000 em 10 anos a 5%",
+    "text": "Prometem a você $20,000 em 10 anos, e você poderia ganhar 5% ao ano em outro lugar. O valor presente é $20,000 dividido por 1.05 elevado a 10, que é $12,278.27. O desconto é $7,721.73. Em outras palavras, investir $12,278.27 hoje a 5% cresceria para $20,000 em 10 anos. Essa é a quantia que você precisaria investir hoje para receber $20,000 em dez anos."
+   },
+   {
+    "title": "Exemplo 2 — $50,000 em 5 anos a 6%",
+    "text": "Prometem a você $50,000 em 5 anos, e a sua taxa de desconto é 6%. O valor presente é $50,000 dividido por 1.06 elevado a 5, que é $37,362.91. O desconto é $12,637.09. Se alguém lhe oferecesse $35,000 hoje em vez de $50,000 em 5 anos, você deveria recusar, porque $35,000 é menos do que o valor presente."
+   }
+  ],
+  "faqs": [
+   {
+    "question": "Qual taxa de desconto devo usar?",
+    "answer": "Use o retorno que você poderia razoavelmente ganhar em um investimento semelhante, ou o seu custo de empréstimo. Uma taxa maior significa que você valoriza menos o dinheiro futuro hoje, portanto o valor presente cai. Um investimento mais arriscado merece uma taxa de desconto maior, o que reduz o valor presente."
+   },
+   {
+    "question": "Por que o valor presente é menor do que o valor futuro?",
+    "answer": "Por causa do valor do dinheiro no tempo. O dinheiro recebido hoje pode ser investido e render juros, portanto um pagamento futuro precisa ser descontado para refletir os juros que você abre mão ao esperar. Esses juros perdidos são exatamente o que o desconto mede."
+   },
+   {
+    "question": "O valor presente pode ser usado para uma série de pagamentos?",
+    "answer": "Sim, descontando cada pagamento separadamente e somando-os. É assim que títulos, anuidades e pagamentos de empréstimos são avaliados, embora esta calculadora lide com uma única quantia. Cada pagamento é descontado pelo seu próprio momento e depois todos os valores são somados."
+   },
+   {
+    "question": "O que significa um valor presente negativo?",
+    "answer": "Geralmente significa que os dados estão sendo lidos ao contrário. O valor presente é positivo para um recebimento futuro e é comparado com um custo hoje: se o custo for maior do que o valor presente, o negócio perde dinheiro."
+   }
+  ],
+  "tips": [
+   "Use o valor presente sempre que comparar dinheiro em momentos diferentes, como uma quantia única versus pagamentos anuais, ou dois investimentos que pagam em anos diferentes. Use sempre a mesma taxa de desconto para cada opção que você comparar. Se o valor presente for maior do que o preço, o negócio vale a pena; se for menor, desista."
+  ]
+ }
+}
