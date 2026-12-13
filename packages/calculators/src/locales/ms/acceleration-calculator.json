@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Kenderaan bergerak daripada 0 kepada 100 meter sesaat dalam 10 saat. Pecutannya ialah 100 tolak 0 bahagi 10, iaitu 10.00 meter sesaat kuasa dua. Jarak yang dilalui ialah 0.5 × 10 × 10 × 10, iaitu 500.00 meter. Dalam 10 saat ia meliputi setengah kilometer.",
+        "title": "Contoh 1 — Daripada 0 kepada 100 m/s dalam 10 saat"
+      },
+      {
+        "text": "Kenderaan bergerak daripada 20 kepada 60 meter sesaat dalam 8 saat. Pecutannya ialah 60 tolak 20 bahagi 8, iaitu 5.00 meter sesaat kuasa dua. Jarak yang dilalui ialah 20 × 8 tambah 0.5 × 5 × 8 × 8, iaitu 160 tambah 160, iaitu 320.00 meter.",
+        "title": "Contoh 2 — Daripada 20 kepada 60 m/s dalam 8 saat"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Pecutan = (halaju akhir − halaju awal) / masa, dengan halaju dalam m/s dan masa dalam saat. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Halaju awal dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Halaju akhir dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Masa dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "pecutan ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira pecutan daripada perubahan halaju mengikut masa, serta jarak yang dilalui semasa pecutan.",
+  "formulaText": "Pecutan = (halaju akhir − halaju awal) / masa, dengan halaju dalam m/s dan masa dalam saat.",
+  "howItWorks": "Pecutan mengukur betapa cepat halaju berubah. Kereta yang memecut, bola yang perlahan dan roket yang berlepas semuanya melibatkan pecutan, dan kalkulator ini mencarinya daripada kelajuan permulaan dan akhir serta masa yang diambil.",
+  "inputs": [
+    {
+      "id": "initialVelocity",
+      "label": "Halaju awal"
+    },
+    {
+      "id": "finalVelocity",
+      "label": "Halaju akhir"
+    },
+    {
+      "id": "time",
+      "label": "Masa"
+    }
+  ],
+  "keywords": [
+    "pecutan",
+    "kalkulator pecutan",
+    "halaju",
+    "masa",
+    "jarak"
+  ],
+  "outputs": [
+    {
+      "id": "acceleration",
+      "label": "Pecutan"
+    },
+    {
+      "id": "distance",
+      "label": "Jarak yang dilalui"
+    }
+  ],
+  "title": "Kalkulator Pecutan"
+}

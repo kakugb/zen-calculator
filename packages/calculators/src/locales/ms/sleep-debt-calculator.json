@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda memerlukan 8 jam tidur semalam tetapi hanya mendapat 6.5 jam selama lima malam berturut-turut. Hutang anda setiap malam ialah 8 tolak 6.5, iaitu 1.5 jam. Sepanjang lima malam, jumlahnya menjadi hutang sebanyak 7.5 jam. Dengan satu jam tidur tambahan setiap malam, anda memerlukan kira-kira 7.5 malam untuk pulih sepenuhnya.",
+        "title": "Contoh 1 — Lima malam pendek selama 6.5 jam"
+      },
+      {
+        "text": "Anda memerlukan 7.5 jam semalam dan tidur 7 jam selama tiga malam. Hutang anda setiap malam ialah 7.5 tolak 7, iaitu 0.5 jam. Sepanjang tiga malam jumlah hutangnya ialah 1.5 jam, jadi kira-kira 1.5 malam dengan satu jam tidur tambahan akan membayarnya. Kekurangan kecil setiap malam terkumpul dengan cepat, tetapi ia juga cepat dibayar.",
+        "title": "Contoh 2 — Tiga malam yang kurang hanya setengah jam"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Tidak. Hasilnya ialah anggaran berdasarkan formula piawai dan tidak mengetahui sejarah anda, ubat-ubatan atau keadaan lain. Gunakannya sebagai isyarat untuk diperhatikan dan, jika nilainya di luar norma atau membimbangkan anda, berbincanglah dengan doktor.",
+        "question": "Adakah hasilnya satu diagnosis?"
+      },
+      {
+        "answer": "Ia bergantung pada nilai itu: sesetengahnya disemak setiap beberapa bulan, yang lain selepas perubahan tabiat. Satu ukuran kurang penting berbanding arah aliran dari semasa ke semasa, jadi ukur dalam keadaan yang sama dan ikuti trendnya dan bukannya mengejar satu nombor.",
+        "question": "Berapa kerap saya perlu menyemak nilai ini?"
+      },
+      {
+        "answer": "Jangan panik kerana satu nilai, tetapi ambillah ia sebagai petunjuk: semak semula tabiat seperti pemakanan, pergerakan dan tidur, dan jika nilainya kekal di luar norma, dapatkan pandangan profesional. Perubahan kecil yang berterusan lebih bernilai daripada usaha yang mendadak.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya di luar norma?"
+      },
+      {
+        "answer": "Julat ini adalah piawai dan terpakai untuk kebanyakan orang dewasa, tetapi mungkin tidak terpakai untuk kanak-kanak, wanita hamil, atlet atau orang yang mempunyai keadaan tertentu. Dalam kes tersebut, hadnya perlu ditafsir dengan bantuan profesional.",
+        "question": "Adakah julat ini terpakai untuk semua orang?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Hutang tidur setiap malam = jam tidur yang diperlukan − jam tidur sebenar (tidak pernah di bawah sifar). Jumlah hutang = hutang setiap malam × bilangan malam yang pendek. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan, contohnya kilogram untuk berat dan sentimeter untuk ketinggian, kerana formula tidak menukar unit sendiri. Had julat ialah piawaian yang digunakan dalam bidang kesihatan dan boleh berbeza sedikit antara sumber. Hasil yang hampir dengan had hendaklah ditafsir dengan berhati-hati dan, jika perlu, disemak semula dengan ukuran baharu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Tidur yang anda perlukan setiap malam dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Tidur yang anda dapat setiap malam dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Bilangan malam yang pendek dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "hutang tidur ialah angka yang banyak menceritakan tentang tubuh dan tabiat anda, tetapi sendirinya ia tidak menceritakan keseluruhan kisah. Alat ini mengiranya untuk anda dalam beberapa saat daripada nilai yang anda masukkan, supaya anda dapat melihat kedudukan anda dan apa yang boleh diperbaiki. Gunakannya sebagai titik permulaan untuk menjaga diri, bukan sebagai penghakiman muktamad tentang kesihatan anda.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, julat yang anda tergolong, supaya anda dapat mentafsirnya sepintas lalu. Ingat bahawa alat ini menggunakan formula piawai dan tidak mengetahui sejarah peribadi anda: hasil di luar norma ialah jemputan untuk melihat lebih mendalam, bukan diagnosis. Jika ragu tentang kesihatan, berbincanglah dengan doktor."
+    ],
+    "tips": [
+      "Sentiasa ukur dalam keadaan yang sama, contohnya pada waktu pagi, supaya hasilnya boleh dibandingkan dari semasa ke semasa.",
+      "Ikuti arah aliran selama berminggu-minggu atau berbulan-bulan dan bukannya terpaku pada satu nilai: trend lebih penting daripada nombor hari ini.",
+      "Gabungkan nombor ini dengan isyarat lain, seperti perasaan anda dan berapa banyak anda bergerak, untuk gambaran yang lebih lengkap."
+    ]
+  },
+  "description": "Kira berapa banyak hutang tidur yang anda kumpulkan daripada malam yang pendek, dan berapa malam tidur tambahan diperlukan untuk membayarnya.",
+  "formulaText": "Hutang tidur setiap malam = jam tidur yang diperlukan − jam tidur sebenar (tidak pernah di bawah sifar). Jumlah hutang = hutang setiap malam × bilangan malam yang pendek.",
+  "howItWorks": "Hutang tidur ialah jumlah terkumpul tidur yang anda terlepas. Jika anda memerlukan 8 jam tetapi hanya mendapat 6.5 jam, anda mengumpul hutang 1.5 jam setiap malam, dan selepas lima malam anda berhutang 7.5 jam kepada diri sendiri. Kalkulator ini menjumlahkannya dan menunjukkan berapa malam dengan satu jam tambahan diperlukan untuk membayarnya.",
+  "inputs": [
+    {
+      "id": "neededHours",
+      "label": "Tidur yang anda perlukan setiap malam"
+    },
+    {
+      "id": "actualHours",
+      "label": "Tidur yang anda dapat setiap malam"
+    },
+    {
+      "id": "nights",
+      "label": "Bilangan malam yang pendek"
+    }
+  ],
+  "keywords": [
+    "hutang tidur",
+    "kalkulator tidur",
+    "jam tidur",
+    "pulih tidur",
+    "tidur tidak cukup"
+  ],
+  "outputs": [
+    {
+      "id": "nightlyDebt",
+      "label": "Hutang tidur setiap malam"
+    },
+    {
+      "id": "totalDebt",
+      "label": "Jumlah hutang tidur"
+    },
+    {
+      "id": "recoveryNights",
+      "label": "Malam untuk pulih (1 jam tambahan/malam)"
+    }
+  ],
+  "title": "Kalkulator Hutang Tidur"
+}

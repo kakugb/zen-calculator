@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Objek mempunyai jisim 500 gram dan isi padu 250 sentimeter padu. Ketumpatannya ialah 500 dibahagi 250, iaitu 2.00 gram setiap sentimeter padu. Isi padu dalam liter ialah 250 dibahagi 1,000, iaitu 0.25 liter. Ketumpatan 2.00 adalah biasa bagi banyak mineral.",
+        "title": "Contoh 1 — Jisim 500 g, isi padu 250 cm³"
+      },
+      {
+        "text": "Objek mempunyai jisim 780 gram dan isi padu 100 sentimeter padu. Ketumpatannya ialah 780 dibahagi 100, iaitu 7.80 gram setiap sentimeter padu, hampir dengan ketumpatan keluli kira-kira 7.85. Isi padu dalam liter ialah 100 dibahagi 1,000, iaitu 0.10 liter.",
+        "title": "Contoh 2 — Jisim 780 g, isi padu 100 cm³"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Ketumpatan = jisim / isi padu, dengan jisim dalam gram dan isi padu dalam sentimeter padu. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jisim dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Isi padu (cm³) dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "ketumpatan ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira ketumpatan bahan daripada jisim dan isi padunya, dan tukar isi padu kepada liter.",
+  "formulaText": "Ketumpatan = jisim / isi padu, dengan jisim dalam gram dan isi padu dalam sentimeter padu.",
+  "howItWorks": "Ketumpatan memberitahu berapa banyak jisim yang terkandung dalam isi padu tertentu. Dua objek boleh mempunyai saiz yang sama tetapi ketumpatan yang sangat berbeza: blok keluli jauh lebih tumpat daripada blok kayu yang sama saiznya.",
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Jisim"
+    },
+    {
+      "id": "volume",
+      "label": "Isi padu (cm³)"
+    }
+  ],
+  "keywords": [
+    "ketumpatan",
+    "kalkulator ketumpatan",
+    "jisim isi padu",
+    "bahan",
+    "fizik"
+  ],
+  "outputs": [
+    {
+      "id": "density",
+      "label": "Ketumpatan"
+    },
+    {
+      "id": "volumeLiters",
+      "label": "Isi padu dalam liter"
+    }
+  ],
+  "title": "Kalkulator Ketumpatan"
+}

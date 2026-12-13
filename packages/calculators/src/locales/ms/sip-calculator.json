@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda melabur $5,000 setiap bulan selama 10 tahun dengan jangkaan pulangan tahunan 12%. Kadar bulanannya ialah 1% dan terdapat 120 caruman bulanan. Nilai masa depannya ialah $1,161,695.38. Anda melabur $600,000 secara keseluruhan, jadi keuntungan anda ialah $561,695.38, hampir sama banyak dengan jumlah yang anda masukkan sendiri. Ini menunjukkan bagaimana faedah kompaun mengubah simpanan yang tetap menjadi kekayaan sebenar.",
+        "title": "Contoh 1 — $5,000 sebulan selama 10 tahun"
+      },
+      {
+        "text": "Anda melabur $10,000 setiap bulan selama 15 tahun dengan jangkaan pulangan tahunan 10%. Sepanjang 180 bulan, jumlah caruman anda ialah $1,800,000 dan nilai masa depannya mencapai $4,179,242.66. Keuntungan sebanyak $2,379,242.66 adalah lebih besar daripada jumlah yang anda laburkan, kerana pulangan pada tahun-tahun kemudian terbina di atas pulangan tahun-tahun sebelumnya.",
+        "title": "Contoh 2 — $10,000 sebulan selama 15 tahun"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hasilnya adalah tepat untuk nilai yang anda masukkan dan formula yang digunakan, tetapi ia tetap anggaran: kadar sebenar, yuran, cukai dan keadaan pasaran boleh mengubah angka akhir. Gunakannya untuk merancang dan membandingkan, dan semak syarat sebenar sebelum menandatangani apa-apa.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Ya, sebagai titik permulaan. Ia memberi gambaran yang jelas tentang angka yang terlibat dan membantu anda bertanya soalan yang lebih baik kepada bank, penasihat atau majikan anda. Untuk jumlah yang besar, sentiasa bandingkan hasil dengan tawaran sebenar atau dengan profesional.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk keputusan penting?"
+      },
+      {
+        "answer": "Hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya. Cuba ubah satu nilai pada satu masa: itulah cara terpantas untuk mengetahui sama ada berbaloi, contohnya, memanjangkan tempoh, menambah jumlah atau mencari kadar yang lebih baik.",
+        "question": "Apa yang berlaku jika saya menukar sesuatu nilai?"
+      },
+      {
+        "answer": "Hasil dibundarkan kepada dua tempat perpuluhan, seperti yang dilakukan dengan wang, supaya kekal mudah dibaca. Pembundaran tidak mengubah keputusan, tetapi jika anda memerlukan angka tepat hingga ke sen, gunakan nilai yang ditunjukkan dan kira semula langkah terakhir dengan kalkulator.",
+        "question": "Mengapa hasilnya dibundarkan?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: FV = P × ((1+i)^n − 1) / i × (1+i), dengan P ialah caruman bulanan, i ialah kadar bulanan dan n ialah bilangan bulan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Peratusan dimasukkan sebagai nombor, contohnya 5 untuk 5%, dan jumlah wang dalam mata wang yang anda gunakan, kerana kalkulator ini tidak menukar mata wang. Kadar faedah adalah tahunan, melainkan dinyatakan sebaliknya, dan dibahagi dengan 12 apabila kadar bulanan diperlukan. Bundarkan hanya pada akhir: membundarkan langkah perantaraan mengubah jumlahnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Pelaburan bulanan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Pulangan tahunan yang dijangka dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Tempoh pelaburan dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "pelaburan SIP ialah keputusan yang mempengaruhi wang anda selama bertahun-tahun, namun angka di sebaliknya tidak selalu mudah dikira dalam kepala. Alat ini melakukan kerja itu untuk anda: masukkan beberapa nilai dan anda terus mendapat jawapan yang jelas, tanpa hamparan dan tanpa formula yang rumit. Sama ada anda merancang, membandingkan pilihan atau menyemak sesuatu angka, mendapat jawapan dalam beberapa saat membantu anda membuat keputusan dengan lebih yakin.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai terperinci, supaya anda bukan sahaja melihat angka akhir tetapi juga cara ia diperoleh. Hasilnya ialah anggaran berdasarkan nilai yang anda masukkan: semakin tepat data, semakin boleh dipercayai jawapannya. Untuk keputusan penting, seperti pinjaman atau pelaburan, sentiasa bandingkan hasil dengan profesional atau dengan syarat sebenar yang ditawarkan."
+    ],
+    "tips": [
+      "Sentiasa bandingkan sekurang-kurangnya dua atau tiga senario sebelum membuat keputusan: perubahan kecil dalam kadar atau tempoh boleh bernilai banyak dari semasa ke semasa.",
+      "Tulis hasil dan tarikhnya, supaya anda boleh membandingkannya selepas beberapa bulan dan melihat sama ada syaratnya telah bertambah baik.",
+      "Jika sesuatu nombor mengejutkan anda, semak data yang dimasukkan: kadar bulanan yang disangka kadar tahunan ialah kesilapan yang paling biasa."
+    ]
+  },
+  "description": "Anggarkan berapa banyak pelaburan SIP bulanan anda boleh berkembang, dengan jumlah yang dilaburkan dan keuntungan ditunjukkan secara berasingan.",
+  "formulaText": "FV = P × ((1+i)^n − 1) / i × (1+i), dengan P ialah caruman bulanan, i ialah kadar bulanan dan n ialah bilangan bulan.",
+  "howItWorks": "SIP melabur jumlah tetap setiap bulan, dan setiap caruman memperoleh faedah kompaun untuk bulan-bulan yang tinggal sehingga akhir tempoh. Semakin lama anda melabur, semakin banyak pulangan itu sendiri mula menjana pulangan.",
+  "inputs": [
+    {
+      "id": "monthly",
+      "label": "Pelaburan bulanan"
+    },
+    {
+      "id": "rate",
+      "label": "Pulangan tahunan yang dijangka"
+    },
+    {
+      "id": "years",
+      "label": "Tempoh pelaburan"
+    }
+  ],
+  "keywords": [
+    "sip",
+    "kalkulator sip",
+    "pelaburan bulanan",
+    "dana bersama",
+    "pulangan sip"
+  ],
+  "outputs": [
+    {
+      "id": "futureValue",
+      "label": "Nilai masa depan"
+    },
+    {
+      "id": "totalInvested",
+      "label": "Jumlah yang dilaburkan"
+    },
+    {
+      "id": "gains",
+      "label": "Keuntungan anggaran"
+    }
+  ],
+  "title": "Kalkulator SIP"
+}

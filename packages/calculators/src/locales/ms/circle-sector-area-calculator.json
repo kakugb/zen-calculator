@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Sektor mempunyai jejari 6 dan sudut pusat 90 darjah. Pecahannya ialah 90 bahagi 360, iaitu 0.25. Luasnya ialah 0.25 × π × 36, iaitu 28.27. Panjang lengkoknya ialah 0.25 × 2 × π × 6, iaitu 9.42. Sudut 90 darjah adalah tepat satu perempat bulatan.",
+        "title": "Contoh 1 — Jejari 6, sudut 90°"
+      },
+      {
+        "text": "Sektor mempunyai jejari 10 dan sudut pusat 120 darjah. Pecahannya ialah 120 bahagi 360, iaitu 0.3333. Luasnya ialah 0.3333 × π × 100, iaitu 104.72. Panjang lengkoknya ialah 0.3333 × 2 × π × 10, iaitu 20.94. Sudut 120 darjah adalah tepat satu pertiga bulatan.",
+        "title": "Contoh 2 — Jejari 10, sudut 120°"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Anda boleh menggunakan sebarang unit, asalkan ia sama untuk semua ukuran: sentimeter, meter, inci atau lain-lain. Hasilnya akan dinyatakan dalam unit persegi untuk luas dan unit padu untuk isi padu, selaras dengan unit yang anda pilih.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Ya, untuk model geometri yang digunakan: formulanya adalah tepat dan kalkulator menggunakan pi dengan lima tempat perpuluhan. Dalam dunia sebenar, ukuran sentiasa mempunyai sedikit ralat, jadi hasilnya adalah setepat ukuran yang anda masukkan.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Bagi banyak bentuk, menukar dua ukuran tidak mengubah hasil, kerana formula mendarabkannya. Bagi bentuk lain, seperti segi tiga dengan sisi yang berbeza, susunan tidak penting tetapi nilainya penting: sentiasa masukkan setiap ukuran dalam ruangan yang betul.",
+        "question": "Apa yang berlaku jika saya menukar dua ukuran?"
+      },
+      {
+        "answer": "Ia digunakan untuk menganggar bahan, permukaan untuk dicat, isi padu untuk diisi dan banyak lagi. Kesilapan ukuran yang kecil pun boleh mengubah hasil, jadi ukur dengan teliti dan bundarkan ke atas apabila anda perlu membeli sesuatu.",
+        "question": "Apakah kegunaan pengiraan ini dalam kehidupan sebenar?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: A = (sudut / 360) × π × r² dan L = (sudut / 360) × 2 × π × r, dengan sudut dalam darjah. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Semua ukuran mesti menggunakan unit yang sama, contohnya sentimeter, jika tidak hasilnya tidak bermakna. Luas dinyatakan dalam unit persegi dan isi padu dalam unit padu, selaras dengan unit yang dipilih. Untuk bentuk yang bersudut, sudut dimasukkan dalam darjah, seperti yang dinyatakan, dan nilai pi yang digunakan ialah 3.14159."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jejari dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Sudut pusat dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "luas sektor bulatan ialah pengiraan yang kerap diperlukan di sekolah, di tempat kerja dan dalam projek harian, tetapi formulanya tidak selalu mudah diingati. Alat ini menggunakan formula itu untuk anda: masukkan ukuran dan anda terus mendapat jawapan, dengan unit yang betul. Ia cara cepat untuk menyemak kerja sekolah, menyediakan projek atau mengesahkan ukuran sebelum memotong atau membina.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, nilai berkaitan seperti perimeter atau luas tapak. Semua hasil menggunakan unit yang sama seperti yang anda masukkan, jadi jika anda mengukur dalam sentimeter, anda mendapat sentimeter persegi atau padu. Sentiasa pastikan ukuran adalah konsisten sebelum menggunakan hasil dalam projek sebenar."
+    ],
+    "tips": [
+      "Lukis bentuk itu di atas kertas dengan ukurannya: melihat bentuknya membantu memahami sama ada nombor itu munasabah.",
+      "Pastikan semua ukuran menggunakan unit yang sama sebelum mengira: itulah kesilapan yang paling biasa.",
+      "Jika anda perlu membeli bahan, bundarkan hasil ke atas dan tambah sedikit margin."
+    ]
+  },
+  "description": "Kira luas dan panjang lengkok sektor bulatan daripada jejari dan sudut pusat dalam darjah.",
+  "formulaText": "A = (sudut / 360) × π × r² dan L = (sudut / 360) × 2 × π × r, dengan sudut dalam darjah.",
+  "howItWorks": "Sektor ialah sebahagian daripada bulatan penuh, sama dengan sudut pusatnya dibahagi 360. Bahagian yang sama bagi luas bulatan ialah luas sektor, dan bahagian yang sama bagi lilitan ialah panjang lengkok.",
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Jejari"
+    },
+    {
+      "id": "angle",
+      "label": "Sudut pusat"
+    }
+  ],
+  "keywords": [
+    "sektor bulatan",
+    "kalkulator sektor",
+    "panjang lengkok",
+    "sudut pusat",
+    "bulatan"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas sektor"
+    },
+    {
+      "id": "arcLength",
+      "label": "Panjang lengkok"
+    }
+  ],
+  "title": "Kalkulator Luas Sektor Bulatan"
+}

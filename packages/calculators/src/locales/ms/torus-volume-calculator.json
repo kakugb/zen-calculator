@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Torus mempunyai jejari major 10 dan jejari minor 2. Isi padunya ialah 2 × π² × 10 × 4, iaitu 789.57. Luas permukaannya ialah 4 × π² × 10 × 2, iaitu 789.57. Dengan nilai ini, isi padu dan luas permukaan secara kebetulan adalah sama.",
+        "title": "Contoh 1 — Jejari major 10, jejari minor 2"
+      },
+      {
+        "text": "Torus mempunyai jejari major 8 dan jejari minor 3. Isi padunya ialah 2 × π² × 8 × 9, iaitu 1,421.22. Luas permukaannya ialah 4 × π² × 8 × 3, iaitu 947.48. Menambah jejari minor menjadikan isi padu berkembang lebih cepat daripada luas permukaan, kerana isi padu bergantung pada r kuasa dua.",
+        "title": "Contoh 2 — Jejari major 8, jejari minor 3"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Anda boleh menggunakan sebarang unit, asalkan ia sama untuk semua ukuran: sentimeter, meter, inci atau lain-lain. Hasilnya akan dinyatakan dalam unit persegi untuk luas dan unit padu untuk isi padu, selaras dengan unit yang anda pilih.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Ya, untuk model geometri yang digunakan: formulanya adalah tepat dan kalkulator menggunakan pi dengan lima tempat perpuluhan. Dalam dunia sebenar, ukuran sentiasa mempunyai sedikit ralat, jadi hasilnya adalah setepat ukuran yang anda masukkan.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Bagi banyak bentuk, menukar dua ukuran tidak mengubah hasil, kerana formula mendarabkannya. Bagi bentuk lain, seperti segi tiga dengan sisi yang berbeza, susunan tidak penting tetapi nilainya penting: sentiasa masukkan setiap ukuran dalam ruangan yang betul.",
+        "question": "Apa yang berlaku jika saya menukar dua ukuran?"
+      },
+      {
+        "answer": "Ia digunakan untuk menganggar bahan, permukaan untuk dicat, isi padu untuk diisi dan banyak lagi. Kesilapan ukuran yang kecil pun boleh mengubah hasil, jadi ukur dengan teliti dan bundarkan ke atas apabila anda perlu membeli sesuatu.",
+        "question": "Apakah kegunaan pengiraan ini dalam kehidupan sebenar?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: V = 2 × π² × R × r² dan A = 4 × π² × R × r, dengan R ialah jejari major dan r ialah jejari minor. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Semua ukuran mesti menggunakan unit yang sama, contohnya sentimeter, jika tidak hasilnya tidak bermakna. Luas dinyatakan dalam unit persegi dan isi padu dalam unit padu, selaras dengan unit yang dipilih. Untuk bentuk yang bersudut, sudut dimasukkan dalam darjah, seperti yang dinyatakan, dan nilai pi yang digunakan ialah 3.14159."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jejari major (R) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Jejari minor (r) dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "isi padu torus ialah pengiraan yang kerap diperlukan di sekolah, di tempat kerja dan dalam projek harian, tetapi formulanya tidak selalu mudah diingati. Alat ini menggunakan formula itu untuk anda: masukkan ukuran dan anda terus mendapat jawapan, dengan unit yang betul. Ia cara cepat untuk menyemak kerja sekolah, menyediakan projek atau mengesahkan ukuran sebelum memotong atau membina.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, nilai berkaitan seperti perimeter atau luas tapak. Semua hasil menggunakan unit yang sama seperti yang anda masukkan, jadi jika anda mengukur dalam sentimeter, anda mendapat sentimeter persegi atau padu. Sentiasa pastikan ukuran adalah konsisten sebelum menggunakan hasil dalam projek sebenar."
+    ],
+    "tips": [
+      "Lukis bentuk itu di atas kertas dengan ukurannya: melihat bentuknya membantu memahami sama ada nombor itu munasabah.",
+      "Pastikan semua ukuran menggunakan unit yang sama sebelum mengira: itulah kesilapan yang paling biasa.",
+      "Jika anda perlu membeli bahan, bundarkan hasil ke atas dan tambah sedikit margin."
+    ]
+  },
+  "description": "Kira isi padu dan luas permukaan torus (bentuk donat) daripada jejari major dan jejari minornya.",
+  "formulaText": "V = 2 × π² × R × r² dan A = 4 × π² × R × r, dengan R ialah jejari major dan r ialah jejari minor.",
+  "howItWorks": "Torus ialah bulatan yang diputar mengelilingi paksi. Isi padu dan luas permukaannya kedua-duanya datang daripada teorem sentroid Pappus: pusat tiub bergerak dalam bulatan berjejari R, jadi isi padunya ialah jarak itu darab luas keratan rentas tiub.",
+  "inputs": [
+    {
+      "id": "majorRadius",
+      "label": "Jejari major (R)"
+    },
+    {
+      "id": "minorRadius",
+      "label": "Jejari minor (r)"
+    }
+  ],
+  "keywords": [
+    "isi padu torus",
+    "kalkulator torus",
+    "donat",
+    "jejari major",
+    "luas permukaan"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Isi padu"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Luas permukaan"
+    }
+  ],
+  "title": "Kalkulator Isi Padu Torus"
+}

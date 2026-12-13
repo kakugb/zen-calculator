@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Daya 100 newton bertindak pada luas 0.5 meter persegi. Tekanannya ialah 100 dibahagi 0.5, iaitu 200.00 pascal. Dalam kilopascal ia ialah 200 dibahagi 1,000, iaitu 0.20 kPa. Tekanan atmosfera ialah kira-kira 101.3 kPa, jadi 0.20 kPa adalah jauh lebih kecil.",
+        "title": "Contoh 1 — Daya 100 N, luas 0.5 m²"
+      },
+      {
+        "text": "Daya 500 newton bertindak pada luas 0.25 meter persegi. Tekanannya ialah 500 dibahagi 0.25, iaitu 2,000.00 pascal. Dalam kilopascal ia ialah 2.00 kPa. Mengurangkan separuh luas menggandakan tekanan pada daya yang sama.",
+        "title": "Contoh 2 — Daya 500 N, luas 0.25 m²"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tekanan = daya / luas, dengan daya dalam newton dan luas dalam meter persegi. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Daya dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Luas dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "tekanan ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira tekanan daripada daya dan luas, dalam pascal dan kilopascal, dengan formula mudah P = F / A.",
+  "formulaText": "Tekanan = daya / luas, dengan daya dalam newton dan luas dalam meter persegi.",
+  "howItWorks": "Tekanan ialah daya yang tersebar di atas luas. Daya yang sama menghasilkan tekanan yang jauh lebih tinggi apabila ia bertindak pada luas yang kecil, itulah sebabnya pisau tajam memotong dan kasut salji yang lebar menghalang anda daripada tenggelam.",
+  "inputs": [
+    {
+      "id": "force",
+      "label": "Daya"
+    },
+    {
+      "id": "area",
+      "label": "Luas"
+    }
+  ],
+  "keywords": [
+    "tekanan",
+    "kalkulator tekanan",
+    "pascal",
+    "daya luas",
+    "fizik"
+  ],
+  "outputs": [
+    {
+      "id": "pressure",
+      "label": "Tekanan"
+    },
+    {
+      "id": "pressureKpa",
+      "label": "Tekanan dalam kilopascal"
+    }
+  ],
+  "title": "Kalkulator Tekanan"
+}

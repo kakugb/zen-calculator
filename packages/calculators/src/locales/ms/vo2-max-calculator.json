@@ -1,0 +1,108 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda berumur 30 tahun dengan kadar denyutan jantung rehat 62 denyutan seminit. Anggaran kadar denyutan jantung maksimum anda ialah 220 tolak 30, iaitu 190 bpm. VO2 max anda ialah 15.3 darab 190 dibahagi 62, iaitu 46.9 ml/kg/min. Ia berada dalam julat Cemerlang, kerana ia melebihi 45 dan di bawah 55.",
+        "title": "Contoh 1 — Berumur 30 tahun dengan kadar denyutan jantung rehat 62"
+      },
+      {
+        "text": "Anda berumur 40 tahun dengan kadar denyutan jantung rehat 68 denyutan seminit. Anggaran kadar denyutan jantung maksimum anda ialah 220 tolak 40, iaitu 180 bpm. VO2 max anda ialah 15.3 darab 180 dibahagi 68, iaitu 40.5 ml/kg/min. Ia berada dalam julat Baik, kerana ia melebihi 38 dan di bawah 45.",
+        "title": "Contoh 2 — Berumur 40 tahun dengan kadar denyutan jantung rehat 68"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Tidak. Hasilnya ialah anggaran berdasarkan formula piawai dan tidak mengetahui sejarah anda, ubat-ubatan atau keadaan lain. Gunakannya sebagai isyarat untuk diperhatikan dan, jika nilainya di luar norma atau membimbangkan anda, berbincanglah dengan doktor.",
+        "question": "Adakah hasilnya satu diagnosis?"
+      },
+      {
+        "answer": "Ia bergantung pada nilai itu: sesetengahnya disemak setiap beberapa bulan, yang lain selepas perubahan tabiat. Satu ukuran kurang penting berbanding arah aliran dari semasa ke semasa, jadi ukur dalam keadaan yang sama dan ikuti trendnya dan bukannya mengejar satu nombor.",
+        "question": "Berapa kerap saya perlu menyemak nilai ini?"
+      },
+      {
+        "answer": "Jangan panik kerana satu nilai, tetapi ambillah ia sebagai petunjuk: semak semula tabiat seperti pemakanan, pergerakan dan tidur, dan jika nilainya kekal di luar norma, dapatkan pandangan profesional. Perubahan kecil yang berterusan lebih bernilai daripada usaha yang mendadak.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya di luar norma?"
+      },
+      {
+        "answer": "Julat ini adalah piawai dan terpakai untuk kebanyakan orang dewasa, tetapi mungkin tidak terpakai untuk kanak-kanak, wanita hamil, atlet atau orang yang mempunyai keadaan tertentu. Dalam kes tersebut, hadnya perlu ditafsir dengan bantuan profesional.",
+        "question": "Adakah julat ini terpakai untuk semua orang?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Kadar denyutan jantung maksimum = 220 − umur. VO2 max = 15.3 × kadar denyutan jantung maksimum / kadar denyutan jantung rehat. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan, contohnya kilogram untuk berat dan sentimeter untuk ketinggian, kerana formula tidak menukar unit sendiri. Had julat ialah piawaian yang digunakan dalam bidang kesihatan dan boleh berbeza sedikit antara sumber. Hasil yang hampir dengan had hendaklah ditafsir dengan berhati-hati dan, jika perlu, disemak semula dengan ukuran baharu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Umur dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Kadar denyutan jantung rehat dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "VO2 max ialah angka yang banyak menceritakan tentang tubuh dan tabiat anda, tetapi sendirinya ia tidak menceritakan keseluruhan kisah. Alat ini mengiranya untuk anda dalam beberapa saat daripada nilai yang anda masukkan, supaya anda dapat melihat kedudukan anda dan apa yang boleh diperbaiki. Gunakannya sebagai titik permulaan untuk menjaga diri, bukan sebagai penghakiman muktamad tentang kesihatan anda.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, julat yang anda tergolong, supaya anda dapat mentafsirnya sepintas lalu. Ingat bahawa alat ini menggunakan formula piawai dan tidak mengetahui sejarah peribadi anda: hasil di luar norma ialah jemputan untuk melihat lebih mendalam, bukan diagnosis. Jika ragu tentang kesihatan, berbincanglah dengan doktor."
+    ],
+    "tips": [
+      "Sentiasa ukur dalam keadaan yang sama, contohnya pada waktu pagi, supaya hasilnya boleh dibandingkan dari semasa ke semasa.",
+      "Ikuti arah aliran selama berminggu-minggu atau berbulan-bulan dan bukannya terpaku pada satu nilai: trend lebih penting daripada nombor hari ini.",
+      "Gabungkan nombor ini dengan isyarat lain, seperti perasaan anda dan berapa banyak anda bergerak, untuk gambaran yang lebih lengkap."
+    ]
+  },
+  "description": "Anggarkan VO2 max anda, ukuran utama kecergasan aerobik, daripada umur dan kadar denyutan jantung rehat anda.",
+  "formulaText": "Kadar denyutan jantung maksimum = 220 − umur. VO2 max = 15.3 × kadar denyutan jantung maksimum / kadar denyutan jantung rehat.",
+  "howItWorks": "VO2 max ialah jumlah oksigen maksimum yang boleh digunakan oleh tubuh anda semasa senaman yang sengit, dan ia merupakan salah satu ukuran tunggal terbaik bagi kecergasan aerobik. Kalkulator ini menganggarkannya daripada umur dan kadar denyutan jantung rehat anda, menggunakan formula terkenal yang mengaitkan kadar denyutan jantung rehat yang rendah dengan jantung yang kuat dan cekap.",
+  "inputs": [
+    {
+      "id": "age",
+      "label": "Umur"
+    },
+    {
+      "id": "restingHeartRate",
+      "label": "Kadar denyutan jantung rehat"
+    }
+  ],
+  "keywords": [
+    "vo2 max",
+    "kalkulator kecergasan",
+    "denyutan jantung",
+    "kecergasan aerobik",
+    "daya tahan"
+  ],
+  "outputs": [
+    {
+      "id": "maxHeartRate",
+      "label": "Kadar denyutan jantung maksimum anggaran"
+    },
+    {
+      "id": "vo2max",
+      "label": "VO2 max anggaran"
+    },
+    {
+      "bands": [
+        {
+          "label": "Lemah",
+          "max": 30
+        },
+        {
+          "label": "Di bawah purata",
+          "max": 38
+        },
+        {
+          "label": "Baik",
+          "max": 45
+        },
+        {
+          "label": "Cemerlang",
+          "max": 55
+        },
+        {
+          "label": "Unggul",
+          "max": null
+        }
+      ],
+      "id": "fitness",
+      "label": "Tahap kecergasan"
+    }
+  ],
+  "title": "Kalkulator VO2 Max"
+}

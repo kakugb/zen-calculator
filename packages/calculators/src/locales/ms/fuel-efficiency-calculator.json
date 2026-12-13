@@ -1,0 +1,88 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Kereta bergerak 30 batu segelen. Liter setiap 100 km ialah 235.214 dibahagi 30, iaitu 7.84. Sebaliknya, 7.84 liter setiap 100 km ialah 235.214 dibahagi 7.84, iaitu 30.00 MPG. Pemalar yang sama berfungsi dalam kedua-dua arah.",
+        "title": "Contoh 1 — 30 MPG kepada liter setiap 100 km"
+      },
+      {
+        "text": "Kereta bergerak 25 batu segelen. Liter setiap 100 km ialah 235.214 dibahagi 25, iaitu 9.41. Kereta dengan 25 MPG menggunakan lebih banyak berbanding kereta dengan 30 MPG: 9.41 liter setiap 100 km berbanding 7.84. Semakin rendah nilai L/100km, semakin cekap kereta itu.",
+        "title": "Contoh 2 — 25 MPG kepada liter setiap 100 km"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, faktor yang digunakan ialah faktor piawai dan pengiraannya adalah tepat. Satu-satunya anggaran ialah pembundaran akhir, yang dibuat supaya hasilnya mudah dibaca: untuk kegunaan harian, ia lebih daripada mencukupi.",
+        "question": "Adakah penukaran itu tepat?"
+      },
+      {
+        "answer": "Kerana dari segi sejarah setiap negara membangunkan sistemnya sendiri: sistem metrik adalah perpuluhan dan digunakan hampir di mana-mana, manakala sistem imperial masih digunakan di Amerika Syarikat dan United Kingdom. Penukar wujud untuk beralih dari satu sistem ke sistem yang lain tanpa kesilapan.",
+        "question": "Mengapa terdapat unit yang berbeza untuk perkara yang sama?"
+      },
+      {
+        "answer": "Untuk masakan dan kegunaan harian, bundarkan kepada satu atau dua tempat perpuluhan: perbezaannya boleh diabaikan. Untuk kerja teknikal atau saintifik, kekalkan lebih banyak tempat perpuluhan dan bundarkan hanya pada akhir pengiraan.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya mempunyai terlalu banyak tempat perpuluhan?"
+      },
+      {
+        "answer": "Ya, hanya tukar unit permulaan dan unit sasaran. Kalkulator menggunakan faktor yang sama dalam kedua-dua arah, jadi hasilnya konsisten dalam satu arah dan arah yang lain.",
+        "question": "Bolehkah saya menukar dalam kedua-dua arah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: L/100km = 235.214 / MPG dan MPG = 235.214 / (L/100km). Pemalar yang sama menukar kedua-dua arah. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Penukaran melalui unit asas, seperti saat untuk masa atau mililiter untuk isi padu, kemudian dibahagi dengan faktor unit sasaran. Faktor yang digunakan ialah faktor piawai, contohnya 60 saat dalam satu minit dan 1000 mililiter dalam satu liter. Hasilnya dibundarkan dengan munasabah untuk kegunaan harian, tanpa perpuluhan yang tidak perlu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nilai dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Dari dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "kecekapan bahan api ialah operasi yang diperlukan setiap hari, di dapur, di sekolah atau di tempat kerja, tetapi mengingati semua faktor penukaran hampir mustahil. Alat ini menukar untuk anda dalam sekelip mata: masukkan nilai, pilih unit dan baca jawapannya. Tiada jadual untuk dicari dan tiada pengiraan mental, hanya jawapan yang betul apabila anda memerlukannya.",
+      "Kalkulator ini menunjukkan nilai yang ditukar dan, apabila berguna, faktor yang digunakan, supaya anda dapat mengesahkan pengiraan sepintas lalu. Penukaran menggunakan faktor piawai yang paling biasa, dengan pembundaran yang munasabah untuk kegunaan harian. Untuk resipi, dos atau ukuran teknikal, sentiasa semak hasil dengan penimbang atau alat yang betul sebelum meneruskan."
+    ],
+    "tips": [
+      "Untuk resipi, timbang bahan apabila boleh: berat lebih tepat daripada isi padu.",
+      "Bundarkan hanya pada akhir pengiraan, bukan pada langkah perantaraan, supaya kesilapan tidak terkumpul.",
+      "Jika anda sering menukar unit yang sama, catatkan faktornya di suatu tempat: ia menjimatkan masa."
+    ]
+  },
+  "description": "Tukar kecekapan bahan api antara batu segelen (MPG) dan liter setiap 100 km dalam kedua-dua arah.",
+  "formulaText": "L/100km = 235.214 / MPG dan MPG = 235.214 / (L/100km). Pemalar yang sama menukar kedua-dua arah.",
+  "howItWorks": "Batu segelen dan liter setiap 100 km mengukur perkara yang sama dengan cara yang bertentangan: MPG meningkat apabila kereta lebih cekap, manakala L/100km menurun. Pemalar 235.214 menukar mana-mana nilai kepada nilai yang lain.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "label": "Batu segelen (MPG)",
+          "value": "mpg"
+        },
+        {
+          "label": "Liter setiap 100 km",
+          "value": "l100km"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "kecekapan bahan api",
+    "mpg",
+    "liter setiap 100 km",
+    "penggunaan bahan api",
+    "penukar mpg"
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Nilai yang ditukar"
+    }
+  ],
+  "title": "Penukar Kecekapan Bahan Api"
+}

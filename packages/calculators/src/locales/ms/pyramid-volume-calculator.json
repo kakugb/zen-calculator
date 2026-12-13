@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Piramid mempunyai tapak 6 kali 4 dan ketinggian menegak 9. Luas tapaknya ialah 6 × 4, iaitu 24. Isi padunya ialah 24 × 9 bahagi 3, iaitu 72. Piramid itu memenuhi satu pertiga daripada isi padu kotak 6 × 4 × 9.",
+        "title": "Contoh 1 — Tapak 6 × 4, ketinggian 9"
+      },
+      {
+        "text": "Piramid mempunyai tapak 5 kali 5 dan ketinggian menegak 12. Luas tapaknya ialah 5 × 5, iaitu 25. Isi padunya ialah 25 × 12 bahagi 3, iaitu 100. Tapak segi empat sama menjadikan pengiraan mudah, tetapi peraturan satu pertiga terpakai untuk sebarang piramid.",
+        "title": "Contoh 2 — Tapak 5 × 5, ketinggian 12"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Anda boleh menggunakan sebarang unit, asalkan ia sama untuk semua ukuran: sentimeter, meter, inci atau lain-lain. Hasilnya akan dinyatakan dalam unit persegi untuk luas dan unit padu untuk isi padu, selaras dengan unit yang anda pilih.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Ya, untuk model geometri yang digunakan: formulanya adalah tepat dan kalkulator menggunakan pi dengan lima tempat perpuluhan. Dalam dunia sebenar, ukuran sentiasa mempunyai sedikit ralat, jadi hasilnya adalah setepat ukuran yang anda masukkan.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Bagi banyak bentuk, menukar dua ukuran tidak mengubah hasil, kerana formula mendarabkannya. Bagi bentuk lain, seperti segi tiga dengan sisi yang berbeza, susunan tidak penting tetapi nilainya penting: sentiasa masukkan setiap ukuran dalam ruangan yang betul.",
+        "question": "Apa yang berlaku jika saya menukar dua ukuran?"
+      },
+      {
+        "answer": "Ia digunakan untuk menganggar bahan, permukaan untuk dicat, isi padu untuk diisi dan banyak lagi. Kesilapan ukuran yang kecil pun boleh mengubah hasil, jadi ukur dengan teliti dan bundarkan ke atas apabila anda perlu membeli sesuatu.",
+        "question": "Apakah kegunaan pengiraan ini dalam kehidupan sebenar?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: V = (panjang × lebar × ketinggian) / 3, dengan ketinggian ialah ketinggian menegak dari tapak ke puncak. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Semua ukuran mesti menggunakan unit yang sama, contohnya sentimeter, jika tidak hasilnya tidak bermakna. Luas dinyatakan dalam unit persegi dan isi padu dalam unit padu, selaras dengan unit yang dipilih. Untuk bentuk yang bersudut, sudut dimasukkan dalam darjah, seperti yang dinyatakan, dan nilai pi yang digunakan ialah 3.14159."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Panjang tapak dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Lebar tapak dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Ketinggian menegak dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "isi padu piramid ialah pengiraan yang kerap diperlukan di sekolah, di tempat kerja dan dalam projek harian, tetapi formulanya tidak selalu mudah diingati. Alat ini menggunakan formula itu untuk anda: masukkan ukuran dan anda terus mendapat jawapan, dengan unit yang betul. Ia cara cepat untuk menyemak kerja sekolah, menyediakan projek atau mengesahkan ukuran sebelum memotong atau membina.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, nilai berkaitan seperti perimeter atau luas tapak. Semua hasil menggunakan unit yang sama seperti yang anda masukkan, jadi jika anda mengukur dalam sentimeter, anda mendapat sentimeter persegi atau padu. Sentiasa pastikan ukuran adalah konsisten sebelum menggunakan hasil dalam projek sebenar."
+    ],
+    "tips": [
+      "Lukis bentuk itu di atas kertas dengan ukurannya: melihat bentuknya membantu memahami sama ada nombor itu munasabah.",
+      "Pastikan semua ukuran menggunakan unit yang sama sebelum mengira: itulah kesilapan yang paling biasa.",
+      "Jika anda perlu membeli bahan, bundarkan hasil ke atas dan tambah sedikit margin."
+    ]
+  },
+  "description": "Kira isi padu piramid segi empat tepat daripada panjang tapak, lebar tapak dan ketinggian menegak, serta luas tapak.",
+  "formulaText": "V = (panjang × lebar × ketinggian) / 3, dengan ketinggian ialah ketinggian menegak dari tapak ke puncak.",
+  "howItWorks": "Piramid mengisi tepat satu pertiga daripada kotak dengan tapak dan ketinggian yang sama. Masukkan panjang tapak, lebar tapak dan ketinggian menegak untuk mendapatkan isi padu dan luas tapak.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang tapak"
+    },
+    {
+      "id": "width",
+      "label": "Lebar tapak"
+    },
+    {
+      "id": "height",
+      "label": "Ketinggian menegak"
+    }
+  ],
+  "keywords": [
+    "isi padu piramid",
+    "kalkulator piramid",
+    "luas tapak",
+    "piramid segi empat",
+    "isi padu geometri"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Isi padu"
+    },
+    {
+      "id": "baseArea",
+      "label": "Luas tapak"
+    }
+  ],
+  "title": "Kalkulator Isi Padu Piramid"
+}

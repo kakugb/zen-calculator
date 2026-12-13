@@ -1,0 +1,88 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda memakai saiz AS 10. Saiz EU ialah 10 + 33, iaitu 43.0. Jika anda membeli kasut Eropah, cari saiz 43. Saiz boleh berbeza sedikit antara jenama, jadi semak carta saiz pengeluar.",
+        "title": "Contoh 1 — Saiz AS 10 kepada EU"
+      },
+      {
+        "text": "Anda memakai saiz AS 8. Saiz UK ialah 8 − 0.5, iaitu 7.5. Jika anda membeli kasut British, cari saiz 7.5. Saiz UK adalah kira-kira setengah saiz di bawah saiz AS.",
+        "title": "Contoh 2 — Saiz AS 8 kepada UK"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, faktor yang digunakan ialah faktor piawai dan pengiraannya adalah tepat. Satu-satunya anggaran ialah pembundaran akhir, yang dibuat supaya hasilnya mudah dibaca: untuk kegunaan harian, ia lebih daripada mencukupi.",
+        "question": "Adakah penukaran itu tepat?"
+      },
+      {
+        "answer": "Kerana dari segi sejarah setiap negara membangunkan sistemnya sendiri: sistem metrik adalah perpuluhan dan digunakan hampir di mana-mana, manakala sistem imperial masih digunakan di Amerika Syarikat dan United Kingdom. Penukar wujud untuk beralih dari satu sistem ke sistem yang lain tanpa kesilapan.",
+        "question": "Mengapa terdapat unit yang berbeza untuk perkara yang sama?"
+      },
+      {
+        "answer": "Untuk masakan dan kegunaan harian, bundarkan kepada satu atau dua tempat perpuluhan: perbezaannya boleh diabaikan. Untuk kerja teknikal atau saintifik, kekalkan lebih banyak tempat perpuluhan dan bundarkan hanya pada akhir pengiraan.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya mempunyai terlalu banyak tempat perpuluhan?"
+      },
+      {
+        "answer": "Ya, hanya tukar unit permulaan dan unit sasaran. Kalkulator menggunakan faktor yang sama dalam kedua-dua arah, jadi hasilnya konsisten dalam satu arah dan arah yang lain.",
+        "question": "Bolehkah saya menukar dalam kedua-dua arah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Saiz EU = saiz AS + 33. Saiz UK = saiz AS − 0.5. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Penukaran melalui unit asas, seperti saat untuk masa atau mililiter untuk isi padu, kemudian dibahagi dengan faktor unit sasaran. Faktor yang digunakan ialah faktor piawai, contohnya 60 saat dalam satu minit dan 1000 mililiter dalam satu liter. Hasilnya dibundarkan dengan munasabah untuk kegunaan harian, tanpa perpuluhan yang tidak perlu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Saiz kasut AS dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Tukar kepada dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "penukaran saiz kasut ialah operasi yang diperlukan setiap hari, di dapur, di sekolah atau di tempat kerja, tetapi mengingati semua faktor penukaran hampir mustahil. Alat ini menukar untuk anda dalam sekelip mata: masukkan nilai, pilih unit dan baca jawapannya. Tiada jadual untuk dicari dan tiada pengiraan mental, hanya jawapan yang betul apabila anda memerlukannya.",
+      "Kalkulator ini menunjukkan nilai yang ditukar dan, apabila berguna, faktor yang digunakan, supaya anda dapat mengesahkan pengiraan sepintas lalu. Penukaran menggunakan faktor piawai yang paling biasa, dengan pembundaran yang munasabah untuk kegunaan harian. Untuk resipi, dos atau ukuran teknikal, sentiasa semak hasil dengan penimbang atau alat yang betul sebelum meneruskan."
+    ],
+    "tips": [
+      "Untuk resipi, timbang bahan apabila boleh: berat lebih tepat daripada isi padu.",
+      "Bundarkan hanya pada akhir pengiraan, bukan pada langkah perantaraan, supaya kesilapan tidak terkumpul.",
+      "Jika anda sering menukar unit yang sama, catatkan faktornya di suatu tempat: ia menjimatkan masa."
+    ]
+  },
+  "description": "Tukar saiz kasut AS kepada saiz EU atau UK serta-merta.",
+  "formulaText": "Saiz EU = saiz AS + 33. Saiz UK = saiz AS − 0.5.",
+  "howItWorks": "Saiz kasut berbeza mengikut negara: saiz EU adalah kira-kira 33 lebih tinggi daripada saiz AS, manakala saiz UK adalah kira-kira setengah saiz lebih rendah. Penukar ini menggunakan anggaran piawai untuk kedua-dua sistem.",
+  "inputs": [
+    {
+      "id": "usSize",
+      "label": "Saiz kasut AS"
+    },
+    {
+      "id": "target",
+      "label": "Tukar kepada",
+      "options": [
+        {
+          "label": "EU",
+          "value": "eu"
+        },
+        {
+          "label": "UK",
+          "value": "uk"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "penukar saiz kasut",
+    "saiz kasut",
+    "saiz eu",
+    "saiz uk",
+    "kasut as"
+  ],
+  "outputs": [
+    {
+      "id": "converted",
+      "label": "Saiz yang ditukar"
+    }
+  ],
+  "title": "Penukar Saiz Kasut"
+}

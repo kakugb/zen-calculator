@@ -1,0 +1,127 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Tukar 2 gigabait kepada megabait. Mula-mula tukar kepada bait: 2 × 1073741824, iaitu 2147483648 bait. Kemudian bahagikan dengan 1048576, iaitu 2048 megabait. Satu gigabait ialah 1024 megabait, jadi 2 gigabait ialah 2048 megabait.",
+        "title": "Contoh 1 — 2 gigabait kepada megabait"
+      },
+      {
+        "text": "Tukar 500 megabait kepada gigabait. Mula-mula tukar kepada bait: 500 × 1048576, iaitu 524288000 bait. Kemudian bahagikan dengan 1073741824, iaitu 0.4883 gigabait. Lima ratus megabait adalah sedikit kurang daripada setengah gigabait.",
+        "title": "Contoh 2 — 500 megabait kepada gigabait"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, faktor yang digunakan ialah faktor piawai dan pengiraannya adalah tepat. Satu-satunya anggaran ialah pembundaran akhir, yang dibuat supaya hasilnya mudah dibaca: untuk kegunaan harian, ia lebih daripada mencukupi.",
+        "question": "Adakah penukaran itu tepat?"
+      },
+      {
+        "answer": "Kerana dari segi sejarah setiap negara membangunkan sistemnya sendiri: sistem metrik adalah perpuluhan dan digunakan hampir di mana-mana, manakala sistem imperial masih digunakan di Amerika Syarikat dan United Kingdom. Penukar wujud untuk beralih dari satu sistem ke sistem yang lain tanpa kesilapan.",
+        "question": "Mengapa terdapat unit yang berbeza untuk perkara yang sama?"
+      },
+      {
+        "answer": "Untuk masakan dan kegunaan harian, bundarkan kepada satu atau dua tempat perpuluhan: perbezaannya boleh diabaikan. Untuk kerja teknikal atau saintifik, kekalkan lebih banyak tempat perpuluhan dan bundarkan hanya pada akhir pengiraan.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya mempunyai terlalu banyak tempat perpuluhan?"
+      },
+      {
+        "answer": "Ya, hanya tukar unit permulaan dan unit sasaran. Kalkulator menggunakan faktor yang sama dalam kedua-dua arah, jadi hasilnya konsisten dalam satu arah dan arah yang lain.",
+        "question": "Bolehkah saya menukar dalam kedua-dua arah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tukar melalui bait: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran. Setiap langkah ke atas adalah 1024 kali lebih besar. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Penukaran melalui unit asas, seperti saat untuk masa atau mililiter untuk isi padu, kemudian dibahagi dengan faktor unit sasaran. Faktor yang digunakan ialah faktor piawai, contohnya 60 saat dalam satu minit dan 1000 mililiter dalam satu liter. Hasilnya dibundarkan dengan munasabah untuk kegunaan harian, tanpa perpuluhan yang tidak perlu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nilai dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Dari dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Kepada dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "penukaran data ialah operasi yang diperlukan setiap hari, di dapur, di sekolah atau di tempat kerja, tetapi mengingati semua faktor penukaran hampir mustahil. Alat ini menukar untuk anda dalam sekelip mata: masukkan nilai, pilih unit dan baca jawapannya. Tiada jadual untuk dicari dan tiada pengiraan mental, hanya jawapan yang betul apabila anda memerlukannya.",
+      "Kalkulator ini menunjukkan nilai yang ditukar dan, apabila berguna, faktor yang digunakan, supaya anda dapat mengesahkan pengiraan sepintas lalu. Penukaran menggunakan faktor piawai yang paling biasa, dengan pembundaran yang munasabah untuk kegunaan harian. Untuk resipi, dos atau ukuran teknikal, sentiasa semak hasil dengan penimbang atau alat yang betul sebelum meneruskan."
+    ],
+    "tips": [
+      "Untuk resipi, timbang bahan apabila boleh: berat lebih tepat daripada isi padu.",
+      "Bundarkan hanya pada akhir pengiraan, bukan pada langkah perantaraan, supaya kesilapan tidak terkumpul.",
+      "Jika anda sering menukar unit yang sama, catatkan faktornya di suatu tempat: ia menjimatkan masa."
+    ]
+  },
+  "description": "Tukar antara bait, kilobait, megabait, gigabait dan terabait serta-merta.",
+  "formulaText": "Tukar melalui bait: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran. Setiap langkah ke atas adalah 1024 kali lebih besar.",
+  "howItWorks": "Setiap unit data ditukar melalui bait dahulu. Contohnya, 1 gigabait = 1073741824 bait, jadi gigabait didarabkan dengan 1073741824 dan kemudian dibahagikan dengan 1048576 untuk mendapatkan megabait.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "label": "Bait",
+          "value": "B"
+        },
+        {
+          "label": "Kilobait",
+          "value": "KB"
+        },
+        {
+          "label": "Megabait",
+          "value": "MB"
+        },
+        {
+          "label": "Gigabait",
+          "value": "GB"
+        },
+        {
+          "label": "Terabait",
+          "value": "TB"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Kepada",
+      "options": [
+        {
+          "label": "Bait",
+          "value": "B"
+        },
+        {
+          "label": "Kilobait",
+          "value": "KB"
+        },
+        {
+          "label": "Megabait",
+          "value": "MB"
+        },
+        {
+          "label": "Gigabait",
+          "value": "GB"
+        },
+        {
+          "label": "Terabait",
+          "value": "TB"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "penukar data",
+    "bait kilobait",
+    "megabait gigabait",
+    "tukar data",
+    "unit storan"
+  ],
+  "title": "Penukar Data",
+  "units": {
+    "B": "Bait",
+    "GB": "Gigabait",
+    "KB": "Kilobait",
+    "MB": "Megabait",
+    "TB": "Terabait"
+  }
+}

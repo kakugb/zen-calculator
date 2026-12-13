@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Ombak bergerak pada 340 meter sesaat dengan panjang gelombang 0.77 meter. Frekuensinya ialah 340 dibahagi 0.77, iaitu 441.56 hertz. Tempohnya ialah 1 dibahagi 441.56, iaitu 0.0023 saat. Ia hampir dengan not A pada 440 Hz.",
+        "title": "Contoh 1 — Kelajuan 340 m/s, panjang gelombang 0.77 m"
+      },
+      {
+        "text": "Ombak bergerak pada 300 meter sesaat dengan panjang gelombang 1.5 meter. Frekuensinya ialah 300 dibahagi 1.5, iaitu 200.00 hertz. Tempohnya ialah 1 dibahagi 200, iaitu 0.0050 saat. Menggandakan panjang gelombang mengurangkan separuh frekuensi pada kelajuan yang sama.",
+        "title": "Contoh 2 — Kelajuan 300 m/s, panjang gelombang 1.5 m"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Frekuensi = kelajuan ombak / panjang gelombang, dengan kelajuan dalam m/s dan panjang gelombang dalam meter. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Kelajuan gelombang dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Panjang gelombang dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "frekuensi ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira frekuensi ombak daripada kelajuan dan panjang gelombangnya, serta tempoh ombak.",
+  "formulaText": "Frekuensi = kelajuan ombak / panjang gelombang, dengan kelajuan dalam m/s dan panjang gelombang dalam meter.",
+  "howItWorks": "Frekuensi mengira berapa kitaran ombak yang melalui sesuatu titik setiap saat. Dengan kelajuan ombak dan panjang satu ombak, kalkulator ini mencari berapa ombak yang muat dalam setiap saat perjalanan.",
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Kelajuan gelombang"
+    },
+    {
+      "id": "wavelength",
+      "label": "Panjang gelombang"
+    }
+  ],
+  "keywords": [
+    "frekuensi",
+    "kalkulator frekuensi",
+    "panjang gelombang",
+    "ombak",
+    "fizik"
+  ],
+  "outputs": [
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    },
+    {
+      "id": "period",
+      "label": "Tempoh"
+    }
+  ],
+  "title": "Kalkulator Frekuensi"
+}

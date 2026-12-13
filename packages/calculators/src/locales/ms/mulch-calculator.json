@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Batas berukuran 5 kali 4 meter dengan ketebalan sungkupan 5 sentimeter. Isi padunya ialah 5 × 4 × 5 bahagi 100, iaitu 1 meter padu. Bilangan beg ialah 1 dibahagi 0.05, iaitu 20 beg 50 liter. Dua puluh beg meliputi seluruh batas.",
+        "title": "Contoh 1 — Batas 5 × 4 m, ketebalan 5 cm"
+      },
+      {
+        "text": "Batas berukuran 6 kali 3 meter dengan ketebalan sungkupan 8 sentimeter. Isi padunya ialah 6 × 3 × 8 bahagi 100, iaitu 1.44 meter padu. Bilangan beg ialah 1.44 dibahagi 0.05, iaitu 28.8, dibundarkan ke atas kepada 29 beg 50 liter.",
+        "title": "Contoh 2 — Batas 6 × 3 m, ketebalan 8 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Isi padu = panjang × lebar × ketebalan / 100, dengan ketebalan dalam cm. Beg = ceil(isi padu / 0.05), kerana satu beg 50 L mengandungi 0.05 m³. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Panjang batas dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Lebar batas dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Ketebalan sungkupan dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "sungkupan ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira berapa banyak sungkupan yang anda perlukan dalam meter padu dan berapa beg 50 liter itu, daripada saiz batas dan ketebalan sungkupan.",
+  "formulaText": "Isi padu = panjang × lebar × ketebalan / 100, dengan ketebalan dalam cm. Beg = ceil(isi padu / 0.05), kerana satu beg 50 L mengandungi 0.05 m³.",
+  "howItWorks": "Kalkulator mendarabkan luas batas dengan ketebalan sungkupan untuk mendapatkan isi padu dalam meter padu, kemudian membahagikannya dengan 0.05 meter padu setiap beg 50 liter dan membundarkannya ke atas.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang batas"
+    },
+    {
+      "id": "width",
+      "label": "Lebar batas"
+    },
+    {
+      "id": "depth",
+      "label": "Ketebalan sungkupan"
+    }
+  ],
+  "keywords": [
+    "kalkulator sungkupan",
+    "sungkupan",
+    "beg sungkupan",
+    "batas",
+    "meter padu"
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Isi padu sungkupan"
+    },
+    {
+      "id": "bags",
+      "label": "Beg yang diperlukan (beg 50 L)"
+    }
+  ],
+  "title": "Kalkulator Sungkupan"
+}

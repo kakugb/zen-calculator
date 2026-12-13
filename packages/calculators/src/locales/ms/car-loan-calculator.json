@@ -1,0 +1,95 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda membeli kereta berharga $30,000 dengan bayaran pendahuluan $5,000, jadi jumlah pinjamannya ialah $25,000. Pada kadar 7% setahun selama 5 tahun, bayaran bulanannya ialah $495.03. Sepanjang 60 bulan anda membayar $29,701.80 secara keseluruhan, jadi pinjaman itu berharga $4,701.80 sebagai faedah. Kereta itu sebenarnya berharga $34,701.80 apabila faedah dikira.",
+        "title": "Contoh 1 — Kereta $30,000 selama 5 tahun"
+      },
+      {
+        "text": "Anda membeli kereta berharga $20,000 dengan bayaran pendahuluan $2,000, jadi jumlah pinjamannya ialah $18,000. Pada kadar 5% setahun selama 4 tahun, bayaran bulanannya ialah $414.53. Sepanjang 48 bulan anda membayar $19,897.44 secara keseluruhan, jadi pinjaman itu berharga $1,897.44 sebagai faedah. Kadar yang lebih rendah dan tempoh yang lebih pendek mengekalkan faedah jauh di bawah contoh pertama.",
+        "title": "Contoh 2 — Kereta $20,000 selama 4 tahun"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hasilnya adalah tepat untuk nilai yang anda masukkan dan formula yang digunakan, tetapi ia tetap anggaran: kadar sebenar, yuran, cukai dan keadaan pasaran boleh mengubah angka akhir. Gunakannya untuk merancang dan membandingkan, dan semak syarat sebenar sebelum menandatangani apa-apa.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Ya, sebagai titik permulaan. Ia memberi gambaran yang jelas tentang angka yang terlibat dan membantu anda bertanya soalan yang lebih baik kepada bank, penasihat atau majikan anda. Untuk jumlah yang besar, sentiasa bandingkan hasil dengan tawaran sebenar atau dengan profesional.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk keputusan penting?"
+      },
+      {
+        "answer": "Hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya. Cuba ubah satu nilai pada satu masa: itulah cara terpantas untuk mengetahui sama ada berbaloi, contohnya, memanjangkan tempoh, menambah jumlah atau mencari kadar yang lebih baik.",
+        "question": "Apa yang berlaku jika saya menukar sesuatu nilai?"
+      },
+      {
+        "answer": "Hasil dibundarkan kepada dua tempat perpuluhan, seperti yang dilakukan dengan wang, supaya kekal mudah dibaca. Pembundaran tidak mengubah keputusan, tetapi jika anda memerlukan angka tepat hingga ke sen, gunakan nilai yang ditunjukkan dan kira semula langkah terakhir dengan kalkulator.",
+        "question": "Mengapa hasilnya dibundarkan?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Jumlah pinjaman = harga kereta − bayaran pendahuluan. Bayaran bulanan = L × r × (1+r)^n / ((1+r)^n − 1), dengan r ialah kadar bulanan dan n ialah bilangan bulan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Peratusan dimasukkan sebagai nombor, contohnya 5 untuk 5%, dan jumlah wang dalam mata wang yang anda gunakan, kerana kalkulator ini tidak menukar mata wang. Kadar faedah adalah tahunan, melainkan dinyatakan sebaliknya, dan dibahagi dengan 12 apabila kadar bulanan diperlukan. Bundarkan hanya pada akhir: membundarkan langkah perantaraan mengubah jumlahnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Harga kereta dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Bayaran pendahuluan dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Kadar faedah tahunan dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Masukkan Tempoh pinjaman dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 5: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "pinjaman kereta ialah keputusan yang mempengaruhi wang anda selama bertahun-tahun, namun angka di sebaliknya tidak selalu mudah dikira dalam kepala. Alat ini melakukan kerja itu untuk anda: masukkan beberapa nilai dan anda terus mendapat jawapan yang jelas, tanpa hamparan dan tanpa formula yang rumit. Sama ada anda merancang, membandingkan pilihan atau menyemak sesuatu angka, mendapat jawapan dalam beberapa saat membantu anda membuat keputusan dengan lebih yakin.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai terperinci, supaya anda bukan sahaja melihat angka akhir tetapi juga cara ia diperoleh. Hasilnya ialah anggaran berdasarkan nilai yang anda masukkan: semakin tepat data, semakin boleh dipercayai jawapannya. Untuk keputusan penting, seperti pinjaman atau pelaburan, sentiasa bandingkan hasil dengan profesional atau dengan syarat sebenar yang ditawarkan."
+    ],
+    "tips": [
+      "Sentiasa bandingkan sekurang-kurangnya dua atau tiga senario sebelum membuat keputusan: perubahan kecil dalam kadar atau tempoh boleh bernilai banyak dari semasa ke semasa.",
+      "Tulis hasil dan tarikhnya, supaya anda boleh membandingkannya selepas beberapa bulan dan melihat sama ada syaratnya telah bertambah baik.",
+      "Jika sesuatu nombor mengejutkan anda, semak data yang dimasukkan: kadar bulanan yang disangka kadar tahunan ialah kesilapan yang paling biasa."
+    ]
+  },
+  "description": "Kira bayaran pinjaman kereta bulanan anda, jumlah yang perlu anda pinjam, dan jumlah faedah yang akan anda bayar.",
+  "formulaText": "Jumlah pinjaman = harga kereta − bayaran pendahuluan. Bayaran bulanan = L × r × (1+r)^n / ((1+r)^n − 1), dengan r ialah kadar bulanan dan n ialah bilangan bulan.",
+  "howItWorks": "Jumlah pinjaman ialah harga kereta ditolak bayaran pendahuluan anda. Bayaran bulanan kemudian dikira dengan formula pinjaman piawai, mengagihkan jumlah yang dipinjam dan faedahnya secara sama rata sepanjang tempoh pinjaman.",
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Harga kereta"
+    },
+    {
+      "id": "downPayment",
+      "label": "Bayaran pendahuluan"
+    },
+    {
+      "id": "rate",
+      "label": "Kadar faedah tahunan"
+    },
+    {
+      "id": "years",
+      "label": "Tempoh pinjaman"
+    }
+  ],
+  "keywords": [
+    "pinjaman kereta",
+    "kalkulator kereta",
+    "bayaran bulanan",
+    "bayaran pendahuluan kereta",
+    "faedah pinjaman"
+  ],
+  "outputs": [
+    {
+      "id": "loanAmount",
+      "label": "Jumlah pinjaman"
+    },
+    {
+      "id": "emi",
+      "label": "Bayaran bulanan"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Jumlah faedah"
+    }
+  ],
+  "title": "Kalkulator Pinjaman Kereta"
+}

@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Luas berjubin ialah 30 meter persegi dan satu beg meliputi 10 meter persegi. Bilangan beg ialah 30 dibahagi 10, iaitu 3. Jumlah berat ialah 3 × 5, iaitu 15 kilogram. Tiga beg sudah cukup untuk seluruh luas.",
+        "title": "Contoh 1 — Luas 30 m², liputan 10 m² setiap beg, beg 5 kg"
+      },
+      {
+        "text": "Luas berjubin ialah 45 meter persegi dan satu beg meliputi 12 meter persegi. Bilangan beg ialah 45 dibahagi 12, iaitu 3.75, dibundarkan ke atas kepada 4. Jumlah berat ialah 4 × 5, iaitu 20 kilogram. Beg keempat hampir penuh.",
+        "title": "Contoh 2 — Luas 45 m², liputan 12 m² setiap beg, beg 5 kg"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Beg = ceil(luas berjubin / liputan setiap beg). Jumlah berat = beg × berat setiap beg. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Luas berjubin dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Liputan setiap beg dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Berat setiap beg dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "grout jubin ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira berapa beg grout jubin yang anda perlukan dan jumlah beratnya, daripada luas berjubin, liputan satu beg dan berat beg.",
+  "formulaText": "Beg = ceil(luas berjubin / liputan setiap beg). Jumlah berat = beg × berat setiap beg.",
+  "howItWorks": "Kalkulator membahagikan luas berjubin dengan luas yang diliputi oleh satu beg grout, membundarkannya ke atas kepada beg yang penuh, dan mendarabkannya dengan berat beg untuk jumlah berat yang perlu dibawa dan dicampur.",
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Luas berjubin"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Liputan setiap beg"
+    },
+    {
+      "id": "bagWeight",
+      "label": "Berat setiap beg"
+    }
+  ],
+  "keywords": [
+    "grout jubin",
+    "kalkulator grout",
+    "beg grout",
+    "luas berjubin",
+    "celah jubin"
+  ],
+  "outputs": [
+    {
+      "id": "bags",
+      "label": "Beg grout yang diperlukan"
+    },
+    {
+      "id": "totalWeight",
+      "label": "Jumlah berat grout"
+    }
+  ],
+  "title": "Kalkulator Grout Jubin"
+}

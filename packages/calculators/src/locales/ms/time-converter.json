@@ -1,0 +1,127 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Tukar 2 jam kepada minit. Mula-mula tukar kepada saat: 2 × 3600, iaitu 7200 saat. Kemudian bahagikan dengan 60, iaitu 120 minit. Dua jam ialah 120 minit, seperti yang dijangka dengan 60 minit sejam.",
+        "title": "Contoh 1 — 2 jam kepada minit"
+      },
+      {
+        "text": "Tukar 1 minggu kepada hari. Mula-mula tukar kepada saat: 1 × 604800, iaitu 604800 saat. Kemudian bahagikan dengan 86400, iaitu 7 hari. Seminggu mempunyai 7 hari, jadi hasilnya mengesahkan penukaran itu.",
+        "title": "Contoh 2 — 1 minggu kepada hari"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, faktor yang digunakan ialah faktor piawai dan pengiraannya adalah tepat. Satu-satunya anggaran ialah pembundaran akhir, yang dibuat supaya hasilnya mudah dibaca: untuk kegunaan harian, ia lebih daripada mencukupi.",
+        "question": "Adakah penukaran itu tepat?"
+      },
+      {
+        "answer": "Kerana dari segi sejarah setiap negara membangunkan sistemnya sendiri: sistem metrik adalah perpuluhan dan digunakan hampir di mana-mana, manakala sistem imperial masih digunakan di Amerika Syarikat dan United Kingdom. Penukar wujud untuk beralih dari satu sistem ke sistem yang lain tanpa kesilapan.",
+        "question": "Mengapa terdapat unit yang berbeza untuk perkara yang sama?"
+      },
+      {
+        "answer": "Untuk masakan dan kegunaan harian, bundarkan kepada satu atau dua tempat perpuluhan: perbezaannya boleh diabaikan. Untuk kerja teknikal atau saintifik, kekalkan lebih banyak tempat perpuluhan dan bundarkan hanya pada akhir pengiraan.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya mempunyai terlalu banyak tempat perpuluhan?"
+      },
+      {
+        "answer": "Ya, hanya tukar unit permulaan dan unit sasaran. Kalkulator menggunakan faktor yang sama dalam kedua-dua arah, jadi hasilnya konsisten dalam satu arah dan arah yang lain.",
+        "question": "Bolehkah saya menukar dalam kedua-dua arah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tukar melalui saat: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Penukaran melalui unit asas, seperti saat untuk masa atau mililiter untuk isi padu, kemudian dibahagi dengan faktor unit sasaran. Faktor yang digunakan ialah faktor piawai, contohnya 60 saat dalam satu minit dan 1000 mililiter dalam satu liter. Hasilnya dibundarkan dengan munasabah untuk kegunaan harian, tanpa perpuluhan yang tidak perlu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nilai dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Dari dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Kepada dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "penukaran masa ialah operasi yang diperlukan setiap hari, di dapur, di sekolah atau di tempat kerja, tetapi mengingati semua faktor penukaran hampir mustahil. Alat ini menukar untuk anda dalam sekelip mata: masukkan nilai, pilih unit dan baca jawapannya. Tiada jadual untuk dicari dan tiada pengiraan mental, hanya jawapan yang betul apabila anda memerlukannya.",
+      "Kalkulator ini menunjukkan nilai yang ditukar dan, apabila berguna, faktor yang digunakan, supaya anda dapat mengesahkan pengiraan sepintas lalu. Penukaran menggunakan faktor piawai yang paling biasa, dengan pembundaran yang munasabah untuk kegunaan harian. Untuk resipi, dos atau ukuran teknikal, sentiasa semak hasil dengan penimbang atau alat yang betul sebelum meneruskan."
+    ],
+    "tips": [
+      "Untuk resipi, timbang bahan apabila boleh: berat lebih tepat daripada isi padu.",
+      "Bundarkan hanya pada akhir pengiraan, bukan pada langkah perantaraan, supaya kesilapan tidak terkumpul.",
+      "Jika anda sering menukar unit yang sama, catatkan faktornya di suatu tempat: ia menjimatkan masa."
+    ]
+  },
+  "description": "Tukar antara saat, minit, jam, hari dan minggu serta-merta.",
+  "formulaText": "Tukar melalui saat: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran.",
+  "howItWorks": "Setiap unit masa ditukar melalui saat dahulu. Contohnya, 1 jam = 3600 saat, jadi jam didarabkan dengan 3600 dan kemudian dibahagikan dengan 60 untuk mendapatkan minit.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "label": "Saat",
+          "value": "s"
+        },
+        {
+          "label": "Minit",
+          "value": "min"
+        },
+        {
+          "label": "Jam",
+          "value": "h"
+        },
+        {
+          "label": "Hari",
+          "value": "day"
+        },
+        {
+          "label": "Minggu",
+          "value": "week"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Kepada",
+      "options": [
+        {
+          "label": "Saat",
+          "value": "s"
+        },
+        {
+          "label": "Minit",
+          "value": "min"
+        },
+        {
+          "label": "Jam",
+          "value": "h"
+        },
+        {
+          "label": "Hari",
+          "value": "day"
+        },
+        {
+          "label": "Minggu",
+          "value": "week"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "penukar masa",
+    "saat minit",
+    "jam hari",
+    "tukar masa",
+    "unit masa"
+  ],
+  "title": "Penukar Masa",
+  "units": {
+    "day": "Hari",
+    "h": "Jam",
+    "min": "Minit",
+    "s": "Saat",
+    "week": "Minggu"
+  }
+}

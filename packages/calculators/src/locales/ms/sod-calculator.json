@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Halaman berukuran 10 kali 8 meter, iaitu 80 meter persegi. Satu palet meliputi 50 meter persegi. Bilangan palet ialah 80 dibahagi 50, iaitu 1.6, dibundarkan ke atas kepada 2. Dua palet meliputi seluruh halaman dengan sedikit lebihan.",
+        "title": "Contoh 1 — Halaman 10 × 8 m, palet 50 m²"
+      },
+      {
+        "text": "Halaman berukuran 12 kali 9 meter, iaitu 108 meter persegi. Satu palet meliputi 40 meter persegi. Bilangan palet ialah 108 dibahagi 40, iaitu 2.7, dibundarkan ke atas kepada 3. Tiga palet meliputi 120 meter persegi, jadi terdapat lebihan 12 meter persegi.",
+        "title": "Contoh 2 — Halaman 12 × 9 m, palet 40 m²"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Palet = ceil(panjang × lebar / liputan setiap palet). Luas halaman = panjang × lebar. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Panjang halaman dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Lebar halaman dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Liputan setiap palet dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "rumput sod ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira berapa palet rumput sod (gulungan rumput) yang anda perlukan untuk halaman baharu, daripada panjang dan lebar kawasan serta liputan satu palet.",
+  "formulaText": "Palet = ceil(panjang × lebar / liputan setiap palet). Luas halaman = panjang × lebar.",
+  "howItWorks": "Kalkulator mengira luas halaman, membahagikannya dengan luas yang diliputi oleh satu palet, dan membundarkannya ke atas kepada palet yang penuh, kerana rumput dijual mengikut palet.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang halaman"
+    },
+    {
+      "id": "width",
+      "label": "Lebar halaman"
+    },
+    {
+      "id": "palletCoverage",
+      "label": "Liputan setiap palet"
+    }
+  ],
+  "keywords": [
+    "kalkulator rumput",
+    "rumput sod",
+    "palet rumput",
+    "halaman rumput",
+    "luas halaman"
+  ],
+  "outputs": [
+    {
+      "id": "pallets",
+      "label": "Palet rumput yang diperlukan"
+    },
+    {
+      "id": "area",
+      "label": "Luas halaman"
+    }
+  ],
+  "title": "Kalkulator Rumput Sod"
+}

@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Bil ialah $120, anda seramai 4 orang dan tip ialah 15%. Tip ialah 120 × 15 / 100, iaitu $18.00. Jumlah dengan tip ialah $138.00. Setiap orang ialah 138 dibahagi 4, iaitu $34.50. Setiap orang membayar $34.50.",
+        "title": "Contoh 1 — Bil $120, 4 orang, tip 15%"
+      },
+      {
+        "text": "Bil ialah $85, anda seramai 3 orang dan tip ialah 20%. Tip ialah 85 × 20 / 100, iaitu $17.00. Jumlah dengan tip ialah $102.00. Setiap orang ialah 102 dibahagi 3, iaitu $34.00. Dengan tip 20%, setiap orang membayar $5.67 tambahan sebagai tip.",
+        "title": "Contoh 2 — Bil $85, 3 orang, tip 20%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hasilnya adalah tepat untuk nilai yang anda masukkan dan formula yang digunakan, tetapi ia tetap anggaran: kadar sebenar, yuran, cukai dan keadaan pasaran boleh mengubah angka akhir. Gunakannya untuk merancang dan membandingkan, dan semak syarat sebenar sebelum menandatangani apa-apa.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Ya, sebagai titik permulaan. Ia memberi gambaran yang jelas tentang angka yang terlibat dan membantu anda bertanya soalan yang lebih baik kepada bank, penasihat atau majikan anda. Untuk jumlah yang besar, sentiasa bandingkan hasil dengan tawaran sebenar atau dengan profesional.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk keputusan penting?"
+      },
+      {
+        "answer": "Hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya. Cuba ubah satu nilai pada satu masa: itulah cara terpantas untuk mengetahui sama ada berbaloi, contohnya, memanjangkan tempoh, menambah jumlah atau mencari kadar yang lebih baik.",
+        "question": "Apa yang berlaku jika saya menukar sesuatu nilai?"
+      },
+      {
+        "answer": "Hasil dibundarkan kepada dua tempat perpuluhan, seperti yang dilakukan dengan wang, supaya kekal mudah dibaca. Pembundaran tidak mengubah keputusan, tetapi jika anda memerlukan angka tepat hingga ke sen, gunakan nilai yang ditunjukkan dan kira semula langkah terakhir dengan kalkulator.",
+        "question": "Mengapa hasilnya dibundarkan?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tip = jumlah × tip% / 100. Jumlah dengan tip = jumlah + tip. Setiap orang = jumlah dengan tip / bilangan orang. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Peratusan dimasukkan sebagai nombor, contohnya 5 untuk 5%, dan jumlah wang dalam mata wang yang anda gunakan, kerana kalkulator ini tidak menukar mata wang. Kadar faedah adalah tahunan, melainkan dinyatakan sebaliknya, dan dibahagi dengan 12 apabila kadar bulanan diperlukan. Bundarkan hanya pada akhir: membundarkan langkah perantaraan mengubah jumlahnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jumlah bil dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Bilangan orang dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Peratusan tip dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "pembahagian bil ialah keputusan yang mempengaruhi wang anda selama bertahun-tahun, namun angka di sebaliknya tidak selalu mudah dikira dalam kepala. Alat ini melakukan kerja itu untuk anda: masukkan beberapa nilai dan anda terus mendapat jawapan yang jelas, tanpa hamparan dan tanpa formula yang rumit. Sama ada anda merancang, membandingkan pilihan atau menyemak sesuatu angka, mendapat jawapan dalam beberapa saat membantu anda membuat keputusan dengan lebih yakin.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai terperinci, supaya anda bukan sahaja melihat angka akhir tetapi juga cara ia diperoleh. Hasilnya ialah anggaran berdasarkan nilai yang anda masukkan: semakin tepat data, semakin boleh dipercayai jawapannya. Untuk keputusan penting, seperti pinjaman atau pelaburan, sentiasa bandingkan hasil dengan profesional atau dengan syarat sebenar yang ditawarkan."
+    ],
+    "tips": [
+      "Sentiasa bandingkan sekurang-kurangnya dua atau tiga senario sebelum membuat keputusan: perubahan kecil dalam kadar atau tempoh boleh bernilai banyak dari semasa ke semasa.",
+      "Tulis hasil dan tarikhnya, supaya anda boleh membandingkannya selepas beberapa bulan dan melihat sama ada syaratnya telah bertambah baik.",
+      "Jika sesuatu nombor mengejutkan anda, semak data yang dimasukkan: kadar bulanan yang disangka kadar tahunan ialah kesilapan yang paling biasa."
+    ]
+  },
+  "description": "Bahagikan bil restoran antara rakan-rakan, termasuk tip, dan lihat dengan tepat berapa yang dibayar oleh setiap orang.",
+  "formulaText": "Tip = jumlah × tip% / 100. Jumlah dengan tip = jumlah + tip. Setiap orang = jumlah dengan tip / bilangan orang.",
+  "howItWorks": "Tip dikira sebagai peratusan daripada bil, ditambah kepada bil untuk memberikan jumlah, dan kemudian jumlah itu dibahagikan sama rata dengan bilangan orang.",
+  "inputs": [
+    {
+      "id": "total",
+      "label": "Jumlah bil"
+    },
+    {
+      "id": "people",
+      "label": "Bilangan orang"
+    },
+    {
+      "id": "tipPercent",
+      "label": "Peratusan tip"
+    }
+  ],
+  "keywords": [
+    "bahagi bil",
+    "kalkulator bil",
+    "tip",
+    "bil restoran",
+    "setiap orang"
+  ],
+  "outputs": [
+    {
+      "id": "tip",
+      "label": "Jumlah tip"
+    },
+    {
+      "id": "totalWithTip",
+      "label": "Jumlah dengan tip"
+    },
+    {
+      "id": "perPerson",
+      "label": "Setiap orang"
+    }
+  ],
+  "title": "Kalkulator Bahagi Bil"
+}

@@ -1,0 +1,96 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Sampel mempunyai purata 5.00 dan sisihan piawai sampel 2.14, dengan bilangan 8. Ralat piawainya ialah 2.14 dibahagi 2.83, iaitu 0.76. Pada keyakinan 95% z ialah 1.96, jadi margin ralat ialah 1.96 × 0.76, iaitu 1.48. Selang keyakinannya ialah dari 3.52 hingga 6.48.",
+        "title": "Contoh 1 — Purata 5.00 dengan keyakinan 95%"
+      },
+      {
+        "text": "Sampel mempunyai purata 30.00 dan sisihan piawai sampel 15.81, dengan bilangan 5. Ralat piawainya ialah 15.81 dibahagi 2.24, iaitu 7.07. Pada keyakinan 95% z ialah 1.96, jadi margin ralat ialah 1.96 × 7.07, iaitu 13.86. Selang keyakinannya ialah dari 16.14 hingga 43.86: sangat lebar, kerana sampelnya kecil.",
+        "title": "Contoh 2 — Purata 30.00 dengan keyakinan 95%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Semakin banyak data anda, semakin stabil hasilnya: dengan nilai yang sedikit, satu nilai luar biasa boleh mengubah segalanya. Untuk purata, kira-kira sepuluh nilai ialah titik permulaan yang baik, manakala margin ralat dan selang memerlukan sampel yang lebih besar.",
+        "question": "Berapa banyak data yang saya perlukan?"
+      },
+      {
+        "answer": "Pertama, periksa sama ada ia kesilapan taip atau kesilapan ukuran. Jika ia nilai sebenar tetapi melampau, pertimbangkan sama ada hendak mengekalkannya atau mengeluarkannya, dan jelaskan pilihan itu: menyembunyikan data tanpa sebab memesongkan hasil.",
+        "question": "Apa yang perlu saya lakukan dengan nilai luar biasa?"
+      },
+      {
+        "answer": "Purata menjumlahkan semua nilai dan membahagikannya dengan bilangan, manakala median ialah nilai tengah dalam senarai yang disusun. Dengan data yang sangat tersebar, median menggambarkan kes tipikal dengan lebih baik, kerana ia tidak ditarik oleh nilai melampau.",
+        "question": "Apakah perbezaan antara purata dan median?"
+      },
+      {
+        "answer": "Hasilnya adalah tepat untuk data yang dimasukkan, tetapi kebolehpercayaannya bergantung pada cara data dikumpul. Sampel yang kecil atau tidak mewakili memberikan angka yang tepat tetapi mengelirukan: kualiti data sama pentingnya dengan pengiraan.",
+        "question": "Adakah hasilnya boleh dipercayai?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Margin ralat = z × s / √(n), dengan z ialah 1.645 untuk 90%, 1.96 untuk 95% dan 2.576 untuk 99% keyakinan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Nombor dimasukkan dengan dipisahkan oleh koma, tanpa unit dan tanpa teks, kerana kalkulator membacanya sebagai senarai nilai. Purata diperoleh dengan membahagikan jumlah dengan bilangan, manakala ralat piawai dan margin ralat juga bergantung pada bilangan nilai dan sejauh mana ia tersebar. Dengan data yang sedikit, hasilnya kurang stabil, jadi kumpulkan lebih banyak cerapan apabila boleh."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nombor (dipisahkan dengan koma) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Tahap keyakinan dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "margin ralat ialah pengiraan yang menukar senarai nombor menjadi jawapan yang jelas, tetapi melakukannya dengan tangan adalah lambat dan mudah tersilap. Alat ini memproses data anda dalam beberapa saat dan menunjukkan jawapan bersama nilai sokongan. Ia berguna untuk kerja sekolah, tinjauan, penyelidikan dan sesiapa sahaja yang mahu memahami apa yang sebenarnya dikatakan oleh nombor yang dikumpul.",
+      "Kalkulator ini menunjukkan hasil utama bersama nilai sokongan seperti bilangan dan purata, supaya anda dapat memeriksa bahawa data dibaca dengan betul. Hasilnya bergantung sepenuhnya pada nombor yang dimasukkan: satu nilai yang salah atau data yang hilang boleh mengubah segalanya. Semak senarai sebelum mempercayai hasil, terutamanya jika datanya banyak."
+    ],
+    "tips": [
+      "Semak senarai data sebelum mengira: satu nilai yang hilang atau salah mengubah segalanya.",
+      "Dengan data yang sedikit, kumpulkan beberapa cerapan lagi sebelum membuat kesimpulan.",
+      "Sentiasa laporkan bilangan bersama hasilnya: ia menunjukkan betapa kukuhnya nombor itu."
+    ]
+  },
+  "description": "Kira margin ralat untuk min sampel pada keyakinan 90%, 95% atau 99%, dengan ralat piawai.",
+  "formulaText": "Margin ralat = z × s / √(n), dengan z ialah 1.645 untuk 90%, 1.96 untuk 95% dan 2.576 untuk 99% keyakinan.",
+  "howItWorks": "Margin ralat ialah ralat piawai didarab dengan nilai z yang dipilih mengikut tahap keyakinan. Tambah dan tolakkannya daripada min sampel untuk mendapatkan selang keyakinan bagi min populasi sebenar.",
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Nombor (dipisahkan dengan koma)"
+    },
+    {
+      "id": "confidence",
+      "label": "Tahap keyakinan",
+      "options": [
+        {
+          "label": "90%",
+          "value": 1.645
+        },
+        {
+          "label": "95%",
+          "value": 1.96
+        },
+        {
+          "label": "99%",
+          "value": 2.576
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "margin ralat",
+    "kalkulator statistik",
+    "selang keyakinan",
+    "ralat piawai",
+    "tinjauan"
+  ],
+  "outputs": [
+    {
+      "id": "moe",
+      "label": "Margin ralat"
+    },
+    {
+      "id": "standardError",
+      "label": "Ralat piawai"
+    }
+  ],
+  "title": "Kalkulator Margin Ralat"
+}

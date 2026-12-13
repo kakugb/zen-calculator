@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Peristiwa berlaku 12 kali daripada 50 cerapan. Perkadaran ialah 12 dibahagi 50, iaitu 0.24. Kekerapan relatif ialah 0.24 × 100, iaitu 24.00%. Peristiwa lain bersama-sama membentuk baki 76%.",
+        "title": "Contoh 1 — Kekerapan 12 daripada 50 cerapan"
+      },
+      {
+        "text": "Peristiwa berlaku 18 kali daripada 40 cerapan. Perkadaran ialah 18 dibahagi 40, iaitu 0.45. Kekerapan relatif ialah 0.45 × 100, iaitu 45.00%. Hampir separuh daripada cerapan ialah peristiwa ini.",
+        "title": "Contoh 2 — Kekerapan 18 daripada 40 cerapan"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Semakin banyak data anda, semakin stabil hasilnya: dengan nilai yang sedikit, satu nilai luar biasa boleh mengubah segalanya. Untuk purata, kira-kira sepuluh nilai ialah titik permulaan yang baik, manakala margin ralat dan selang memerlukan sampel yang lebih besar.",
+        "question": "Berapa banyak data yang saya perlukan?"
+      },
+      {
+        "answer": "Pertama, periksa sama ada ia kesilapan taip atau kesilapan ukuran. Jika ia nilai sebenar tetapi melampau, pertimbangkan sama ada hendak mengekalkannya atau mengeluarkannya, dan jelaskan pilihan itu: menyembunyikan data tanpa sebab memesongkan hasil.",
+        "question": "Apa yang perlu saya lakukan dengan nilai luar biasa?"
+      },
+      {
+        "answer": "Purata menjumlahkan semua nilai dan membahagikannya dengan bilangan, manakala median ialah nilai tengah dalam senarai yang disusun. Dengan data yang sangat tersebar, median menggambarkan kes tipikal dengan lebih baik, kerana ia tidak ditarik oleh nilai melampau.",
+        "question": "Apakah perbezaan antara purata dan median?"
+      },
+      {
+        "answer": "Hasilnya adalah tepat untuk data yang dimasukkan, tetapi kebolehpercayaannya bergantung pada cara data dikumpul. Sampel yang kecil atau tidak mewakili memberikan angka yang tepat tetapi mengelirukan: kualiti data sama pentingnya dengan pengiraan.",
+        "question": "Adakah hasilnya boleh dipercayai?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Kekerapan relatif = kekerapan / jumlah × 100. Perkadaran = kekerapan / jumlah. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Nombor dimasukkan dengan dipisahkan oleh koma, tanpa unit dan tanpa teks, kerana kalkulator membacanya sebagai senarai nilai. Purata diperoleh dengan membahagikan jumlah dengan bilangan, manakala ralat piawai dan margin ralat juga bergantung pada bilangan nilai dan sejauh mana ia tersebar. Dengan data yang sedikit, hasilnya kurang stabil, jadi kumpulkan lebih banyak cerapan apabila boleh."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Frekuensi dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Jumlah bilangan cerapan dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "kekerapan relatif ialah pengiraan yang menukar senarai nombor menjadi jawapan yang jelas, tetapi melakukannya dengan tangan adalah lambat dan mudah tersilap. Alat ini memproses data anda dalam beberapa saat dan menunjukkan jawapan bersama nilai sokongan. Ia berguna untuk kerja sekolah, tinjauan, penyelidikan dan sesiapa sahaja yang mahu memahami apa yang sebenarnya dikatakan oleh nombor yang dikumpul.",
+      "Kalkulator ini menunjukkan hasil utama bersama nilai sokongan seperti bilangan dan purata, supaya anda dapat memeriksa bahawa data dibaca dengan betul. Hasilnya bergantung sepenuhnya pada nombor yang dimasukkan: satu nilai yang salah atau data yang hilang boleh mengubah segalanya. Semak senarai sebelum mempercayai hasil, terutamanya jika datanya banyak."
+    ],
+    "tips": [
+      "Semak senarai data sebelum mengira: satu nilai yang hilang atau salah mengubah segalanya.",
+      "Dengan data yang sedikit, kumpulkan beberapa cerapan lagi sebelum membuat kesimpulan.",
+      "Sentiasa laporkan bilangan bersama hasilnya: ia menunjukkan betapa kukuhnya nombor itu."
+    ]
+  },
+  "description": "Cari kekerapan relatif sesuatu peristiwa sebagai peratusan dan sebagai perkadaran, daripada kekerapannya dan jumlahnya.",
+  "formulaText": "Kekerapan relatif = kekerapan / jumlah × 100. Perkadaran = kekerapan / jumlah.",
+  "howItWorks": "Kekerapan relatif ialah kekerapan sesuatu berlaku, dinyatakan sebagai bahagian daripada semua cerapan. Bahagikan kekerapan dengan jumlah untuk mendapatkan perkadaran, kemudian darabkan dengan 100 untuk mendapatkan peratusan.",
+  "inputs": [
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    },
+    {
+      "id": "total",
+      "label": "Jumlah bilangan cerapan"
+    }
+  ],
+  "keywords": [
+    "kekerapan relatif",
+    "kalkulator kekerapan",
+    "perkadaran",
+    "peratusan",
+    "statistik"
+  ],
+  "outputs": [
+    {
+      "id": "relativeFrequency",
+      "label": "Kekerapan relatif"
+    },
+    {
+      "id": "proportion",
+      "label": "Perkadaran"
+    }
+  ],
+  "title": "Kalkulator Kekerapan Relatif"
+}

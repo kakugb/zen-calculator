@@ -1,0 +1,78 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Elips mempunyai paksi semi-major 5 dan paksi semi-minor 3. Luasnya ialah π × 5 × 3, iaitu 15 × 3.14159, yang memberikan 47.12. Jika ukurannya dalam sentimeter, luasnya ialah 47.12 sentimeter persegi.",
+        "title": "Contoh 1 — Paksi semi 5 dan 3"
+      },
+      {
+        "text": "Elips mempunyai paksi semi-major 10 dan paksi semi-minor 4. Luasnya ialah π × 10 × 4, iaitu 40 × 3.14159, yang memberikan 125.66. Menggandakan paksi semi-major menggandakan luas, kerana luas berkembang mengikut kadar kedua-dua paksi semi.",
+        "title": "Contoh 2 — Paksi semi 10 dan 4"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Anda boleh menggunakan sebarang unit, asalkan ia sama untuk semua ukuran: sentimeter, meter, inci atau lain-lain. Hasilnya akan dinyatakan dalam unit persegi untuk luas dan unit padu untuk isi padu, selaras dengan unit yang anda pilih.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Ya, untuk model geometri yang digunakan: formulanya adalah tepat dan kalkulator menggunakan pi dengan lima tempat perpuluhan. Dalam dunia sebenar, ukuran sentiasa mempunyai sedikit ralat, jadi hasilnya adalah setepat ukuran yang anda masukkan.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Bagi banyak bentuk, menukar dua ukuran tidak mengubah hasil, kerana formula mendarabkannya. Bagi bentuk lain, seperti segi tiga dengan sisi yang berbeza, susunan tidak penting tetapi nilainya penting: sentiasa masukkan setiap ukuran dalam ruangan yang betul.",
+        "question": "Apa yang berlaku jika saya menukar dua ukuran?"
+      },
+      {
+        "answer": "Ia digunakan untuk menganggar bahan, permukaan untuk dicat, isi padu untuk diisi dan banyak lagi. Kesilapan ukuran yang kecil pun boleh mengubah hasil, jadi ukur dengan teliti dan bundarkan ke atas apabila anda perlu membeli sesuatu.",
+        "question": "Apakah kegunaan pengiraan ini dalam kehidupan sebenar?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: A = π × a × b, dengan a ialah paksi semi-major dan b ialah paksi semi-minor. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Semua ukuran mesti menggunakan unit yang sama, contohnya sentimeter, jika tidak hasilnya tidak bermakna. Luas dinyatakan dalam unit persegi dan isi padu dalam unit padu, selaras dengan unit yang dipilih. Untuk bentuk yang bersudut, sudut dimasukkan dalam darjah, seperti yang dinyatakan, dan nilai pi yang digunakan ialah 3.14159."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Paksi semi-major (a) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Paksi semi-minor (b) dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "luas elips ialah pengiraan yang kerap diperlukan di sekolah, di tempat kerja dan dalam projek harian, tetapi formulanya tidak selalu mudah diingati. Alat ini menggunakan formula itu untuk anda: masukkan ukuran dan anda terus mendapat jawapan, dengan unit yang betul. Ia cara cepat untuk menyemak kerja sekolah, menyediakan projek atau mengesahkan ukuran sebelum memotong atau membina.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, nilai berkaitan seperti perimeter atau luas tapak. Semua hasil menggunakan unit yang sama seperti yang anda masukkan, jadi jika anda mengukur dalam sentimeter, anda mendapat sentimeter persegi atau padu. Sentiasa pastikan ukuran adalah konsisten sebelum menggunakan hasil dalam projek sebenar."
+    ],
+    "tips": [
+      "Lukis bentuk itu di atas kertas dengan ukurannya: melihat bentuknya membantu memahami sama ada nombor itu munasabah.",
+      "Pastikan semua ukuran menggunakan unit yang sama sebelum mengira: itulah kesilapan yang paling biasa.",
+      "Jika anda perlu membeli bahan, bundarkan hasil ke atas dan tambah sedikit margin."
+    ]
+  },
+  "description": "Kira luas elips daripada paksi semi-major dan semi-minornya dengan formula A = π × a × b.",
+  "formulaText": "A = π × a × b, dengan a ialah paksi semi-major dan b ialah paksi semi-minor.",
+  "howItWorks": "Luas elips ialah pi darab hasil darab dua paksi seminya. Masukkan jejari terpanjang dan terpendek dari pusat ke tepi, dan kalkulator akan mengembalikan luas dalam unit persegi.",
+  "inputs": [
+    {
+      "id": "a",
+      "label": "Paksi semi-major (a)"
+    },
+    {
+      "id": "b",
+      "label": "Paksi semi-minor (b)"
+    }
+  ],
+  "keywords": [
+    "luas elips",
+    "kalkulator elips",
+    "paksi semi",
+    "elips",
+    "luas geometri"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    }
+  ],
+  "title": "Kalkulator Luas Elips"
+}

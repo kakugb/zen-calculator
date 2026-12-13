@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Nombornya ialah 2, 4, 4, 4, 5, 5, 7 dan 9. Jumlahnya ialah 2 + 4 + 4 + 4 + 5 + 5 + 7 + 9, iaitu 40.00. Bilangannya ialah 8. Puratanya ialah 40 dibahagi 8, iaitu 5.00. Jumlah dan purata bersama-sama menggambarkan senarai dengan lebih baik daripada salah satu sahaja.",
+        "title": "Contoh 1 — Nombor 2, 4, 4, 4, 5, 5, 7, 9"
+      },
+      {
+        "text": "Nombornya ialah 12, 18, 25, 30 dan 45. Jumlahnya ialah 12 + 18 + 25 + 30 + 45, iaitu 130.00. Bilangannya ialah 5. Puratanya ialah 130 dibahagi 5, iaitu 26.00. Dengan nilai yang lebih tersebar, purata sahaja kurang bermakna: lihat juga nilai terbesar dan terkecil.",
+        "title": "Contoh 2 — Nombor 12, 18, 25, 30, 45"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Semakin banyak data anda, semakin stabil hasilnya: dengan nilai yang sedikit, satu nilai luar biasa boleh mengubah segalanya. Untuk purata, kira-kira sepuluh nilai ialah titik permulaan yang baik, manakala margin ralat dan selang memerlukan sampel yang lebih besar.",
+        "question": "Berapa banyak data yang saya perlukan?"
+      },
+      {
+        "answer": "Pertama, periksa sama ada ia kesilapan taip atau kesilapan ukuran. Jika ia nilai sebenar tetapi melampau, pertimbangkan sama ada hendak mengekalkannya atau mengeluarkannya, dan jelaskan pilihan itu: menyembunyikan data tanpa sebab memesongkan hasil.",
+        "question": "Apa yang perlu saya lakukan dengan nilai luar biasa?"
+      },
+      {
+        "answer": "Purata menjumlahkan semua nilai dan membahagikannya dengan bilangan, manakala median ialah nilai tengah dalam senarai yang disusun. Dengan data yang sangat tersebar, median menggambarkan kes tipikal dengan lebih baik, kerana ia tidak ditarik oleh nilai melampau.",
+        "question": "Apakah perbezaan antara purata dan median?"
+      },
+      {
+        "answer": "Hasilnya adalah tepat untuk data yang dimasukkan, tetapi kebolehpercayaannya bergantung pada cara data dikumpul. Sampel yang kecil atau tidak mewakili memberikan angka yang tepat tetapi mengelirukan: kualiti data sama pentingnya dengan pengiraan.",
+        "question": "Adakah hasilnya boleh dipercayai?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Jumlah = x1 + x2 + ... + xn. Purata = jumlah / bilangan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Nombor dimasukkan dengan dipisahkan oleh koma, tanpa unit dan tanpa teks, kerana kalkulator membacanya sebagai senarai nilai. Purata diperoleh dengan membahagikan jumlah dengan bilangan, manakala ralat piawai dan margin ralat juga bergantung pada bilangan nilai dan sejauh mana ia tersebar. Dengan data yang sedikit, hasilnya kurang stabil, jadi kumpulkan lebih banyak cerapan apabila boleh."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nombor (dipisahkan dengan koma) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 3: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "jumlah ialah pengiraan yang menukar senarai nombor menjadi jawapan yang jelas, tetapi melakukannya dengan tangan adalah lambat dan mudah tersilap. Alat ini memproses data anda dalam beberapa saat dan menunjukkan jawapan bersama nilai sokongan. Ia berguna untuk kerja sekolah, tinjauan, penyelidikan dan sesiapa sahaja yang mahu memahami apa yang sebenarnya dikatakan oleh nombor yang dikumpul.",
+      "Kalkulator ini menunjukkan hasil utama bersama nilai sokongan seperti bilangan dan purata, supaya anda dapat memeriksa bahawa data dibaca dengan betul. Hasilnya bergantung sepenuhnya pada nombor yang dimasukkan: satu nilai yang salah atau data yang hilang boleh mengubah segalanya. Semak senarai sebelum mempercayai hasil, terutamanya jika datanya banyak."
+    ],
+    "tips": [
+      "Semak senarai data sebelum mengira: satu nilai yang hilang atau salah mengubah segalanya.",
+      "Dengan data yang sedikit, kumpulkan beberapa cerapan lagi sebelum membuat kesimpulan.",
+      "Sentiasa laporkan bilangan bersama hasilnya: ia menunjukkan betapa kukuhnya nombor itu."
+    ]
+  },
+  "description": "Jumlahkan sebarang senarai nombor serta-merta dan lihat bilangan serta purata bersama-sama jumlahnya.",
+  "formulaText": "Jumlah = x1 + x2 + ... + xn. Purata = jumlah / bilangan.",
+  "howItWorks": "Jumlah ialah keseluruhan semua nombor yang anda masukkan. Kalkulator juga mengira berapa nilai yang ada dan membahagikan jumlah dengan bilangan itu untuk memberikan purata.",
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Nombor (dipisahkan dengan koma)"
+    }
+  ],
+  "keywords": [
+    "jumlah",
+    "kalkulator jumlah",
+    "total",
+    "purata",
+    "senarai nombor"
+  ],
+  "outputs": [
+    {
+      "id": "sumValue",
+      "label": "Jumlah"
+    },
+    {
+      "id": "count",
+      "label": "Bilangan"
+    },
+    {
+      "id": "mean",
+      "label": "Purata"
+    }
+  ],
+  "title": "Kalkulator Jumlah"
+}

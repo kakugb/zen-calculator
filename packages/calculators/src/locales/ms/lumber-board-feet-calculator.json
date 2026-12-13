@@ -1,0 +1,91 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda mempunyai 10 papan setebal 2 inci, selebar 6 inci dan sepanjang 8 kaki. Kaki papan setiap papan ialah 2 × 6 × 8 bahagi 12, iaitu 8. Untuk 10 papan ia ialah 80 kaki papan. Kaki padunya ialah 80 dibahagi 12, iaitu 6.67.",
+        "title": "Contoh 1 — 10 papan 2 × 6 inci, 8 kaki"
+      },
+      {
+        "text": "Anda mempunyai 20 papan setebal 1 inci, selebar 4 inci dan sepanjang 10 kaki. Kaki papan setiap papan ialah 1 × 4 × 10 bahagi 12, iaitu 3.33. Untuk 20 papan ia ialah 66.67 kaki papan. Kaki padunya ialah 66.67 dibahagi 12, iaitu 5.56.",
+        "title": "Contoh 2 — 20 papan 1 × 4 inci, 10 kaki"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Kaki papan = ketebalan (inci) × lebar (inci) × panjang (kaki) / 12 × bilangan papan. Kaki padu = kaki papan / 12. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Ketebalan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Lebar dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Panjang dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Masukkan Bilangan papan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 5: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "kaki papan kayu ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira kaki papan dan kaki padu kayu daripada ketebalan, lebar, panjang dan bilangan papan, untuk menetapkan harga dan memesan kayu.",
+  "formulaText": "Kaki papan = ketebalan (inci) × lebar (inci) × panjang (kaki) / 12 × bilangan papan. Kaki padu = kaki papan / 12.",
+  "howItWorks": "Kalkulator mendarabkan ketebalan dengan lebar dengan panjang, membahagikannya dengan 12 untuk menukar kepada kaki papan, mendarabkannya dengan bilangan papan, dan membahagikannya sekali lagi dengan 12 untuk kaki padu.",
+  "inputs": [
+    {
+      "id": "thickness",
+      "label": "Ketebalan"
+    },
+    {
+      "id": "width",
+      "label": "Lebar"
+    },
+    {
+      "id": "length",
+      "label": "Panjang"
+    },
+    {
+      "id": "count",
+      "label": "Bilangan papan"
+    }
+  ],
+  "keywords": [
+    "kaki papan",
+    "kalkulator kayu",
+    "kayu",
+    "papan",
+    "kaki padu"
+  ],
+  "outputs": [
+    {
+      "id": "boardFeet",
+      "label": "Kaki papan"
+    },
+    {
+      "id": "cubicFeet",
+      "label": "Kaki padu"
+    }
+  ],
+  "title": "Kalkulator Kaki Papan Kayu"
+}

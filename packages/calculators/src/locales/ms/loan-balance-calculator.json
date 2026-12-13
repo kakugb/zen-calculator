@@ -1,0 +1,95 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda meminjam $200,000 pada kadar 8% setahun selama 20 tahun dan telah membuat 60 bayaran bulanan. EMI ialah $1,672.88. Selepas 60 bayaran, baki anda ialah $175,051.18, walaupun anda telah membayar $100,372.80 secara keseluruhan. Hanya kira-kira $24,948.82 daripada pokok telah dibayar balik, kerana kebanyakan bayaran awal digunakan untuk faedah.",
+        "title": "Contoh 1 — Pinjaman $200,000 selepas 60 bayaran"
+      },
+      {
+        "text": "Anda meminjam $100,000 pada kadar 6% setahun selama 10 tahun dan telah membuat 24 bayaran bulanan. EMI ialah $1,110.21 dan anda telah membayar $26,645.04 setakat ini. Baki anda ialah $84,481.17. Dengan tempoh yang lebih pendek dan kadar yang lebih rendah, lebih banyak daripada setiap bayaran digunakan untuk pokok, jadi bakinya jatuh lebih cepat berbanding contoh pertama.",
+        "title": "Contoh 2 — Pinjaman $100,000 selepas 24 bayaran"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hasilnya adalah tepat untuk nilai yang anda masukkan dan formula yang digunakan, tetapi ia tetap anggaran: kadar sebenar, yuran, cukai dan keadaan pasaran boleh mengubah angka akhir. Gunakannya untuk merancang dan membandingkan, dan semak syarat sebenar sebelum menandatangani apa-apa.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Ya, sebagai titik permulaan. Ia memberi gambaran yang jelas tentang angka yang terlibat dan membantu anda bertanya soalan yang lebih baik kepada bank, penasihat atau majikan anda. Untuk jumlah yang besar, sentiasa bandingkan hasil dengan tawaran sebenar atau dengan profesional.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk keputusan penting?"
+      },
+      {
+        "answer": "Hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya. Cuba ubah satu nilai pada satu masa: itulah cara terpantas untuk mengetahui sama ada berbaloi, contohnya, memanjangkan tempoh, menambah jumlah atau mencari kadar yang lebih baik.",
+        "question": "Apa yang berlaku jika saya menukar sesuatu nilai?"
+      },
+      {
+        "answer": "Hasil dibundarkan kepada dua tempat perpuluhan, seperti yang dilakukan dengan wang, supaya kekal mudah dibaca. Pembundaran tidak mengubah keputusan, tetapi jika anda memerlukan angka tepat hingga ke sen, gunakan nilai yang ditunjukkan dan kira semula langkah terakhir dengan kalkulator.",
+        "question": "Mengapa hasilnya dibundarkan?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Baki = P × (1+r)^k − EMI × ((1+r)^k − 1) / r, dengan r ialah kadar bulanan dan k ialah bilangan bayaran yang dibuat. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Peratusan dimasukkan sebagai nombor, contohnya 5 untuk 5%, dan jumlah wang dalam mata wang yang anda gunakan, kerana kalkulator ini tidak menukar mata wang. Kadar faedah adalah tahunan, melainkan dinyatakan sebaliknya, dan dibahagi dengan 12 apabila kadar bulanan diperlukan. Bundarkan hanya pada akhir: membundarkan langkah perantaraan mengubah jumlahnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jumlah pinjaman asal dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Kadar faedah tahunan dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Tempoh pinjaman dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Masukkan Bayaran yang dibuat dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 5: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "baki pinjaman ialah keputusan yang mempengaruhi wang anda selama bertahun-tahun, namun angka di sebaliknya tidak selalu mudah dikira dalam kepala. Alat ini melakukan kerja itu untuk anda: masukkan beberapa nilai dan anda terus mendapat jawapan yang jelas, tanpa hamparan dan tanpa formula yang rumit. Sama ada anda merancang, membandingkan pilihan atau menyemak sesuatu angka, mendapat jawapan dalam beberapa saat membantu anda membuat keputusan dengan lebih yakin.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai terperinci, supaya anda bukan sahaja melihat angka akhir tetapi juga cara ia diperoleh. Hasilnya ialah anggaran berdasarkan nilai yang anda masukkan: semakin tepat data, semakin boleh dipercayai jawapannya. Untuk keputusan penting, seperti pinjaman atau pelaburan, sentiasa bandingkan hasil dengan profesional atau dengan syarat sebenar yang ditawarkan."
+    ],
+    "tips": [
+      "Sentiasa bandingkan sekurang-kurangnya dua atau tiga senario sebelum membuat keputusan: perubahan kecil dalam kadar atau tempoh boleh bernilai banyak dari semasa ke semasa.",
+      "Tulis hasil dan tarikhnya, supaya anda boleh membandingkannya selepas beberapa bulan dan melihat sama ada syaratnya telah bertambah baik.",
+      "Jika sesuatu nombor mengejutkan anda, semak data yang dimasukkan: kadar bulanan yang disangka kadar tahunan ialah kesilapan yang paling biasa."
+    ]
+  },
+  "description": "Ketahui berapa banyak yang masih anda hutang untuk pinjaman anda selepas beberapa bayaran, serta EMI anda dan jumlah yang telah dibayar setakat ini.",
+  "formulaText": "Baki = P × (1+r)^k − EMI × ((1+r)^k − 1) / r, dengan r ialah kadar bulanan dan k ialah bilangan bayaran yang dibuat.",
+  "howItWorks": "Setiap bayaran bulanan meliputi faedah bulan itu serta sebahagian daripada pokok. Baki selepas beberapa bayaran ialah pokok asal yang bertambah dengan faedah, ditolak bayaran yang dibuat yang bertambah dengan faedah yang sama.",
+  "inputs": [
+    {
+      "id": "principal",
+      "label": "Jumlah pinjaman asal"
+    },
+    {
+      "id": "rate",
+      "label": "Kadar faedah tahunan"
+    },
+    {
+      "id": "years",
+      "label": "Tempoh pinjaman"
+    },
+    {
+      "id": "paymentsMade",
+      "label": "Bayaran yang dibuat"
+    }
+  ],
+  "keywords": [
+    "baki pinjaman",
+    "kalkulator pinjaman",
+    "ansuran bulanan",
+    "hutang berbaki",
+    "emi"
+  ],
+  "outputs": [
+    {
+      "id": "emi",
+      "label": "EMI bulanan"
+    },
+    {
+      "id": "balance",
+      "label": "Baki tertunggak"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Jumlah dibayar setakat ini"
+    }
+  ],
+  "title": "Kalkulator Baki Pinjaman"
+}

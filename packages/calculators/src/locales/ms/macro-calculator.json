@@ -1,0 +1,95 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Sasaran anda ialah 2000 kalori dengan 30% protein, 40% karbohidrat dan 30% lemak. Protein ialah 2000 darab 30 bahagi 100 bahagi 4, iaitu 150.0 gram. Karbohidrat ialah 2000 darab 40 bahagi 100 bahagi 4, iaitu 200.0 gram. Lemak ialah 2000 darab 30 bahagi 100 bahagi 9, iaitu 66.7 gram.",
+        "title": "Contoh 1 — 2000 kalori pada 30/40/30"
+      },
+      {
+        "text": "Sasaran anda ialah 1800 kalori dengan 30% protein, 50% karbohidrat dan 20% lemak. Protein ialah 1800 darab 30 bahagi 100 bahagi 4, iaitu 135.0 gram. Karbohidrat ialah 1800 darab 50 bahagi 100 bahagi 4, iaitu 225.0 gram. Lemak ialah 1800 darab 20 bahagi 100 bahagi 9, iaitu 40.0 gram. Pembahagian yang lebih tinggi karbohidrat ini sesuai untuk latihan daya tahan.",
+        "title": "Contoh 2 — 1800 kalori pada 30/50/20"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Tidak. Hasilnya ialah anggaran berdasarkan formula piawai dan tidak mengetahui sejarah anda, ubat-ubatan atau keadaan lain. Gunakannya sebagai isyarat untuk diperhatikan dan, jika nilainya di luar norma atau membimbangkan anda, berbincanglah dengan doktor.",
+        "question": "Adakah hasilnya satu diagnosis?"
+      },
+      {
+        "answer": "Ia bergantung pada nilai itu: sesetengahnya disemak setiap beberapa bulan, yang lain selepas perubahan tabiat. Satu ukuran kurang penting berbanding arah aliran dari semasa ke semasa, jadi ukur dalam keadaan yang sama dan ikuti trendnya dan bukannya mengejar satu nombor.",
+        "question": "Berapa kerap saya perlu menyemak nilai ini?"
+      },
+      {
+        "answer": "Jangan panik kerana satu nilai, tetapi ambillah ia sebagai petunjuk: semak semula tabiat seperti pemakanan, pergerakan dan tidur, dan jika nilainya kekal di luar norma, dapatkan pandangan profesional. Perubahan kecil yang berterusan lebih bernilai daripada usaha yang mendadak.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya di luar norma?"
+      },
+      {
+        "answer": "Julat ini adalah piawai dan terpakai untuk kebanyakan orang dewasa, tetapi mungkin tidak terpakai untuk kanak-kanak, wanita hamil, atlet atau orang yang mempunyai keadaan tertentu. Dalam kes tersebut, hadnya perlu ditafsir dengan bantuan profesional.",
+        "question": "Adakah julat ini terpakai untuk semua orang?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Gram protein = kalori × protein % / 100 / 4. Gram karbohidrat = kalori × karbohidrat % / 100 / 4. Gram lemak = kalori × lemak % / 100 / 9. Protein dan karbohidrat membekalkan 4 kalori setiap gram; lemak membekalkan 9. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan, contohnya kilogram untuk berat dan sentimeter untuk ketinggian, kerana formula tidak menukar unit sendiri. Had julat ialah piawaian yang digunakan dalam bidang kesihatan dan boleh berbeza sedikit antara sumber. Hasil yang hampir dengan had hendaklah ditafsir dengan berhati-hati dan, jika perlu, disemak semula dengan ukuran baharu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Kalori harian dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Protein (%) dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Karbohidrat dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Masukkan Lemak dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 5: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "makronutrien ialah angka yang banyak menceritakan tentang tubuh dan tabiat anda, tetapi sendirinya ia tidak menceritakan keseluruhan kisah. Alat ini mengiranya untuk anda dalam beberapa saat daripada nilai yang anda masukkan, supaya anda dapat melihat kedudukan anda dan apa yang boleh diperbaiki. Gunakannya sebagai titik permulaan untuk menjaga diri, bukan sebagai penghakiman muktamad tentang kesihatan anda.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, julat yang anda tergolong, supaya anda dapat mentafsirnya sepintas lalu. Ingat bahawa alat ini menggunakan formula piawai dan tidak mengetahui sejarah peribadi anda: hasil di luar norma ialah jemputan untuk melihat lebih mendalam, bukan diagnosis. Jika ragu tentang kesihatan, berbincanglah dengan doktor."
+    ],
+    "tips": [
+      "Sentiasa ukur dalam keadaan yang sama, contohnya pada waktu pagi, supaya hasilnya boleh dibandingkan dari semasa ke semasa.",
+      "Ikuti arah aliran selama berminggu-minggu atau berbulan-bulan dan bukannya terpaku pada satu nilai: trend lebih penting daripada nombor hari ini.",
+      "Gabungkan nombor ini dengan isyarat lain, seperti perasaan anda dan berapa banyak anda bergerak, untuk gambaran yang lebih lengkap."
+    ]
+  },
+  "description": "Bahagikan kalori harian anda kepada gram protein, karbohidrat dan lemak berdasarkan peratusan yang anda pilih.",
+  "formulaText": "Gram protein = kalori × protein % / 100 / 4. Gram karbohidrat = kalori × karbohidrat % / 100 / 4. Gram lemak = kalori × lemak % / 100 / 9. Protein dan karbohidrat membekalkan 4 kalori setiap gram; lemak membekalkan 9.",
+  "howItWorks": "Makro ialah tiga nutrien yang membekalkan tenaga: protein, karbohidrat dan lemak. Protein dan karbohidrat masing-masing membekalkan 4 kalori setiap gram, manakala lemak membekalkan 9. Kalkulator ini membahagikan kalori harian anda mengikut peratusan yang anda pilih dan menukar setiap bahagian kepada gram, seperti yang dilakukan oleh label makanan dan pelan makanan.",
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Kalori harian"
+    },
+    {
+      "id": "proteinPercent",
+      "label": "Protein (%)"
+    },
+    {
+      "id": "carbPercent",
+      "label": "Karbohidrat"
+    },
+    {
+      "id": "fatPercent",
+      "label": "Lemak"
+    }
+  ],
+  "keywords": [
+    "makronutrien",
+    "kalkulator makro",
+    "protein",
+    "karbohidrat",
+    "lemak"
+  ],
+  "outputs": [
+    {
+      "id": "protein",
+      "label": "Protein (g)"
+    },
+    {
+      "id": "carbs",
+      "label": "Karbohidrat"
+    },
+    {
+      "id": "fat",
+      "label": "Lemak"
+    }
+  ],
+  "title": "Kalkulator Makro"
+}

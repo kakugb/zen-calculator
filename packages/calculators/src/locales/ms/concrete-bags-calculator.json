@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda memerlukan 2 meter padu konkrit dan satu beg meliputi 0.025 meter padu, dengan pembaziran 10%. Isi padu terlaras ialah 2 × 110 / 100, iaitu 2.2 meter padu. Bilangan beg ialah 2.2 dibahagi 0.025, iaitu 88. Beli 88 beg.",
+        "title": "Contoh 1 — Isi padu 2 m³, liputan 0.025 m³ setiap beg, pembaziran 10%"
+      },
+      {
+        "text": "Anda memerlukan 1.5 meter padu konkrit dan satu beg meliputi 0.04 meter padu, dengan pembaziran 10%. Isi padu terlaras ialah 1.5 × 110 / 100, iaitu 1.65 meter padu. Bilangan beg ialah 1.65 dibahagi 0.04, iaitu 41.25, dibundarkan ke atas kepada 42 beg.",
+        "title": "Contoh 2 — Isi padu 1.5 m³, liputan 0.04 m³ setiap beg, pembaziran 10%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Isi padu terlaras = isi padu × (100 + pembaziran%) / 100. Beg = ceil(isi padu terlaras / liputan setiap beg). Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Isi padu konkrit yang diperlukan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Isi padu setiap beg dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Elaun pembaziran dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "beg konkrit ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira berapa beg campuran konkrit yang anda perlukan untuk projek, termasuk elaun pembaziran, daripada isi padu dan liputan satu beg.",
+  "formulaText": "Isi padu terlaras = isi padu × (100 + pembaziran%) / 100. Beg = ceil(isi padu terlaras / liputan setiap beg).",
+  "howItWorks": "Kalkulator menambah elaun pembaziran anda kepada isi padu bersih, kemudian membahagikannya dengan berapa banyak konkrit yang dihasilkan oleh satu beg dan membundarkannya ke atas, kerana anda tidak boleh membeli sebahagian beg.",
+  "inputs": [
+    {
+      "id": "volume",
+      "label": "Isi padu konkrit yang diperlukan"
+    },
+    {
+      "id": "coveragePerBag",
+      "label": "Isi padu setiap beg"
+    },
+    {
+      "id": "waste",
+      "label": "Elaun pembaziran"
+    }
+  ],
+  "keywords": [
+    "beg konkrit",
+    "kalkulator konkrit",
+    "campuran konkrit",
+    "isi padu konkrit",
+    "pembaziran"
+  ],
+  "outputs": [
+    {
+      "id": "adjustedVolume",
+      "label": "Isi padu termasuk pembaziran"
+    },
+    {
+      "id": "bags",
+      "label": "Beg yang diperlukan"
+    }
+  ],
+  "title": "Kalkulator Beg Konkrit"
+}

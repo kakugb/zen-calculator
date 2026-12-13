@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Segi empat selari mempunyai tapak 8, ketinggian menegak 5 dan sisi condong 6. Luasnya ialah 8 × 5, iaitu 40. Perimeternya ialah 2 × (8 + 6), iaitu 28. Luas hanya bergantung pada tapak dan ketinggian, bukan pada panjang sisi condong.",
+        "title": "Contoh 1 — Tapak 8, ketinggian 5, sisi 6"
+      },
+      {
+        "text": "Segi empat selari mempunyai tapak 12, ketinggian menegak 7 dan sisi condong 9. Luasnya ialah 12 × 7, iaitu 84. Perimeternya ialah 2 × (12 + 9), iaitu 42. Walaupun sisi condong lebih panjang daripada ketinggian, luas hanya menggunakan ketinggian menegak.",
+        "title": "Contoh 2 — Tapak 12, ketinggian 7, sisi 9"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Anda boleh menggunakan sebarang unit, asalkan ia sama untuk semua ukuran: sentimeter, meter, inci atau lain-lain. Hasilnya akan dinyatakan dalam unit persegi untuk luas dan unit padu untuk isi padu, selaras dengan unit yang anda pilih.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Ya, untuk model geometri yang digunakan: formulanya adalah tepat dan kalkulator menggunakan pi dengan lima tempat perpuluhan. Dalam dunia sebenar, ukuran sentiasa mempunyai sedikit ralat, jadi hasilnya adalah setepat ukuran yang anda masukkan.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Bagi banyak bentuk, menukar dua ukuran tidak mengubah hasil, kerana formula mendarabkannya. Bagi bentuk lain, seperti segi tiga dengan sisi yang berbeza, susunan tidak penting tetapi nilainya penting: sentiasa masukkan setiap ukuran dalam ruangan yang betul.",
+        "question": "Apa yang berlaku jika saya menukar dua ukuran?"
+      },
+      {
+        "answer": "Ia digunakan untuk menganggar bahan, permukaan untuk dicat, isi padu untuk diisi dan banyak lagi. Kesilapan ukuran yang kecil pun boleh mengubah hasil, jadi ukur dengan teliti dan bundarkan ke atas apabila anda perlu membeli sesuatu.",
+        "question": "Apakah kegunaan pengiraan ini dalam kehidupan sebenar?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: A = tapak × ketinggian dan P = 2 × (tapak + sisi), dengan ketinggian ialah jarak serenjang antara tapak dan sisi bertentangan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Semua ukuran mesti menggunakan unit yang sama, contohnya sentimeter, jika tidak hasilnya tidak bermakna. Luas dinyatakan dalam unit persegi dan isi padu dalam unit padu, selaras dengan unit yang dipilih. Untuk bentuk yang bersudut, sudut dimasukkan dalam darjah, seperti yang dinyatakan, dan nilai pi yang digunakan ialah 3.14159."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Tapak dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Ketinggian menegak dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Sisi condong dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "luas segi empat selari ialah pengiraan yang kerap diperlukan di sekolah, di tempat kerja dan dalam projek harian, tetapi formulanya tidak selalu mudah diingati. Alat ini menggunakan formula itu untuk anda: masukkan ukuran dan anda terus mendapat jawapan, dengan unit yang betul. Ia cara cepat untuk menyemak kerja sekolah, menyediakan projek atau mengesahkan ukuran sebelum memotong atau membina.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, nilai berkaitan seperti perimeter atau luas tapak. Semua hasil menggunakan unit yang sama seperti yang anda masukkan, jadi jika anda mengukur dalam sentimeter, anda mendapat sentimeter persegi atau padu. Sentiasa pastikan ukuran adalah konsisten sebelum menggunakan hasil dalam projek sebenar."
+    ],
+    "tips": [
+      "Lukis bentuk itu di atas kertas dengan ukurannya: melihat bentuknya membantu memahami sama ada nombor itu munasabah.",
+      "Pastikan semua ukuran menggunakan unit yang sama sebelum mengira: itulah kesilapan yang paling biasa.",
+      "Jika anda perlu membeli bahan, bundarkan hasil ke atas dan tambah sedikit margin."
+    ]
+  },
+  "description": "Kira luas dan perimeter segi empat selari daripada tapak, ketinggian menegak dan panjang sisi condong.",
+  "formulaText": "A = tapak × ketinggian dan P = 2 × (tapak + sisi), dengan ketinggian ialah jarak serenjang antara tapak dan sisi bertentangan.",
+  "howItWorks": "Segi empat selari mempunyai luas yang sama dengan segi empat tepat yang mempunyai tapak dan ketinggian yang sama, kerana segi tiga boleh dipotong dari satu hujung dan dipindahkan ke hujung yang lain. Masukkan tapak, ketinggian menegak dan sisi untuk mendapatkan luas dan perimeter.",
+  "inputs": [
+    {
+      "id": "base",
+      "label": "Tapak"
+    },
+    {
+      "id": "height",
+      "label": "Ketinggian menegak"
+    },
+    {
+      "id": "side",
+      "label": "Sisi condong"
+    }
+  ],
+  "keywords": [
+    "luas segi empat selari",
+    "kalkulator segi empat selari",
+    "perimeter",
+    "tapak ketinggian",
+    "geometri"
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Luas"
+    },
+    {
+      "id": "perimeter",
+      "label": "Keliling"
+    }
+  ],
+  "title": "Kalkulator Luas Segi Empat Selari"
+}

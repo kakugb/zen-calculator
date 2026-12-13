@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Pendapatan tahunan anda ialah $80,000. $50,000 yang pertama dikenakan cukai 10%, iaitu $5,000, dan baki $30,000 dikenakan cukai 20%, iaitu $6,000. Jumlah cukai anda ialah $11,000, kadar cukai berkesan anda ialah 13.75% dan pendapatan selepas cukai anda ialah $69,000. Walaupun kadar tertinggi anda ialah 20%, anda menyimpan lebih daripada 86% daripada pendapatan anda.",
+        "title": "Contoh 1 — Pendapatan $80,000"
+      },
+      {
+        "text": "Pendapatan tahunan anda ialah $35,000, yang sepenuhnya berada dalam kurungan pertama. Cukainya ialah 10% daripada $35,000, iaitu $3,500. Kadar cukai berkesan anda ialah 10.00% dan pendapatan selepas cukai anda ialah $31,500. Oleh kerana tiada bahagian pendapatan anda mencapai kurungan yang lebih tinggi, kadar berkesan anda sama dengan kadar kurungan terendah.",
+        "title": "Contoh 2 — Pendapatan $35,000"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Hasilnya adalah tepat untuk nilai yang anda masukkan dan formula yang digunakan, tetapi ia tetap anggaran: kadar sebenar, yuran, cukai dan keadaan pasaran boleh mengubah angka akhir. Gunakannya untuk merancang dan membandingkan, dan semak syarat sebenar sebelum menandatangani apa-apa.",
+        "question": "Adakah hasilnya tepat?"
+      },
+      {
+        "answer": "Ya, sebagai titik permulaan. Ia memberi gambaran yang jelas tentang angka yang terlibat dan membantu anda bertanya soalan yang lebih baik kepada bank, penasihat atau majikan anda. Untuk jumlah yang besar, sentiasa bandingkan hasil dengan tawaran sebenar atau dengan profesional.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk keputusan penting?"
+      },
+      {
+        "answer": "Hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya. Cuba ubah satu nilai pada satu masa: itulah cara terpantas untuk mengetahui sama ada berbaloi, contohnya, memanjangkan tempoh, menambah jumlah atau mencari kadar yang lebih baik.",
+        "question": "Apa yang berlaku jika saya menukar sesuatu nilai?"
+      },
+      {
+        "answer": "Hasil dibundarkan kepada dua tempat perpuluhan, seperti yang dilakukan dengan wang, supaya kekal mudah dibaca. Pembundaran tidak mengubah keputusan, tetapi jika anda memerlukan angka tepat hingga ke sen, gunakan nilai yang ditunjukkan dan kira semula langkah terakhir dengan kalkulator.",
+        "question": "Mengapa hasilnya dibundarkan?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Cukai = 10% daripada pendapatan sehingga $50,000, ditambah 20% daripada pendapatan melebihi $50,000. $50,000 yang pertama dikenakan cukai 10%, dan hanya jumlah yang melebihinya dikenakan cukai 20%. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Peratusan dimasukkan sebagai nombor, contohnya 5 untuk 5%, dan jumlah wang dalam mata wang yang anda gunakan, kerana kalkulator ini tidak menukar mata wang. Kadar faedah adalah tahunan, melainkan dinyatakan sebaliknya, dan dibahagi dengan 12 apabila kadar bulanan diperlukan. Bundarkan hanya pada akhir: membundarkan langkah perantaraan mengubah jumlahnya."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Pendapatan tahunan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 3: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "cukai pendapatan ialah keputusan yang mempengaruhi wang anda selama bertahun-tahun, namun angka di sebaliknya tidak selalu mudah dikira dalam kepala. Alat ini melakukan kerja itu untuk anda: masukkan beberapa nilai dan anda terus mendapat jawapan yang jelas, tanpa hamparan dan tanpa formula yang rumit. Sama ada anda merancang, membandingkan pilihan atau menyemak sesuatu angka, mendapat jawapan dalam beberapa saat membantu anda membuat keputusan dengan lebih yakin.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai terperinci, supaya anda bukan sahaja melihat angka akhir tetapi juga cara ia diperoleh. Hasilnya ialah anggaran berdasarkan nilai yang anda masukkan: semakin tepat data, semakin boleh dipercayai jawapannya. Untuk keputusan penting, seperti pinjaman atau pelaburan, sentiasa bandingkan hasil dengan profesional atau dengan syarat sebenar yang ditawarkan."
+    ],
+    "tips": [
+      "Sentiasa bandingkan sekurang-kurangnya dua atau tiga senario sebelum membuat keputusan: perubahan kecil dalam kadar atau tempoh boleh bernilai banyak dari semasa ke semasa.",
+      "Tulis hasil dan tarikhnya, supaya anda boleh membandingkannya selepas beberapa bulan dan melihat sama ada syaratnya telah bertambah baik.",
+      "Jika sesuatu nombor mengejutkan anda, semak data yang dimasukkan: kadar bulanan yang disangka kadar tahunan ialah kesilapan yang paling biasa."
+    ]
+  },
+  "description": "Anggarkan cukai pendapatan anda dengan sistem dua kurungan yang mudah, serta kadar cukai berkesan dan pendapatan selepas cukai anda.",
+  "formulaText": "Cukai = 10% daripada pendapatan sehingga $50,000, ditambah 20% daripada pendapatan melebihi $50,000. $50,000 yang pertama dikenakan cukai 10%, dan hanya jumlah yang melebihinya dikenakan cukai 20%.",
+  "howItWorks": "Kalkulator ini menggunakan sistem cukai dua kurungan yang dipermudah: $50,000 pendapatan pertama dikenakan cukai 10%, dan sebarang pendapatan melebihi $50,000 dikenakan cukai 20%. Kadar berkesan anda ialah jumlah cukai dibahagi dengan jumlah pendapatan anda.",
+  "inputs": [
+    {
+      "id": "income",
+      "label": "Pendapatan tahunan"
+    }
+  ],
+  "keywords": [
+    "cukai pendapatan",
+    "kalkulator cukai",
+    "kadar cukai",
+    "pendapatan selepas cukai",
+    "kurungan cukai"
+  ],
+  "outputs": [
+    {
+      "id": "tax",
+      "label": "Cukai pendapatan"
+    },
+    {
+      "id": "effectiveRate",
+      "label": "Kadar cukai berkesan"
+    },
+    {
+      "id": "afterTax",
+      "label": "Pendapatan selepas cukai"
+    }
+  ],
+  "title": "Kalkulator Cukai Pendapatan"
+}

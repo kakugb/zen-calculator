@@ -1,0 +1,81 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Nombornya ialah 2, 4, 4, 4, 5, 5, 7 dan 9. Puratanya ialah 5.00 dan sisihan piawai sampel ialah 2.14, dengan bilangan 8. Punca kuasa dua bagi 8 ialah 2.83. Ralat piawainya ialah 2.14 dibahagi 2.83, iaitu 0.76. Min sampel berkemungkinan berada dalam 0.76 daripada min sebenar.",
+        "title": "Contoh 1 — Nombor 2, 4, 4, 4, 5, 5, 7, 9"
+      },
+      {
+        "text": "Sampel mempunyai purata 30.00 dan sisihan piawai sampel 15.81, dengan bilangan 5. Punca kuasa dua bagi 5 ialah 2.24. Ralat piawainya ialah 15.81 dibahagi 2.24, iaitu 7.07. Dengan hanya 5 nilai, ralat piawai adalah besar: lebih banyak data diperlukan untuk anggaran yang tepat.",
+        "title": "Contoh 2 — Purata 30 dengan sisihan piawai 15.81"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Semakin banyak data anda, semakin stabil hasilnya: dengan nilai yang sedikit, satu nilai luar biasa boleh mengubah segalanya. Untuk purata, kira-kira sepuluh nilai ialah titik permulaan yang baik, manakala margin ralat dan selang memerlukan sampel yang lebih besar.",
+        "question": "Berapa banyak data yang saya perlukan?"
+      },
+      {
+        "answer": "Pertama, periksa sama ada ia kesilapan taip atau kesilapan ukuran. Jika ia nilai sebenar tetapi melampau, pertimbangkan sama ada hendak mengekalkannya atau mengeluarkannya, dan jelaskan pilihan itu: menyembunyikan data tanpa sebab memesongkan hasil.",
+        "question": "Apa yang perlu saya lakukan dengan nilai luar biasa?"
+      },
+      {
+        "answer": "Purata menjumlahkan semua nilai dan membahagikannya dengan bilangan, manakala median ialah nilai tengah dalam senarai yang disusun. Dengan data yang sangat tersebar, median menggambarkan kes tipikal dengan lebih baik, kerana ia tidak ditarik oleh nilai melampau.",
+        "question": "Apakah perbezaan antara purata dan median?"
+      },
+      {
+        "answer": "Hasilnya adalah tepat untuk data yang dimasukkan, tetapi kebolehpercayaannya bergantung pada cara data dikumpul. Sampel yang kecil atau tidak mewakili memberikan angka yang tepat tetapi mengelirukan: kualiti data sama pentingnya dengan pengiraan.",
+        "question": "Adakah hasilnya boleh dipercayai?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: SE = s / √(n), dengan s ialah sisihan piawai sampel dan n ialah bilangan nilai. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Nombor dimasukkan dengan dipisahkan oleh koma, tanpa unit dan tanpa teks, kerana kalkulator membacanya sebagai senarai nilai. Purata diperoleh dengan membahagikan jumlah dengan bilangan, manakala ralat piawai dan margin ralat juga bergantung pada bilangan nilai dan sejauh mana ia tersebar. Dengan data yang sedikit, hasilnya kurang stabil, jadi kumpulkan lebih banyak cerapan apabila boleh."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nombor (dipisahkan dengan koma) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 3: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "ralat piawai ialah pengiraan yang menukar senarai nombor menjadi jawapan yang jelas, tetapi melakukannya dengan tangan adalah lambat dan mudah tersilap. Alat ini memproses data anda dalam beberapa saat dan menunjukkan jawapan bersama nilai sokongan. Ia berguna untuk kerja sekolah, tinjauan, penyelidikan dan sesiapa sahaja yang mahu memahami apa yang sebenarnya dikatakan oleh nombor yang dikumpul.",
+      "Kalkulator ini menunjukkan hasil utama bersama nilai sokongan seperti bilangan dan purata, supaya anda dapat memeriksa bahawa data dibaca dengan betul. Hasilnya bergantung sepenuhnya pada nombor yang dimasukkan: satu nilai yang salah atau data yang hilang boleh mengubah segalanya. Semak senarai sebelum mempercayai hasil, terutamanya jika datanya banyak."
+    ],
+    "tips": [
+      "Semak senarai data sebelum mengira: satu nilai yang hilang atau salah mengubah segalanya.",
+      "Dengan data yang sedikit, kumpulkan beberapa cerapan lagi sebelum membuat kesimpulan.",
+      "Sentiasa laporkan bilangan bersama hasilnya: ia menunjukkan betapa kukuhnya nombor itu."
+    ]
+  },
+  "description": "Kira ralat piawai min daripada senarai nombor, serta sisihan piawai sampel dan bilangannya.",
+  "formulaText": "SE = s / √(n), dengan s ialah sisihan piawai sampel dan n ialah bilangan nilai.",
+  "howItWorks": "Ralat piawai mengukur sejauh mana min sampel berkemungkinan berada daripada min populasi sebenar. Ia ialah sisihan piawai sampel dibahagi dengan punca kuasa dua saiz sampel, jadi sampel yang lebih besar memberikan ralat piawai yang lebih kecil.",
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Nombor (dipisahkan dengan koma)"
+    }
+  ],
+  "keywords": [
+    "ralat piawai",
+    "kalkulator statistik",
+    "sisihan piawai",
+    "purata",
+    "sampel"
+  ],
+  "outputs": [
+    {
+      "id": "se",
+      "label": "Ralat piawai"
+    },
+    {
+      "id": "sampleStdev",
+      "label": "Sisihan piawai sampel"
+    },
+    {
+      "id": "count",
+      "label": "Bilangan"
+    }
+  ],
+  "title": "Kalkulator Ralat Piawai"
+}

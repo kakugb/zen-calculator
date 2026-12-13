@@ -1,0 +1,96 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Dek berukuran 5 kali 4 meter, iaitu 20 meter persegi. Satu papan berukuran 2.4 kali 0.14, iaitu 0.336 meter persegi. Dengan pembaziran 10%, luasnya menjadi 22 meter persegi. Bilangan papan ialah 22 dibahagi 0.336, iaitu 65.48, dibundarkan ke atas kepada 66.",
+        "title": "Contoh 1 — Dek 5 × 4 m, papan 2.4 × 0.14 m, pembaziran 10%"
+      },
+      {
+        "text": "Dek berukuran 6 kali 3 meter, iaitu 18 meter persegi. Satu papan berukuran 3 kali 0.15, iaitu 0.45 meter persegi. Dengan pembaziran 5%, luasnya menjadi 18.9 meter persegi. Bilangan papan ialah 18.9 dibahagi 0.45, iaitu 42. Dengan papan yang lebih panjang, lebih sedikit papan diperlukan.",
+        "title": "Contoh 2 — Dek 6 × 3 m, papan 3 × 0.15 m, pembaziran 5%"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Papan = ceil(luas dek × (100 + pembaziran%) / 100 / (panjang papan × lebar papan)). Luas dek = panjang × lebar. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Panjang dek dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Lebar dek dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Panjang papan dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Masukkan Lebar papan dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 5: Taip Elaun pembaziran dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 6: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "dek ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira berapa papan dek yang anda perlukan untuk dek, termasuk elaun pembaziran untuk potongan, daripada saiz dek dan saiz papan.",
+  "formulaText": "Papan = ceil(luas dek × (100 + pembaziran%) / 100 / (panjang papan × lebar papan)). Luas dek = panjang × lebar.",
+  "howItWorks": "Kalkulator mengira luas dek, menambah elaun pembaziran untuk potongan, kemudian membahagikannya dengan luas yang diliputi oleh satu papan dan membundarkannya ke atas kepada papan yang penuh.",
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Panjang dek"
+    },
+    {
+      "id": "width",
+      "label": "Lebar dek"
+    },
+    {
+      "id": "boardLength",
+      "label": "Panjang papan"
+    },
+    {
+      "id": "boardWidth",
+      "label": "Lebar papan"
+    },
+    {
+      "id": "waste",
+      "label": "Elaun pembaziran"
+    }
+  ],
+  "keywords": [
+    "kalkulator dek",
+    "papan dek",
+    "dek kayu",
+    "pembaziran papan",
+    "luas dek"
+  ],
+  "outputs": [
+    {
+      "id": "boards",
+      "label": "Papan dek yang diperlukan"
+    },
+    {
+      "id": "deckArea",
+      "label": "Luas dek"
+    }
+  ],
+  "title": "Kalkulator Dek"
+}

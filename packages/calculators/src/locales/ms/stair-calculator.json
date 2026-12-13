@@ -1,0 +1,90 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Tangga naik 270 sentimeter dengan ketinggian anak tangga sasaran 18 dan tapak tangga 25. Bilangan anak tangganya ialah 270 dibahagi 18, iaitu 15. Jumlah lariannya ialah 15 × 25, iaitu 375 sentimeter. Ketinggian anak tangga sebenar ialah 270 dibahagi 15, iaitu 18 sentimeter: tepat nilai sasaran.",
+        "title": "Contoh 1 — Jumlah kenaikan 270 cm, anak tangga 18 cm, tapak 25 cm"
+      },
+      {
+        "text": "Tangga naik 300 sentimeter dengan ketinggian anak tangga sasaran 17 dan tapak tangga 28. Bilangan anak tangganya ialah 300 dibahagi 17, iaitu 17.65, dibundarkan ke atas kepada 18. Jumlah lariannya ialah 18 × 28, iaitu 504 sentimeter. Ketinggian anak tangga sebenar ialah 300 dibahagi 18, iaitu 16.67 sentimeter, sedikit di bawah nilai sasaran.",
+        "title": "Contoh 2 — Jumlah kenaikan 300 cm, anak tangga 17 cm, tapak 28 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, hampir selalu: potongan, kerosakan dan perkara tidak dijangka adalah sebahagian daripada setiap projek. Elaun 5-10% ialah panduan yang baik untuk kebanyakan kerja, manakala untuk bentuk yang tidak sekata atau pengalaman pertama, 10-15% adalah lebih baik.",
+        "question": "Perlukah saya menambah elaun pembaziran?"
+      },
+      {
+        "answer": "Kerana bahan dibeli dalam unit penuh: anda tidak boleh membeli setengah beg atau setengah papan. Kalkulator sentiasa membundarkan ke atas, supaya anda tidak kehabisan bahan apabila kerja hampir siap.",
+        "question": "Mengapa hasilnya dibundarkan ke atas?"
+      },
+      {
+        "answer": "Kesilapan ukuran merebak ke seluruh pengiraan, terutamanya untuk luas dan isi padu. Ukur dua kali, di tempat yang berbeza, dan gunakan ukuran yang terbesar jika ragu: lebih baik ada sedikit lebihan daripada bahan yang tidak mencukupi.",
+        "question": "Apa yang berlaku jika ukuran saya salah?"
+      },
+      {
+        "answer": "Tidak, ia anggaran yang berguna untuk merancang dan memesan, tetapi untuk projek besar atau struktur, anda memerlukan profesional. Kalkulator membantu anda tiba dengan persediaan, dengan angka yang jelas dan soalan yang tepat.",
+        "question": "Adakah pengiraan ini menggantikan profesional?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Anak tangga = ceil(jumlah kenaikan / ketinggian anak tangga). Jumlah larian = anak tangga × kedalaman tapak tangga. Ketinggian anak tangga sebenar = jumlah kenaikan / anak tangga. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan dan dengan unit yang sama untuk panjang dan lebar, jika tidak luas atau isi padu akan salah. Jumlah dibundarkan ke atas apabila bahan dibeli dalam unit penuh, seperti beg, papan atau palet, kerana anda tidak boleh membeli setengah beg. Elaun pembaziran meliputi potongan dan kerosakan, tetapi bukan kesilapan ukuran."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jumlah kenaikan (lantai ke lantai) dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Ketinggian anak tangga sasaran dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Kedalaman tapak tangga dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "tangga ialah pengiraan yang membezakan antara membeli bahan yang betul dengan membazir wang atau masa. Alat ini menganggarkan kuantiti yang anda perlukan, termasuk elaun pembaziran untuk potongan dan kesilapan. Masukkan ukuran projek anda dan anda terus tahu berapa beg, papan atau palet yang diperlukan, supaya anda boleh membuat pesanan dengan yakin.",
+      "Kalkulator ini menunjukkan kuantiti utama dan nilai sokongan seperti luas atau isi padu projek. Hasilnya sudah termasuk elaun pembaziran yang anda pilih, tetapi setiap tapak pembinaan berbeza: ukur dua kali, pesan dengan sedikit tambahan dan ambil kira potongan, kerosakan dan perkara tidak dijangka. Untuk projek besar, bandingkan anggaran dengan profesional."
+    ],
+    "tips": [
+      "Ukur dua kali dan beli sekali: kesilapan ukuran lebih mahal daripada elaun pembaziran.",
+      "Pesan sedikit bahan tambahan untuk potongan dan kerosakan, terutamanya jika ini kali pertama anda melakukan kerja itu.",
+      "Simpan lebihan yang berguna: ia sering berguna untuk pembaikan atau kerja kecil."
+    ]
+  },
+  "description": "Kira bilangan anak tangga, jumlah larian dan ketinggian anak tangga sebenar untuk tangga daripada jumlah kenaikan, ketinggian anak tangga dan kedalaman tapak tangga.",
+  "formulaText": "Anak tangga = ceil(jumlah kenaikan / ketinggian anak tangga). Jumlah larian = anak tangga × kedalaman tapak tangga. Ketinggian anak tangga sebenar = jumlah kenaikan / anak tangga.",
+  "howItWorks": "Kalkulator membahagikan jumlah kenaikan dengan ketinggian anak tangga sasaran anda dan membundarkannya ke atas kepada bilangan anak tangga yang penuh, kemudian mengagihkan kenaikan secara sama rata merentasi anak tangga itu supaya setiap anak tangga mempunyai ketinggian yang sama tepat.",
+  "inputs": [
+    {
+      "id": "totalRise",
+      "label": "Jumlah kenaikan (lantai ke lantai)"
+    },
+    {
+      "id": "riserHeight",
+      "label": "Ketinggian anak tangga sasaran"
+    },
+    {
+      "id": "treadDepth",
+      "label": "Kedalaman tapak tangga"
+    }
+  ],
+  "keywords": [
+    "kalkulator tangga",
+    "anak tangga",
+    "anak tangga ketinggian",
+    "tapak tangga",
+    "tangga"
+  ],
+  "outputs": [
+    {
+      "id": "steps",
+      "label": "Bilangan anak tangga"
+    },
+    {
+      "id": "totalRun",
+      "label": "Jumlah larian"
+    },
+    {
+      "id": "actualRiser",
+      "label": "Ketinggian anak tangga sebenar"
+    }
+  ],
+  "title": "Kalkulator Tangga"
+}

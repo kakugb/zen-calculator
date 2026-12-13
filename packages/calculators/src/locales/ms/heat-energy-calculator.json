@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda memanaskan 2 kilogram air sebanyak 10 darjah Celsius. Muatan haba tentu air ialah 4,186 J/kg°C. Tenaganya ialah 2 × 4,186 × 10, iaitu 83,720.00 joule. Dalam kilojoule ia ialah 83,720 dibahagi 1,000, iaitu 83.72 kJ. Air menyimpan banyak haba.",
+        "title": "Contoh 1 — Memanaskan 2 kg air sebanyak 10°C"
+      },
+      {
+        "text": "Anda memanaskan 0.5 kilogram aluminium sebanyak 50 darjah Celsius. Muatan haba tentu aluminium ialah 900 J/kg°C. Tenaganya ialah 0.5 × 900 × 50, iaitu 22,500.00 joule. Dalam kilojoule ia ialah 22.50 kJ. Logam memanas dengan tenaga yang jauh lebih sedikit berbanding air.",
+        "title": "Contoh 2 — Memanaskan 0.5 kg aluminium sebanyak 50°C"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tenaga haba Q = m × c × ΔT, dengan m ialah jisim dalam kg, c ialah muatan haba tentu dalam J/kg°C dan ΔT ialah perubahan suhu. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Jisim dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Muatan haba tentu dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Perubahan suhu dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "tenaga haba ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira tenaga haba yang diperlukan untuk mengubah suhu bahan, dalam joule dan kilojoule.",
+  "formulaText": "Tenaga haba Q = m × c × ΔT, dengan m ialah jisim dalam kg, c ialah muatan haba tentu dalam J/kg°C dan ΔT ialah perubahan suhu.",
+  "howItWorks": "Memanaskan bahan memerlukan tenaga, dan jumlahnya bergantung pada berapa banyaknya, apa yang dibuatnya, dan sejauh mana suhunya mesti naik. Air memerlukan jauh lebih banyak haba daripada logam untuk kenaikan suhu yang sama.",
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Jisim"
+    },
+    {
+      "id": "specificHeat",
+      "label": "Muatan haba tentu"
+    },
+    {
+      "id": "tempChange",
+      "label": "Perubahan suhu"
+    }
+  ],
+  "keywords": [
+    "tenaga haba",
+    "haba",
+    "muatan haba tentu",
+    "suhu",
+    "joule"
+  ],
+  "outputs": [
+    {
+      "id": "energy",
+      "label": "Tenaga haba"
+    },
+    {
+      "id": "energyKj",
+      "label": "Tenaga haba dalam kilojoule"
+    }
+  ],
+  "title": "Kalkulator Tenaga Haba"
+}

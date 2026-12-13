@@ -1,0 +1,136 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Resipi memerlukan 3 cawan susu. Mula-mula tukar kepada mililiter: 3 × 236.588, iaitu 709.764 mililiter. Dibundarkan, ia kira-kira 710 mililiter. Tiga cawan adalah sedikit lebih daripada dua pertiga liter.",
+        "title": "Contoh 1 — 3 cawan kepada mililiter"
+      },
+      {
+        "text": "Resipi memerlukan 2 sudu besar minyak. Mula-mula tukar kepada mililiter: 2 × 14.7868, iaitu 29.5736 mililiter. Kemudian bahagikan dengan 4.92892, iaitu 6 sudu kecil. Dua sudu besar adalah tepat 6 sudu kecil.",
+        "title": "Contoh 2 — 2 sudu besar kepada sudu kecil"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Ya, faktor yang digunakan ialah faktor piawai dan pengiraannya adalah tepat. Satu-satunya anggaran ialah pembundaran akhir, yang dibuat supaya hasilnya mudah dibaca: untuk kegunaan harian, ia lebih daripada mencukupi.",
+        "question": "Adakah penukaran itu tepat?"
+      },
+      {
+        "answer": "Kerana dari segi sejarah setiap negara membangunkan sistemnya sendiri: sistem metrik adalah perpuluhan dan digunakan hampir di mana-mana, manakala sistem imperial masih digunakan di Amerika Syarikat dan United Kingdom. Penukar wujud untuk beralih dari satu sistem ke sistem yang lain tanpa kesilapan.",
+        "question": "Mengapa terdapat unit yang berbeza untuk perkara yang sama?"
+      },
+      {
+        "answer": "Untuk masakan dan kegunaan harian, bundarkan kepada satu atau dua tempat perpuluhan: perbezaannya boleh diabaikan. Untuk kerja teknikal atau saintifik, kekalkan lebih banyak tempat perpuluhan dan bundarkan hanya pada akhir pengiraan.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya mempunyai terlalu banyak tempat perpuluhan?"
+      },
+      {
+        "answer": "Ya, hanya tukar unit permulaan dan unit sasaran. Kalkulator menggunakan faktor yang sama dalam kedua-dua arah, jadi hasilnya konsisten dalam satu arah dan arah yang lain.",
+        "question": "Bolehkah saya menukar dalam kedua-dua arah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Tukar melalui mililiter: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Penukaran melalui unit asas, seperti saat untuk masa atau mililiter untuk isi padu, kemudian dibahagi dengan faktor unit sasaran. Faktor yang digunakan ialah faktor piawai, contohnya 60 saat dalam satu minit dan 1000 mililiter dalam satu liter. Hasilnya dibundarkan dengan munasabah untuk kegunaan harian, tanpa perpuluhan yang tidak perlu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Nilai dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Dari dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Tulis Kepada dalam ruangan yang disediakan: ia salah satu nilai yang menentukan hasilnya.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "penukaran masakan ialah operasi yang diperlukan setiap hari, di dapur, di sekolah atau di tempat kerja, tetapi mengingati semua faktor penukaran hampir mustahil. Alat ini menukar untuk anda dalam sekelip mata: masukkan nilai, pilih unit dan baca jawapannya. Tiada jadual untuk dicari dan tiada pengiraan mental, hanya jawapan yang betul apabila anda memerlukannya.",
+      "Kalkulator ini menunjukkan nilai yang ditukar dan, apabila berguna, faktor yang digunakan, supaya anda dapat mengesahkan pengiraan sepintas lalu. Penukaran menggunakan faktor piawai yang paling biasa, dengan pembundaran yang munasabah untuk kegunaan harian. Untuk resipi, dos atau ukuran teknikal, sentiasa semak hasil dengan penimbang atau alat yang betul sebelum meneruskan."
+    ],
+    "tips": [
+      "Untuk resipi, timbang bahan apabila boleh: berat lebih tepat daripada isi padu.",
+      "Bundarkan hanya pada akhir pengiraan, bukan pada langkah perantaraan, supaya kesilapan tidak terkumpul.",
+      "Jika anda sering menukar unit yang sama, catatkan faktornya di suatu tempat: ia menjimatkan masa."
+    ]
+  },
+  "description": "Tukar sukatan masakan antara mililiter, sudu kecil, sudu besar, cawan, auns cecair dan liter.",
+  "formulaText": "Tukar melalui mililiter: darabkan dengan faktor unit asal, bahagikan dengan faktor unit sasaran.",
+  "howItWorks": "Setiap isi padu masakan ditukar melalui mililiter dahulu. Contohnya, 1 cawan = 236.588 mililiter, jadi cawan didarabkan dengan 236.588 dan kemudian dibahagikan dengan 4.92892 untuk mendapatkan sudu kecil.",
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Nilai"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Dari",
+      "options": [
+        {
+          "label": "Mililiter",
+          "value": "ml"
+        },
+        {
+          "label": "Sudu kecil",
+          "value": "tsp"
+        },
+        {
+          "label": "Sudu besar",
+          "value": "tbsp"
+        },
+        {
+          "label": "Cawan",
+          "value": "cup"
+        },
+        {
+          "label": "Auns cecair",
+          "value": "floz"
+        },
+        {
+          "label": "Liter",
+          "value": "L"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Kepada",
+      "options": [
+        {
+          "label": "Mililiter",
+          "value": "ml"
+        },
+        {
+          "label": "Sudu kecil",
+          "value": "tsp"
+        },
+        {
+          "label": "Sudu besar",
+          "value": "tbsp"
+        },
+        {
+          "label": "Cawan",
+          "value": "cup"
+        },
+        {
+          "label": "Auns cecair",
+          "value": "floz"
+        },
+        {
+          "label": "Liter",
+          "value": "L"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "penukar masakan",
+    "cawan mililiter",
+    "sudu besar",
+    "resipi",
+    "sukatan masakan"
+  ],
+  "title": "Penukar Masakan",
+  "units": {
+    "L": "Liter",
+    "cup": "Cawan",
+    "floz": "Auns cecair",
+    "ml": "Mililiter",
+    "tbsp": "Sudu besar",
+    "tsp": "Sudu kecil"
+  }
+}

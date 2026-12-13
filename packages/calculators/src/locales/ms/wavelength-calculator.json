@@ -1,0 +1,82 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Ombak bunyi bergerak pada 340 meter sesaat dengan frekuensi 440 hertz. Panjang gelombangnya ialah 340 dibahagi 440, iaitu 0.77 meter. Tempohnya ialah 1 dibahagi 440, iaitu 0.0023 saat. Ini ialah not A pada 440 Hz, piawaian untuk menala alat muzik.",
+        "title": "Contoh 1 — Bunyi pada 340 m/s dan 440 Hz"
+      },
+      {
+        "text": "Ombak bunyi dalam air bergerak pada 1,500 meter sesaat dengan frekuensi 500 hertz. Panjang gelombangnya ialah 1,500 dibahagi 500, iaitu 3.00 meter. Tempohnya ialah 1 dibahagi 500, iaitu 0.0020 saat. Bunyi bergerak jauh lebih laju dalam air berbanding dalam udara.",
+        "title": "Contoh 2 — Bunyi dalam air pada 1,500 m/s dan 500 Hz"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Gunakan unit yang dinyatakan di sebelah setiap ruangan, contohnya meter sesaat untuk halaju dan saat untuk masa. Formula tidak menukar unit sendiri, jadi jika data anda dalam unit lain, tukarkan dahulu sebelum memasukkannya.",
+        "question": "Unit apa yang perlu saya gunakan?"
+      },
+      {
+        "answer": "Hasilnya sah untuk model ideal yang diterangkan oleh formula. Dalam dunia sebenar, geseran, rintangan udara dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan, jadi nilai sebenar mungkin sedikit berbeza.",
+        "question": "Adakah hasilnya sah dalam dunia sebenar?"
+      },
+      {
+        "answer": "Sesetengah formula mengkuasa duakan nilai atau membahagikannya, jadi kesilapan kecil dalam data boleh menjadi kesilapan besar dalam hasil. Ukur nilai yang paling sensitif dengan teliti dan semak dua kali nombor yang anda masukkan.",
+        "question": "Mengapa hasilnya berubah begitu banyak dengan perubahan kecil?"
+      },
+      {
+        "answer": "Ya, ia juga dibuat untuk itu: ia menunjukkan hasil dan formula, supaya anda boleh membandingkannya dengan pengiraan anda sendiri dan memahami di mana anda tersilap. Cuba selesaikan masalah itu sendiri dahulu, kemudian gunakan kalkulator untuk mengesahkan.",
+        "question": "Bolehkah saya menggunakan kalkulator ini untuk kerja sekolah?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Panjang gelombang = kelajuan ombak / frekuensi, dengan kelajuan dalam m/s dan frekuensi dalam hertz. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Kuantiti dimasukkan dalam unit yang dinyatakan, contohnya meter sesaat untuk halaju dan saat untuk masa, kerana formula tidak menukar unit sendiri. Hasilnya mengikut hukum fizik piawai dan sah dalam keadaan ideal yang diterangkan oleh formula. Jika anda bekerja dengan unit lain, tukarkan dahulu sebelum memasukkan nilai."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Kelajuan gelombang dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Frekuensi dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "panjang gelombang ialah kuantiti yang menerangkan cara dunia fizikal di sekeliling kita berfungsi, tetapi pengiraan tangan memerlukan perhatian terhadap unit dan kuasa. Alat ini menggunakan formula itu untuk anda: masukkan nilai dan anda terus mendapat jawapan. Ia berguna untuk kerja sekolah, makmal dan sesiapa sahaja yang mahu memahami sesuatu fenomena dengan angka yang konkrit.",
+      "Kalkulator ini menunjukkan hasil utama dan nilai berkaitan, menggunakan unit piawai fizik seperti meter, saat dan newton. Hasilnya adalah tepat untuk model yang digunakan, tetapi dalam dunia sebenar geseran, rintangan dan kesan lain yang tidak diambil kira oleh formula boleh memainkan peranan. Oleh itu, baca nilai sebagai anggaran tepat bagi model itu, bukan sebagai ukuran langsung."
+    ],
+    "tips": [
+      "Sentiasa tulis unit di sebelah nombor: ia membantu anda memahami sama ada formula telah digunakan dengan betul.",
+      "Semak susunan magnitud hasilnya: jika ia kelihatan tidak masuk akal, semak semula data yang dimasukkan.",
+      "Cuba ubah satu nilai pada satu masa untuk melihat data mana yang paling mempengaruhi hasil."
+    ]
+  },
+  "description": "Kira panjang gelombang ombak daripada kelajuan dan frekuensinya, serta tempoh ombak.",
+  "formulaText": "Panjang gelombang = kelajuan ombak / frekuensi, dengan kelajuan dalam m/s dan frekuensi dalam hertz.",
+  "howItWorks": "Setiap ombak mempunyai kelajuan, frekuensi dan panjang gelombang, dan ketiganya berkait rapat: ombak yang lebih laju atau frekuensi yang lebih rendah memanjangkan panjang gelombang, manakala frekuensi yang lebih tinggi memuatkan lebih banyak ombak dalam jarak yang sama.",
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Kelajuan gelombang"
+    },
+    {
+      "id": "frequency",
+      "label": "Frekuensi"
+    }
+  ],
+  "keywords": [
+    "panjang gelombang",
+    "kalkulator ombak",
+    "frekuensi",
+    "kelajuan ombak",
+    "fizik"
+  ],
+  "outputs": [
+    {
+      "id": "wavelength",
+      "label": "Panjang gelombang"
+    },
+    {
+      "id": "period",
+      "label": "Tempoh"
+    }
+  ],
+  "title": "Kalkulator Panjang Gelombang"
+}

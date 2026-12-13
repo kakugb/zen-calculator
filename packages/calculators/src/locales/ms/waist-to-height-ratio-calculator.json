@@ -1,0 +1,100 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Pinggang anda ialah 85 cm dan ketinggian anda ialah 175 cm. Nisbah pinggang kepada ketinggian anda ialah 85 dibahagi 175, iaitu 0.49. Ia berada dalam julat Sihat, kerana ia melebihi 0.4 dan pada atau di bawah 0.5. Pinggang anda hanya kurang sedikit daripada separuh ketinggian anda, iaitu sasaran yang perlu dicapai.",
+        "title": "Contoh 1 — Pinggang 85 cm, ketinggian 175 cm"
+      },
+      {
+        "text": "Pinggang anda ialah 95 cm dan ketinggian anda ialah 170 cm. Nisbah pinggang kepada ketinggian anda ialah 95 dibahagi 170, iaitu 0.56. Ia berada dalam julat Risiko meningkat, kerana ia melebihi 0.5 dan pada atau di bawah 0.6. Mengurangkan beberapa sentimeter dari pinggang anda akan membawa nisbah kembali ke arah julat yang sihat.",
+        "title": "Contoh 2 — Pinggang 95 cm, ketinggian 170 cm"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Tidak. Hasilnya ialah anggaran berdasarkan formula piawai dan tidak mengetahui sejarah anda, ubat-ubatan atau keadaan lain. Gunakannya sebagai isyarat untuk diperhatikan dan, jika nilainya di luar norma atau membimbangkan anda, berbincanglah dengan doktor.",
+        "question": "Adakah hasilnya satu diagnosis?"
+      },
+      {
+        "answer": "Ia bergantung pada nilai itu: sesetengahnya disemak setiap beberapa bulan, yang lain selepas perubahan tabiat. Satu ukuran kurang penting berbanding arah aliran dari semasa ke semasa, jadi ukur dalam keadaan yang sama dan ikuti trendnya dan bukannya mengejar satu nombor.",
+        "question": "Berapa kerap saya perlu menyemak nilai ini?"
+      },
+      {
+        "answer": "Jangan panik kerana satu nilai, tetapi ambillah ia sebagai petunjuk: semak semula tabiat seperti pemakanan, pergerakan dan tidur, dan jika nilainya kekal di luar norma, dapatkan pandangan profesional. Perubahan kecil yang berterusan lebih bernilai daripada usaha yang mendadak.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya di luar norma?"
+      },
+      {
+        "answer": "Julat ini adalah piawai dan terpakai untuk kebanyakan orang dewasa, tetapi mungkin tidak terpakai untuk kanak-kanak, wanita hamil, atlet atau orang yang mempunyai keadaan tertentu. Dalam kes tersebut, hadnya perlu ditafsir dengan bantuan profesional.",
+        "question": "Adakah julat ini terpakai untuk semua orang?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Nisbah pinggang kepada ketinggian = lilitan pinggang / ketinggian. Kedua-dua ukuran mesti menggunakan unit yang sama. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan, contohnya kilogram untuk berat dan sentimeter untuk ketinggian, kerana formula tidak menukar unit sendiri. Had julat ialah piawaian yang digunakan dalam bidang kesihatan dan boleh berbeza sedikit antara sumber. Hasil yang hampir dengan had hendaklah ditafsir dengan berhati-hati dan, jika perlu, disemak semula dengan ukuran baharu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Lilitan pinggang dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Ketinggian dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "nisbah pinggang kepada ketinggian ialah angka yang banyak menceritakan tentang tubuh dan tabiat anda, tetapi sendirinya ia tidak menceritakan keseluruhan kisah. Alat ini mengiranya untuk anda dalam beberapa saat daripada nilai yang anda masukkan, supaya anda dapat melihat kedudukan anda dan apa yang boleh diperbaiki. Gunakannya sebagai titik permulaan untuk menjaga diri, bukan sebagai penghakiman muktamad tentang kesihatan anda.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, julat yang anda tergolong, supaya anda dapat mentafsirnya sepintas lalu. Ingat bahawa alat ini menggunakan formula piawai dan tidak mengetahui sejarah peribadi anda: hasil di luar norma ialah jemputan untuk melihat lebih mendalam, bukan diagnosis. Jika ragu tentang kesihatan, berbincanglah dengan doktor."
+    ],
+    "tips": [
+      "Sentiasa ukur dalam keadaan yang sama, contohnya pada waktu pagi, supaya hasilnya boleh dibandingkan dari semasa ke semasa.",
+      "Ikuti arah aliran selama berminggu-minggu atau berbulan-bulan dan bukannya terpaku pada satu nilai: trend lebih penting daripada nombor hari ini.",
+      "Gabungkan nombor ini dengan isyarat lain, seperti perasaan anda dan berapa banyak anda bergerak, untuk gambaran yang lebih lengkap."
+    ]
+  },
+  "description": "Semak nisbah pinggang kepada ketinggian anda, ukuran mudah lemak perut dan risiko kesihatan yang berfungsi lebih baik daripada BMI bagi ramai orang.",
+  "formulaText": "Nisbah pinggang kepada ketinggian = lilitan pinggang / ketinggian. Kedua-dua ukuran mesti menggunakan unit yang sama.",
+  "howItWorks": "Nisbah pinggang kepada ketinggian anda membandingkan saiz pinggang anda dengan ketinggian anda. Peraturan mudah ialah memastikan pinggang anda kurang daripada separuh ketinggian anda. Lemak perut lebih berkait rapat dengan penyakit jantung dan diabetes berbanding lemak di tempat lain, jadi nisbah ini selalunya lebih berguna daripada BMI.",
+  "inputs": [
+    {
+      "id": "waist",
+      "label": "Lilitan pinggang"
+    },
+    {
+      "id": "height",
+      "label": "Ketinggian"
+    }
+  ],
+  "keywords": [
+    "nisbah pinggang ketinggian",
+    "kalkulator pinggang",
+    "lemak perut",
+    "risiko kesihatan",
+    "lilitan pinggang"
+  ],
+  "outputs": [
+    {
+      "id": "ratio",
+      "label": "Nisbah pinggang kepada ketinggian"
+    },
+    {
+      "bands": [
+        {
+          "label": "Rendah",
+          "max": 0.4
+        },
+        {
+          "label": "Sihat",
+          "max": 0.5
+        },
+        {
+          "label": "Risiko meningkat",
+          "max": 0.6
+        },
+        {
+          "label": "Risiko tinggi",
+          "max": null
+        }
+      ],
+      "id": "category",
+      "label": "Kategori"
+    }
+  ],
+  "title": "Kalkulator Nisbah Pinggang kepada Ketinggian"
+}

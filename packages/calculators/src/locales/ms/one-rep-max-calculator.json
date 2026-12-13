@@ -1,0 +1,86 @@
+{
+  "content": {
+    "examples": [
+      {
+        "text": "Anda menekan 100 kg di bangku untuk 5 ulangan. Anggaran satu ulangan maksimum anda ialah 100 darab 1 tambah 5 bahagi 30, iaitu 116.7 kg. Berat latihan 80% anda ialah 116.7 darab 0.8, iaitu 93.4 kg, dan berat 90% anda ialah 116.7 darab 0.9, iaitu 105.0 kg. Program kekuatan mungkin menggunakan 93.4 kg untuk set 5.",
+        "title": "Contoh 1 — 100 kg untuk 5 ulangan"
+      },
+      {
+        "text": "Anda mencangkung 80 kg untuk 8 ulangan. Anggaran satu ulangan maksimum anda ialah 80 darab 1 tambah 8 bahagi 30, iaitu 101.3 kg. Berat latihan 80% anda ialah 101.3 darab 0.8, iaitu 81.0 kg, dan berat 90% anda ialah 101.3 darab 0.9, iaitu 91.2 kg. Gunakan 81.0 kg untuk set kerja anda dan simpan 91.2 kg untuk hari yang berat.",
+        "title": "Contoh 2 — 80 kg untuk 8 ulangan"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Tidak. Hasilnya ialah anggaran berdasarkan formula piawai dan tidak mengetahui sejarah anda, ubat-ubatan atau keadaan lain. Gunakannya sebagai isyarat untuk diperhatikan dan, jika nilainya di luar norma atau membimbangkan anda, berbincanglah dengan doktor.",
+        "question": "Adakah hasilnya satu diagnosis?"
+      },
+      {
+        "answer": "Ia bergantung pada nilai itu: sesetengahnya disemak setiap beberapa bulan, yang lain selepas perubahan tabiat. Satu ukuran kurang penting berbanding arah aliran dari semasa ke semasa, jadi ukur dalam keadaan yang sama dan ikuti trendnya dan bukannya mengejar satu nombor.",
+        "question": "Berapa kerap saya perlu menyemak nilai ini?"
+      },
+      {
+        "answer": "Jangan panik kerana satu nilai, tetapi ambillah ia sebagai petunjuk: semak semula tabiat seperti pemakanan, pergerakan dan tidur, dan jika nilainya kekal di luar norma, dapatkan pandangan profesional. Perubahan kecil yang berterusan lebih bernilai daripada usaha yang mendadak.",
+        "question": "Apa yang perlu saya lakukan jika hasilnya di luar norma?"
+      },
+      {
+        "answer": "Julat ini adalah piawai dan terpakai untuk kebanyakan orang dewasa, tetapi mungkin tidak terpakai untuk kanak-kanak, wanita hamil, atlet atau orang yang mempunyai keadaan tertentu. Dalam kes tersebut, hadnya perlu ditafsir dengan bantuan profesional.",
+        "question": "Adakah julat ini terpakai untuk semua orang?"
+      }
+    ],
+    "formula": [
+      "Formula yang digunakan oleh kalkulator ini ialah: Satu ulangan maksimum = berat yang diangkat × (1 + ulangan / 30). Ini ialah formula Epley, anggaran piawai yang digunakan dalam latihan kekuatan. Formula ini digunakan pada nilai yang anda masukkan dan menunjukkan hasil dengan pembundaran yang sesuai dengan konteks, supaya nombor kekal mudah dibaca tanpa kehilangan ketepatan yang berguna. Jika anda menukar sesuatu nilai, hasilnya dikemas kini serta-merta dan anda dapat melihat bagaimana setiap data mempengaruhi jumlahnya.",
+      "Ukuran dimasukkan dalam unit yang dinyatakan, contohnya kilogram untuk berat dan sentimeter untuk ketinggian, kerana formula tidak menukar unit sendiri. Had julat ialah piawaian yang digunakan dalam bidang kesihatan dan boleh berbeza sedikit antara sumber. Hasil yang hampir dengan had hendaklah ditafsir dengan berhati-hati dan, jika perlu, disemak semula dengan ukuran baharu."
+    ],
+    "howToUse": [
+      "Langkah 1: Masukkan Berat yang diangkat dalam ruangan yang berkaitan, menggunakan nilai sebenar yang mahu anda kira.",
+      "Langkah 2: Taip Ulangan yang diselesaikan dengan teliti, dan perhatikan unit yang dinyatakan di sebelah ruangan.",
+      "Langkah 3: Cuba ubah satu nilai pada satu masa untuk melihat bagaimana hasilnya bertindak balas: itulah cara terpantas untuk memahami apa yang paling penting.",
+      "Langkah 4: Baca hasil yang ditunjukkan: kalkulator mengemas kini nilai sebaik sahaja anda menukar sesuatu nombor, supaya anda dapat membandingkan beberapa andaian serta-merta."
+    ],
+    "intro": [
+      "satu ulangan maksimum ialah angka yang banyak menceritakan tentang tubuh dan tabiat anda, tetapi sendirinya ia tidak menceritakan keseluruhan kisah. Alat ini mengiranya untuk anda dalam beberapa saat daripada nilai yang anda masukkan, supaya anda dapat melihat kedudukan anda dan apa yang boleh diperbaiki. Gunakannya sebagai titik permulaan untuk menjaga diri, bukan sebagai penghakiman muktamad tentang kesihatan anda.",
+      "Kalkulator ini menunjukkan hasil utama dan, apabila berguna, julat yang anda tergolong, supaya anda dapat mentafsirnya sepintas lalu. Ingat bahawa alat ini menggunakan formula piawai dan tidak mengetahui sejarah peribadi anda: hasil di luar norma ialah jemputan untuk melihat lebih mendalam, bukan diagnosis. Jika ragu tentang kesihatan, berbincanglah dengan doktor."
+    ],
+    "tips": [
+      "Sentiasa ukur dalam keadaan yang sama, contohnya pada waktu pagi, supaya hasilnya boleh dibandingkan dari semasa ke semasa.",
+      "Ikuti arah aliran selama berminggu-minggu atau berbulan-bulan dan bukannya terpaku pada satu nilai: trend lebih penting daripada nombor hari ini.",
+      "Gabungkan nombor ini dengan isyarat lain, seperti perasaan anda dan berapa banyak anda bergerak, untuk gambaran yang lebih lengkap."
+    ]
+  },
+  "description": "Anggarkan satu ulangan maksimum anda daripada angkatan submaksimum, dan lihat berat latihan untuk 80% dan 90% daripada maksimum anda.",
+  "formulaText": "Satu ulangan maksimum = berat yang diangkat × (1 + ulangan / 30). Ini ialah formula Epley, anggaran piawai yang digunakan dalam latihan kekuatan.",
+  "howItWorks": "Satu ulangan maksimum anda, atau 1RM, ialah berat paling berat yang boleh anda angkat sekali dengan teknik yang baik. Mengujinya secara langsung adalah berisiko, jadi pengangkat biasanya menganggarkannya daripada berat yang lebih ringan yang diangkat beberapa kali. Kalkulator ini menggunakan formula Epley, anggaran yang paling banyak digunakan, dan menunjukkan berat untuk 80% dan 90% daripada maksimum anda.",
+  "inputs": [
+    {
+      "id": "weight",
+      "label": "Berat yang diangkat"
+    },
+    {
+      "id": "reps",
+      "label": "Ulangan yang diselesaikan"
+    }
+  ],
+  "keywords": [
+    "satu ulangan maksimum",
+    "kalkulator 1rm",
+    "angkat berat",
+    "kekuatan",
+    "latihan"
+  ],
+  "outputs": [
+    {
+      "id": "oneRepMax",
+      "label": "Satu ulangan maksimum anggaran"
+    },
+    {
+      "id": "training80",
+      "label": "80% daripada 1RM (latihan kekuatan)"
+    },
+    {
+      "id": "training90",
+      "label": "90% daripada 1RM (latihan berat)"
+    }
+  ],
+  "title": "Kalkulator Satu Ulangan Maksimum"
+}
