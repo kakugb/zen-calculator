@@ -1,0 +1,100 @@
+{
+  "calculation": {
+    "expression": "if(target == 'eu', usSize + 33, usSize - 0.5)",
+    "outputs": [
+      {
+        "decimals": 1,
+        "id": "converted",
+        "label": "Converted size"
+      }
+    ],
+    "type": "formula"
+  },
+  "category": "Everyday Life",
+  "content": {
+    "examples": [
+      {
+        "text": "Convert a US shoe size of 10 to EU sizing. Add 33 to 10, which gives 43.0. So a US 10 is a EU 43. If you are buying shoes from a European shop, order size 43, and check the brand's chart to confirm, since some brands run a half size large or small.",
+        "title": "Example 1 — US 10 to EU"
+      },
+      {
+        "text": "Convert a US shoe size of 8 to UK sizing. Subtract 0.5 from 8, which gives 7.5. So a US 8 is a UK 7.5. Ordering from a British shop, you would ask for size 7.5. The same rule gives a US 10 as a UK 9.5.",
+        "title": "Example 2 — US 8 to UK"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "Yes, by the standard conversion: 10 plus 33 is 43. Most size charts agree on this, although some brands list US 10 as EU 43 or 44 depending on the fit of the shoe. When in doubt, check the brand's own chart.",
+        "question": "Is US 10 really EU 43?"
+      },
+      {
+        "answer": "The UK and US systems start from different points and use the same step size, so a UK size is about half a size below the matching US size for men. The exact gap varies by brand, and women's sizing has its own offsets.",
+        "question": "Why are UK sizes smaller than US sizes?"
+      },
+      {
+        "answer": "Approximately. Women's US sizes are usually about 1.5 sizes above men's US sizes, so convert your women's US size to the men's equivalent first, or use a women's chart. This converter uses the men's standard offsets.",
+        "question": "Does this work for women's shoe sizes?"
+      },
+      {
+        "answer": "Round up to the next available size. Shoes that are slightly large can be fixed with thicker socks or an insole, while shoes that are too small will hurt. If the brand offers half sizes, take the nearer half size.",
+        "question": "What if I am between sizes?"
+      }
+    ],
+    "formula": [
+      "The converter uses two simple rules: EU size = US size + 33, and UK size = US size - 0.5. So a US 10 becomes a EU 43 and a UK 9.5. These are standard approximations for men's sizing, which most charts use as their basis.",
+      "Real size charts are not perfectly linear: the gap between US and EU sizes varies a little across the range, and women's sizing uses different offsets. Treat the converted size as a starting point and confirm it against the brand's chart, especially for expensive shoes or if you are at the ends of the size range."
+    ],
+    "howToUse": [
+      "Step 1: Enter your US shoe size, for example 10.",
+      "Step 2: Choose the system to convert to: EU or UK.",
+      "Step 3: Read the converted size.",
+      "Step 4: Check the brand's own size chart before ordering, because sizes vary slightly between makers.",
+      "Step 5: If you are between sizes, round up, because shoes that are slightly large are more comfortable than shoes that pinch."
+    ],
+    "intro": [
+      "Shoe sizes are not the same around the world, and ordering shoes online makes the differences impossible to ignore. A US size 10 is a EU 43 and a UK 9.5, so buying your usual number from a European shop guarantees shoes that do not fit. Each system grew up separately, with its own starting point and step size.",
+      "This converter changes a US shoe size into EU or UK sizing instantly. Enter your US size, choose the target system, and the converted size appears. It is a quick guide for online shopping and travel, so you can order with confidence instead of guessing."
+    ],
+    "tips": [
+      "Always check the brand's size chart, because sizing varies between makers more than the country systems vary between themselves. Measure your feet in centimetres and compare with the chart when buying expensive shoes, and remember that feet swell during the day, so measure in the evening."
+    ]
+  },
+  "description": "Convert a US shoe size to EU or UK sizing instantly.",
+  "formulaText": "EU size = US size + 33. UK size = US size - 0.5.",
+  "howItWorks": "Shoe sizes differ by country: EU sizes run about 33 higher than US sizes, while UK sizes run about half a size lower. This converter applies the standard approximation for either target system.",
+  "id": "shoe-size",
+  "inputs": [
+    {
+      "default": 10,
+      "id": "usSize",
+      "label": "US shoe size",
+      "max": 20,
+      "min": 1,
+      "type": "number"
+    },
+    {
+      "default": "eu",
+      "id": "target",
+      "label": "Convert to",
+      "options": [
+        {
+          "label": "EU",
+          "value": "eu"
+        },
+        {
+          "label": "UK",
+          "value": "uk"
+        }
+      ],
+      "type": "select"
+    }
+  ],
+  "keywords": [
+    "shoe size converter",
+    "US to EU shoe size",
+    "US to UK shoe size",
+    "shoe size chart"
+  ],
+  "slug": "shoe-size-converter",
+  "title": "Shoe Size Converter"
+}

@@ -269,6 +269,182 @@ const dd = evalSlug("date-difference-calculator", { startDate: "2026-01-01", end
 check("Date difference days", dd.days, 10);
 check("Date difference weeks", dd.weeks, 1.43, 0.01);
 
+
+// 23. Batch 3 (Day 2) — Finance
+const sip = evalSlug("sip-calculator", { monthly: 5000, rate: 12, years: 10 });
+check("SIP future value", sip.futureValue, 1161695.38, 1);
+check("SIP invested", sip.totalInvested, 600000);
+check("SIP gains", sip.gains, 561695.38, 1);
+const lb = evalSlug("loan-balance-calculator", { principal: 200000, rate: 8, years: 20, paymentsMade: 60 });
+check("Loan balance EMI", lb.emi, 1672.88, 0.5);
+check("Loan balance", lb.balance, 175051.18, 1);
+check("Loan balance paid", lb.totalPaid, 100372.8, 1);
+const sr = evalSlug("salary-raise-calculator", { salary: 60000, raisePercent: 5 });
+check("Raise amount", sr.raiseAmount, 3000);
+check("New salary", sr.newSalary, 63000);
+check("New monthly", sr.newMonthly, 5250);
+const tax = evalSlug("income-tax-calculator", { income: 80000 });
+check("Income tax", tax.tax, 11000);
+check("Effective rate", tax.effectiveRate, 13.75);
+check("After-tax income", tax.afterTax, 69000);
+const hs = evalSlug("hourly-to-salary-calculator", { hourlyRate: 25, hoursPerWeek: 40 });
+check("Annual salary", hs.annualSalary, 52000);
+check("Monthly salary", hs.monthlySalary, 4333.33, 0.5);
+check("Weekly pay", hs.weeklyPay, 1000);
+const gn = evalSlug("gross-to-net-pay-calculator", { gross: 5000, taxPercent: 15, deductions: 200 });
+check("Net tax amount", gn.taxAmount, 750);
+check("Total deductions", gn.totalDeductions, 950);
+check("Net pay", gn.netPay, 4050);
+const cl = evalSlug("car-loan-calculator", { price: 30000, downPayment: 5000, rate: 7, years: 5 });
+check("Car loan amount", cl.loanAmount, 25000);
+check("Car loan EMI", cl.emi, 495.03, 0.5);
+check("Car loan interest", cl.totalInterest, 4701.8, 1);
+const ha = evalSlug("home-affordability-calculator", { monthlyPayment: 1500, rate: 6, years: 30 });
+check("Max home loan", ha.maxLoan, 250187.42, 1);
+check("Home total paid", ha.totalPaid, 540000);
+check("Home total interest", ha.totalInterest, 289812.58, 1);
+const ear = evalSlug("effective-annual-rate-calculator", { nominalRate: 8, compoundsPerYear: 12 });
+check("Effective annual rate", ear.ear, 8.3, 0.05);
+check("EAR growth on 10000", ear.growthOn10000, 830, 1);
+
+// 24. Batch 3 (Day 2) — Health
+const sld = evalSlug("sleep-debt-calculator", { neededHours: 8, actualHours: 6.5, nights: 5 });
+check("Nightly sleep debt", sld.nightlyDebt, 1.5);
+check("Total sleep debt", sld.totalDebt, 7.5);
+check("Recovery nights", sld.recoveryNights, 7.5);
+const cb = evalSlug("calories-burned-calculator", { activity: 8, weight: 70, minutes: 30 });
+check("Calories burned", cb.calories, 280);
+check("Calories per hour", cb.perHour, 560);
+const vo2 = evalSlug("vo2-max-calculator", { age: 30, restingHeartRate: 62 });
+check("Max heart rate VO2", vo2.maxHeartRate, 190);
+check("VO2 max", vo2.vo2max, 46.9, 0.05);
+check("VO2 fitness", vo2.fitness, "Excellent");
+const bp = evalSlug("blood-pressure-calculator", { systolic: 130, diastolic: 85 });
+check("Systolic value", bp.systolicValue, 130);
+check("Pulse pressure", bp.pulsePressure, 45);
+check("BP category", bp.category, "Elevated");
+const orm = evalSlug("one-rep-max-calculator", { weight: 100, reps: 5 });
+check("One rep max", orm.oneRepMax, 116.7, 0.05);
+check("1RM 80%", orm.training80, 93.4, 0.05);
+check("1RM 90%", orm.training90, 105.0, 0.05);
+const mc = evalSlug("macro-calculator", { calories: 2000, proteinPercent: 30, carbPercent: 40, fatPercent: 30 });
+check("Macro protein", mc.protein, 150);
+check("Macro carbs", mc.carbs, 200);
+check("Macro fat", mc.fat, 66.7, 0.05);
+const cr = evalSlug("cholesterol-ratio-calculator", { total: 200, hdl: 50 });
+check("Cholesterol ratio", cr.ratio, 4.0);
+check("Cholesterol category", cr.category, "Good");
+const whtr = evalSlug("waist-to-height-ratio-calculator", { waist: 85, height: 175 });
+check("Waist-to-height ratio", whtr.ratio, 0.49, 0.01);
+check("WHtR category", whtr.category, "Healthy");
+
+// 25. Batch 3 (Day 2) — Math
+const el = evalSlug("ellipse-area-calculator", { a: 5, b: 3 });
+check("Ellipse area", el.area, 47.12, 0.05);
+const pyr = evalSlug("pyramid-volume-calculator", { length: 6, width: 4, height: 9 });
+check("Pyramid volume", pyr.volume, 72);
+check("Pyramid base area", pyr.baseArea, 24);
+const tor = evalSlug("torus-volume-calculator", { majorRadius: 10, minorRadius: 2 });
+check("Torus volume", tor.volume, 789.57, 0.05);
+check("Torus surface", tor.surfaceArea, 789.57, 0.05);
+const para = evalSlug("parallelogram-area-calculator", { base: 8, height: 5, side: 6 });
+check("Parallelogram area", para.area, 40);
+check("Parallelogram perimeter", para.perimeter, 28);
+const rho = evalSlug("rhombus-area-calculator", { diagonal1: 10, diagonal2: 8, side: 6 });
+check("Rhombus area", rho.area, 40);
+check("Rhombus perimeter", rho.perimeter, 24);
+const sec = evalSlug("circle-sector-area-calculator", { radius: 6, angle: 90 });
+check("Sector area", sec.area, 28.27, 0.05);
+check("Arc length", sec.arcLength, 9.42, 0.05);
+const rp = evalSlug("rectangular-prism-volume-calculator", { length: 4, width: 3, height: 5 });
+check("Prism volume", rp.volume, 60);
+check("Prism surface", rp.surfaceArea, 94);
+const her = evalSlug("heron-triangle-area-calculator", { a: 3, b: 4, c: 5 });
+check("Heron area", her.area, 6);
+check("Semiperimeter", her.semiperimeter, 6);
+
+// 26. Batch 3 (Day 2) — Physics
+const den = evalSlug("density-calculator", { mass: 500, volume: 250 });
+check("Density", den.density, 2);
+check("Volume in liters", den.volumeLiters, 0.25);
+const pres = evalSlug("pressure-calculator", { force: 100, area: 0.5 });
+check("Pressure", pres.pressure, 200);
+check("Pressure kPa", pres.pressureKpa, 0.2);
+const wlv = evalSlug("wavelength-calculator", { speed: 340, frequency: 440 });
+check("Wavelength", wlv.wavelength, 0.77, 0.01);
+check("Wave period", wlv.period, 0.0023, 0.0001);
+const fr = evalSlug("frequency-calculator", { speed: 340, wavelength: 0.77 });
+check("Frequency", fr.frequency, 441.56, 0.05);
+check("Frequency period", fr.period, 0.0023, 0.0001);
+const acc = evalSlug("acceleration-calculator", { initialVelocity: 0, finalVelocity: 100, time: 10 });
+check("Acceleration", acc.acceleration, 10);
+check("Acceleration distance", acc.distance, 500);
+const tq = evalSlug("torque-calculator", { force: 50, distance: 0.4 });
+check("Torque", tq.torque, 20);
+check("Torque lb-ft", tq.torqueLbFt, 14.75, 0.05);
+const gf = evalSlug("gravitational-force-calculator", { mass1: 1000, mass2: 1000, distance: 10 });
+check("Gravitational force", gf.force, 0.0000006674, 0.000000001);
+check("Gravitational microN", gf.forceMicroN, 0.67, 0.01);
+const he = evalSlug("heat-energy-calculator", { mass: 2, specificHeat: 4186, tempChange: 10 });
+check("Heat energy", he.energy, 83720);
+check("Heat energy kJ", he.energyKj, 83.72);
+
+// 27. Batch 3 (Day 2) — Construction
+const st = evalSlug("stair-calculator", { totalRise: 270, riserHeight: 18, treadDepth: 25 });
+check("Stair steps", st.steps, 15);
+check("Stair total run", st.totalRun, 375);
+check("Actual riser", st.actualRiser, 18);
+const cb2 = evalSlug("concrete-bags-calculator", { volume: 2, coveragePerBag: 0.025, waste: 10 });
+check("Adjusted concrete volume", cb2.adjustedVolume, 2.2);
+check("Concrete bags", cb2.bags, 88);
+const dk = evalSlug("decking-calculator", { length: 5, width: 4, boardLength: 2.4, boardWidth: 0.14, waste: 10 });
+check("Decking boards", dk.boards, 66);
+check("Deck area", dk.deckArea, 20);
+const tg = evalSlug("tile-grout-calculator", { area: 30, coveragePerBag: 10, bagWeight: 5 });
+check("Grout bags", tg.bags, 3);
+check("Grout weight", tg.totalWeight, 15);
+const sod = evalSlug("sod-calculator", { length: 10, width: 8, palletCoverage: 50 });
+check("Sod pallets", sod.pallets, 2);
+check("Sod area", sod.area, 80);
+const mu = evalSlug("mulch-calculator", { length: 5, width: 4, depth: 5 });
+check("Mulch volume", mu.volume, 1);
+check("Mulch bags", mu.bags, 20);
+const lum = evalSlug("lumber-board-feet-calculator", { thickness: 2, width: 6, length: 8, count: 10 });
+check("Board feet", lum.boardFeet, 80);
+check("Cubic feet", lum.cubicFeet, 6.67, 0.01);
+
+// 28. Batch 3 (Day 2) — Statistics
+const se = evalSlug("standard-error-calculator", { values: "2, 4, 4, 4, 5, 5, 7, 9" });
+check("Standard error", se.se, 0.76, 0.01);
+check("SE sample stdev", se.sampleStdev, 2.14, 0.01);
+check("SE count", se.count, 8);
+const sm = evalSlug("sum-calculator", { values: "2, 4, 4, 4, 5, 5, 7, 9" });
+check("Sum", sm.sumValue, 40);
+check("Sum count", sm.count, 8);
+check("Sum mean", sm.mean, 5);
+const rf = evalSlug("relative-frequency-calculator", { frequency: 12, total: 50 });
+check("Relative frequency", rf.relativeFrequency, 24);
+check("Proportion", rf.proportion, 0.24);
+const moe = evalSlug("margin-of-error-calculator", { values: "2, 4, 4, 4, 5, 5, 7, 9", confidence: 1.96 });
+check("Margin of error", moe.moe, 1.48, 0.01);
+check("MoE standard error", moe.standardError, 0.76, 0.01);
+
+// 29. Batch 3 (Day 2) — Everyday Life
+const tc = evalSlug("time-converter", { value: 2, fromUnit: "h", toUnit: "min" });
+check("2 hours in minutes", tc.result, 120);
+const dc = evalSlug("data-converter", { value: 2, fromUnit: "GB", toUnit: "MB" });
+check("2 GB in MB", dc.result, 2048);
+const fe = evalSlug("fuel-efficiency-calculator", { value: 30, fromUnit: "mpg" });
+check("30 MPG in L/100km", fe.converted, 7.84, 0.01);
+const cook = evalSlug("cooking-converter", { value: 3, fromUnit: "cup", toUnit: "ml" });
+check("3 cups in ml", cook.result, 709.764, 0.01);
+const ss = evalSlug("shoe-size-converter", { usSize: 10, target: "eu" });
+check("US 10 in EU", ss.converted, 43);
+const sb = evalSlug("split-bill-calculator", { total: 120, people: 4, tipPercent: 15 });
+check("Split tip", sb.tip, 18);
+check("Split total", sb.totalWithTip, 138);
+check("Split per person", sb.perPerson, 34.5);
+
 // 15. Every definition evaluates with defaults and no error.
 console.log("== Full sweep: all definitions with defaults ==");
 let sweepFailed = 0;
@@ -285,7 +461,7 @@ if (sweepFailed === 0) {
 } else {
   failed++;
 }
-check("Definition count", calculators.length, 90);
+check("Definition count", calculators.length, 140);
 
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

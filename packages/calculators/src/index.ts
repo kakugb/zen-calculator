@@ -94,6 +94,56 @@ import volumeConverter from "./definitions/volume-converter.json";
 import areaConverter from "./definitions/area-converter.json";
 import speedConverter from "./definitions/speed-converter.json";
 import dateDifference from "./definitions/date-difference-calculator.json";
+import sip from "./definitions/sip-calculator.json";
+import loanBalance from "./definitions/loan-balance-calculator.json";
+import salaryRaise from "./definitions/salary-raise-calculator.json";
+import incomeTax from "./definitions/income-tax-calculator.json";
+import hourlyToSalary from "./definitions/hourly-to-salary-calculator.json";
+import grossToNet from "./definitions/gross-to-net-pay-calculator.json";
+import carLoan from "./definitions/car-loan-calculator.json";
+import homeAffordability from "./definitions/home-affordability-calculator.json";
+import effectiveAnnualRate from "./definitions/effective-annual-rate-calculator.json";
+import sleepDebt from "./definitions/sleep-debt-calculator.json";
+import caloriesBurned from "./definitions/calories-burned-calculator.json";
+import vo2Max from "./definitions/vo2-max-calculator.json";
+import bloodPressure from "./definitions/blood-pressure-calculator.json";
+import oneRepMax from "./definitions/one-rep-max-calculator.json";
+import macroCalc from "./definitions/macro-calculator.json";
+import cholesterolRatio from "./definitions/cholesterol-ratio-calculator.json";
+import waistToHeight from "./definitions/waist-to-height-ratio-calculator.json";
+import ellipseArea from "./definitions/ellipse-area-calculator.json";
+import pyramidVolume from "./definitions/pyramid-volume-calculator.json";
+import torusVolume from "./definitions/torus-volume-calculator.json";
+import parallelogramArea from "./definitions/parallelogram-area-calculator.json";
+import rhombusArea from "./definitions/rhombus-area-calculator.json";
+import circleSectorArea from "./definitions/circle-sector-area-calculator.json";
+import rectangularPrismVolume from "./definitions/rectangular-prism-volume-calculator.json";
+import heronTriangle from "./definitions/heron-triangle-area-calculator.json";
+import densityCalc from "./definitions/density-calculator.json";
+import pressureCalc from "./definitions/pressure-calculator.json";
+import wavelengthCalc from "./definitions/wavelength-calculator.json";
+import frequencyCalc from "./definitions/frequency-calculator.json";
+import accelerationCalc from "./definitions/acceleration-calculator.json";
+import torqueCalc from "./definitions/torque-calculator.json";
+import gravitationalForce from "./definitions/gravitational-force-calculator.json";
+import heatEnergy from "./definitions/heat-energy-calculator.json";
+import stairCalc from "./definitions/stair-calculator.json";
+import concreteBags from "./definitions/concrete-bags-calculator.json";
+import decking from "./definitions/decking-calculator.json";
+import tileGrout from "./definitions/tile-grout-calculator.json";
+import sodCalc from "./definitions/sod-calculator.json";
+import mulchCalc from "./definitions/mulch-calculator.json";
+import lumberBoardFeet from "./definitions/lumber-board-feet-calculator.json";
+import standardError from "./definitions/standard-error-calculator.json";
+import sumCalc from "./definitions/sum-calculator.json";
+import relativeFrequency from "./definitions/relative-frequency-calculator.json";
+import marginOfError from "./definitions/margin-of-error-calculator.json";
+import timeConverter from "./definitions/time-converter.json";
+import dataConverter from "./definitions/data-converter.json";
+import fuelEfficiency from "./definitions/fuel-efficiency-calculator.json";
+import cookingConverter from "./definitions/cooking-converter.json";
+import shoeSize from "./definitions/shoe-size-converter.json";
+import splitBill from "./definitions/split-bill-calculator.json";
 
 export const calculators: CalculatorDefinition[] = [
   bmi as CalculatorDefinition,
@@ -186,6 +236,56 @@ export const calculators: CalculatorDefinition[] = [
   areaConverter as CalculatorDefinition,
   speedConverter as CalculatorDefinition,
   dateDifference as CalculatorDefinition,
+  sip as CalculatorDefinition,
+  loanBalance as CalculatorDefinition,
+  salaryRaise as CalculatorDefinition,
+  incomeTax as CalculatorDefinition,
+  hourlyToSalary as CalculatorDefinition,
+  grossToNet as CalculatorDefinition,
+  carLoan as CalculatorDefinition,
+  homeAffordability as CalculatorDefinition,
+  effectiveAnnualRate as CalculatorDefinition,
+  sleepDebt as CalculatorDefinition,
+  caloriesBurned as CalculatorDefinition,
+  vo2Max as CalculatorDefinition,
+  bloodPressure as CalculatorDefinition,
+  oneRepMax as CalculatorDefinition,
+  macroCalc as CalculatorDefinition,
+  cholesterolRatio as CalculatorDefinition,
+  waistToHeight as CalculatorDefinition,
+  ellipseArea as CalculatorDefinition,
+  pyramidVolume as CalculatorDefinition,
+  torusVolume as CalculatorDefinition,
+  parallelogramArea as CalculatorDefinition,
+  rhombusArea as CalculatorDefinition,
+  circleSectorArea as CalculatorDefinition,
+  rectangularPrismVolume as CalculatorDefinition,
+  heronTriangle as CalculatorDefinition,
+  densityCalc as CalculatorDefinition,
+  pressureCalc as CalculatorDefinition,
+  wavelengthCalc as CalculatorDefinition,
+  frequencyCalc as CalculatorDefinition,
+  accelerationCalc as CalculatorDefinition,
+  torqueCalc as CalculatorDefinition,
+  gravitationalForce as CalculatorDefinition,
+  heatEnergy as CalculatorDefinition,
+  stairCalc as CalculatorDefinition,
+  concreteBags as CalculatorDefinition,
+  decking as CalculatorDefinition,
+  tileGrout as CalculatorDefinition,
+  sodCalc as CalculatorDefinition,
+  mulchCalc as CalculatorDefinition,
+  lumberBoardFeet as CalculatorDefinition,
+  standardError as CalculatorDefinition,
+  sumCalc as CalculatorDefinition,
+  relativeFrequency as CalculatorDefinition,
+  marginOfError as CalculatorDefinition,
+  timeConverter as CalculatorDefinition,
+  dataConverter as CalculatorDefinition,
+  fuelEfficiency as CalculatorDefinition,
+  cookingConverter as CalculatorDefinition,
+  shoeSize as CalculatorDefinition,
+  splitBill as CalculatorDefinition,
 ];
 
 export const categories: Category[] = [
