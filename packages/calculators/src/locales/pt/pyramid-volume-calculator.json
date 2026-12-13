@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma decoração em forma de pirâmide de base quadrada tem uma base de 6 cm de comprimento e 4 cm de largura, e tem 9 cm de altura. A área da base é 6 x 4 = 24 centímetros quadrados. O volume é um terço da área da base vezes a altura: 24 x 9 / 3 = 72 centímetros cúbicos. Assim, a decoração contém 72 centímetros cúbicos de material, e sua base cobre 24 centímetros quadrados.",
+    "title": "Exemplo 1 — Uma pequena decoração em forma de pirâmide"
+   },
+   {
+    "text": "Uma barraca em forma de pirâmide tem uma base retangular de 5 metros de comprimento e 5 metros de largura, com uma altura vertical de 12 metros. A área da base é 5 x 5 = 25 metros quadrados. O volume é 25 x 12 / 3 = 100 metros cúbicos, que é a quantidade de ar dentro da barraca. Uma caixa com a mesma base e altura conteria 300 metros cúbicos, exatamente três vezes mais, o que mostra por que a divisão por 3 é importante.",
+    "title": "Exemplo 2 — Uma barraca em forma de pirâmide"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Porque uma pirâmide se estreita de uma base larga até um único ponto, ela preenche apenas um terço da caixa que a envolveria. Isso é verdade para qualquer pirâmide, seja qual for a forma de sua base, e é a razão pela qual a fórmula divide por 3.",
+    "question": "Por que você divide por 3 na fórmula do volume da pirâmide?"
+   },
+   {
+    "answer": "Sim, desde que a altura seja a altura vertical medida diretamente do centro da base até o ápice, não o comprimento inclinado ao longo de uma face. A altura vertical é a que aparece na fórmula do volume.",
+    "question": "Isso funciona para uma pirâmide com base triangular?"
+   },
+   {
+    "answer": "Não. A área da base de uma pirâmide retangular é simplesmente comprimento vezes largura, que esta calculadora mostra como um segundo resultado. Para uma base triangular, a área da base seria metade da base vezes a altura do triângulo, e o volume ainda seria um terço dessa área da base vezes a altura vertical.",
+    "question": "A área da base é sempre comprimento vezes largura?"
+   },
+   {
+    "answer": "Multiplique o volume por 3 e divida pela área da base. Por exemplo, uma pirâmide com volume de 72 centímetros cúbicos e área da base de 24 centímetros quadrados tem uma altura de 72 x 3 / 24 = 9 centímetros.",
+    "question": "Como encontro a altura se conheço o volume?"
+   }
+  ],
+  "formula": [
+   "O volume de uma pirâmide retangular é V = (comprimento x largura x altura) / 3. A parte comprimento vezes largura é a área da base retangular, então a fórmula também pode ser escrita como V = (área da base x altura) / 3. A divisão por 3 vem da geometria da forma: uma pirâmide ocupa exatamente um terço do volume de uma caixa retangular com a mesma base e a mesma altura.",
+   "A altura nesta fórmula é a altura vertical, medida perpendicularmente à base, do seu centro até o ápice. A altura inclinada ao longo de uma face triangular é um comprimento diferente e não deve ser usada aqui. O resultado da área da base é mostrado separadamente porque é útil por si só, por exemplo, quando você precisa saber quanto espaço no chão uma barraca ou um telhado em forma de pirâmide cobrirá."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o comprimento da base retangular.",
+   "Passo 2: Digite a largura da base retangular.",
+   "Passo 3: Digite a altura vertical da base até o ápice, não a altura inclinada ao longo de uma face.",
+   "Passo 4: Leia o volume e a área da base instantaneamente.",
+   "Passo 5: Use a área da base se precisar da pegada da pirâmide e o volume se precisar de sua capacidade ou da quantidade de material que ela contém."
+  ],
+  "intro": [
+   "Uma pirâmide é uma das formas mais reconhecíveis da geometria, desde as antigas pirâmides do Egito até os modernos telhados, barracas e embalagens em forma de pirâmide. Seu volume diz quanto espaço ela ocupa, o que importa quer você esteja estimando a quantidade de pedra em um monumento, o ar dentro de uma barraca ou o material necessário para moldar uma pirâmide decorativa.",
+   "Esta calculadora calcula o volume de uma pirâmide com base retangular a partir de apenas três medidas: o comprimento e a largura da base e a altura vertical. Ela também mostra a área da base, para que você obtenha a pegada e a capacidade da pirâmide em uma única etapa."
+  ],
+  "tips": [
+   "Use sempre a altura vertical, medida diretamente da base até a ponta. Se você conhece apenas a altura inclinada ao longo de uma face, precisará da distância do centro da base até a borda dessa face para calcular a altura vertical com o teorema de Pitágoras. Lembre-se do fator de um terço: uma pirâmide contém exatamente um terço do volume de uma caixa com a mesma base e altura, então se sua resposta parecer grande demais, verifique se você dividiu por 3."
+  ]
+ },
+ "description": "Calcule o volume de uma pirâmide de base retangular a partir do comprimento da base, da largura da base e da altura vertical, além da área da base.",
+ "formulaText": "V = (comprimento x largura x altura) / 3, onde a altura é a altura vertical da base até o ápice.",
+ "howItWorks": "Uma pirâmide preenche exatamente um terço da caixa com a mesma base e altura. Digite o comprimento da base, a largura da base e a altura vertical para obter o volume e a área da base.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento da base"
+  },
+  {
+   "id": "width",
+   "label": "Largura da base"
+  },
+  {
+   "id": "height",
+   "label": "Altura vertical"
+  }
+ ],
+ "keywords": [
+  "volume de pirâmide",
+  "pirâmide",
+  "volume da pirâmide",
+  "pirâmide retangular",
+  "calculadora de pirâmide"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume da pirâmide"
+  },
+  {
+   "id": "baseArea",
+   "label": "Área da base"
+  }
+ ],
+ "title": "Calculadora de Volume de Pirâmide"
+}

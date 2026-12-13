@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Çiminiz 10 m uzunluğunda ve 8 m genişliğinde, yani 80 metrekarelik bir alan. Bir palet 50 metrekare kaplıyor; yani 80 bölü 50, 1,6'dır ve yukarı yuvarlanarak 2 palet olur. İki palet 100 metrekare kaplar ve kesim ile yama için 20 metrekare fazladan bırakır.",
+    "title": "Örnek 1 — 10 m'ye 8 m bahçe çimi"
+   },
+   {
+    "text": "Ön çiminiz 12 m'ye 9 m, yani 108 metrekarelik bir alan ve bir palet 40 metrekare kaplıyor. 108'i 40'a bölmek 2,7 verir; bu da yukarı yuvarlanarak 3 palet olur. Üç palet 120 metrekare kaplar, bu yüzden araba yolu ve yol çevresinde düzeltme için 12 metrekare fazlanız olur.",
+    "title": "Örnek 2 — 12 m'ye 9 m ön çim"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Tedarikçiye ve ruloların boyutuna göre değişir, ancak standart bir palet genellikle yaklaşık 40 ila 50 metrekare kaplar. Sipariş vermeden önce kapsama alanını tedarikçinizle her zaman doğrulayın, çünkü küçük rulolardan oluşan bir palet, büyük rulolardan oluşan bir paletten daha az kaplar.",
+    "question": "Bir palet çim ne kadar alan kaplar?"
+   },
+   {
+    "answer": "Dikdörtgen bir çim için en az bir palet fazladan veya yaklaşık %5 ila %10 fazladan sipariş edin; kavisleri, yolları veya kesilecek yatakları olan bir çim için %10 ila %15 fazladan. Yedek çim, iyi kök salmayan parçaları yamalarken de işe yarar.",
+    "question": "Ne kadar fazladan çim sipariş etmeliyim?"
+   },
+   {
+    "answer": "Çim, teslim edildiği gün döşenmelidir; en fazla 24 saat içinde, özellikle sıcak havalarda. İstiflenmiş rulolar hızla ısınır ve alttaki çim ölebilir. Döşemeden önce toprağı sulayın ve bitmiş çimi hemen sulayın.",
+    "question": "Çim teslimattan sonra ne kadar sürede döşenmelidir?"
+   },
+   {
+    "answer": "Evet. Çimi bir dizi dikdörtgen olarak ölçün, alanları toplayın ve toplamı bu hesaplayıcıda kullanın. Ruloları kavis ve kenarlara uyacak şekilde keskin bir bıçakla kesin ve derzleri sıkıca birleştirin ki toprak görünmesin.",
+    "question": "Düzensiz şekilli bir çime çim döşenebilir mi?"
+   }
+  ],
+  "formula": [
+   "Çim alanı, uzunluğun genişlikle çarpımıdır. Bu alan bir paletin kapsama alanına bölünür ve sonuç bir sonraki tam palete yukarı yuvarlanır. Yukarı yuvarlamak önemlidir, çünkü çim paletle satılır ve bir rulo eksik olan bir çimde, dolması haftalar süren çıplak bir şerit kalır.",
+   "Düzensiz bir çim için şekli dikdörtgenlere bölün, her alanı hesaplayın ve toplayın. Biraz fazladan çim zaten faydalıdır: ruloları kavislerin, yolların ve çiçek yataklarının etrafında kesmek her zaman biraz çim israf eder ve birkaç yedek rulo, kök salmayan parçaları değiştirmenizi sağlar."
+  ],
+  "howToUse": [
+   "Adım 1: Çimlenecek alanın uzunluğunu ve genişliğini metre cinsinden, en uzun ve en geniş noktaları kullanarak ölçün.",
+   "Adım 2: Tedarikçinize bir paletin ne kadar alan kapladığını sorun; genellikle yaklaşık 50 metrekaredir.",
+   "Adım 3: Palet sayısını ve çim alanını okuyun, ardından döşeme günü teslimat için o kadar palet sipariş edin.",
+   "Adım 4: Çiminiz düzensiz bir şekle sahipse dikdörtgenler hâlinde ölçün ve girmeden önce alanları toplayın.",
+   "Adım 5: Çim gelmeden önce toprağı hazırlayın ve yardım hazır bulundurun, çünkü aynı gün döşenmelidir."
+  ],
+  "intro": [
+   "Çim rulo döşemek, bitmiş bir çim elde etmenin en hızlı yoludur: tek bir günde taze yeşil çim, tohumun büyümesini beklemeden. Püf noktası, çimin bozulabilir olmasıdır. Kesildikten sonra bir veya iki gün içinde döşenmelidir, bu yüzden doğru miktarı sipariş etmek önemlidir. Çok azı çıplak yamalar bırakır, çok fazlası ise güneşte solan pahalı çim demektir.",
+   "Bu hesaplayıcı kaç palet çim rulosuna ihtiyacınız olduğunu bulur. Çiminizin uzunluğunu ve genişliğini ve bir paletin kapladığı alanı girin; tam palete yukarı yuvarlanmış palet sayısını ve toplam çim alanını verir."
+  ],
+  "tips": [
+   "Çim gelmeden önce zemini hazırlayın: yabani otları ve taşları temizleyin, üst toprağı gevşetin, düzeltin ve biraz gübre karıştırın. Ruloları şaşırtmalı derzlerle tuğla deseninde döşeyin, ilk iki hafta her gün bolca sulayın ve biçmeden önce köklerin tutunmasını bekleyin."
+  ]
+ },
+ "description": "Yeni bir çim için alanın uzunluğu ve genişliği ile bir paletin kapsama alanından kaç palet çim rulosu gerektiğini hesaplayın.",
+ "formulaText": "Palet = tavan(uzunluk x genişlik / palet kapsama). Çim alanı = uzunluk x genişlik.",
+ "howItWorks": "Hesaplayıcı çim alanını bulur, bir paletin kapladığı alana böler ve tam palete yukarı yuvarlar, çünkü çim paletle satılır.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Çim uzunluğu"
+  },
+  {
+   "id": "width",
+   "label": "Çim genişliği"
+  },
+  {
+   "id": "palletCoverage",
+   "label": "Palet başına kapsama"
+  }
+ ],
+ "keywords": [
+  "çim hesaplayıcı",
+  "rulo çim hesaplayıcı",
+  "ne kadar çim gerekir",
+  "çim palet hesaplayıcı",
+  "bahçe çimi"
+ ],
+ "outputs": [
+  {
+   "id": "pallets",
+   "label": "Gerekli çim paleti"
+  },
+  {
+   "id": "area",
+   "label": "Çim alanı"
+  }
+ ],
+ "title": "Çim Rulo Hesaplayıcı"
+}

@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você precisa de 2 metros cúbicos de concreto, cada saco produz 0,025 metros cúbicos e você permite 10% de desperdício. O volume ajustado é 2 vezes 110 dividido por 100, que é 2,2 metros cúbicos. Dividir 2,2 por 0,025 dá exatamente 88, então você precisa de 88 sacos. Comprar 89 sacos dá um de reserva.",
+    "title": "Exemplo 1 — Uma pequena laje precisando de 2 metros cúbicos"
+   },
+   {
+    "text": "Seu caminho precisa de 1,5 metros cúbicos, cada saco produz 0,04 metros cúbicos e você permite 10% de desperdício. O volume ajustado é 1,5 vezes 110 dividido por 100, que é 1,65 metros cúbicos. Dividir 1,65 por 0,04 dá 41,25, que arredonda para cima para 42 sacos. Esses 42 sacos produzem 1,68 metros cúbicos, apenas o suficiente para cobrir o trabalho.",
+    "title": "Exemplo 2 — Um caminho de jardim precisando de 1,5 metros cúbicos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Depende do tamanho do saco e da mistura. Um saco de 25 kg de mistura de concreto padrão geralmente produz cerca de 0,012 a 0,015 metros cúbicos, enquanto um saco de 40 kg produz cerca de 0,02 a 0,025 metros cúbicos. Confira sempre o rendimento impresso no saco, porque as marcas diferem.",
+    "question": "Quanto concreto um saco produz?"
+   },
+   {
+    "answer": "Permita 5% para fôrmas bem feitas em terreno plano, 10% para uma laje ou caminho típico e 15% ou mais para terreno acidentado, fundações profundas ou mistura manual, em que derramamento e escavação irregular são comuns. É mais barato comprar alguns sacos extras do que parar no meio da concretagem.",
+    "question": "Quanto desperdício devo permitir?"
+   },
+   {
+    "answer": "Para trabalhos acima de cerca de 1 metro cúbico, um caminhão de concreto usinado geralmente é mais barato por metro cúbico e muito menos trabalho, pois você evita misturar dezenas de sacos à mão. Os sacos são melhores para trabalhos pequenos, locais remotos e concretagens espalhadas por vários dias.",
+    "question": "Quando o concreto usinado é mais barato que os sacos?"
+   },
+   {
+    "answer": "Muitas lojas aceitam a devolução de sacos fechados e sem danos, mas confira a política antes de comprar. Mantenha os sacos de reserva secos e fora do chão, porque mesmo um pouco de umidade pode endurecer a mistura dentro do saco e estragá-la.",
+    "question": "Posso devolver sacos não usados?"
+   }
+  ],
+  "formula": [
+   "Primeiro, a calculadora aumenta o volume líquido pela porcentagem de desperdício. Com 10% de desperdício, um trabalho que precisa de 2 metros cúbicos se torna 2 vezes 110 dividido por 100, ou 2,2 metros cúbicos. Essa margem cobre o concreto perdido por derramamento, escavação excessiva e terreno que não é perfeitamente plano.",
+   "Depois ela divide o volume ajustado pelo volume que um saco produz e arredonda para cima até o próximo saco inteiro. Arredondar para cima importa porque uma falta de até meio saco pode deixar uma junta fria na sua laje, enquanto um saco extra é um seguro barato e pode ser devolvido ou guardado para um pequeno reparo."
+  ],
+  "howToUse": [
+   "Passo 1: Calcule o volume líquido de concreto para o seu trabalho em metros cúbicos, por exemplo comprimento vezes largura vezes espessura.",
+   "Passo 2: Confira no rótulo do saco o volume que um saco produz, geralmente cerca de 0,025 metros cúbicos para um saco de 25 kg.",
+   "Passo 3: Adicione uma margem de desperdício, geralmente 10% para lajes e 5% para fôrmas bem feitas, para cobrir derramamento e subleito irregular.",
+   "Passo 4: Leia o volume ajustado e o número de sacos, e compre essa quantidade de sacos mais um de reserva por segurança.",
+   "Passo 5: Para trabalhos grandes acima de cerca de 1 metro cúbico, compare o preço dos sacos com uma entrega de concreto usinado, que costuma ser mais barata."
+  ],
+  "intro": [
+   "A mistura de concreto ensacada é a maneira mais fácil de concretar pequenos trabalhos, como postes de cerca, caminhos de jardim e pequenas lajes, mas adivinhar o número de sacos geralmente termina em uma viagem desperdiçada à loja ou em uma concretagem pela metade. Um único saco de mistura padrão produz apenas cerca de 0,02 a 0,03 metros cúbicos de concreto, então mesmo uma laje modesta precisa de dezenas de sacos.",
+   "Esta calculadora diz exatamente quantos sacos comprar. Digite o volume de que você precisa, o volume que um saco produz e uma margem de desperdício para derramamento e terreno irregular, e ela calcula o volume ajustado e o número de sacos, arredondado para cima até o próximo saco inteiro."
+  ],
+  "tips": [
+   "Meça sua fôrma com cuidado e confira o volume duas vezes antes de encomendar, porque um pequeno erro na espessura aumenta rápido em uma área grande. Misture em pequenos lotes para que o concreto permaneça trabalhável e nunca adicione água extra para fazê-lo fluir, pois isso enfraquece o concreto acabado. Confira a previsão do tempo no dia da concretagem e certifique-se de que todos os sacos estejam prontos antes de começar a misturar."
+  ]
+ },
+ "description": "Descubra quantos sacos de mistura de concreto você precisa para um projeto, incluindo uma margem de desperdício, a partir do volume e da cobertura de um saco.",
+ "formulaText": "Volume ajustado = volume x (100 + desperdício%) / 100. Sacos = teto(volume ajustado / cobertura por saco).",
+ "howItWorks": "A calculadora adiciona sua margem de desperdício ao volume líquido, depois divide por quanto concreto um saco produz e arredonda para cima, porque você não pode comprar parte de um saco.",
+ "inputs": [
+  {
+   "id": "volume",
+   "label": "Volume de concreto necessário"
+  },
+  {
+   "id": "coveragePerBag",
+   "label": "Volume por saco"
+  },
+  {
+   "id": "waste",
+   "label": "Margem de desperdício"
+  }
+ ],
+ "keywords": [
+  "calculadora de sacos de concreto",
+  "quantos sacos de concreto",
+  "sacos de mistura de concreto",
+  "sacos de cimento"
+ ],
+ "outputs": [
+  {
+   "id": "adjustedVolume",
+   "label": "Volume incluindo desperdício"
+  },
+  {
+   "id": "bags",
+   "label": "Sacos necessários"
+  }
+ ],
+ "title": "Calculadora de Sacos de Concreto"
+}

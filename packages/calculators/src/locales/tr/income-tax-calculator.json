@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Yıllık geliriniz $80,000'dır. İlk $50,000 %10 ile vergilendirilir; bu $5,000'dır ve kalan $30,000 %20 ile vergilendirilir; bu $6,000'dır. Toplam verginiz $11,000, efektif vergi oranınız 13.75% ve vergi sonrası geliriniz $69,000'dır. Üst oranınız %20 olmasına rağmen gelirinizin 86%'sından fazlasını elinizde tutarsınız.",
+    "title": "Örnek 1 — $80,000 gelir"
+   },
+   {
+    "text": "Yıllık geliriniz $35,000'dır ve tamamı ilk dilime girer. Vergi, $35,000'ın %10'u, yani $3,500'dır. Efektif vergi oranınız 10.00% ve vergi sonrası geliriniz $31,500'dır. Gelirinizin hiçbiri yüksek dilime ulaşmadığı için efektif oranınız en düşük dilim oranına eşittir.",
+    "title": "Örnek 2 — $35,000 gelir"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Marjinal oran, bir sonraki dolar gelirinizden alınan orandır; $50,000'dan fazla kazandığınızda bu 20%'dir. Efektif oran, toplam verginizin toplam gelirinize bölünmesidir; ilk $50,000 yalnızca %10 ile vergilendirildiği için her zaman daha düşüktür.",
+    "question": "Marjinal oran ile efektif oran arasındaki fark nedir?"
+   },
+   {
+    "answer": "Hayır, dilim sisteminde bırakmaz. Yalnızca $50,000'ı aşan gelir %20 ile vergilendirilir; bu yüzden altındaki gelir etkilenmez. Bir maaş artışı, bir kısmı daha yüksek oranda vergilendirilse bile vergi sonrası gelirinizi her zaman artırır.",
+    "question": "Daha fazla kazanmak vergi sonrası daha az para bırakır mı?"
+   },
+   {
+    "answer": "Hayır. Bu hesaplayıcı, dilimli verginin nasıl çalıştığını göstermek için basitleştirilmiş iki dilimli bir örnek kullanır. Gerçek vergi sistemlerinin farklı dilimleri, oranları, indirimleri ve kredileri vardır; bu yüzden ülkenizin gerçek vergi kurallarını her zaman kontrol edin veya bir vergi uzmanına danışın.",
+    "question": "Bunlar ülkemdeki gerçek vergi oranları mı?"
+   },
+   {
+    "answer": "Vergi sonrası gelir, yaşamak, biriktirmek ve yatırım yapmak için gerçekten sahip olduğunuz paradır. Bütçeler, kredi ödeme gücü kontrolleri ve tasarruf planları, sözleşmenizdeki brüt maaş tutarına değil, vergi sonrası gelire dayanmalıdır.",
+    "question": "Vergi sonrası gelir ne için kullanılır?"
+   }
+  ],
+  "formula": [
+   "Vergi iki parçada hesaplanır. Gelirin ilk $50,000'ı %10 ile vergilendirilir; bu $5,000'dır. $50,000'ı aşan gelir %20 ile vergilendirilir. Yani $80,000 gelirde fazladan $30,000 %20 ile vergilendirilir; bu $6,000'dır ve toplam vergi $11,000 olur.",
+   "Efektif vergi oranınız, toplam verginin toplam gelirinize bölünüp 100 ile çarpılmasıdır. $80,000 gelirde efektif oran $11,000 / $80,000 x 100, yani 13.75%'tir. %20'lik üst orandan daha düşüktür; çünkü ilk $50,000 yalnızca %10 ile vergilendirildi."
+  ],
+  "howToUse": [
+   "Adım 1: Vergi öncesi toplam yıllık gelirinizi girin, örneğin $80,000.",
+   "Adım 2: Vergi tutarını, efektif vergi oranınızı ve vergi sonrası gelirinizi anında okuyun.",
+   "Adım 3: Bir kısmı yüksek dilime girdiğinde verginin nasıl değiştiğini görmek için daha yüksek bir gelir deneyin.",
+   "Adım 4: Efektif oranı %20'lik üst oranla karşılaştırarak düşük dilimin size ne kadar kazandırdığını görün.",
+   "Adım 5: Yıllık bütçenizi planlarken vergi sonrası tutarı kullanın; çünkü gerçekten harcayabileceğiniz para odur."
+  ],
+  "intro": [
+   "Gelir vergisi dilimlerle alınır; yani gelirinizin farklı bölümleri farklı oranlarda vergilendirilir. Bu, $80,000 gelirin vergisini tek bir sabit yüzdeyle hesaplamaktan daha zor hale getirir ve borcunuzu olduğundan fazla tahmin etmek kolaydır.",
+   "Bu hesaplayıcı, basit iki dilimli bir sistem kullanarak verginizi tahmin eder: gelirin ilk $50,000'ı için %10 ve bunun üzerindeki tutar için %20. Borçlu olduğunuz vergiyi, efektif vergi oranınızı ve vergiden sonra elinizde kalan geliri gösterir."
+  ],
+  "tips": [
+   "Zam aldığınızda brüt artışı değil, vergi sonrası artışı hesaplayın; çünkü zammın bir kısmı yüksek dilime girebilir. Gelirinizin ve önceden kesilen verginin basit bir kaydını tutun; böylece son fatura sizi asla şaşırtmaz. Geliriniz bir dilim sınırına yakınsa, gelirdeki küçük bir değişiklik verginizi yalnızca küçük bir miktarda değiştirir; asla büyük bir sıçrama olmaz."
+  ]
+ },
+ "description": "Basit iki dilimli bir sistemle gelir verginizi, efektif vergi oranınızı ve vergi sonrası gelirinizi tahmin edin.",
+ "formulaText": "Vergi = $50,000'a kadar olan gelirin %10'u artı $50,000'ı aşan gelirin %20'si. İlk $50,000 %10 ile vergilendirilir ve yalnızca üzerindeki tutar %20 ile vergilendirilir.",
+ "howItWorks": "Bu hesaplayıcı basitleştirilmiş iki dilimli bir vergi sistemi kullanır: gelirin ilk $50,000'ı %10 ile, $50,000'ı aşan gelir %20 ile vergilendirilir. Efektif oranınız, toplam verginin toplam gelirinize bölünmesidir.",
+ "inputs": [
+  {
+   "id": "income",
+   "label": "Yıllık gelir"
+  }
+ ],
+ "keywords": [
+  "gelir vergisi",
+  "vergi hesaplayıcı",
+  "vergi dilimleri",
+  "efektif vergi oranı",
+  "vergi sonrası gelir"
+ ],
+ "outputs": [
+  {
+   "id": "tax",
+   "label": "Gelir vergisi"
+  },
+  {
+   "id": "effectiveRate",
+   "label": "Efektif vergi oranı"
+  },
+  {
+   "id": "afterTax",
+   "label": "Vergi sonrası gelir"
+  }
+ ],
+ "title": "Gelir Vergisi Hesaplayıcı"
+}

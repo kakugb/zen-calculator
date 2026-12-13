@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você faz supino com 100 kg por 5 repetições. Sua repetição máxima estimada é 100 vezes 1 mais 5 sobre 30, ou seja, 116.7 kg. Seu peso de treino de 80% é 116.7 vezes 0.8, ou seja, 93.4 kg, e seu peso de 90% é 116.7 vezes 0.9, ou seja, 105.0 kg. Um programa de força pode usar 93.4 kg para séries de 5.",
+    "title": "Exemplo 1 — 100 kg por 5 repetições"
+   },
+   {
+    "text": "Você faz agachamento com 80 kg por 8 repetições. Sua repetição máxima estimada é 80 vezes 1 mais 8 sobre 30, ou seja, 101.3 kg. Seu peso de treino de 80% é 101.3 vezes 0.8, ou seja, 81.0 kg, e seu peso de 90% é 101.3 vezes 0.9, ou seja, 91.2 kg. Use 81.0 kg para suas séries de trabalho e guarde 91.2 kg para os dias pesados.",
+    "title": "Exemplo 2 — 80 kg por 8 repetições"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Ela define seus pesos de treino. A maioria dos programas prescreve cargas como uma porcentagem do seu 1RM, por exemplo 80% para séries de força de 5 ou 90% para séries pesadas de duas repetições. Conhecer seu 1RM evita adivinhações e torna seu treino progressivo, pois você pode adicionar peso quando seu máximo estimado aumentar.",
+    "question": "Para que serve uma repetição máxima?"
+   },
+   {
+    "answer": "É bastante precisa para séries de 1 a 10 repetições, geralmente dentro de poucos por cento de um máximo verdadeiro testado. A precisão cai acima de 10 a 12 repetições, porque a resistência começa a importar tanto quanto a força. Para a melhor estimativa, teste com um peso que você consiga levantar por 3 a 6 repetições com boa forma, levado perto da falha.",
+    "question": "Quão precisa é a fórmula de Epley?"
+   },
+   {
+    "answer": "Somente se você for experiente e tiver um observador. Uma tentativa de máximo verdadeiro traz risco de lesão, especialmente no supino e no agachamento, e é muito cansativa. Para a maioria dos praticantes, a estimativa de uma série de 5 repetições é precisa o suficiente e muito mais segura. Praticantes competitivos testam seu máximo verdadeiro ocasionalmente em condições controladas.",
+    "question": "Devo testar minha repetição máxima real?"
+   },
+   {
+    "answer": "A cada 6 a 8 semanas, ou quando você conseguir claramente mais repetições do que o planejado com seu peso de trabalho habitual. À medida que você fica mais forte, seus percentuais antigos ficam leves demais e o treino estagna. Atualize a estimativa após cada bloco de treino e ajuste os pesos do programa aos novos números.",
+    "question": "Com que frequência devo atualizar meu 1RM?"
+   }
+  ],
+  "formula": [
+   "A fórmula de Epley estima sua repetição máxima como o peso levantado multiplicado por um mais o número de repetições dividido por 30. Levantar 100 kg por 5 repetições dá 100 vezes 1 mais 5 sobre 30, ou seja, 100 vezes 1.1667, ou 116.7 kg. Cada repetição extra soma cerca de 3.3 por cento à estimativa.",
+   "Os pesos de treino seguem diretamente da estimativa: 80 por cento de 116.7 kg é 93.4 kg, e 90 por cento é 105.0 kg. A fórmula é mais precisa para séries de 1 a 10 repetições; além de cerca de 12 repetições, a estimativa fica menos confiável, então use um peso mais pesado e menos repetições para obter o melhor resultado."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o peso que você levantou, em quilogramas, em uma série levada perto da falha.",
+   "Passo 2: Digite quantas repetições você completou com esse peso.",
+   "Passo 3: Leia sua repetição máxima estimada.",
+   "Passo 4: Use o peso de 80% para séries de força e o peso de 90% para séries pesadas de uma ou duas repetições.",
+   "Passo 5: Teste novamente a cada 6 a 8 semanas, ou sempre que suas repetições com um determinado peso aumentarem claramente, para manter seu programa atualizado."
+  ],
+  "intro": [
+   "Sua repetição máxima, ou 1RM, é o peso máximo que você consegue levantar em uma única repetição de um exercício como agachamento, supino ou levantamento terra. É a medida padrão de força, e a maioria dos programas de treino define seus pesos de trabalho como uma porcentagem dela: o trabalho pesado de força fica em torno de 80 a 90 por cento, e o trabalho mais leve de hipertrofia em torno de 65 a 75 por cento.",
+   "Testar uma repetição máxima verdadeira é cansativo e arriscado, então a maioria dos praticantes a estima. Se você consegue levantar 100 kg por 5 repetições, seu máximo é maior que 100 kg, e uma fórmula pode estimar quanto maior. Esta calculadora faz essa estimativa e mostra os pesos de treino de que você precisa para o seu programa."
+  ],
+  "tips": [
+   "Aqueça-se sempre bem antes de uma série pesada e use um observador ou barras de segurança para tentativas de supino e agachamento. Mantenha a forma rigorosa: uma repetição extra descuidada infla a estimativa e define seus pesos de treino muito altos. Progrida gradualmente, adicionando pequenas quantidades de peso ao longo de semanas em vez de saltar para seu máximo estimado em uma única sessão."
+  ]
+ },
+ "description": "Estime sua repetição máxima a partir de um levantamento submáximo e veja os pesos de treino para 80% e 90% do seu máximo.",
+ "formulaText": "Repetição máxima = peso levantado x (1 + repetições / 30). Esta é a fórmula de Epley, uma estimativa padrão usada no treinamento de força.",
+ "howItWorks": "Sua repetição máxima, ou 1RM, é o peso mais pesado que você consegue levantar uma vez com boa forma. Testá-la diretamente é arriscado, então os praticantes geralmente a estimam a partir de um peso mais leve levantado por várias repetições. Esta calculadora usa a fórmula de Epley, a estimativa mais usada, e mostra os pesos para 80% e 90% do seu máximo.",
+ "inputs": [
+  {
+   "id": "weight",
+   "label": "Peso levantado"
+  },
+  {
+   "id": "reps",
+   "label": "Repetições completadas"
+  }
+ ],
+ "keywords": [
+  "uma repetição máxima",
+  "1rm",
+  "levantamento máximo",
+  "treinamento de força"
+ ],
+ "outputs": [
+  {
+   "id": "oneRepMax",
+   "label": "Repetição máxima estimada"
+  },
+  {
+   "id": "training80",
+   "label": "80% de 1RM (treino de força)"
+  },
+  {
+   "id": "training90",
+   "label": "90% de 1RM (treino pesado)"
+  }
+ ],
+ "title": "Calculadora de Uma Repetição Máxima"
+}

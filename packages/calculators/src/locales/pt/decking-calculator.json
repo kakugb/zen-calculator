@@ -1,0 +1,92 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu deck tem 5 m de comprimento e 4 m de largura, uma área de 20 metros quadrados. Suas tábuas têm 2,4 m de comprimento e 0,14 m de largura, então cada tábua cobre 0,336 metros quadrados. Com 10% de desperdício, você precisa de material para 22 metros quadrados, e 22 dividido por 0,336 é 65,48, que arredonda para cima para 66 tábuas.",
+    "title": "Exemplo 1 — Um deck de 5 m por 4 m"
+   },
+   {
+    "text": "Seu deck tem 6 m por 3 m, uma área de 18 metros quadrados, e suas tábuas têm 3 m de comprimento e 0,15 m de largura, cobrindo 0,45 metros quadrados cada. Com 5% de desperdício, você precisa de material para 18,9 metros quadrados, e 18,9 dividido por 0,45 é exatamente 42, então você precisa de 42 tábuas. Tábuas mais longas significam menos juntas e menos desperdício.",
+    "title": "Exemplo 2 — Um deck de 6 m por 3 m com tábuas longas"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Permita 10% para um deck retangular simples, 15% para um deck com ângulos, curvas ou padrão diagonal, e até 20% se você estiver usando tábuas curtas ou um layout complexo. Bordas em espinha de peixe e moldura desperdiçam mais madeira.",
+    "question": "Quanto desperdício devo permitir para o deck?"
+   },
+   {
+    "answer": "Esta calculadora usa a largura total da tábua, que é a maneira padrão de estimar. O pequeno vão entre as tábuas, geralmente de 3 a 6 mm para drenagem e expansão, é coberto pela margem de desperdício, então não há necessidade de subtraí-lo.",
+    "question": "Devo incluir o vão entre as tábuas?"
+   },
+   {
+    "answer": "Escolha as tábuas mais longas que combinem com o comprimento do seu deck, porque menos juntas ficam melhores e desperdiçam menos madeira. Se o seu deck tem 5 m de comprimento, duas tábuas de 2,4 m com uma junta são comuns, mas tábuas de 3 m desencontradas pelo deck dão um acabamento mais limpo.",
+    "question": "Qual comprimento de tábua devo escolher?"
+   },
+   {
+    "answer": "Sim. Escadas, bordas em moldura e tábuas de acabamento ao redor da borda do deck não estão incluídas neste cálculo. Meça-as separadamente e adicione-as ao seu pedido, junto com vigas, postes e fixações.",
+    "question": "Preciso de tábuas extras para escadas ou uma borda?"
+   }
+  ],
+  "formula": [
+   "A área do deck é o comprimento multiplicado pela largura. Essa área é aumentada pela porcentagem de desperdício, porque cortar as tábuas para caber nas bordas e trabalhar ao redor dos postes sempre desperdiça alguma madeira. Um deck de 20 metros quadrados com 10% de desperdício precisa de material para 22 metros quadrados.",
+   "A área ajustada é então dividida pela área de uma tábua, que é o comprimento da tábua multiplicado pela largura da tábua, e o resultado é arredondado para cima até a próxima tábua inteira. Arredondar para cima é essencial: um deck com uma tábua a menos não pode ser terminado, enquanto uma tábua de reserva é útil para reparos posteriores."
+  ],
+  "howToUse": [
+   "Passo 1: Meça o comprimento e a largura do deck em metros, usando as dimensões externas do deck acabado.",
+   "Passo 2: Digite o comprimento e a largura das tábuas que você planeja comprar, por exemplo 2,4 m de comprimento e 0,14 m de largura.",
+   "Passo 3: Adicione uma margem de desperdício, geralmente 10% para um deck retangular simples e 15% para layouts angulados ou com padrão.",
+   "Passo 4: Leia o número de tábuas e a área do deck, e encomende essa quantidade de tábuas.",
+   "Passo 5: Lembre-se de orçar separadamente vigas, postes, parafusos e um vão de alguns milímetros entre as tábuas para drenagem."
+  ],
+  "intro": [
+   "Um deck novo transforma um jardim, mas encomendar as tábuas é onde a maioria dos projetos dá errado. Compre poucas demais e o trabalho para enquanto você espera por mais estoque; compre muitas demais e madeira cara fica sem uso. A parte complicada é que as tábuas vêm em comprimentos e larguras fixos, e cada corte deixa uma sobra que geralmente não pode ser reutilizada.",
+   "Esta calculadora descobre exatamente quantas tábuas você precisa. Digite o tamanho do deck, o tamanho da tábua e uma margem de desperdício para os cortes, e ela fornece a quantidade de tábuas arredondada para cima até a próxima tábua inteira, além da área total do deck."
+  ],
+  "tips": [
+   "Encomende todas as suas tábuas do mesmo lote para que a cor e o veio combinem, e deixe a madeira se aclimatar no local por alguns dias antes de fixá-la. Coloque as tábuas com o veio correndo no mesmo sentido e desencontre as juntas para que nenhuma junta se alinhe na mesma viga."
+  ]
+ },
+ "description": "Calcule quantas tábuas de deck você precisa para um deck, incluindo uma margem de desperdício para cortes e sobras, a partir do tamanho do deck e do tamanho da tábua.",
+ "formulaText": "Tábuas = teto(área do deck x (100 + desperdício%) / 100 / (comprimento da tábua x largura da tábua)). Área do deck = comprimento x largura.",
+ "howItWorks": "A calculadora calcula a área do deck, adiciona uma margem de desperdício para os cortes, depois divide pela área coberta por uma tábua e arredonda para cima até uma tábua inteira.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento do deck"
+  },
+  {
+   "id": "width",
+   "label": "Largura do deck"
+  },
+  {
+   "id": "boardLength",
+   "label": "Comprimento da tábua"
+  },
+  {
+   "id": "boardWidth",
+   "label": "Largura da tábua"
+  },
+  {
+   "id": "waste",
+   "label": "Margem de desperdício"
+  }
+ ],
+ "keywords": [
+  "calculadora de deck",
+  "calculadora de tábuas de deck",
+  "quantas tábuas de deck",
+  "calculadora de material de deck"
+ ],
+ "outputs": [
+  {
+   "id": "boards",
+   "label": "Tábuas de deck necessárias"
+  },
+  {
+   "id": "deckArea",
+   "label": "Área do deck"
+  }
+ ],
+ "title": "Calculadora de Deck"
+}

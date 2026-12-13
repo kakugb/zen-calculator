@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você precisa de 8 horas de sono por noite, mas dorme apenas 6.5 horas por cinco noites seguidas. Sua dívida por noite é 8 menos 6.5, ou seja, 1.5 hora. Ao longo de cinco noites, isso soma uma dívida total de 7.5 horas. Com uma hora extra de sono por noite, você precisaria de cerca de 7.5 noites para se recuperar totalmente.",
+    "title": "Exemplo 1 — Cinco noites curtas com 6.5 horas"
+   },
+   {
+    "text": "Você precisa de 7.5 horas por noite e dorme 7 horas por três noites. Sua dívida por noite é 7.5 menos 7, ou seja, 0.5 hora. Ao longo de três noites, a dívida total é de 1.5 hora, então cerca de 1.5 noite com uma hora extra de sono a pagaria. Pequenas faltas por noite se acumulam rápido, mas também são rápidas de pagar.",
+    "title": "Exemplo 2 — Três noites com apenas meia hora a menos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Sim, na maioria das vezes. Sono extra ao longo de várias noites pode restaurar o estado de alerta e o humor após um curto período de perda de sono. A recuperação funciona melhor gradualmente, adicionando cerca de uma hora por noite, em vez de dormir 14 horas de uma só vez. A perda de sono de muito longo prazo pode levar mais tempo para se recuperar, e alguns efeitos da privação crônica de sono são mais difíceis de reverter.",
+    "question": "É possível realmente pagar a dívida de sono?"
+   },
+   {
+    "answer": "A maioria dos adultos precisa de 7 a 9 horas por noite, embora a quantidade exata varie conforme a pessoa, a idade e o nível de atividade. Os adolescentes precisam de mais, cerca de 8 a 10 horas, e os adultos mais velhos geralmente precisam de um pouco menos. O melhor guia é como você se sente: se acorda sem se sentir descansado e precisa de cafeína para funcionar, provavelmente precisa de mais sono.",
+    "question": "De quanto sono os adultos precisam?"
+   },
+   {
+    "answer": "Ajuda, mas não paga totalmente uma semana de noites curtas. Um longo descanso pode reduzir a sonolência, mas também pode deslocar seu relógio biológico e tornar a manhã de segunda-feira mais difícil. Dormir uma ou duas horas a mais no fim de semana, além de deitar mais cedo durante a semana, é um plano melhor do que um único sono enorme de recuperação.",
+    "question": "Um sono longo no fim de semana resolve a dívida?"
+   },
+   {
+    "answer": "A dívida de sono contínua prejudica a concentração, a memória, o humor e o tempo de reação, e aumenta o risco de acidentes. Ao longo de meses e anos, dormir regularmente pouco demais está ligado a ganho de peso, pressão alta, diabetes e doenças cardíacas. Se você está constantemente cansado apesar de passar tempo suficiente na cama, fale com um médico.",
+    "question": "O que acontece se a dívida de sono continuar crescendo?"
+   }
+  ],
+  "formula": [
+   "A dívida de sono por noite é o sono de que você precisa menos o sono que você tem, e nunca fica abaixo de zero: dormir mais do que precisa não cria dívida negativa aqui. Se você precisa de 8 horas e dorme 6.5, sua dívida por noite é de 1.5 hora. A dívida total é a dívida por noite multiplicada pelo número de noites curtas.",
+   "A estimativa de recuperação pressupõe que você some uma hora extra de sono por noite, então o número de noites de recuperação é igual à dívida total em horas. Uma dívida total de 7.5 horas, portanto, leva cerca de 7.5 noites de uma hora extra cada para ser paga. Na prática, a recuperação também depende da qualidade do sono, então um horário regular de dormir importa tanto quanto a hora extra."
+  ],
+  "howToUse": [
+   "Passo 1: Digite as horas de sono de que você precisa por noite para se sentir descansado, geralmente de 7 a 9 horas para a maioria dos adultos.",
+   "Passo 2: Digite as horas que você realmente dorme em uma noite curta típica, por exemplo 6.5 horas.",
+   "Passo 3: Digite quantas noites curtas você teve seguidas, como 5 para uma semana de trabalho.",
+   "Passo 4: Leia sua dívida por noite, sua dívida total e de quantas noites de recuperação você precisa.",
+   "Passo 5: Planeje sono extra de cerca de uma hora por noite até que a dívida seja quitada, em vez de tentar recuperar tudo em um único sono longo."
+  ],
+  "intro": [
+   "A dívida de sono é a diferença entre o sono de que seu corpo precisa e o sono que você realmente tem. A maioria dos adultos precisa de 7 a 9 horas por noite, mas trabalho, estudo e noites tardias muitas vezes nos deixam em falta. Cada noite curta soma a um total acumulado, e esse total explica por que você se sente confuso, irritado e lento no fim de uma semana difícil.",
+   "Esta calculadora soma sua dívida de sono a partir das horas perdidas por noite e do número de noites curtas, e depois mostra quantas noites com uma hora extra de sono seriam necessárias para pagá-la. É uma forma simples de ver o custo real de uma semana ocupada e planejar uma recuperação realista."
+  ],
+  "tips": [
+   "Mantenha um horário regular de dormir e acordar, mesmo nos fins de semana, porque um ritmo constante torna o sono mais profundo e a recuperação mais rápida. Evite telas e luz forte na última hora antes de dormir, mantenha o quarto fresco e escuro e evite cafeína depois do início da tarde. Se sua dívida for grande, some a hora extra gradualmente ao longo de uma semana."
+  ]
+ },
+ "description": "Calcule quanta dívida de sono você acumulou com noites curtas e quantas noites de sono extra são necessárias para pagá-la.",
+ "formulaText": "Dívida de sono por noite = horas de sono necessárias - horas de sono realmente dormidas (nunca abaixo de zero). Dívida total = dívida por noite x número de noites curtas.",
+ "howItWorks": "A dívida de sono é o total acumulado do sono que você perde. Se você precisa de 8 horas, mas dorme 6.5, acumula 1.5 hora de dívida por noite, e após cinco noites deve a si mesmo 7.5 horas. Esta calculadora soma tudo e mostra quantas noites com uma hora extra são necessárias para pagá-la.",
+ "inputs": [
+  {
+   "id": "neededHours",
+   "label": "Sono de que você precisa por noite"
+  },
+  {
+   "id": "actualHours",
+   "label": "Sono que você realmente tem por noite"
+  },
+  {
+   "id": "nights",
+   "label": "Número de noites curtas"
+  }
+ ],
+ "keywords": [
+  "dívida de sono",
+  "privação de sono",
+  "recuperar o sono",
+  "recuperação do sono"
+ ],
+ "outputs": [
+  {
+   "id": "nightlyDebt",
+   "label": "Dívida de sono por noite"
+  },
+  {
+   "id": "totalDebt",
+   "label": "Dívida total de sono"
+  },
+  {
+   "id": "recoveryNights",
+   "label": "Noites para recuperar (1 hora extra/noite)"
+  }
+ ],
+ "title": "Calculadora de Dívida de Sono"
+}

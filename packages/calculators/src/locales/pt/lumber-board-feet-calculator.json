@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você precisa de dez tábuas com 2 polegadas de espessura, 6 polegadas de largura e 8 pés de comprimento. Uma tábua é 2 vezes 6 vezes 8 dividido por 12, que é 8 pés-tábua, então dez tábuas são 80 pés-tábua. Dividir 80 por 12 dá 6,67 pés cúbicos de madeira no total.",
+    "title": "Exemplo 1 — Dez tábuas 2x6, com 8 pés de comprimento"
+   },
+   {
+    "text": "Você precisa de vinte tábuas com 1 polegada de espessura, 4 polegadas de largura e 10 pés de comprimento. Uma tábua é 1 vezes 4 vezes 10 dividido por 12, que é 3,33 pés-tábua, então vinte tábuas são 66,67 pés-tábua. Dividir 66,67 por 12 dá 5,56 pés cúbicos de madeira no total.",
+    "title": "Exemplo 2 — Vinte tábuas 1x4, com 10 pés de comprimento"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um pé-tábua é uma unidade de volume igual a 144 polegadas cúbicas, o volume de uma tábua de 1 polegada de espessura, 12 polegadas de largura e 1 pé de comprimento. É a unidade padrão para precificar madeira dura e macia na América do Norte.",
+    "question": "O que é um pé-tábua?"
+   },
+   {
+    "answer": "Use as dimensões nominais, o tamanho pelo qual a tábua é vendida, como 2x6, porque a madeira é precificada pelo tamanho nominal. Uma 2x6 nominal tem na verdade cerca de 1,5 por 5,5 polegadas após o aplainamento, mas o comércio ainda a conta como 2 por 6 para pés-tábua.",
+    "question": "Uso dimensões nominais ou reais?"
+   },
+   {
+    "answer": "Há 12 pés-tábua em um pé cúbico, pois um pé-tábua é 144 polegadas cúbicas e um pé cúbico é 1.728 polegadas cúbicas. Divida os pés-tábua por 12 para obter pés cúbicos.",
+    "question": "Quantos pés-tábua há em um pé cúbico?"
+   },
+   {
+    "answer": "O preço por pé-tábua depende da espécie, do grau, do comprimento e de a madeira ser seca em estufa ou serrada bruta. Madeiras duras como carvalho e nogueira custam muito mais por pé-tábua do que madeiras macias como pinho, e tábuas longas e limpas têm um prêmio sobre as curtas ou cheias de nós.",
+    "question": "Por que o custo da madeira varia tanto por pé-tábua?"
+   }
+  ],
+  "formula": [
+   "Um pé-tábua é 144 polegadas cúbicas de madeira. A fórmula multiplica a espessura em polegadas pela largura em polegadas e pelo comprimento em pés, e depois divide por 12. A divisão por 12 converte o comprimento de pés para a unidade de 12 polegadas que define um pé-tábua, então o resultado é o volume em pés-tábua para uma tábua.",
+   "Multiplicar pelo número de tábuas dá o total de pés-tábua do pedido. Dividir esse total por 12 dá pés cúbicos, porque 12 pés-tábua formam um pé cúbico. Os pés cúbicos são úteis quando você precisa comparar a madeira com outros materiais ou calcular o espaço de transporte e armazenamento."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a espessura das tábuas em polegadas, por exemplo 2 polegadas para uma tábua padrão de duas polegadas.",
+   "Passo 2: Digite a largura em polegadas, como 6 polegadas para uma tábua de duas por seis.",
+   "Passo 3: Digite o comprimento em pés, por exemplo 8 pés.",
+   "Passo 4: Digite de quantas tábuas você precisa e leia o total de pés-tábua e pés cúbicos.",
+   "Passo 5: Multiplique os pés-tábua pelo preço por pé-tábua para obter o custo total e compare esse valor entre fornecedores."
+  ],
+  "intro": [
+   "A madeira é comprada e vendida por pé-tábua, não por peça. Um pé-tábua é uma unidade de volume: um pedaço de madeira de 1 polegada de espessura, 12 polegadas de largura e 1 pé de comprimento. Como a madeira vem em muitos tamanhos, a única maneira justa de comparar preços é converter cada tábua em pés-tábua, que é exatamente o que serrarias e madeireiras fazem ao precificar um pedido.",
+   "Esta calculadora converte suas tábuas em pés-tábua e pés cúbicos. Digite a espessura e a largura em polegadas, o comprimento em pés e o número de tábuas, e ela calcula o volume total, para que você possa conferir um orçamento, comparar fornecedores ou descobrir quanta madeira um projeto precisa."
+  ],
+  "tips": [
+   "Peça sempre orçamentos em preço por pé-tábua para poder comparar fornecedores de forma justa, e verifique se o orçamento usa dimensões nominais ou reais. Encomende um pouco a mais, cerca de 10%, para cobrir desperdício de corte e tábuas com defeitos, e armazene a madeira plana e seca para que não empenhe antes do uso."
+  ]
+ },
+ "description": "Calcule os pés-tábua e os pés cúbicos de madeira a partir da espessura, largura, comprimento e número de tábuas, para precificação e encomenda de madeira.",
+ "formulaText": "Pés-tábua = espessura (pol) x largura (pol) x comprimento (pés) / 12 x número de tábuas. Pés cúbicos = pés-tábua / 12.",
+ "howItWorks": "A calculadora multiplica a espessura pela largura e pelo comprimento, divide por 12 para converter em pés-tábua, multiplica pela quantidade de tábuas e divide por 12 novamente para obter pés cúbicos.",
+ "inputs": [
+  {
+   "id": "thickness",
+   "label": "Espessura"
+  },
+  {
+   "id": "width",
+   "label": "Largura"
+  },
+  {
+   "id": "length",
+   "label": "Comprimento"
+  },
+  {
+   "id": "count",
+   "label": "Número de tábuas"
+  }
+ ],
+ "keywords": [
+  "calculadora de pés-tábua",
+  "calculadora de madeira",
+  "cálculo de pé-tábua",
+  "calculadora de volume de madeira"
+ ],
+ "outputs": [
+  {
+   "id": "boardFeet",
+   "label": "Pés-tábua"
+  },
+  {
+   "id": "cubicFeet",
+   "label": "Pés cúbicos"
+  }
+ ],
+ "title": "Calculadora de Pés-Tábua de Madeira"
+}

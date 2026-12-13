@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "70 kg ağırlığındasınız ve 30 dakika koşuyorsunuz. Koşunun MET değeri 8'dir; bu yüzden yakılan kalori 8 çarpı 70 çarpı 0.5 saat, yani 280 kaloridir. Yakım hızınız o tempoda saatte 560 kaloridir; bu yüzden koşuyu tam bir saate iki katına çıkarmak yaklaşık 560 kalori yakar.",
+    "title": "Örnek 1 — 70 kg ile 30 dakika koşu"
+   },
+   {
+    "text": "80 kg ağırlığındasınız ve 60 dakika yürüyorsunuz. Yürüyüşün MET değeri 3.5'tir; bu yüzden yakılan kalori 3.5 çarpı 80 çarpı 1 saat, yani 280 kaloridir. Yakım hızınız saatte 280 kaloridir; bu, koşunun hızının yarısıdır ve yürüyüşün aynı enerjiyi yakmak için iki kat daha uzun sürmesinin nedenidir.",
+    "title": "Örnek 2 — 80 kg ile 60 dakika yürüyüş"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "MET veya metabolik eşdeğer, bir aktivitenin dinlenirken hareketsiz oturmaya kıyasla ne kadar enerji kullandığını ölçer. Dinlenmek 1 MET, yürüyüş yaklaşık 3.5 MET ve koşu yaklaşık 8 MET'tir. MET değeri ne kadar yüksekse, aynı vücut ağırlığında dakikada o kadar fazla kalori yakarsınız.",
+    "question": "MET değeri nedir?"
+   },
+   {
+    "answer": "Daha ağır bir vücudu hareket ettirmek daha fazla enerji gerektirir; bu yüzden aynı aktivite aynı hızda daha ağır bir kişi için daha fazla kalori yakar. Bu nedenle formül MET değerini vücut ağırlığıyla çarpar. Ayrıca kilo verdikçe aynı antrenman biraz daha az kalori yakar; bu yüzden aynı yakımı korumak için daha uzun egzersiz yapmanız gerekebilir.",
+    "question": "Daha ağır bir kişi neden daha fazla kalori yakar?"
+   },
+   {
+    "answer": "İyi bir tahmindir; genellikle gerçek değerin yaklaşık 10 ila 20 yüzdesi içindedir. Gerçek kalori yakımı aynı zamanda kondisyonunuza, hızınıza, araziye ve vücut kompozisyonunuza bağlıdır. Kalp hızını ölçen bir fitness saati daha kişisel bir tahmin verebilir; ancak MET yöntemi araştırmalarda kullanılan standarttır.",
+    "question": "Bu tahmin ne kadar doğru?"
+   },
+   {
+    "answer": "Evet, toplam, vücudunuzun o süre boyunca dinlenirken yakacağı kalorileri de içerir. Egzersizin kendisinden gelen ek yakım, gösterilen toplamdan biraz daha azdır. Kilo verme gibi çoğu planlama amacı için toplam rakam faydalı olandır; çünkü o dönemin tam enerji maliyetidir.",
+    "question": "Bu, zaten yakacağım kalorileri de içeriyor mu?"
+   }
+  ],
+  "formula": [
+   "Formül şudur: yakılan kalori, aktivitenin MET değeri çarpı kilogram cinsinden vücut ağırlığı çarpı saat cinsinden süredir. 1 MET dinlenmek anlamına gelir; bu yüzden 8 MET ile koşmak, hareketsiz oturmanın yaklaşık sekiz katı enerji kullanır. Sonuç bir tahmindir; çünkü gerçek yakım kondisyona, hıza ve araziye de bağlıdır.",
+   "Örneğin, 70 kg ile 30 dakika boyunca 8 MET ile koşmak, 8 çarpı 70 çarpı 0.5 saat verir; bu 280 kaloridir. 80 kg bir kişi için 3.5 MET ile aynı 30 dakikalık yürüyüş, 3.5 çarpı 80 çarpı 1 saat verir; bu da tam bir saat için 280 kaloridir. Süre ve yoğunluk ikisi de önemlidir."
+  ],
+  "howToUse": [
+   "Adım 1: Listeden aktivitenizi seçin; koşu, bisiklet, yüzme, yürüyüş veya ağırlık kaldırma gibi.",
+   "Adım 2: Vücut ağırlığınızı kilogram olarak girin.",
+   "Adım 3: Kaç dakika egzersiz yaptığınızı girin.",
+   "Adım 4: Toplam yakılan kaloriyi ve o tempoda saatte yakacağınız kaloriyi okuyun.",
+   "Adım 5: Hangi antrenmanın sahip olduğunuz süre için size en iyi yakımı sağladığını görmek için aktiviteleri karşılaştırın."
+  ],
+  "intro": [
+   "Egzersiz sırasında kaç kalori yaktığınızı bilmek, kilo vermeyi planlamanıza, yiyecek alımınızı dengelemenize ve gerçekçi antrenman hedefleri belirlemenize yardımcı olur. 30 dakikalık bir koşu, 30 dakikalık bir yürüyüşten çok daha fazla yakar ve daha ağır bir kişi, aynı aktiviteyi yapan daha hafif bir kişiden daha fazla yakar; çünkü daha fazla vücut ağırlığını hareket ettirmek daha fazla enerji gerektirir.",
+   "Bu hesaplayıcı, seçtiğiniz aktiviteden, vücut ağırlığınızdan ve ne kadar süre egzersiz yaptığınızdan yaktığınız kaloriyi tahmin eder. Spor bilimcilerin kullandığı egzersiz yoğunluğunun standart ölçüsü olan MET değerlerini kullanır; bu yüzden tahmin, araştırmacıların kullandığı aynı yönteme dayanır."
+  ],
+  "tips": [
+   "Kilo vermek için egzersizi mantıklı beslenmeyle birleştirin; çünkü 300 kalorilik yiyeceği atlamak, koşarak 300 kalori yakmaktan çok daha kolaydır. Yüksek yoğunluklu seansları yürüyüş ve kuvvet çalışmasıyla karıştırın ve sakatlanmayı önlemek için süreyi kademeli olarak artırın. Antrenmanlarınızı birkaç hafta takip edin; hangi aktivitelerin zamanınız için size en iyi getiriyi sağladığını hızla öğreneceksiniz."
+  ]
+ },
+ "description": "Aktiviteden, vücut ağırlığınızdan ve antrenman sürenizden egzersiz sırasında kaç kalori yaktığınızı tahmin edin.",
+ "formulaText": "Yakılan kalori = aktivitenin MET değeri x kg cinsinden vücut ağırlığı x saat cinsinden süre.",
+ "howItWorks": "Her aktivitenin, dinlenmeye kıyasla ne kadar enerji kullandığının ölçüsü olan bir MET değeri vardır. Yürüyüş yaklaşık 3.5 MET, koşu yaklaşık 8 MET'tir. MET değerini ağırlığınızla ve harcanan süreyle çarpın, yakılan kaloriyi elde edersiniz.",
+ "inputs": [
+  {
+   "id": "activity",
+   "label": "Aktivite",
+   "options": [
+    {
+     "label": "Yürüyüş",
+     "value": 3.5
+    },
+    {
+     "label": "Koşu",
+     "value": 8
+    },
+    {
+     "label": "Bisiklet",
+     "value": 7.5
+    },
+    {
+     "label": "Yüzme",
+     "value": 6
+    },
+    {
+     "label": "Ağırlık kaldırma",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Vücut ağırlığı"
+  },
+  {
+   "id": "minutes",
+   "label": "Süre"
+  }
+ ],
+ "keywords": [
+  "yakılan kalori",
+  "egzersiz kalorisi",
+  "MET kalorisi",
+  "antrenman kalorisi"
+ ],
+ "outputs": [
+  {
+   "id": "calories",
+   "label": "Yakılan kalori"
+  },
+  {
+   "id": "perHour",
+   "label": "Saatte yakılan kalori"
+  }
+ ],
+ "title": "Yakılan Kalori Hesaplayıcı"
+}

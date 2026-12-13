@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir kargo kutusu 4 cm uzunluğunda, 3 cm genişliğinde ve 5 cm yüksekliğindedir. Hacmi 4 x 3 x 5 = 60 santimetreküptür; bu, ne kadar tutabileceğidir. Yüzey alanı 2 x (4 x 3 + 4 x 5 + 3 x 5) = 2 x (12 + 20 + 15) = 2 x 47 = 94 santimetrekaredir; bu, onu yapmak için gereken toplam karton alanıdır. Hacim kapasiteyi söyler; yüzey alanı malzemeyi söyler.",
+    "title": "Örnek 1 — Bir kargo kutusu"
+   },
+   {
+    "text": "Bir akvaryum 6 birim uzunluğunda, 2 birim genişliğinde ve 8 birim yüksekliğindedir. Hacmi 6 x 2 x 8 = 96 kübik birimdir; bu yüzden 96 birim su tutar. Yüzey alanı 2 x (6 x 2 + 6 x 8 + 2 x 8) = 2 x (12 + 48 + 16) = 2 x 76 = 152 kare birimdir; bu, toplam cam alanıdır. Tank üstü açık olsaydı, üst yüzü, 6 x 2 = 12 kare birim çıkarırdınız; geriye 140 kare birim cam kalırdı.",
+    "title": "Örnek 2 — Bir akvaryum"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Dikdörtgen prizma, altı dikdörtgen yüzü olan üç boyutlu bir kutu şeklidir; tuğla, kitap veya kargo kutusu gibi. Karşı yüzleri özdeş dikdörtgenlerdir ve tüm köşeleri dik açıdır. Küp, tüm kenarları eşit olan özel bir dikdörtgen prizmadır.",
+    "question": "Dikdörtgen prizma nedir?"
+   },
+   {
+    "answer": "Yüzey alanı altı yüzü de sayar: üst ve alt, ön ve arka ve iki uç. Her çift aynı alana sahiptir; bu yüzden formül üç farklı yüz alanını, uzunluk çarpı genişlik, uzunluk çarpı yükseklik ve genişlik çarpı yükseklik toplar, ardından toplamı ikiyle çarpar.",
+    "question": "Yüzey alanı formülünün önünde neden 2 var?"
+   },
+   {
+    "answer": "Evet. Küp, uzunluğu, genişliği ve yüksekliği eşit olan bir dikdörtgen prizmadır. Üçü için de aynı değeri girin; hacim kenarın küpü olurken, yüzey alanı kenarın karesinin altı katı olur.",
+    "question": "Bu, küp için çalışır mı?"
+   },
+   {
+    "answer": "Üst yüzün alanı olan uzunluk çarpı genişliği yüzey alanından çıkarın. Hacim değişmez; çünkü açık bir kutu, kapalı bir kutuyla aynı miktarı tutar.",
+    "question": "Kutum üstü açıksa ne olur?"
+   }
+  ],
+  "formula": [
+   "Bir dikdörtgen prizmanın hacmi H = uzunluk x genişlik x yüksekliktir. Yüzey alanı A = 2 x (uzunluk x genişlik + uzunluk x yükseklik + genişlik x yükseklik)'tir. Hacim, üç kenar uzunluğunu da birlikte çarpar; çünkü prizma, tam yüksekliğe yığılmış dikdörtgen katmanları olarak düşünülebilir.",
+   "Yüzey alanı altı yüzü toplar. Her boyuttan iki yüz vardır: üst ve alt uzunluk çarpı genişlik, ön ve arka uzunluk çarpı yükseklik ve iki uç genişlik çarpı yüksekliktir. Üç farklı yüz alanını toplayıp toplamı ikiyle çarpmak, altı yüzü de tam olarak bir kez sayar. Hacim kübik birim, yüzey alanı kare birimdir."
+  ],
+  "howToUse": [
+   "Adım 1: Prizmanın uzunluğunu, en uzun yatay kenarını girin.",
+   "Adım 2: Genişliği, diğer yatay kenarı girin.",
+   "Adım 3: Yüksekliği, dikey kenarı girin.",
+   "Adım 4: Hacmi ve yüzey alanını anında okuyun.",
+   "Adım 5: Bir kutunun veya tankın ne kadar tuttuğu gibi kapasite için hacmi, karton, cam veya boya gibi malzeme için yüzey alanını kullanın."
+  ],
+  "intro": [
+   "Dikdörtgen prizma, tanıdık kutu şeklidir: bir tuğla, bir kitap, bir kargo kartonu veya bir akvaryum. Günlük hayatta en yaygın şekillerden biridir ve çoğu pratik amaç için onu iki sayı tanımlar. Hacim ne kadar tutabileceğini söyler ve yüzey alanı onu inşa etmek veya kaplamak için ne kadar malzeme gerektiğini söyler.",
+   "Bu hesaplayıcı, bir dikdörtgen prizmanın hem hacmini hem de yüzey alanını uzunluğundan, genişliğinden ve yüksekliğinden bulur. Üç kenar uzunluğunu girin; her iki sonuç da anında görünür: hacim kübik birim, yüzey alanı kare birim cinsinden."
+  ],
+  "tips": [
+   "Üç ölçümü de aynı birimde tutun; aksi takdirde hacim anlamsız olur. Paketleme problemleri için hacmin kutunun tutabileceği maksimum olduğunu unutmayın ama içindeki eşyaların şekli alan israf edebilir. Boyama veya sarma için yüzey alanı altı yüzü de sayar; bu yüzden kutu açıksa üst yüzü çıkarın. Hızlı bir kontrol: üç kenar da eşitse küpünüz vardır ve yüzey alanı kenarın karesinin tam olarak altı katı olmalıdır."
+  ]
+ },
+ "description": "Bir dikdörtgen prizmanın (kutu) hacmini ve yüzey alanını uzunluğundan, genişliğinden ve yüksekliğinden hesaplayın.",
+ "formulaText": "H = uzunluk x genişlik x yükseklik ve A = 2 x (uzunluk x genişlik + uzunluk x yükseklik + genişlik x yükseklik).",
+ "howItWorks": "Dikdörtgen prizma, altı dikdörtgen yüzü olan bir kutudur. Hacim için üç kenar uzunluğunu da çarpın ve yüzey alanı için üç farklı yüz alanını toplayıp ikiyle çarpın.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Uzunluk"
+  },
+  {
+   "id": "width",
+   "label": "Genişlik"
+  },
+  {
+   "id": "height",
+   "label": "Yükseklik"
+  }
+ ],
+ "keywords": [
+  "dikdörtgen prizma hacmi",
+  "dikdörtgen prizma",
+  "kutu hacmi",
+  "küboid hacmi",
+  "prizma yüzey alanı"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Hacim"
+  },
+  {
+   "id": "surfaceArea",
+   "label": "Yüzey alanı"
+  }
+ ],
+ "title": "Dikdörtgen Prizma Hacmi Hesaplayıcı"
+}

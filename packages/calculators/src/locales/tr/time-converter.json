@@ -1,0 +1,125 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "2 saati dakikaya çevirin. 2'yi 3600 ile çarparak 7200 saniye elde edin, ardından 7200'ü bir dakikadaki saniye olan 60'a bölün; bu da 120 verir. Yani 2 saat 120 dakikadır. İki saatlik bir film bu nedenle 120 dakika sürer ve geri dönüştürürken 120 dakikayı 60'a bölmek yine 2 saat verir.",
+    "title": "Örnek 1 — İki saati dakikaya çevirme"
+   },
+   {
+    "text": "1 haftayı güne çevirin. 1'i 604800 ile çarparak 604800 saniye elde edin, ardından bir gündeki saniye olan 86400'e bölün; bu da 7 verir. Yani 1 hafta 7 gündür. İki haftalık bir tatil 14 gündür ve 90 dakikalık bir toplantı 1,5 saattir; bu da aynı yöntemin herhangi bir birim çiftini nasıl işlediğini gösterir.",
+    "title": "Örnek 2 — Bir haftayı güne çevirme"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Bir günde 86400 saniye vardır: 24 saat çarpı 60 dakika çarpı 60 saniye. Bir haftada 604800 saniye vardır; bu, 7 çarpı 86400'tür. Bunlar, dönüştürücünün günler ve haftalar için kullandığı çarpanlardır.",
+    "question": "Bir günde kaç saniye vardır?"
+   },
+   {
+    "answer": "60'a bölün. 90 bölü 60, 1,5'tir; yani 90 dakika 1,5 saattir veya bir buçuk saattir. Diğer yöne gitmek için saatleri 60 ile çarparak dakikayı elde edin.",
+    "question": "90 dakikayı saate nasıl çeviririm?"
+   },
+   {
+    "answer": "Saniyeyi tek bir orta adım olarak kullanmak, her olası birim çifti için bir çarpan yerine yalnızca beş çarpan gerektiği anlamına gelir. Ayrıca matematiği tutarlı tutar: kaynak çarpanıyla çarpın, hedef çarpanına bölün ve cevap her zaman doğru olur.",
+    "question": "Neden saniye üzerinden dönüştürülür?"
+   },
+   {
+    "answer": "Bir haftada 10080 dakika vardır: 7 gün çarpı 24 saat çarpı 60 dakika. Tek bir günde 1440 dakika vardır. Bu sayılar program planlamak ve ekran süresi sınırları için faydalıdır.",
+    "question": "Bir haftada kaç dakika vardır?"
+   }
+  ],
+  "formula": [
+   "Her dönüşüm saniye üzerinden yapılır. Her birimin kaç saniyeye eşit olduğunu veren bir çarpanı vardır: bir dakika 60 saniye, bir saat 3600 saniye, bir gün 86400 saniye ve bir hafta 604800 saniyedir. Dönüştürmek için değeri saniyeyi bulmak için kaynak birim çarpanıyla çarpın, ardından hedef birim çarpanına bölün.",
+   "Örneğin 2 saat, 2 çarpı 3600, yani 7200 saniyedir ve 7200 bölü 60, 120 dakika verir. Aynı iki adımlı kural her birim çifti için geçerlidir; bu yüzden tüm dönüşümler için yalnızca beş çarpan gerekir."
+  ],
+  "howToUse": [
+   "Adım 1: Dönüştürmek istediğiniz zaman değerini girin, örneğin 2.",
+   "Adım 2: Dönüştürdüğünüz birimi seçin, örneğin saat.",
+   "Adım 3: Dönüştürmek istediğiniz birimi seçin, örneğin dakika.",
+   "Adım 4: Dönüştürülmüş değeri okuyun ve cevabınızı kontrol etmek için birimleri değiştirerek geri dönüştürün.",
+   "Adım 5: 90 dakika gibi karışık bir süre için saate dönüştürerek 1,5 saat olarak görün veya daha netse dakika olarak bırakın."
+  ],
+  "intro": [
+   "Zaman saniye, dakika, saat, gün ve hafta cinsinden ölçülür ve bunlar arasında dönüşüm sürekli karşımıza çıkar: bir film süresini dakikadan saate, bir vardiyayı saatten dakikaya veya bir tatili haftadan güne çevirmek. Çarpanlar basittir, ancak 60, 3600 ve 86400 ile elle çarpmak ve bölmek kolayca yanlış yapılabilir.",
+   "Bu dönüştürücü, herhangi bir zaman değerini saniye, dakika, saat, gün ve hafta arasında anında değiştirir. Sahip olduğunuz birimi ve istediğiniz birimi seçin, değeri girin; dönüştürülmüş zaman, ortak taban olarak saniye üzerinden hesaplanarak görünür."
+  ],
+  "tips": [
+   "Hızlı tahminler için bir saatin 60 dakika, bir günün 24 saat ve bir haftanın 7 gün olduğunu unutmayın. Bir dönüşüm 1,5 saat gibi bir ondalık verdiğinde, ondalık kısmı 60 ile çarparak bir saat 30 dakika olarak okuyun."
+  ]
+ },
+ "description": "Saniye, dakika, saat, gün ve hafta arasında anında dönüştürün.",
+ "formulaText": "Saniye üzerinden dönüştürün: 'kaynak' çarpanıyla çarpın, 'hedef' çarpanına bölün.",
+ "howItWorks": "Her zaman birimi önce saniye üzerinden dönüştürülür. Örneğin 1 saat = 3600 saniyedir; bu yüzden saatler 3600 ile çarpılır ve ardından dakikayı bulmak için 60'a bölünür.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Değer"
+  },
+  {
+   "id": "fromUnit",
+   "label": "Kaynak",
+   "options": [
+    {
+     "label": "Saniye",
+     "value": "s"
+    },
+    {
+     "label": "Dakika",
+     "value": "min"
+    },
+    {
+     "label": "Saat",
+     "value": "h"
+    },
+    {
+     "label": "Gün",
+     "value": "day"
+    },
+    {
+     "label": "Hafta",
+     "value": "week"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Hedef",
+   "options": [
+    {
+     "label": "Saniye",
+     "value": "s"
+    },
+    {
+     "label": "Dakika",
+     "value": "min"
+    },
+    {
+     "label": "Saat",
+     "value": "h"
+    },
+    {
+     "label": "Gün",
+     "value": "day"
+    },
+    {
+     "label": "Hafta",
+     "value": "week"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "zaman dönüştürücü",
+  "saatten dakikaya",
+  "dakikadan saniyeye",
+  "günden saate"
+ ],
+ "title": "Zaman Dönüştürücü",
+ "units": {
+  "day": "Gün",
+  "h": "Saat",
+  "min": "Dakika",
+  "s": "Saniye",
+  "week": "Hafta"
+ }
+}

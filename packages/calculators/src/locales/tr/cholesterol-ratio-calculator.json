@@ -1,0 +1,94 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Kan testiniz toplam kolesterolün 200 mg/dL ve HDL'nin 50 mg/dL olduğunu gösteriyor. Oranınız 200 bölü 50, yani 4.0'dır. Bu, 3.5'in üzerinde ve 5 veya altında olduğu için İyi aralığındadır. Sayılarınız makul; ancak daha yüksek bir HDL oranı İdeal'e doğru iter.",
+    "title": "Örnek 1 — Toplam 200, HDL 50"
+   },
+   {
+    "text": "Kan testiniz toplam kolesterolün 180 mg/dL ve HDL'nin 60 mg/dL olduğunu gösteriyor. Oranınız 180 bölü 60, yani 3.0'dır. Bu, 3.5 veya altında olduğu için İdeal aralığındadır. Toplamınıza göre yüksek bir HDL, doktorların görmek istediği şeydir.",
+    "title": "Örnek 2 — Toplam 180, HDL 60"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "3.5 veya altı bir oran İdeal, 5'e kadar İyi ve 5'in üzeri Yüksektir. Ortalama oran erkeklerde yaklaşık 4.5 ve kadınlarda 4.0'tır. Daha düşük daha iyidir ve oran, tek tek sayıların yanında önemlidir: oran makul görünse bile çok yüksek bir LDL hâlâ sorun olabilir.",
+    "question": "İyi bir kolesterol oranı nedir?"
+   },
+   {
+    "answer": "HDL'yi yükseltmek oranı doğrudan iyileştirir ve düzenli aerobik egzersiz bunu yapmanın en güvenilir yoludur. Fazla kiloyu vermek, sigarayı bırakmak ve zeytinyağı, kuruyemiş ve yağlı balıktan sağlıklı yağlar yemek de yardımcı olur. Daha az doymuş yağ ve daha fazla lifle toplam kolesterolü düşürmek, oranı diğer taraftan iyileştirir.",
+    "question": "Kolesterol oranımı nasıl iyileştirebilirim?"
+   },
+   {
+    "answer": "Faydalı bilgiler ekler ama tek tek sayıların yerini almaz. Oran, toplam kolesterolün tek başına gizlediği toplam ile koruyucu kolesterol arasındaki dengeyi gösterir. Doktorlar, tedaviye karar vermeden önce orana LDL, HDL, trigliserit, tansiyon ve diğer risk faktörleriyle birlikte bakar.",
+    "question": "Oran, tek başına toplam kolesterolden daha mı iyi?"
+   },
+   {
+    "answer": "Erkeklerde 40 mg/dL'nin veya kadınlarda 50 mg/dL'nin altında bir düşük HDL, toplam kolesterolünüz normal görünse bile oranınızı ve kalp riskinizi yükseltir. Egzersiz, kilo kaybı ve sigarayı bırakmak HDL'yi yükseltmenin en etkili yollarıdır. Bazı ilaçlar onu biraz yükseltebilir ama yaşam tarzı değişiklikleri, doktorunuzun önce önereceği ana tedavidir.",
+    "question": "HDL'im çok düşükse ne olur?"
+   }
+  ],
+  "formula": [
+   "Formül, toplam kolesterolün HDL kolesterole bölünmesidir. Toplamı 200 mg/dL ve HDL'si 50 mg/dL olduğunda oran 200 bölü 50, yani 4.0'dır. Bu, 3.5'in üzerinde ve 5 veya altında olduğu için İyi aralığına girer. HDL'si 60 olan aynı 200 toplam, 3.3 oran verirdi; bu İdealdir.",
+   "Aralıklar şöyledir: 3.5 veya altı İdeal, 5'e kadar İyi ve 5'in üzeri Yüksektir. Oran faydalıdır; çünkü HDL'yi yükseltmek, toplam kolesterol aynı kalsa bile oranı iyileştirir; bu yüzden egzersiz ve kilo kaybı, toplamı düşürmek kadar önemlidir."
+  ],
+  "howToUse": [
+   "Adım 1: Kan testi sonucunuzdan toplam kolesterolünüzü mg/dL cinsinden bulun.",
+   "Adım 2: Aynı sonuçtan iyi kolesterol olan HDL kolesterolünüzü bulun.",
+   "Adım 3: Her iki sayıyı da hesaplayıcıya girin.",
+   "Adım 4: Kolesterol oranınızı ve kategorisini okuyun.",
+   "Adım 5: Oranınızın zamanla iyileşip iyileşmediğini görmek için sonucunuzu önceki testlerle karşılaştırın."
+  ],
+  "intro": [
+   "Kolesterol, kanınızda farklı biçimlerde dolaşır. LDL kolesterol atardamar duvarlarında birikebilirken, HDL kolesterol kolesterolü atardamarlardan uzaklaştırıp karaciğere geri taşımaya yardımcı olur. Toplam kolesterolünüz tek başına tüm hikâyeyi anlatmaz; çünkü HDL'niz de yüksekse yüksek bir toplam daha az endişe verici olabilir.",
+   "Toplam-HDL oranı, her iki sayıyı da kalp riskini değerlendirmek için doktorların kullandığı tek bir rakama birleştirir. Basitçe toplam kolesterolünüzün HDL kolesterolünüze bölünmesidir ve daha düşük bir oran daha iyidir. Bu hesaplayıcı bunu hesaplar ve sonucu derecelendirir."
+  ],
+  "tips": [
+   "Yalnızca toplam kolesterol değil, tam bir lipid paneli isteyin; böylece HDL, LDL ve trigliseritleri de alırsınız. Etkiyi görmek için yaşam tarzı değişikliklerinden üç ila altı ay sonra yeniden test yaptırın ve sonucu tek başınıza yargılamak yerine her zaman doktorunuza götürün. Düzenli egzersiz yapmaya devam edin: çoğu gün 30 dakikalık tempolu yürüyüş bile HDL'yi yükseltebilir ve oranınızı iyileştirebilir."
+  ]
+ },
+ "description": "Toplam kolesterolünüzün HDL'ye oranını hesaplayın; doktorların kolesterol sayılarınızın yanında kullandığı basit bir kalp riski ölçüsüdür.",
+ "formulaText": "Kolesterol oranı = toplam kolesterol / HDL kolesterol.",
+ "howItWorks": "Kolesterol oranınız, toplam kolesterolünüzü koruyucu iyi kolesterol olan HDL'ye böler. Daha düşük bir oran daha iyidir: bu, kolesterolü uzaklaştıran görece daha fazla HDL'niz olduğu anlamına gelir. Doktorlar, kalp riskini değerlendirmek için oranı tek tek sayıların yanında kullanır.",
+ "inputs": [
+  {
+   "id": "total",
+   "label": "Toplam kolesterol"
+  },
+  {
+   "id": "hdl",
+   "label": "HDL (iyi) kolesterol"
+  }
+ ],
+ "keywords": [
+  "kolesterol oranı",
+  "toplam hdl oranı",
+  "kolesterol",
+  "kalp riski"
+ ],
+ "outputs": [
+  {
+   "id": "ratio",
+   "label": "Toplam/HDL kolesterol oranı"
+  },
+  {
+   "bands": [
+    {
+     "label": "İdeal",
+     "max": 3.5
+    },
+    {
+     "label": "İyi",
+     "max": 5
+    },
+    {
+     "label": "Yüksek",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Kategori"
+  }
+ ],
+ "title": "Kolesterol Oranı Hesaplayıcı"
+}

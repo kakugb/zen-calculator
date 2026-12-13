@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Baklava biçimli bir uçurtmanın köşegenleri 10 cm ve 8 cm'dir ve her kenarı 6 cm uzunluğundadır. Alan, köşegenlerin çarpımının yarısıdır: 10 x 8 / 2 = 40 santimetrekare. Çevre, kenarın dört katıdır: 4 x 6 = 24 santimetre. Köşegenler uçurtmanın içinde dik açıyla kesişir; bu yüzden onları çarpıp sonucu ikiye bölmek alanı verir.",
+    "title": "Örnek 1 — Baklava biçimli bir uçurtma"
+   },
+   {
+    "text": "Eşkenar dörtgen biçimli bir yer karosunun köşegenleri 12 cm ve 6 cm, kenarları 5 cm'dir. Alanı 12 x 6 / 2 = 36 santimetrekaredir. Çevresi 4 x 5 = 20 santimetredir. Bir metrekare zemini kaplamanız gerekseydi; bu 10,000 santimetrekaredir, kesme ve fire için fazladan pay bırakmadan önce bu karolardan yaklaşık 10,000 / 36 = 278 tanesine ihtiyacınız olurdu.",
+    "title": "Örnek 2 — Eşkenar dörtgen bir yer karosu"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Eşkenar dörtgen, dört kenarı da uzunlukça eşit olan dört kenarlı bir şekildir. Karşı kenarları paraleldir ve karşı açıları eşittir; bu da onu özel bir paralelkenar türü yapar. Kare, dört açısının da dik açı olduğu bir eşkenar dörtgendir.",
+    "question": "Eşkenar dörtgen nedir?"
+   },
+   {
+    "answer": "Evet. Bir eşkenar dörtgenin köşegenleri her zaman dik açıyla kesişir ve alan, şekil ne kadar eğik olursa olsun her zaman iki köşegenin çarpımının yarısıdır. Köşegenleri bildiğinizde alanı bulmanın en basit yolu budur.",
+    "question": "Eşkenar dörtgenin köşegenleri her zaman dik açıyla kesişir mi?"
+   },
+   {
+    "answer": "Evet. Eşkenar dörtgen aynı zamanda bir paralelkenardır; bu yüzden alanı da taban çarpı dikey yüksekliktir. Her iki formül de aynı cevabı verir. Hangi ölçüm çiftine sahipseniz onu kullanın: köşegenler veya bir kenar ve dikey yüksekliği.",
+    "question": "Alanı taban çarpı yükseklik kullanarak hesaplayabilir miyim?"
+   },
+   {
+    "answer": "Bir eşkenar dörtgenin köşegenleri birbirini dik açıyla ikiye böler; bu yüzden her yarı köşegen ve bir kenar bir dik üçgen oluşturur. Köşegenler 10 ve 8 ise yarı köşegenler 5 ve 4'tür ve kenar, 5'in karesi artı 4'ün karesinin kareköküdür; bu 41'in kareköküdür, yaklaşık 6.40.",
+    "question": "Kenar uzunluğunu köşegenlerden nasıl bulurum?"
+   }
+  ],
+  "formula": [
+   "Bir eşkenar dörtgenin alanı A = (köşegen1 x köşegen2) / 2'dir; burada iki köşegen, karşı köşeleri birleştiren doğrulardır. Çevre Ç = 4 x kenardır; çünkü eşkenar dörtgenin dört kenarı da uzunlukça eşittir. Bu iki formül farklı ölçümler gerektirir; bu yüzden hesaplayıcı köşegenleri ve kenarı ayrı ayrı ister.",
+   "Alan formülü çalışır; çünkü eşkenar dörtgenin köşegenleri dik açıyla kesişir ve şekli dört özdeş dik üçgene böler. Her üçgenin kenarları her köşegenin yarısına eşittir; bu yüzden dört üçgen birlikte, tam köşegenlerin çarpımının yarısına eşit bir alana sahiptir. Formülün diğer dörtgenlere kıyasla bu kadar basit olmasının nedeni de budur."
+  ],
+  "howToUse": [
+   "Adım 1: İlk köşegeni, bir çift karşı köşe arasındaki mesafeyi girin.",
+   "Adım 2: İkinci köşegeni, diğer karşı köşe çifti arasındaki mesafeyi girin.",
+   "Adım 3: Çevre için gerekli olan herhangi bir kenarın uzunluğu olan kenar uzunluğunu girin.",
+   "Adım 4: Alanı ve çevreyi anında okuyun.",
+   "Adım 5: Kenarı bilmiyorsanız, bir kenarı doğrudan ölçün veya Pisagor teoremiyle yarı köşegenlerden hesaplayın."
+  ],
+  "intro": [
+   "Eşkenar dörtgen, baklava şeklidir: dört kenarı da aynı uzunlukta olan dört kenarlı bir şekil; iskambil kâğıdındaki karo simgesi veya klasik bir uçurtmanın şekli gibidir. Mücevherlerde, yer karolarında, çit desenlerinde ve yol işaretlerinde görülür ve alanı, tüm geometride hesaplaması en basit olanlardan biridir; çünkü yalnızca iki köşegene bağlıdır.",
+   "Bu hesaplayıcı, bir eşkenar dörtgenin alanını iki köşegeninden ve çevresini kenar uzunluğundan bulur. Bir köşeden karşı köşeye köşegeni, diğer iki köşe arasındaki köşegeni ve bir kenarın uzunluğunu girin; her iki sonucu da aynı anda alırsınız."
+  ],
+  "tips": [
+   "Bir eşkenar dörtgenin köşegenleri her zaman dik açıyla buluşur ve birbirini tam olarak ikiye böler; bu yüzden onları ölçmek basittir: mezurayı köşeden köşeye uzatın. Kenarı ve bir köşegeni biliyorsanız, diğer köşegeni Pisagor teoremiyle bulabilirsiniz; çünkü her yarı köşegen ve kenar bir dik üçgen oluşturur. Alan formülünün kenarları değil, köşegenleri kullandığını unutmayın: kenarı kendisiyle çarpmak bir karenin alanını verir, eğik bir eşkenar dörtgenin alanını değil."
+  ]
+ },
+ "description": "Bir eşkenar dörtgenin alanını ve çevresini iki köşegeni ve kenar uzunluğundan hesaplayın.",
+ "formulaText": "A = (köşegen1 x köşegen2) / 2 ve Ç = 4 x kenar; burada köşegenler karşı köşeleri birleştirir ve dik açıyla kesişir.",
+ "howItWorks": "Bir eşkenar dörtgenin köşegenleri dik açıyla kesişir ve onu dört özdeş dik üçgene böler. Köşegenlerin çarpımının yarısı alandır ve kenarın dört katı çevredir.",
+ "inputs": [
+  {
+   "id": "diagonal1",
+   "label": "Köşegen 1"
+  },
+  {
+   "id": "diagonal2",
+   "label": "Köşegen 2"
+  },
+  {
+   "id": "side",
+   "label": "Kenar uzunluğu"
+  }
+ ],
+ "keywords": [
+  "eşkenar dörtgen alanı",
+  "eşkenar dörtgen",
+  "eşkenar dörtgenin alanı",
+  "baklava alanı",
+  "eşkenar dörtgen çevresi"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Alan"
+  },
+  {
+   "id": "perimeter",
+   "label": "Çevre"
+  }
+ ],
+ "title": "Eşkenar Dörtgen Alanı Hesaplayıcı"
+}

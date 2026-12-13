@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Sua pressão arterial é 130/85. Sua pressão sistólica é de 130 mmHg e sua pressão de pulso é 130 menos 85, ou seja, 45 mmHg. Sua categoria é Elevada, pois um valor sistólico de 130 cai na faixa até 130. Este é um bom momento para melhorar a dieta, o exercício e a ingestão de sal antes que ela suba ainda mais.",
+    "title": "Exemplo 1 — Uma leitura de 130/85"
+   },
+   {
+    "text": "Sua pressão arterial é 118/76. Sua pressão sistólica é de 118 mmHg e sua pressão de pulso é 118 menos 76, ou seja, 42 mmHg. Sua categoria é Normal, pois um valor sistólico de 118 está em ou abaixo de 120. Manter o exercício regular e uma dieta equilibrada ajudará a mantê-la nessa faixa.",
+    "title": "Exemplo 2 — Uma leitura de 118/76"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Uma pressão sistólica abaixo de 120 e uma pressão diastólica abaixo de 80 é considerada normal. Leituras de 120 a 129 sistólica com diastólica abaixo de 80 são classificadas como Elevada. Uma única leitura um pouco acima do normal não é um diagnóstico, então os médicos geralmente confirmam a pressão alta com várias leituras em dias diferentes.",
+    "question": "O que é pressão arterial normal?"
+   },
+   {
+    "answer": "A pressão de pulso é a diferença entre seus números sistólico e diastólico. Um valor típico é em torno de 40 mmHg. Uma pressão de pulso ampla, acima de cerca de 60, pode sugerir artérias rígidas e maior risco de problemas cardíacos, enquanto uma muito estreita pode ocorrer em algumas doenças cardíacas. É mais uma pista que seu médico usa junto com os dois números principais.",
+    "question": "O que é pressão de pulso e por que ela importa?"
+   },
+   {
+    "answer": "Muitas vezes, sim. Perder o excesso de peso, exercitar-se regularmente, reduzir o sal, limitar o álcool, parar de fumar e comer bastante fruta, vegetais e grãos integrais podem baixar a pressão arterial. Essas mudanças ajudam mesmo quando o remédio também é necessário e, para casos leves, podem ser suficientes por conta própria. Siga sempre o conselho do seu médico em vez de interromper o remédio prescrito.",
+    "question": "Posso baixar minha pressão arterial sem remédio?"
+   },
+   {
+    "answer": "Uma leitura acima de 180 sistólica ou acima de 120 diastólica é uma crise hipertensiva e precisa de atenção médica urgente, especialmente com sintomas como dor no peito, dor de cabeça intensa, alterações na visão ou falta de ar. Não espere que ela baixe sozinha; procure atendimento de emergência. Se não tiver sintomas, ainda assim entre em contato com um médico no mesmo dia.",
+    "question": "Quando a pressão arterial é uma emergência?"
+   }
+  ],
+  "formula": [
+   "A pressão de pulso é simplesmente a pressão sistólica menos a pressão diastólica. Para uma leitura de 130/85, a pressão de pulso é 130 menos 85, ou seja, 45 mmHg. Uma pressão de pulso em torno de 40 é típica; uma diferença muito maior pode ser um sinal de artérias rígidas, especialmente em adultos mais velhos.",
+   "A categoria baseia-se principalmente no número sistólico: até 120 é Normal, até 130 é Elevada, até 140 é Hipertensão estágio 1, até 180 é Hipertensão estágio 2 e acima de 180 é uma crise hipertensiva. Os médicos também consideram o número diastólico, então uma leitura com um número inferior muito alto pode ser classificada com mais seriedade do que a faixa sistólica sozinha sugere."
+  ],
+  "howToUse": [
+   "Passo 1: Digite sua pressão sistólica, o número superior da sua leitura, por exemplo 130.",
+   "Passo 2: Digite sua pressão diastólica, o número inferior, por exemplo 85.",
+   "Passo 3: Leia seu valor sistólico, sua pressão de pulso e sua categoria de pressão arterial.",
+   "Passo 4: Faça leituras no mesmo horário em dias diferentes, pois uma única leitura alta pode ser causada por estresse ou atividade recente.",
+   "Passo 5: Se sua categoria for estágio 1 ou superior, ou se sua leitura estiver acima de 180, fale com um médico sobre o que fazer em seguida."
+  ],
+  "intro": [
+   "A pressão arterial indica com que força o sangue empurra as paredes das suas artérias. Ela é medida com dois números: a pressão sistólica, quando o coração se contrai, e a pressão diastólica, quando o coração relaxa entre os batimentos. Uma leitura de 130/85 significa uma pressão sistólica de 130 e uma pressão diastólica de 85 milímetros de mercúrio.",
+   "Esta calculadora verifica sua categoria de pressão arterial a partir desses dois números e também mostra sua pressão de pulso, a diferença entre eles. A pressão alta geralmente não tem sintomas, então verificar sua categoria regularmente é uma das formas mais simples de proteger seu coração, cérebro e rins."
+  ],
+  "tips": [
+   "Meça sua pressão arterial corretamente: sente-se em silêncio por cinco minutos, mantenha os pés apoiados no chão, apoie o braço na altura do coração e evite café, exercício e cigarro por 30 minutos antes. Faça duas leituras com um minuto de intervalo e registre a média. Verificar em casa regularmente dá ao seu médico um quadro muito melhor do que uma única leitura na clínica."
+  ]
+ },
+ "description": "Verifique sua categoria de pressão arterial a partir das leituras sistólica e diastólica, e veja também sua pressão de pulso.",
+ "formulaText": "Pressão de pulso = pressão sistólica - pressão diastólica. A categoria baseia-se na leitura sistólica: até 120 é Normal, até 130 é Elevada, até 140 é Hipertensão estágio 1, até 180 é estágio 2 e acima de 180 é crise hipertensiva.",
+ "howItWorks": "A pressão arterial é escrita com dois números, como 130/85. O número superior, sistólico, é a pressão quando o coração bate; o número inferior, diastólico, é a pressão entre os batimentos. Esta calculadora mostra sua pressão de pulso, a diferença entre os dois números, e coloca sua leitura em uma categoria padrão.",
+ "inputs": [
+  {
+   "id": "systolic",
+   "label": "Pressão sistólica (número superior)"
+  },
+  {
+   "id": "diastolic",
+   "label": "Pressão diastólica (número inferior)"
+  }
+ ],
+ "keywords": [
+  "pressão arterial",
+  "categoria de pressão arterial",
+  "hipertensão",
+  "pressão de pulso"
+ ],
+ "outputs": [
+  {
+   "id": "systolicValue",
+   "label": "Pressão sistólica"
+  },
+  {
+   "id": "pulsePressure",
+   "label": "Pressão de pulso"
+  },
+  {
+   "bands": [
+    {
+     "label": "Pressão normal",
+     "max": 120
+    },
+    {
+     "label": "Elevada",
+     "max": 130
+    },
+    {
+     "label": "Hipertensão estágio 1",
+     "max": 140
+    },
+    {
+     "label": "Hipertensão estágio 2",
+     "max": 180
+    },
+    {
+     "label": "Crise hipertensiva",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Categoria"
+  }
+ ],
+ "title": "Calculadora de Categoria de Pressão Arterial"
+}

@@ -1,0 +1,92 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Terasınız 5 m uzunluğunda ve 4 m genişliğinde, yani 20 metrekarelik bir alan. Tahtalarınız 2,4 m uzunluğunda ve 0,14 m genişliğinde, yani her tahta 0,336 metrekare kaplar. %10 israfla 22 metrekarelik malzemeye ihtiyacınız var ve 22 bölü 0,336, 65,48'dir; bu da yukarı yuvarlanarak 66 tahta olur.",
+    "title": "Örnek 1 — 5 m'ye 4 m teras"
+   },
+   {
+    "text": "Terasınız 6 m'ye 3 m, yani 18 metrekarelik bir alan ve tahtalarınız 3 m uzunluğunda ve 0,15 m genişliğinde, her biri 0,45 metrekare kaplıyor. %5 israfla 18,9 metrekarelik malzemeye ihtiyacınız var ve 18,9 bölü 0,45 tam olarak 42'dir, yani 42 tahtaya ihtiyacınız var. Daha uzun tahtalar daha az derz ve daha az israf demektir.",
+    "title": "Örnek 2 — Uzun tahtalarla 6 m'ye 3 m teras"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Basit dikdörtgen bir teras için %10, açılı, kavisli veya çapraz desenli bir teras için %15 ve kısa tahta veya karmaşık bir düzen kullanıyorsanız %20'ye kadar bırakın. Balıksırtı ve resim çerçevesi kenarlıkları en fazla keresteyi israf eder.",
+    "question": "Teras için ne kadar israf payı bırakmalıyım?"
+   },
+   {
+    "answer": "Bu hesaplayıcı tahtanın tam genişliğini kullanır; bu, tahmin için standart yoldur. Tahtalar arasındaki küçük boşluk, drenaj ve genleşme için genellikle 3 ila 6 mm, israf payıyla karşılanır, bu yüzden çıkarmanıza gerek yoktur.",
+    "question": "Tahtalar arasındaki boşluğu dahil etmeli miyim?"
+   },
+   {
+    "answer": "Teras uzunluğunuza uygun en uzun tahtaları seçin, çünkü daha az derz daha iyi görünür ve daha az kereste israf eder. Terasınız 5 m uzunluğundaysa derzli iki 2,4 m tahta yaygındır, ancak teras boyunca şaşırtmalı 3 m tahtalar daha temiz bir bitiş verir.",
+    "question": "Hangi tahta uzunluğunu seçmeliyim?"
+   },
+   {
+    "answer": "Evet. Merdivenler, resim çerçevesi kenarlıkları ve teras kenarı etrafındaki alın tahtaları bu hesaplamaya dahil değildir. Bunları ayrı ayrı ölçün ve kirişler, direkler ve bağlantı elemanlarıyla birlikte siparişinize ekleyin.",
+    "question": "Merdivenler veya kenarlık için fazladan tahtaya ihtiyacım var mı?"
+   }
+  ],
+  "formula": [
+   "Teras alanı, uzunluğun genişlikle çarpımıdır. Bu alan israf yüzdesiyle artırılır, çünkü tahtaları kenarlara uyacak şekilde kesmek ve direklerin etrafında çalışmak her zaman biraz kereste israf eder. %10 israfla 20 metrekarelik bir teras, 22 metrekarelik malzeme gerektirir.",
+   "Düzeltilmiş alan daha sonra bir tahtanın alanına bölünür; bu, tahta uzunluğunun tahta genişliğiyle çarpımıdır ve sonuç bir sonraki tam tahtaya yukarı yuvarlanır. Yukarı yuvarlamak çok önemlidir: bir tahta eksik olan bir teras bitirilemezken, fazladan bir tahta daha sonra onarımlar için kullanışlıdır."
+  ],
+  "howToUse": [
+   "Adım 1: Teras uzunluğunu ve genişliğini metre cinsinden, bitmiş terasın dış boyutlarını kullanarak ölçün.",
+   "Adım 2: Satın almayı planladığınız tahtaların uzunluğunu ve genişliğini girin, örneğin 2,4 m uzunluk ve 0,14 m genişlik.",
+   "Adım 3: Basit dikdörtgen bir teras için genellikle %10, açılı veya desenli düzenler için %15 israf payı ekleyin.",
+   "Adım 4: Tahta sayısını ve teras alanını okuyun, ardından o kadar tahta sipariş edin.",
+   "Adım 5: Kirişler, direkler, vidalar ve drenaj için tahtalar arasında birkaç milimetrelik boşluk için ayrıca bütçe ayırmayı unutmayın."
+  ],
+  "intro": [
+   "Yeni bir teras bahçeyi dönüştürür, ancak tahtaları sipariş etmek çoğu projenin yanlış gittiği yerdir. Çok az alırsanız iş, daha fazla stok beklerken durur; çok fazla alırsanız pahalı kereste kullanılmadan kalır. Zor kısmı, tahtaların sabit uzunluk ve genişliklerde gelmesi ve her kesimin genellikle yeniden kullanılamayan bir artık bırakmasıdır.",
+   "Bu hesaplayıcı tam olarak kaç tahtaya ihtiyacınız olduğunu bulur. Teras boyutunu, tahta boyutunu ve kesimler için bir israf payını girin; bir sonraki tam tahtaya yuvarlanmış tahta sayısını ve toplam teras alanını verir."
+  ],
+  "tips": [
+   "Renk ve damar uyumu için tüm tahtalarınızı aynı partiden sipariş edin ve kerestenin sabitlenmeden önce sahada birkaç gün alışmasına izin verin. Tahtaları damar aynı yönde olacak şekilde döşeyin ve derzleri şaşırtın ki hiçbir iki derz aynı kiriş üzerinde hizalanmasın."
+  ]
+ },
+ "description": "Teras boyutu ve tahta boyutundan, kesim ve artıklar için israf payı dahil kaç teras tahtası gerektiğini hesaplayın.",
+ "formulaText": "Tahta = tavan(teras alanı x (100 + israf%) / 100 / (tahta uzunluğu x tahta genişliği)). Teras alanı = uzunluk x genişlik.",
+ "howItWorks": "Hesaplayıcı teras alanını bulur, kesimler için bir israf payı ekler, ardından bir tahtanın kapladığı alana böler ve tam tahtaya yukarı yuvarlar.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Teras uzunluğu"
+  },
+  {
+   "id": "width",
+   "label": "Teras genişliği"
+  },
+  {
+   "id": "boardLength",
+   "label": "Tahta uzunluğu"
+  },
+  {
+   "id": "boardWidth",
+   "label": "Tahta genişliği"
+  },
+  {
+   "id": "waste",
+   "label": "Israf payı"
+  }
+ ],
+ "keywords": [
+  "teras hesaplayıcı",
+  "teras tahtası hesaplayıcı",
+  "kaç teras tahtası",
+  "teras malzeme hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "boards",
+   "label": "Gerekli teras tahtası"
+  },
+  {
+   "id": "deckArea",
+   "label": "Teras alanı"
+  }
+ ],
+ "title": "Teras Tahtası Hesaplayıcı"
+}

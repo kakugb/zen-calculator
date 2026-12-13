@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu canteiro tem 5 m de comprimento e 4 m de largura, e você quer a cobertura com 5 cm de profundidade. O volume é 5 vezes 4 vezes 5 dividido por 100, que é 1 metro cúbico. Dividir 1 por 0,05 dá exatamente 20, então você precisa de 20 sacos de 50 litros cada.",
+    "title": "Exemplo 1 — Um canteiro de 5 m por 4 m com 5 cm de cobertura"
+   },
+   {
+    "text": "Seu canteiro tem 6 m por 3 m e você quer uma camada mais profunda de 8 cm para manter as ervas daninhas afastadas. O volume é 6 vezes 3 vezes 8 dividido por 100, que é 1,44 metros cúbicos. Dividir 1,44 por 0,05 dá 28,8, que arredonda para cima para 29 sacos. Esse saco extra cobre o assentamento que acontece no primeiro mês.",
+    "title": "Exemplo 2 — Um canteiro de 6 m por 3 m com 8 cm de cobertura"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Busque de 5 a 8 cm para a maioria dos canteiros de flores e hortas, e de 8 a 10 cm onde a supressão de ervas daninhas importa. Menos de 5 cm pouco faz para deter ervas daninhas, enquanto mais de 10 cm pode ficar encharcado e privar o solo de ar.",
+    "question": "Qual deve ser a profundidade da cobertura morta?"
+   },
+   {
+    "answer": "Um metro cúbico é 1.000 litros. Um saco padrão de 50 litros, portanto, contém 0,05 metros cúbicos, então 20 sacos formam um metro cúbico. A cobertura a granel é vendida por metro cúbico, e é por isso que esta calculadora mostra os dois valores.",
+    "question": "Quantos litros há em um metro cúbico?"
+   },
+   {
+    "answer": "Não. Mantenha a cobertura a alguns centímetros de distância dos caules e troncos de árvores, porque a cobertura empilhada contra a casca retém umidade e pode causar apodrecimento. Deixe um pequeno anel livre ao redor de cada planta e espalhe a cobertura uniformemente pelo restante do canteiro.",
+    "question": "A cobertura deve tocar os caules das plantas?"
+   },
+   {
+    "answer": "Para qualquer coisa acima de cerca de 1 metro cúbico, ou 20 sacos, uma entrega a granel geralmente é muito mais barata por metro cúbico e economiza muito plástico. Os sacos são melhores para canteiros pequenos, varandas e para completar uma camada existente.",
+    "question": "Quando a cobertura a granel é mais barata que os sacos?"
+   }
+  ],
+  "formula": [
+   "O volume é a área do canteiro multiplicada pela profundidade. Como o comprimento e a largura estão em metros e a profundidade em centímetros, a profundidade é dividida por 100 para convertê-la em metros. Um canteiro de 5 m por 4 m com 5 cm de cobertura precisa de 5 vezes 4 vezes 5 dividido por 100, que é 1 metro cúbico.",
+   "O número de sacos é o volume dividido por 0,05, porque um saco de 50 litros contém 0,05 metros cúbicos, arredondado para cima até o próximo saco inteiro. Arredondar para cima importa porque a cobertura assenta depois de algumas semanas, e um canteiro um pouco curto parece irregular. Um saco extra é barato e útil para completar depois."
+  ],
+  "howToUse": [
+   "Passo 1: Meça o comprimento e a largura do canteiro ou da área a ser coberta em metros.",
+   "Passo 2: Escolha uma profundidade de cobertura em centímetros, geralmente de 5 a 8 cm para canteiros de flores e de 8 a 10 cm para supressão de ervas daninhas.",
+   "Passo 3: Leia o volume em metros cúbicos e o número de sacos de 50 litros de que você precisa.",
+   "Passo 4: Para áreas grandes, compare o preço dos sacos com uma entrega a granel, que geralmente é muito mais barata por metro cúbico.",
+   "Passo 5: Se o seu canteiro tiver formato irregular, divida-o em retângulos, calcule cada volume e some-os."
+  ],
+  "intro": [
+   "A cobertura morta é uma das maneiras mais simples de melhorar um jardim. Uma camada de casca, lascas de madeira ou composto mantém a umidade no solo, suprime ervas daninhas, protege as raízes do calor e do frio e alimenta lentamente o solo à medida que se decompõe. Mas comprá-la é confuso: os centros de jardinagem a vendem por saco em litros, enquanto os fornecedores a granel a vendem por metro cúbico.",
+   "Esta calculadora elimina as suposições. Digite o tamanho do canteiro e a profundidade desejada para a cobertura, e ela fornece o volume em metros cúbicos e o número de sacos de 50 litros que isso representa, arredondado para cima para que você não fique sem."
+  ],
+  "tips": [
+   "Regue bem o solo antes de aplicar a cobertura e capine o canteiro primeiro, pois a cobertura trava o que estiver por baixo dela. Complete a camada uma vez por ano, porque a cobertura se decompõe e afina com o tempo, e escolha uma cobertura adequada às suas plantas: casca para arbustos, composto para hortaliças e cascalho para canteiros secos e ensolarados."
+  ]
+ },
+ "description": "Calcule quanta cobertura morta você precisa em metros cúbicos e quantos sacos de 50 litros isso representa, a partir do tamanho do canteiro e da profundidade da cobertura.",
+ "formulaText": "Volume = comprimento x largura x profundidade / 100, com a profundidade em cm. Sacos = teto(volume / 0,05), pois um saco de 50 L contém 0,05 m³.",
+ "howItWorks": "A calculadora multiplica a área do canteiro pela profundidade da cobertura para obter o volume em metros cúbicos, depois divide por 0,05 metros cúbicos por saco de 50 litros e arredonda para cima.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento do canteiro"
+  },
+  {
+   "id": "width",
+   "label": "Largura do canteiro"
+  },
+  {
+   "id": "depth",
+   "label": "Profundidade da cobertura"
+  }
+ ],
+ "keywords": [
+  "calculadora de cobertura morta",
+  "quanta cobertura morta eu preciso",
+  "calculadora de sacos de cobertura morta",
+  "volume de cobertura morta de jardim"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume de cobertura morta"
+  },
+  {
+   "id": "bags",
+   "label": "Sacos necessários (sacos de 50 L)"
+  }
+ ],
+ "title": "Calculadora de Cobertura Morta"
+}

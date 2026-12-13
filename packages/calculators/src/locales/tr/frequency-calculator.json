@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Ses havada 340 m/s hızla ilerler ve dalga 0.77 m uzunluğundadır. 340'ı 0.77'ye bölmek 441.56 Hz frekans verir; bu, orta Do'nun üstündeki La notasının 440 Hz'ine çok yakındır. Periyot, 1 bölü 441.56, yani döngü başına 0.0023 saniyedir.",
+    "title": "Örnek 1 — Havada 0.77 m ses dalgası"
+   },
+   {
+    "text": "Bir dalga 300 m/s hızla ilerler ve dalga boyu 1.5 m'dir. 300'ü 1.5'e bölmek 200.00 Hz frekans verir; bu, insan ses aralığının alt ucuna yakın düşük bir tondur. Periyot, 1 bölü 200, yani 0.0050 saniyedir; bu yüzden her döngü saniyenin beş binde biri sürer.",
+    "title": "Örnek 2 — 300 m/s'de 1.5 m dalga"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Frekans hertz (Hz) cinsinden ölçülür; adını Heinrich Hertz'den alır. Bir hertz, saniyede bir döngü anlamına gelir; bu yüzden 440 Hz, her saniye bir noktadan 440 döngünün geçtiği anlamına gelir. Daha yüksek frekanslar genellikle kilohertz (kHz) veya megahertz (MHz) olarak verilir; burada 1 kHz, 1,000 Hz ve 1 MHz, 1,000,000 Hz'dir.",
+    "question": "Frekans neyle ölçülür?"
+   },
+   {
+    "answer": "Ses için frekans, perde olarak duyduğumuz şeydir. Daha yüksek bir frekans daha tiz, daha düşük bir frekans daha pes duyulur. Frekansı iki katına çıkarmak perdeyi bir oktav yükseltir; bu yüzden 440 Hz'deki orta Do'nun üstündeki La, 220 Hz'deki La'nın bir oktav üstünde duyulur.",
+    "question": "Frekans ile perde arasındaki ilişki nedir?"
+   },
+   {
+    "answer": "Hayır. İnsan işitmesi yaklaşık 20 Hz ila 20,000 Hz arasını kapsar ve aralık yaşla daralır. 20 Hz'nin altındaki seslere infrason, 20,000 Hz'nin üstündekiler ultrason denir. Köpekler insanlardan daha yüksek frekansları duyabilir ve yarasalar gezinmek için ultrason kullanır.",
+    "question": "İnsanlar tüm frekansları duyabilir mi?"
+   },
+   {
+    "answer": "Periyot, bir tam dalga döngüsünün süresidir; saniye cinsinden ölçülür. Frekansın tersidir: T = 1 / f. 100 Hz'lik bir dalganın periyodu 0.01 saniyedir; 1,000 Hz'lik bir dalganın periyodu ise yalnızca 0.001 saniyedir.",
+    "question": "Bir dalganın periyodu nedir?"
+   }
+  ],
+  "formula": [
+   "Dalga denklemi v = f × λ'dır; burada v dalga hızı, f frekans ve λ (lambda) dalga boyudur. Yeniden düzenlemek f = v / λ verir: frekans, hızın dalga boyuna bölünmesine eşittir. Periyot T, frekansın tersidir, T = 1 / f.",
+   "Frekans ve dalga boyu, sabit bir hızda ters orantılıdır: dalga boyunu yarıya indirmek frekansı iki katına çıkarır. Bu yüzden gitardaki kısa bir tel, uzun bir telden daha hızlı titreşir ve daha tiz ses çıkarır ve mavi ışığın frekansı kırmızı ışıktan daha yüksektir."
+  ],
+  "howToUse": [
+   "Adım 1: Dalga hızını saniyede metre olarak girin. Havadaki ses yaklaşık 340 m/s'dir ve boşluktaki ışık yaklaşık 300,000,000 m/s'dir.",
+   "Adım 2: Dalga boyunu metre olarak girin, örneğin bir ses dalgası için 0.77 m.",
+   "Adım 3: Frekansı hertz olarak okuyun. Bir hertz, saniyede bir dalga döngüsü anlamına gelir.",
+   "Adım 4: Tek bir dalga döngüsünün geçmesi için geçen saniye cinsinden süreyi, periyodu kontrol edin.",
+   "Adım 5: Frekansın yükseldiğini görmek için daha kısa bir dalga boyu deneyerek dalgaları karşılaştırın."
+  ],
+  "intro": [
+   "Frekans, her dalganın kalp atışıdır. Sabit bir noktadan her saniye kaç dalga döngüsünün geçtiğini söyler ve kulağınızın perde olarak duyduğu, bir radyo alıcısının istasyon olarak seçtiği ve bir mikrodalga fırının yiyecekleri ısıtmak için kullandığı şeydir.",
+   "Bu hesaplayıcı, frekansı dalga hızından ve dalga boyundan bulur. Hızı saniyede metre ve dalga boyunu metre olarak girin; frekansı hertz olarak ve bir tam döngünün süresi olan periyodu verir."
+  ],
+  "tips": [
+   "Hesaplamadan önce birimlerinizi eşleştirin: saniyede metre cinsinden hız ve metre cinsinden dalga boyu doğrudan hertz verir. Dalga boyu santimetre olarak verilmişse önce 100'e bölün. Radyo ve ışık dalgaları için frekans sonucu çok büyük olabilir; bu yüzden hertz'i bir milyona bölerek megahertz'e dönüştürün."
+  ]
+ },
+ "description": "Bir dalganın frekansını hızından ve dalga boyundan, ayrıca dalga periyodunu hesaplayın.",
+ "formulaText": "Frekans = dalga hızı / dalga boyu; burada hız m/s ve dalga boyu metre cinsindendir.",
+ "howItWorks": "Frekans, her saniye bir noktadan kaç dalga döngüsünün geçtiğini sayar. Dalga hızı ve bir dalganın uzunluğu verildiğinde, bu hesaplayıcı her saniyelik yolculuğa kaç dalganın sığdığını bulur.",
+ "inputs": [
+  {
+   "id": "speed",
+   "label": "Dalga hızı"
+  },
+  {
+   "id": "wavelength",
+   "label": "Dalga boyu"
+  }
+ ],
+ "keywords": [
+  "frekans",
+  "dalga frekansı",
+  "frekans formülü",
+  "hertz hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "frequency",
+   "label": "Frekans"
+  },
+  {
+   "id": "period",
+   "label": "Periyot"
+  }
+ ],
+ "title": "Frekans Hesaplayıcı"
+}

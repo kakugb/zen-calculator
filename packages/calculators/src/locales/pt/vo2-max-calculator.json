@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você tem 30 anos e uma frequência cardíaca em repouso de 62 batimentos por minuto. Sua frequência cardíaca máxima estimada é 220 menos 30, ou seja, 190 bpm. Seu VO2 máx é 15.3 vezes 190 dividido por 62, ou seja, 46.9 ml/kg/min. Isso está na faixa Excelente, pois está acima de 45 e abaixo de 55.",
+    "title": "Exemplo 1 — Uma pessoa de 30 anos com frequência cardíaca em repouso de 62"
+   },
+   {
+    "text": "Você tem 40 anos e uma frequência cardíaca em repouso de 68 batimentos por minuto. Sua frequência cardíaca máxima estimada é 220 menos 40, ou seja, 180 bpm. Seu VO2 máx é 15.3 vezes 180 dividido por 68, ou seja, 40.5 ml/kg/min. Isso está na faixa Bom, pois está acima de 38 e abaixo de 45.",
+    "title": "Exemplo 2 — Uma pessoa de 40 anos com frequência cardíaca em repouso de 68"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Depende da idade e do sexo, mas como guia aproximado, abaixo de 30 é Fraco, 30 a 38 é Abaixo da média, 38 a 45 é Bom, 45 a 55 é Excelente e acima de 55 é Superior para a população em geral. Atletas de resistência treinados geralmente pontuam acima de 60, e atletas de elite podem ultrapassar 70. Comparar-se com pessoas da sua idade e sexo dá o quadro mais justo.",
+    "question": "O que é um bom VO2 máx?"
+   },
+   {
+    "answer": "Meça logo pela manhã, ainda deitado na cama, antes de café, comida ou exercício. Conte seu pulso por 60 segundos ou use um relógio ou cinta peitoral. Repita por três manhãs e tire a média, pois estresse, doença e sono ruim podem elevá-la temporariamente.",
+    "question": "Como meço minha frequência cardíaca em repouso corretamente?"
+   },
+   {
+    "answer": "Sim. O exercício aeróbico regular, especialmente o treino intervalado com curtos períodos de esforço intenso, pode aumentar o VO2 máx em 10 a 20 por cento ao longo de alguns meses. A consistência importa mais do que qualquer treino isolado, e os ganhos vêm mais rápido se você está começando de um nível de aptidão mais baixo. Até uma caminhada rápida ajuda se você está atualmente inativo.",
+    "question": "Posso melhorar meu VO2 máx?"
+   },
+   {
+    "answer": "É uma estimativa razoável para acompanhar sua própria aptidão ao longo do tempo, mas não é uma medida médica. A fórmula de 220 menos a idade pode errar em 10 batimentos ou mais para um indivíduo, e a fórmula de 15.3 é uma aproximação. Um teste laboratorial com uma máscara que mede sua respiração durante o exercício é o padrão ouro se você precisar de um número exato.",
+    "question": "Quão precisa é esta estimativa?"
+   }
+  ],
+  "formula": [
+   "O cálculo tem duas etapas. Primeiro, sua frequência cardíaca máxima é estimada como 220 menos sua idade, uma regra simples que funciona bem para a maioria das pessoas. Depois, seu VO2 máx é estimado como 15.3 vezes sua frequência cardíaca máxima dividida pela sua frequência cardíaca em repouso. Quanto menor sua frequência cardíaca em repouso, maior o resultado.",
+   "Por exemplo, uma pessoa de 30 anos com frequência cardíaca em repouso de 62 tem uma frequência cardíaca máxima estimada de 190 batimentos por minuto e um VO2 máx de 15.3 vezes 190 dividido por 62, que é 46.9 ml/kg/min. Isso cai na faixa Excelente. A estimativa é útil para acompanhar tendências, embora um teste laboratorial seja necessário para um valor exato."
+  ],
+  "howToUse": [
+   "Passo 1: Digite sua idade em anos.",
+   "Passo 2: Meça sua frequência cardíaca em repouso logo pela manhã, antes de sair da cama, e digite-a em batimentos por minuto.",
+   "Passo 3: Leia sua frequência cardíaca máxima estimada e seu VO2 máx estimado.",
+   "Passo 4: Verifique a faixa de aptidão para ver como seu resultado se compara com os valores típicos.",
+   "Passo 5: Repita o teste a cada poucas semanas para acompanhar se seu treino está melhorando sua aptidão."
+  ],
+  "intro": [
+   "O VO2 máx mede quanto oxigênio seu corpo consegue absorver e usar durante o exercício intenso, em mililitros por quilograma de peso corporal por minuto. Um VO2 máx mais alto significa que seu coração e pulmões entregam oxigênio com mais eficiência, para que você possa correr, pedalar ou nadar mais rápido e por mais tempo antes de se cansar. É amplamente usado por atletas e médicos como medida da aptidão cardiovascular.",
+   "Esta calculadora estima seu VO2 máx a partir de apenas dois números: sua idade e sua frequência cardíaca em repouso. Uma frequência cardíaca em repouso baixa geralmente significa um coração mais forte, que bombeia mais sangue a cada batimento, e é por isso que pessoas mais aptas tendem a ter frequências cardíacas em repouso mais baixas e valores de VO2 máx mais altos."
+  ],
+  "tips": [
+   "Acompanhe sua frequência cardíaca em repouso no mesmo horário todas as manhãs, porque uma frequência cardíaca em repouso em queda ao longo de várias semanas é um bom sinal de que sua aptidão está melhorando. Adicione uma ou duas sessões intervaladas por semana, como corridas curtas e rápidas com trotes leves de recuperação, para aumentar seu VO2 máx mais rapidamente. Se sentir dor no peito, tontura ou falta de ar incomum durante o exercício, pare e procure um médico."
+  ]
+ },
+ "description": "Estime seu VO2 máx, uma medida fundamental da aptidão aeróbica, a partir da sua idade e da frequência cardíaca em repouso.",
+ "formulaText": "Frequência cardíaca máxima = 220 - idade. VO2 máx = 15.3 x frequência cardíaca máxima / frequência cardíaca em repouso.",
+ "howItWorks": "O VO2 máx é a quantidade máxima de oxigênio que seu corpo pode usar durante o exercício intenso, e é uma das melhores medidas isoladas da aptidão aeróbica. Esta calculadora o estima a partir da sua idade e da frequência cardíaca em repouso, usando uma fórmula conhecida que liga uma frequência cardíaca em repouso baixa a um coração forte e eficiente.",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Idade"
+  },
+  {
+   "id": "restingHeartRate",
+   "label": "Frequência cardíaca em repouso"
+  }
+ ],
+ "keywords": [
+  "vo2 máx",
+  "aptidão aeróbica",
+  "aptidão cardiovascular",
+  "frequência cardíaca máxima"
+ ],
+ "outputs": [
+  {
+   "id": "maxHeartRate",
+   "label": "Frequência cardíaca máxima estimada"
+  },
+  {
+   "id": "vo2max",
+   "label": "VO2 máx estimado"
+  },
+  {
+   "bands": [
+    {
+     "label": "Fraco",
+     "max": 30
+    },
+    {
+     "label": "Abaixo da média",
+     "max": 38
+    },
+    {
+     "label": "Bom",
+     "max": 45
+    },
+    {
+     "label": "Excelente",
+     "max": 55
+    },
+    {
+     "label": "Elite",
+     "max": null
+    }
+   ],
+   "id": "fitness",
+   "label": "Nível de aptidão"
+  }
+ ],
+ "title": "Calculadora de VO2 Máx"
+}

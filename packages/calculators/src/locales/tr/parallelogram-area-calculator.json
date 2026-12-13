@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Paralelkenar biçimli bir bahçe yatağının tabanı 8 metre, dikey yüksekliği 5 metre ve eğik kenarı 6 metredir. Alan taban çarpı yükseklik, 8 x 5 = 40 metrekaredir. Çevre, taban artı kenarın iki katıdır: 2 x (8 + 6) = 28 metredir. Yatak için kenarlık satın alsaydınız 28 metreye ihtiyacınız olurdu ve toprak satın alsaydınız 40 metrekare, ne kadar zemin kaplayacağınızı söylerdi.",
+    "title": "Örnek 1 — Bir paralelkenar bahçe yatağı"
+   },
+   {
+    "text": "Eğik bir güneş paneli çerçevesi, tabanı 12 metre, dikey yüksekliği 7 metre ve kenarı 9 metre olan bir paralelkenar oluşturur. Alanı 12 x 7 = 84 metrekaredir; bu, panellerin yukarıdan bakıldığında kapladığı alandır. Çevre 2 x (12 + 9) = 42 metredir. Alanın 9 metrelik eğik kenarı değil, 7 metrelik dikey yüksekliği kullandığına dikkat edin; kenarı kullanmak yanlışlıkla 108 metrekare verirdi.",
+    "title": "Örnek 2 — Eğik bir panel çerçevesi"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Paralelkenar, karşılıklı kenarları paralel ve uzunlukça eşit olan dört kenarlı bir şekildir. Dikdörtgen, dört açısının da dik açı olduğu paralelkenarın özel bir durumudur. Her dikdörtgen bir paralelkenardır ama eğik bir paralelkenar dikdörtgen değildir.",
+    "question": "Paralelkenar ile dikdörtgen arasındaki fark nedir?"
+   },
+   {
+    "answer": "Hayır. Alan, taban ile karşı kenar arasındaki dikey yükseklik olan dik mesafeyi kullanır. Eğik kenar dikey yükseklikten daha uzundur; bu yüzden onu kullanmak alanı abartır. Kenar uzunluğu yalnızca çevre için gereklidir.",
+    "question": "Alan için eğik kenar uzunluğunu kullanabilir miyim?"
+   },
+   {
+    "answer": "Evet. Eşkenar dörtgen, dört kenarı da eşit olan bir paralelkenardır ve kare, tüm kenarları eşit ve tüm açıları dik açı olan bir paralelkenardır. Aynı alan ve çevre formülleri her ikisi için de geçerlidir.",
+    "question": "Bu, eşkenar dörtgen veya kare için çalışır mı?"
+   },
+   {
+    "answer": "Alan, taban çarpı dikey yüksekliktir; bu yüzden yüksekliği bulmak için alanı tabana bölün. Örneğin, alanı 40 metrekare ve tabanı 8 metre olan bir paralelkenarın dikey yüksekliği 40 / 8 = 5 metredir.",
+    "question": "Alanı biliyorsam yüksekliği nasıl bulurum?"
+   }
+  ],
+  "formula": [
+   "Bir paralelkenarın alanı A = taban x yüksekliktir; burada yükseklik, taban ile karşı kenar arasındaki dikey, dik mesafedir. Çevre Ç = 2 x (taban + kenar)'dır; burada kenar, eğik kenarın uzunluğudur. Bunlar dikdörtgen için olanlarla aynı fikirlerdir; ancak eğik bir şekilde yükseklik ve kenar farklı uzunluklardır.",
+   "Alan formülünün çalışmasının nedeni, paralelkenarın bir ucundan bir üçgen kesip diğer uca taşıyarak şekli aynı tabana ve aynı yüksekliğe sahip bir dikdörtgene dönüştürebilmenizdir. Bu dikdörtgenin alanı taban çarpı yüksekliktir; bu yüzden paralelkenarın alanı da aynı olmalıdır. Çevre, dört kenarı da toplar: iki taban ve iki eğik kenar."
+  ],
+  "howToUse": [
+   "Adım 1: Paralelkenarın alt kenarının uzunluğu olan tabanı girin.",
+   "Adım 2: Dikey yüksekliği, tabandan karşı kenara dik mesafeyi girin.",
+   "Adım 3: Çevre için gerekli olan eğik kenarın uzunluğu olan kenar uzunluğunu girin.",
+   "Adım 4: Alanı ve çevreyi anında okuyun.",
+   "Adım 5: Alanın eğik kenarı değil, dikey yüksekliği kullandığını unutmayın; bu yüzden her kutuya doğru değeri girdiğinizi iki kez kontrol edin."
+  ],
+  "intro": [
+   "Paralelkenar, karşılıklı kenar çiftlerinin her ikisi de paralel olan dört kenarlı bir şekildir; yana itilmiş bir dikdörtgen gibidir. Onu eğik resim çerçevelerinde, eğimli çatılarda, döşeme desenlerinde ve açıyla tutulan bir kâğıt sayfasının şeklinde görürsünüz. Alanı ne kadar yüzey kapladığını, çevresi ise kenarının etrafındaki toplam uzunluğu söyler.",
+   "Bu hesaplayıcı, bir paralelkenarın hem alanını hem de çevresini üç ölçümden bulur: taban, dikey yükseklik ve eğik kenar uzunluğu. Üç değeri girin; sonuçlar anında görünür; önemli ayrım, alanın dikey yüksekliğe bağlı olmasıdır, eğik kenara değil."
+  ],
+  "tips": [
+   "Paralelkenarlarla ilgili en yaygın hata, eğik kenarı yükseklik olarak kullanmaktır; bu, alanı çok büyük yapar. Dikey yükseklik her zaman eğik kenardan daha kısadır ve tabana dik açıyla ölçülür. Kenarı ve tabanla yaptığı açıyı biliyorsanız, dikey yükseklik kenar uzunluğu çarpı o açının sinüsüdür. Hızlı bir kontrol: bir paralelkenarın alanı, kenarları tabana ve eğik kenara eşit olan bir dikdörtgenin alanından her zaman daha küçüktür."
+  ]
+ },
+ "description": "Bir paralelkenarın alanını ve çevresini tabanı, dikey yüksekliği ve eğik kenar uzunluğundan hesaplayın.",
+ "formulaText": "A = taban x yükseklik ve Ç = 2 x (taban + kenar); burada yükseklik, taban ile karşı kenar arasındaki dik mesafedir.",
+ "howItWorks": "Bir paralelkenar, aynı tabana ve yüksekliğe sahip bir dikdörtgenle aynı alana sahiptir; çünkü bir üçgen bir uçtan kesilip diğer uca taşınabilir. Alanı ve çevreyi elde etmek için tabanı, dikey yüksekliği ve kenarı girin.",
+ "inputs": [
+  {
+   "id": "base",
+   "label": "Taban"
+  },
+  {
+   "id": "height",
+   "label": "Dikey yükseklik"
+  },
+  {
+   "id": "side",
+   "label": "Eğik kenar"
+  }
+ ],
+ "keywords": [
+  "paralelkenar alanı",
+  "paralelkenar",
+  "paralelkenarın alanı",
+  "paralelkenar çevresi",
+  "eğik dikdörtgen"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Alan"
+  },
+  {
+   "id": "perimeter",
+   "label": "Çevre"
+  }
+ ],
+ "title": "Paralelkenar Alanı Hesaplayıcı"
+}

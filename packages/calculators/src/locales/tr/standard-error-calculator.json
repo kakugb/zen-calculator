@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bu sekiz sayının ortalaması 5,00 ve örneklem standart sapması 2,14'tür. 8'in karekökü yaklaşık 2,83'tür; yani standart hata 2,14 bölü 2,83, yani 0,76'dır. Bu, 5,00 olan örneklem ortalamasının genellikle gerçek popülasyon ortalamasından yaklaşık 0,76 uzakta olduğu anlamına gelir. Yalnızca sekiz değerle tahmin oldukça kabacadır.",
+    "title": "Örnek 1 — 2, 4, 4, 4, 5, 5, 7, 9"
+   },
+   {
+    "text": "Bu beş sayının ortalaması 30,00 ve örneklem standart sapması 15,81'dir. 5'in karekökü yaklaşık 2,24'tür; yani standart hata 15,81 bölü 2,24, yani 7,07'dir. Verilerin yayılımı büyüktür; bu yüzden beş değerin ortalaması bile yaklaşık 7,07'lik bir standart hata taşır. 30'a yakın daha fazla değer eklemek bunu düşürür.",
+    "title": "Örnek 2 — 10, 20, 30, 40, 50"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Standart sapma, tek tek değerlerin ne kadar yayıldığını ölçerken, standart hata örneklem ortalamasının ne kadar kesin olduğunu ölçer. Standart hata her zaman daha küçüktür, çünkü standart sapmanın örneklem büyüklüğünün kareköküne bölünmesine eşittir.",
+    "question": "Standart sapma ile standart hata arasındaki fark nedir?"
+   },
+   {
+    "answer": "Çünkü girdiğiniz değerler genellikle tüm popülasyonun değil, daha büyük bir popülasyondan alınan bir örneklemdir. Örneklem standart sapması n eksi 1'e böler; bu, popülasyon yayılımının yansız bir tahminini verir ve dolayısıyla doğru bir standart hata sağlar.",
+    "question": "Bu hesaplayıcı neden örneklem standart sapmasını kullanıyor?"
+   },
+   {
+    "answer": "Örneklem ortalamasının genellikle gerçek popülasyon ortalamasından yaklaşık 0,76 uzakta olduğu anlamına gelir. Örneklem ortalamasının her iki tarafında kabaca iki standart hata, yaklaşık %95 güven aralığı verir; yani gerçek ortalama muhtemelen örneklem ortalamasından yaklaşık 1,52 uzaktadır.",
+    "question": "0,76'lık bir standart hata ne anlama gelir?"
+   },
+   {
+    "answer": "Daha fazla veri toplayın. Standart hata, örneklem büyüklüğünün kareköküyle düşer; bu yüzden örneklemi dört katına çıkarmak standart hatayı yarıya indirir. Ölçümlerin yayılımını azaltmak, örneğin daha hassas bir aletle, de yardımcı olur.",
+    "question": "Standart hatayı nasıl küçültebilirim?"
+   }
+  ],
+  "formula": [
+   "Ortalamanın standart hatası SH = s / karekök(n)'dir; burada s örneklem standart sapması ve n değer sayısıdır. Örneklem standart sapması verilerin yayılımını ölçer ve n'nin kareköküne bölmek, birçok değeri ortalamanın rastgele değişimin bir kısmını iptal ettiği gerçeğini hesaba katar.",
+   "Örneklem standart sapması paydasında n eksi 1 kullanır; bu, bir örneklemin tüm popülasyonun yayılımını olduğundan az tahmin etme eğilimini düzeltir. n'nin karekökü yavaş büyüdüğünden, bir tahminin kesinliğini iki katına çıkarmak iki kat değil, dört kat daha fazla gözlem gerektirir."
+  ],
+  "howToUse": [
+   "Adım 1: Sayılarınızı virgülle ayrılmış olarak girin, örneğin 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Adım 2: Her değerin girildiğinden emin olmak için sayıyı kontrol edin.",
+   "Adım 3: Ana sonuç olan standart hatayı okuyun.",
+   "Adım 4: Örneklem büyüklüğünün tahmini ne kadar sıkılaştırdığını görmek için standart hatayı örneklem standart sapmasıyla karşılaştırın.",
+   "Adım 5: Listenize daha fazla değer ekleyin ve örneklem büyüdükçe standart hatanın küçüldüğünü izleyin."
+  ],
+  "intro": [
+   "Standart hata, bir örneklem ortalamasının ne kadar kesin olduğunu söyler. Daha büyük bir popülasyondan bir örneklem aldığınızda, örneklem ortalaması gerçek popülasyon ortalamasından biraz farklı olacaktır ve standart hata bu farkın ne kadar büyük olabileceğini ölçer. Küçük bir standart hata, örneklem ortalamasının güvenilir bir tahmin olduğu anlamına gelir; büyük olanı ise oldukça uzak olabileceği anlamına gelir.",
+   "Bu hesaplayıcı, herhangi bir sayı listesinden standart hatayı bulur. Değerlerinizi girin; örneklem standart sapmasını örneklem büyüklüğünün kareköküne böler ve standart hatayı, örneklem standart sapmasını ve sayıyı gösterir. Anketlerde, deneylerde ve kalite kontrolde, ortalamanın bir örneklemden tahmin edildiği her yerde kullanılır."
+  ],
+  "tips": [
+   "Veriler bir örneklemden geldiğinde ortalamayı asla standart hatası olmadan rapor etmeyin, çünkü tek başına ortalama ne kadar belirsiz olduğunu gizler. Standart hatanın yalnızca örneklem büyüklüğünün kareköküyle küçüldüğünü unutmayın; bu yüzden iki kat kesinlik istiyorsanız dört kat veri planlayın."
+  ]
+ },
+ "description": "Bir sayı listesinden ortalamanın standart hatasını, ayrıca örneklem standart sapmasını ve sayıyı hesaplayın.",
+ "formulaText": "SH = s / karekök(n); burada s örneklem standart sapması ve n değer sayısıdır.",
+ "howItWorks": "Standart hata, bir örneklem ortalamasının gerçek popülasyon ortalamasından ne kadar uzakta olabileceğini ölçer. Örneklem standart sapmasının örneklem büyüklüğünün kareköküne bölünmesidir; bu yüzden daha büyük örneklemler daha küçük standart hatalar verir.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Sayılar (virgülle ayrılmış)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  }
+ ],
+ "keywords": [
+  "standart hata",
+  "ortalamanın standart hatası",
+  "standart hata hesaplayıcı",
+  "örneklem standart sapması"
+ ],
+ "outputs": [
+  {
+   "id": "se",
+   "label": "Standart hata"
+  },
+  {
+   "id": "sampleStdev",
+   "label": "Örneklem standart sapması"
+  },
+  {
+   "id": "count",
+   "label": "Sayı"
+  }
+ ],
+ "title": "Standart Hata Hesaplayıcı"
+}

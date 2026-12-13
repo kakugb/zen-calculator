@@ -1,0 +1,86 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "30 galon başına mili 100 km başına litreye çevirin. 235,214'ü 30'a bölün; bu da 7,84 verir. Yani 30 MPG yapan bir araba 100 km'de 7,84 litre kullanır. Geri dönüştürürken 235,214 bölü 7,84, 30,00 MPG verir; bu da cevabı doğrular. 30 MPG civarındaki bir aile arabası benzinli bir hatchback için tipiktir.",
+    "title": "Örnek 1 — 30 MPG - 100 km başına litre"
+   },
+   {
+    "text": "25 galon başına mili 100 km başına litreye çevirin. 235,214'ü 25'e bölün; bu da 9,41 verir. Yani 25 MPG yapan bir araba 100 km'de 9,41 litre kullanır; bu, yukarıdaki 30 MPG arabadan belirgin şekilde daha fazla yakıttır. 5 MPG'lik fark, 100 km başına yaklaşık 1,57 litreye değer; bu da bir yıllık sürüşte birikir.",
+    "title": "Örnek 2 — 25 MPG - 100 km başına litre"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Çünkü MPG ve L/100km birbirinin tersidir. Biri yakıt birimi başına mesafeyi, diğeri mesafe birimi başına yakıtı ölçer; bu yüzden geri dönüşüm, aynı sabit olan 235,214 ile aynı bölmedir.",
+    "question": "Her iki yönde de neden aynı sayı kullanılıyor?"
+   },
+   {
+    "answer": "Evet, MPG'de daha yüksek bir sayı, arabanın her galonla daha uzağa gittiği, yani daha az yakıt kullandığı anlamına gelir. 100 km başına litrede tersi geçerlidir: daha düşük bir sayı daha iyidir, çünkü araba 100 kilometreyi kat etmek için daha az litre kullanır.",
+    "question": "Daha yüksek MPG her zaman daha mı iyidir?"
+   },
+   {
+    "answer": "Bu dönüştürücü, 3,78541 litre olan ABD galonunu kullanır, çünkü Amerika Birleşik Devletleri'nden gelen MPG rakamları bunu kullanır. Birleşik Krallık'ta kullanılan İngiliz galonu daha büyüktür, 4,54609 litredir ve dönüşüm sabiti 235,214 yerine 282,481'dir.",
+    "question": "Bu, ABD galonu mu yoksa İngiliz galonu mu kullanıyor?"
+   },
+   {
+    "answer": "Benzinli bir araba için 30 MPG (7,84 L/100km) makuldür ve 40 MPG (5,88 L/100km) iyidir. Hibritler genellikle 50 MPG (4,70 L/100km) veya daha iyisine ulaşır. En iyi rakam arabanın boyutuna ve türüne bağlıdır.",
+    "question": "İyi bir yakıt verimliliği rakamı nedir?"
+   }
+  ],
+  "formula": [
+   "Dönüşüm 235,214 sabitini kullanır: L/100km = 235,214 / MPG ve MPG = 235,214 / (L/100km). Aynı sayı her iki yönde de çalışır, çünkü iki birim, galon, mil, litre ve kilometre uzlaştırıldıktan sonra birbirinin tam tersidir. Sabit, 1 ABD galonunun 3,78541 litreye ve 1 milin 1,60934 kilometreye dönüştürülmesinden gelir.",
+   "Ölçekler ters olduğundan, MPG'yi iki katına çıkarmak 100 km başına litreyi yarıya indirir. 30 MPG yapan bir araba 100 km'de 7,84 litre kullanırken, 60 MPG yapan bir araba yalnızca 3,92 litre kullanır. MPG açısından, düşük verimlilikte küçük bir iyileşme, yüksek verimlilikteki aynı iyileşmeden daha fazla yakıt tasarrufu sağlar."
+  ],
+  "howToUse": [
+   "Adım 1: Yakıt verimliliği değerini girin, örneğin 30.",
+   "Adım 2: Dönüştürdüğünüz birimi seçin: galon başına mil veya 100 km başına litre.",
+   "Adım 3: Diğer birimdeki dönüştürülmüş değeri okuyun.",
+   "Adım 4: Ölçeklerin zıt yönlerde çalıştığını unutmayın: daha büyük bir MPG sayısı daha iyidir, ancak daha küçük bir L/100km sayısı daha iyidir.",
+   "Adım 5: Cevabı geri dönüştürerek kontrol edin: aynı sabit her iki yönde de çalışır."
+  ],
+  "intro": [
+   "Yakıt verimliliği Amerika Birleşik Devletleri'nde galon başına mil ve dünyanın geri kalanının çoğunda 100 kilometre başına litre cinsinden ölçülür ve iki ölçek zıt yönlerde çalışır. Galon başına 30 mil yapan bir araba 100 kilometrede yaklaşık 7,84 litre kullanır, ancak bunu elle hesaplamak garip bir sabiti hatırlamak ve yönü doğru tutmak demektir.",
+   "Bu dönüştürücü, bir yakıt verimliliği rakamını MPG ile 100 km başına litre arasında her iki yönde değiştirir. Değeri girin, dönüştürdüğünüz birimi seçin ve dönüştürülmüş rakam anında görünür; böylece arabaları, yakıt maliyetlerini ve herhangi bir ülkeden özellikleri karşılaştırabilirsiniz."
+  ],
+  "tips": [
+   "Arabaları karşılaştırırken önce her şeyi aynı birime dönüştürün, çünkü 5 MPG'lik bir fark 20 MPG'de 50 MPG'dekinden çok daha önemlidir. Yakıt maliyeti hesabı için 100 km başına litre kullanın, çünkü 100 km başına maliyet, L/100km rakamının litre başına fiyatla çarpımıdır."
+  ]
+ },
+ "description": "Yakıt verimliliğini galon başına mil (MPG) ile 100 km başına litre arasında her iki yönde dönüştürün.",
+ "formulaText": "L/100km = 235,214 / MPG ve MPG = 235,214 / (L/100km). Aynı sabit her iki yönde de dönüştürür.",
+ "howItWorks": "Galon başına mil ve 100 km başına litre aynı şeyi zıt yollarla ölçer: bir araba daha verimli olduğunda MPG artarken L/100km düşer. 235,214 sabiti her iki değeri de diğerine dönüştürür.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Değer"
+  },
+  {
+   "id": "fromUnit",
+   "label": "Kaynak",
+   "options": [
+    {
+     "label": "Galon başına mil (MPG)",
+     "value": "mpg"
+    },
+    {
+     "label": "100 km başına litre",
+     "value": "l100km"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "yakıt verimliliği dönüştürücü",
+  "mpg - l/100km",
+  "l/100km - mpg",
+  "galon başına mil dönüştürücü"
+ ],
+ "outputs": [
+  {
+   "id": "converted",
+   "label": "Dönüştürülmüş değer"
+  }
+ ],
+ "title": "Yakıt Verimliliği Dönüştürücü"
+}

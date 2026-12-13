@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Um veículo parte do repouso a 0 m/s e atinge 100 m/s em 10 segundos. Subtrair 0 de 100 e dividir por 10 dá uma aceleração de 10.00 m/s², aproximadamente a aceleração da queda livre na Terra. A distância é 0 × 10 mais 0.5 × 10 × 10 × 10, que é 500.00 metros.",
+    "title": "Exemplo 1 — Do repouso a 100 m/s em 10 segundos"
+   },
+   {
+    "text": "Um trem acelera de 20 m/s para 60 m/s em 8 segundos. A mudança de velocidade é de 40 m/s, e dividir por 8 dá uma aceleração de 5.00 m/s². A distância é 20 × 8 mais 0.5 × 5 × 8 × 8, que é 160 mais 160, ou 320.00 metros.",
+    "title": "Exemplo 2 — De 20 m/s a 60 m/s em 8 segundos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A aceleração é a taxa com que a velocidade muda com o tempo, medida em metros por segundo ao quadrado (m/s²). Uma aceleração positiva significa acelerar, uma aceleração negativa, também chamada de desaceleração, significa desacelerar, e aceleração zero significa que a velocidade é constante.",
+    "question": "O que é aceleração?"
+   },
+   {
+    "answer": "Não. A velocidade diz quão rápido algo está se movendo, enquanto a aceleração diz quão rápido essa velocidade está mudando. Um carro rápido viajando constantemente a 100 km/h tem aceleração zero, enquanto um carro lento arrancando de uma parada tem alta aceleração mesmo em baixa velocidade.",
+    "question": "A aceleração é igual à velocidade?"
+   },
+   {
+    "answer": "Perto da superfície da Terra, a gravidade acelera objetos em queda a cerca de 9.81 m/s², frequentemente arredondado para 10 m/s². Isso significa que um objeto em queda ganha cerca de 9.81 m/s de velocidade a cada segundo, ignorando a resistência do ar. Na Lua, a gravidade é de apenas cerca de 1.62 m/s².",
+    "question": "Qual é a aceleração da gravidade?"
+   },
+   {
+    "answer": "Sim. A aceleração negativa significa que a velocidade está diminuindo, o que acontece quando você freia. Se um carro desacelera de 30 m/s para 10 m/s em 4 segundos, a aceleração é (10 − 30) / 4, que é −5 m/s². O sinal negativo apenas mostra a direção da mudança.",
+    "question": "A aceleração pode ser negativa?"
+   }
+  ],
+  "formula": [
+   "A aceleração é a mudança de velocidade dividida pelo tempo decorrido, escrita como a = (v − u) / t, onde u é a velocidade inicial, v é a velocidade final e t é o tempo. A unidade é metros por segundo ao quadrado (m/s²), porque a velocidade em m/s é dividida pelo tempo em segundos.",
+   "A distância percorrida durante a aceleração uniforme é s = u × t + 0.5 × a × t². A primeira parte é a distância apenas com a velocidade inicial, e a segunda parte soma a distância extra ganha à medida que a velocidade aumenta. Se o objeto parte do repouso, a primeira parte é zero e a distância depende apenas da aceleração e do quadrado do tempo."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a velocidade inicial em metros por segundo, por exemplo 0 m/s para um carro partindo do repouso.",
+   "Passo 2: Digite a velocidade final em metros por segundo, por exemplo 100 m/s.",
+   "Passo 3: Digite o tempo em segundos durante o qual a velocidade mudou, por exemplo 10 segundos.",
+   "Passo 4: Leia a aceleração em metros por segundo ao quadrado (m/s²). Um valor positivo significa aceleração.",
+   "Passo 5: Verifique a distância percorrida durante a aceleração, que usa a velocidade média ao longo do tempo."
+  ],
+  "intro": [
+   "A aceleração é a rapidez com que a velocidade muda, e molda quase todas as viagens. Quando um carro arranca de um semáforo, quando um trem freia ao entrar em uma estação ou quando uma pedra cai de um penhasco, a aceleração é a grandeza que descreve a mudança.",
+   "Esta calculadora encontra a aceleração a partir da velocidade inicial, da velocidade final e do tempo decorrido, e também calcula a distância percorrida enquanto a velocidade mudava. Digite as velocidades em metros por segundo e o tempo em segundos."
+  ],
+  "tips": [
+   "Mantenha todas as velocidades na mesma unidade: metros por segundo aqui. Para converter km/h em m/s, divida por 3.6. O tempo deve ser maior que zero, e a calculadora assume que a aceleração é constante durante todo o período. Para aceleração variável, o resultado é a aceleração média."
+  ]
+ },
+ "description": "Calcule a aceleração a partir de uma mudança de velocidade ao longo do tempo, além da distância percorrida durante a aceleração.",
+ "formulaText": "Aceleração = (velocidade final − velocidade inicial) / tempo, com velocidades em m/s e tempo em segundos.",
+ "howItWorks": "A aceleração mede a rapidez com que a velocidade muda. Um carro acelerando, uma bola desacelerando e um foguete decolando envolvem aceleração, e esta calculadora a encontra a partir das velocidades inicial e final e do tempo decorrido.",
+ "inputs": [
+  {
+   "id": "initialVelocity",
+   "label": "Velocidade inicial"
+  },
+  {
+   "id": "finalVelocity",
+   "label": "Velocidade final"
+  },
+  {
+   "id": "time",
+   "label": "Tempo"
+  }
+ ],
+ "keywords": [
+  "aceleração",
+  "fórmula de aceleração",
+  "velocidade tempo",
+  "aceleração uniforme"
+ ],
+ "outputs": [
+  {
+   "id": "acceleration",
+   "label": "Aceleração"
+  },
+  {
+   "id": "distance",
+   "label": "Distância percorrida"
+  }
+ ],
+ "title": "Calculadora de Aceleração"
+}

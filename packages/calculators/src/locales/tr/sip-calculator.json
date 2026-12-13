@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "10 yıl boyunca %12 beklenen yıllık getiriyle her ay $5,000 yatırıyorsunuz. Aylık oran 1%'dir ve 120 aylık katkı vardır. Gelecekteki değer $1,161,695.38 olarak hesaplanır. Toplamda $600,000 yatırdınız, yani kazancınız $561,695.38 olur; bu, kendi yatırdığınız tutara neredeyse eşittir. Bu, bileşik getirinin düzenli tasarrufu nasıl gerçek servete dönüştürdüğünü gösterir.",
+    "title": "Örnek 1 — 10 yıl boyunca ayda $5,000 yatırım"
+   },
+   {
+    "text": "15 yıl boyunca %10 beklenen yıllık getiriyle her ay $10,000 yatırıyorsunuz. 180 ay boyunca toplam katkınız $1,800,000 olur ve gelecekteki değer $4,179,242.66'ya ulaşır. $2,379,242.66'lık kazanç, yatırdığınız tutardan daha büyüktür; çünkü sonraki yıllarda kazanılan getiriler, önceki yılların getirilerinin üzerine eklenir.",
+    "title": "Örnek 2 — 15 yıl boyunca ayda $10,000 yatırım"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Sistematik Yatırım Planı, genellikle aylık olarak düzenli aralıklarla bir yatırım fonuna sabit bir tutar yatırma yoludur. Yatırımınızı zamana yayar; fiyatlar düşükken daha fazla, yüksekken daha az birim alırsınız; bu da piyasanın iniş çıkışlarını yumuşatır.",
+    "question": "SIP nedir?"
+   },
+   {
+    "answer": "Hayır. Getiri, yatırım fonunun performansına bağlıdır ve piyasalar yükselir ve düşer. Hesaplayıcı, girdiğiniz getiriyi bir varsayım olarak kullanır; bu yüzden sonucu bir söz değil, bir tahmin olarak görün. Geçmiş getiriler gelecekteki sonuçları asla garanti etmez.",
+    "question": "SIP'te getiri garantili mi?"
+   },
+   {
+    "answer": "Birçok yatırımcı, geliri arttıkça aylık katkısını her yıl 5 ila 10% artırır; buna kademeli SIP denir. Küçük bir yıllık artış bile 15 veya 20 yıl boyunca nihai değere büyük bir tutar ekleyebilir.",
+    "question": "SIP'imi her yıl artırmalı mıyım?"
+   },
+   {
+    "answer": "SIP'inizi istediğiniz zaman durdurabilirsiniz; zaten yatırdığınız para yatırıma devam eder ve siz çekene kadar büyümeyi sürdürür. Erken durdurmak yatırdığınızı kaybetmenize yol açmaz, ancak kalan yılların ekleyeceği bileşik getiriyi kaybedersiniz.",
+    "question": "SIP'imi erken durdurursam ne olur?"
+   }
+  ],
+  "formula": [
+   "SIP gelecekteki değer formülü, her aylık katkıyı kazandığı bileşik faizle birlikte toplar. Her katkı, yıllık getirinin 12'ye bölünmesiyle bulunan aylık oranda, dönemin sonuna kadar kalan aylar boyunca büyür. Formül şudur: GD = A x ((1 + i)^n - 1) / i x (1 + i); burada A aylık katkı, i aylık oran ve n toplam ay sayısıdır.",
+   "Ekstra (1 + i) çarpanı, SIP katkılarının genellikle her ayın başında yapılması nedeniyle ortaya çıkar; bu yüzden her ödeme bir ay daha fazla faiz kazanır. Bu nedenle aynı aylık tutar, ödemelerin ay sonunda yapıldığı bir plandan daha hızlı büyür."
+  ],
+  "howToUse": [
+   "Adım 1: Her ay yatırmayı planladığınız tutarı girin, örneğin $5,000.",
+   "Adım 2: Beklenen yıllık getiriyi yüzde olarak yazın, örneğin 12%.",
+   "Adım 3: Yatırım süresini yıl olarak belirleyin; orta vadeli bir hedef için 10 yıl, emeklilik için 20 yıl kullanın.",
+   "Adım 4: Gelecekteki değeri, yatırdığınız toplam tutarı ve kazancınızı anında okuyun.",
+   "Adım 5: Bileşik getirinin sabrı nasıl ödüllendirdiğini görmek için daha yüksek bir aylık tutar veya daha uzun bir süre deneyin."
+  ],
+  "intro": [
+   "Sistematik Yatırım Planı (SIP), tek seferde büyük bir toplu tutar yatırmak yerine her ay bir yatırım fonuna sabit bir tutar yatırmanızı sağlar. Düzenli küçük katkıların zamanla biriktiği ve bileşik getirinin ağır işi üstlendiği için servet oluşturmanın en popüler yollarından biridir.",
+   "Bu hesaplayıcı, aylık SIP'inizin seçtiğiniz dönemin sonunda ne kadar değerli olabileceğini gösterir. Aylık katkınızı, beklenen yıllık getiriyi ve yıl sayısını girin; gelecekteki değeri, yatırdığınız toplam tutarı ve paranızın yol boyunca kazandığı getiriyi gösterir."
+  ],
+  "tips": [
+   "Her ay, sıkışık bir ayda bile sürdürebileceğiniz bir tutarla başlayın; çünkü SIP, hiç durmadığında en iyi sonucu verir. Maaşınız arttığında katkıyı artırın ve planınızın gerçekçi kalması için beklenen getiriyi yılda bir gözden geçirin. En güçlü bileşen zamandır; bu yüzden beş yıl erken başlamak, çoğu zaman daha sonra iki kat fazla yatırmaktan daha iyi sonuç verir."
+  ]
+ },
+ "description": "Aylık SIP yatırımlarınızın ne kadar büyüyebileceğini tahmin edin; toplam yatırım ve kazanç ayrı ayrı gösterilir.",
+ "formulaText": "GD = A x ((1+i)^n - 1) / i x (1+i); burada A aylık katkı, i aylık oran ve n ay sayısıdır.",
+ "howItWorks": "SIP, her ay sabit bir tutar yatırır ve her katkı, dönemin sonuna kadar kalan aylar boyunca bileşik getiri kazanır. Ne kadar uzun yatırım yaparsanız, getirilerin kendisi de o kadar çok getiri kazanmaya başlar.",
+ "inputs": [
+  {
+   "id": "monthly",
+   "label": "Aylık yatırım"
+  },
+  {
+   "id": "rate",
+   "label": "Beklenen yıllık getiri"
+  },
+  {
+   "id": "years",
+   "label": "Yatırım süresi"
+  }
+ ],
+ "keywords": [
+  "sip",
+  "sip hesaplayıcı",
+  "fon sip",
+  "aylık yatırım",
+  "sip getirisi"
+ ],
+ "outputs": [
+  {
+   "id": "futureValue",
+   "label": "Gelecekteki değer"
+  },
+  {
+   "id": "totalInvested",
+   "label": "Toplam yatırım"
+  },
+  {
+   "id": "gains",
+   "label": "Tahmini kazanç"
+  }
+ ],
+ "title": "SIP Hesaplayıcı"
+}

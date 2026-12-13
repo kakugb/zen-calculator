@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Her biri 1.000 kg olan iki kütle 10 m arayla duruyor. Kuvvet, 6,674 × 10⁻¹¹ × 1.000 × 1.000 bölü 10 × 10'dur, yani 0,0000006674 N. Mikronewton cinsinden bu 0,67 µN'dir; hissedilemeyecek kadar zayıftır. Bu, günlük nesneler arasındaki yerçekiminin neden fark edilmediğini gösterir.",
+    "title": "Örnek 1 — 10 m arayla iki 1.000 kg'lık kütle"
+   },
+   {
+    "text": "100 kg'lık bir kütle ile 50 kg'lık bir kütle 2 m arayla duruyor. Kuvvet, 6,674 × 10⁻¹¹ × 100 × 50 bölü 2 × 2'dir, yani 0,0000000834 N. Mikronewtona çevrildiğinde bu 0,08 µN'dir. Bu kısa mesafede bile çekim yalnızca bir mikronewtonun küçük bir kısmıdır.",
+    "title": "Örnek 2 — 2 m arayla 100 kg ve 50 kg'lık kütle"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Bu yasa, her kütlenin diğer her kütleyi, kütlelerin çarpımıyla orantılı ve aralarındaki mesafenin karesiyle ters orantılı bir kuvvetle çektiğini söyler. Formül F = G × m₁ × m₂ / r²'dir; burada G yerçekimi sabitidir, 6,674 × 10⁻¹¹ N·m²/kg².",
+    "question": "Newton'un evrensel çekim yasası nedir?"
+   },
+   {
+    "answer": "Yerçekimi sabiti G son derece küçüktür, yaklaşık 6,674 × 10⁻¹¹, bu yüzden kuvvet ancak kütlelerden en az biri gezegen gibi devasa olduğunda fark edilir hale gelir. İki insan veya iki araba arasındaki çekim, sürtünme veya hava direncinden milyonlarca kat daha zayıftır, bu yüzden asla hissedilmez.",
+    "question": "Günlük nesneler arasındaki yerçekimi neden bu kadar zayıf?"
+   },
+   {
+    "answer": "Kuvvet, orijinal değerinin dörtte birine düşer, çünkü yerçekimi ters kare yasasına uyar: 1 / r²'ye bağlıdır. Mesafeyi iki katına çıkarmak paydayı dörtle çarpar. Mesafeyi üç katına çıkarmak kuvveti dokuzda birine indirir.",
+    "question": "Mesafe iki katına çıkarsa yerçekimine ne olur?"
+   },
+   {
+    "answer": "Neredeyse, ama tam olarak değil. Yerçekimi ortalama olarak yaklaşık 9,81 m/s²'dir; kutuplarda biraz daha güçlü, ekvatorda biraz daha zayıftır, çünkü Dünya ekvatorda şişkindir ve döner. Yükseklikle de zayıflar, çünkü Dünya'nın merkezinden daha uzaktasınızdır.",
+    "question": "Yerçekimi Dünya'nın her yerinde aynı mıdır?"
+   }
+  ],
+  "formula": [
+   "Newton'un evrensel çekim yasası F = G × m₁ × m₂ / r²'dir. Burada m₁ ve m₂ iki kütle, r merkezleri arasındaki mesafe ve G yerçekimi sabitidir; 6,674 × 10⁻¹¹ N·m²/kg². Kuvvet kütlelerle büyür ve mesafenin karesiyle azalır.",
+   "G çok küçük olduğundan, sıradan nesneler arasındaki çekim neredeyse fark edilmez: 10 m arayla duran iki 1.000 kg'lık kütle birbirini bir mikronewtondan daha az bir kuvvetle çeker. Ancak kütlelerden biri gezegen olduğunda aynı formül her gün hissettiğimiz tanıdık ağırlığı verir ve mesafeyi iki katına çıkarmak kuvveti dörtte birine düşürür."
+  ],
+  "howToUse": [
+   "Adım 1: Birinci kütleyi kilogram cinsinden girin, örneğin 1.000 kg.",
+   "Adım 2: İkinci kütleyi kilogram cinsinden girin, örneğin 1.000 kg.",
+   "Adım 3: İki kütlenin merkezleri arasındaki mesafeyi metre cinsinden girin, örneğin 10 m.",
+   "Adım 4: Yerçekimi kuvvetini newton cinsinden okuyun. Günlük nesneler için son derece küçük olacaktır.",
+   "Adım 5: Küçük kuvvetleri karşılaştırmak için mikronewton sonucunu kullanın, çünkü 1 N, 1.000.000 µN'ye eşittir."
+  ],
+  "intro": [
+   "Yerçekimi, temel kuvvetlerin en zayıfıdır, ancak evreni şekillendirir. Sizi yere bağlar, Ay'ı Dünya'nın yörüngesinde tutar ve galaksileri milyarlarca ışık yılı boyunca bir arada tutar. Isaac Newton, onu ilk kez tüm kütleler arasındaki evrensel bir çekim olarak tanımladı.",
+   "Bu hesaplayıcı, Newton'un evrensel çekim yasasını herhangi iki kütleye uygular. Her iki kütleyi kilogram cinsinden ve merkezleri arasındaki mesafeyi metre cinsinden girin; çekim kuvvetini newton cinsinden ve değer çok küçük olduğunda daha kolay okunması için mikronewton cinsinden de verir."
+  ],
+  "tips": [
+   "Her zaman kütlelerin yüzeyleri arasındaki değil, merkezleri arasındaki mesafeyi kullanın. Dünya üzerinde duran bir kişi için bu mesafe Dünya'nın yarıçapıdır, yaklaşık 6.371 km; bu yüzden aynı formül ağırlığınızı verir. Sonucun doğrudan newton cinsinden çıkması için kilogram ve metre kullanın. Astronomik kütleler için bilimsel gösterimi kullanın ve mesafenin çok büyük olabileceğini unutmayın."
+  ]
+ },
+ "description": "Newton'un evrensel çekim yasasını kullanarak iki kütle arasındaki yerçekimi kuvvetini hesaplayın.",
+ "formulaText": "F = G × m₁ × m₂ / r²; burada G, 6,674 × 10⁻¹¹ N·m²/kg²'dir ve r kütleler arasındaki mesafedir.",
+ "howItWorks": "Her kütle diğer her kütleyi çeker; düşen elmalardan Güneş'in yörüngesinde dönen gezegenlere kadar. Newton'un çekim yasası, bu çekimin tam büyüklüğünü iki kütleden ve aralarındaki mesafeden verir.",
+ "inputs": [
+  {
+   "id": "mass1",
+   "label": "Birinci kütle"
+  },
+  {
+   "id": "mass2",
+   "label": "İkinci kütle"
+  },
+  {
+   "id": "distance",
+   "label": "Merkezler arası mesafe"
+  }
+ ],
+ "keywords": [
+  "yerçekimi kuvveti",
+  "newton çekim",
+  "yerçekimi hesaplayıcı",
+  "evrensel çekim"
+ ],
+ "outputs": [
+  {
+   "id": "force",
+   "label": "Yerçekimi kuvveti"
+  },
+  {
+   "id": "forceMicroN",
+   "label": "Mikronewton cinsinden kuvvet"
+  }
+ ],
+ "title": "Yerçekimi Kuvveti Hesaplayıcı"
+}

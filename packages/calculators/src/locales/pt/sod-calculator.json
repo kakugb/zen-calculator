@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu gramado tem 10 m de comprimento e 8 m de largura, uma área de 80 metros quadrados. Um palete cobre 50 metros quadrados, então 80 dividido por 50 é 1,6, que arredonda para cima para 2 paletes. Dois paletes cobrem 100 metros quadrados, deixando 20 metros quadrados de sobra para cortes e remendos.",
+    "title": "Exemplo 1 — Um gramado de jardim de 10 m por 8 m"
+   },
+   {
+    "text": "Seu gramado frontal tem 12 m por 9 m, uma área de 108 metros quadrados, e um palete cobre 40 metros quadrados. Dividir 108 por 40 dá 2,7, que arredonda para cima para 3 paletes. Três paletes cobrem 120 metros quadrados, então você tem 12 metros quadrados de sobra para aparar ao redor da entrada e do caminho.",
+    "title": "Exemplo 2 — Um gramado frontal de 12 m por 9 m"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Varia conforme o fornecedor e o tamanho dos rolos, mas um palete padrão geralmente cobre cerca de 40 a 50 metros quadrados. Confirme sempre a cobertura com seu fornecedor antes de encomendar, porque um palete de rolos pequenos cobre menos do que um palete de rolos grandes.",
+    "question": "Quanta área um palete de grama cobre?"
+   },
+   {
+    "answer": "Peça pelo menos um palete extra ou cerca de 5 a 10% a mais para um gramado retangular, e 10 a 15% a mais para um gramado com curvas, caminhos ou canteiros para contornar. A grama de reserva também é útil para remendar peças que não criam raízes bem.",
+    "question": "Quanta grama extra devo pedir?"
+   },
+   {
+    "answer": "A grama deve ser colocada no mesmo dia da entrega, e em no máximo 24 horas, especialmente em clima quente. Rolos empilhados aquecem rapidamente e a grama de baixo pode morrer. Regue o solo antes de colocar e regue o gramado pronto imediatamente.",
+    "question": "Em quanto tempo a grama deve ser colocada após a entrega?"
+   },
+   {
+    "answer": "Sim. Meça o gramado como um conjunto de retângulos, some as áreas e use o total nesta calculadora. Corte os rolos para caber em curvas e bordas com uma faca afiada, e junte as emendas bem apertadas para que nenhum solo apareça.",
+    "question": "Posso colocar grama em um gramado de formato irregular?"
+   }
+  ],
+  "formula": [
+   "A área do gramado é o comprimento multiplicado pela largura. Essa área é dividida pela cobertura de um palete, e o resultado é arredondado para cima até o próximo palete inteiro. Arredondar para cima é importante porque a grama é vendida por palete, e um gramado com um rolo a menos terá uma faixa nua que leva semanas para se preencher.",
+   "Para um gramado irregular, divida a forma em retângulos, calcule cada área e some-as. Uma pequena quantidade de grama extra é útil de qualquer forma: cortar rolos ao redor de curvas, caminhos e canteiros sempre desperdiça alguma grama, e alguns rolos de reserva permitem substituir qualquer peça que não crie raízes."
+  ],
+  "howToUse": [
+   "Passo 1: Meça o comprimento e a largura da área a ser gramada em metros, usando os pontos mais longos e mais largos.",
+   "Passo 2: Confira com seu fornecedor quanta área um palete cobre, comumente cerca de 50 metros quadrados.",
+   "Passo 3: Leia o número de paletes e a área do gramado, e encomende essa quantidade de paletes para entrega no dia da colocação.",
+   "Passo 4: Se o seu gramado tiver formato irregular, meça-o em retângulos e some as áreas antes de digitá-las.",
+   "Passo 5: Prepare o solo e tenha ajuda pronta antes da chegada da grama, porque ela deve ser colocada no mesmo dia."
+  ],
+  "intro": [
+   "Colocar grama em placas é a maneira mais rápida de obter um gramado pronto: grama verde e fresca em um único dia, sem esperar a semente crescer. O problema é que a grama é perecível. Depois de cortada, ela deve ser colocada dentro de um ou dois dias, então pedir a quantidade certa importa. Pouca demais deixa manchas nuas, e muita demais significa grama cara murchando ao sol.",
+   "Esta calculadora descobre quantos paletes de grama em placas você precisa. Digite o comprimento e a largura do seu gramado e a área que um palete cobre, e ela fornece a quantidade de paletes arredondada para cima, além da área total do gramado."
+  ],
+  "tips": [
+   "Prepare o solo antes da chegada da grama: remova ervas daninhas e pedras, afrouxe a terra superficial, nivele-a e incorpore um pouco de fertilizante. Coloque os rolos em padrão de tijolo com juntas desencontradas, regue profundamente todos os dias nas primeiras duas semanas e espere até que as raízes se fixem antes de cortar."
+  ]
+ },
+ "description": "Calcule quantos paletes de grama em placas (rolos de grama) você precisa para um gramado novo, a partir do comprimento e da largura da área e da cobertura de um palete.",
+ "formulaText": "Paletes = teto(comprimento x largura / cobertura do palete). Área do gramado = comprimento x largura.",
+ "howItWorks": "A calculadora calcula a área do gramado, divide-a pela área que um palete cobre e arredonda para cima até um palete inteiro, pois a grama é vendida por palete.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento do gramado"
+  },
+  {
+   "id": "width",
+   "label": "Largura do gramado"
+  },
+  {
+   "id": "palletCoverage",
+   "label": "Cobertura por palete"
+  }
+ ],
+ "keywords": [
+  "calculadora de grama",
+  "calculadora de grama em placas",
+  "quanta grama eu preciso",
+  "calculadora de paletes de grama",
+  "gramado"
+ ],
+ "outputs": [
+  {
+   "id": "pallets",
+   "label": "Paletes de grama necessários"
+  },
+  {
+   "id": "area",
+   "label": "Área do gramado"
+  }
+ ],
+ "title": "Calculadora de Grama em Placas"
+}

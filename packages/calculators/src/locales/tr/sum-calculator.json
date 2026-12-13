@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Toplamı 40,00 elde etmek için 2 + 4 + 4 + 4 + 5 + 5 + 7 + 9'u toplayın. 8 sayı vardır; yani ortalama 40 bölü 8, yani 5,00'dır. Sayıları ters sırada toplamak aynı toplamı, 40'ı verir; bu, sonucu kontrol etmenin hızlı bir yoludur.",
+    "title": "Örnek 1 — 2, 4, 4, 4, 5, 5, 7, 9"
+   },
+   {
+    "text": "Toplamı 130,00 elde etmek için 12 + 18 + 25 + 30 + 45'i toplayın. 5 sayı vardır; yani ortalama 130 bölü 5, yani 26,00'dır. Bunlar dolar cinsinden beş günlük harcama olsaydı toplam harcama 130,00 $ ve ortalama gün 26,00 $ olurdu.",
+    "title": "Örnek 2 — 12, 18, 25, 30, 45"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Evet. Ondalık sayıları nokta ile girin, örneğin 2.5, 3.75, 1.25 ve toplam tam olarak hesaplanır. Sonuç iki ondalık basamakla gösterilir; yani 2.5 + 3.75 + 1.25, 7.50 verir.",
+    "question": "Ondalık sayıları toplayabilir miyim?"
+   },
+   {
+    "answer": "Evet, negatif sayılar toplamdan çıkarılır. Örneğin 10, -3, 5 toplamı 12,00'dir, çünkü -3 pozitif değerlerin bir kısmını iptal eder. Bu, kazançları ve kayıpları birlikte toplamak için kullanışlıdır.",
+    "question": "Negatif sayıları toplayabilir miyim?"
+   },
+   {
+    "answer": "Hayır. Toplama değişmelidir; bu yüzden herhangi bir sıra aynı toplamı ve aynı ortalamayı verir. Sayıları en kolay olan sırayla, virgülle ayrılmış olarak girin.",
+    "question": "Sayıların sırası önemli mi?"
+   },
+   {
+    "answer": "Günlük kullanım için pratik bir sınır yoktur: yüzlerce sayıdan oluşan listeler anında toplanır. Çok uzun listeler için onları değerler arasında virgül olacak şekilde bir elektronik tablodan yapıştırın ve hiçbir şeyin düşmediğini doğrulamak için sayıyı kontrol edin.",
+    "question": "Toplayabileceğim en büyük liste nedir?"
+   }
+  ],
+  "formula": [
+   "Toplam, her sayının birlikte toplanmasıyla bulunur: toplam = x1 + x2 + ... + xn. Toplama değişmelidir, bu yüzden sayıların sırası sonucu değiştirmez ve onları farklı gruplamak da değiştirmez. Bu, sayıları farklı bir sırayla toplayarak bir toplamı kontrol etmeyi kolaylaştırır.",
+   "Ortalama, toplamın sayıya bölünmesidir; bu yüzden tek bir toplam size ortalamayı ücretsiz verir. Sayıların hepsi pozitifse toplam herhangi bir tek değerden büyüktür; bazıları negatifse pozitiflerin bir kısmını iptal eder. Sayı önemlidir, çünkü eksik bir değer hem toplamı hem de ortalamayı değiştirir."
+  ],
+  "howToUse": [
+   "Adım 1: Sayılarınızı virgülle ayrılmış olarak girin, örneğin 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Adım 2: Hiçbir sayının kaçırılmadığından emin olmak için sayıyı kontrol edin.",
+   "Adım 3: Tüm değerlerin toplamı olan toplamı okuyun.",
+   "Adım 4: Ortalama değere de ihtiyacınız varsa yanındaki ortalamayı kullanın.",
+   "Adım 5: Daha uzun bir listeyi bir elektronik tablodan yapıştırın, virgülleri koruyarak tek adımda toplayın."
+  ],
+  "intro": [
+   "Uzun bir sayı listesini elle toplamak, özellikle listede ondalık sayılar veya düzinelerce giriş olduğunda yavaştır ve hataya açıktır. Kaçırılan bir sayı veya taşımadaki bir kayma toplamı değiştirir ve işi kontrol etmek her şeyi yeniden toplamak anlamına gelir.",
+   "Bu hesaplayıcı herhangi bir sayı listesini anında toplar. Değerleri virgülle ayrılmış olarak yazın; toplamı, kaç sayı girdiğinizi ve listenin ortalamasını gösterir. Harcamaları, puanları, ölçümleri veya toplamın önemli olduğu herhangi bir rakam grubunu toplamak için kullanışlıdır."
+  ],
+  "tips": [
+   "Bir toplama güvenmeden önce her zaman sayıyı kontrol edin, çünkü eksik bir sayı en yaygın toplama hatasıdır. Para toplarken kuruşların asla kaybolmaması için baştan sona iki ondalık basamak kullanın ve önemli bir toplamı iki kez kontrol etmek için sayıları farklı bir sırayla toplayın. Listeyi elektronik tablodan yapıştırdıysanız virgüllerin eksik olmadığını ve her satırın aktarıldığını ayrıca doğrulayın."
+  ]
+ },
+ "description": "Herhangi bir sayı listesini anında toplayın ve toplamın yanında sayıyı ve ortalamayı görün.",
+ "formulaText": "Toplam = x1 + x2 + ... + xn. Ortalama = toplam / sayı.",
+ "howItWorks": "Toplam, girdiğiniz tüm sayıların toplamıdır. Hesaplayıcı ayrıca kaç değer olduğunu sayar ve ortalamayı vermek için toplamı bu sayıya böler.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Sayılar (virgülle ayrılmış)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  }
+ ],
+ "keywords": [
+  "toplam hesaplayıcı",
+  "sayıları topla",
+  "sayıların toplamı",
+  "toplam hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "sumValue",
+   "label": "Toplam"
+  },
+  {
+   "id": "count",
+   "label": "Sayı"
+  },
+  {
+   "id": "mean",
+   "label": "Ortalama"
+  }
+ ],
+ "title": "Toplam Hesaplayıcı"
+}

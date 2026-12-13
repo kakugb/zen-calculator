@@ -1,0 +1,77 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Um canteiro de jardim elíptico tem um semieixo maior de 5 metros e um semieixo menor de 3 metros. Multiplique os dois eixos: 5 x 3 = 15, depois multiplique por pi: 3.14159 x 15 = 47.12. O canteiro cobre 47.12 metros quadrados. Se você quisesse cobri-lo com cobertura morta a uma profundidade que custa um valor fixo por metro quadrado, esta área é o número que você multiplicaria pelo preço.",
+    "title": "Exemplo 1 — Um canteiro de jardim elíptico"
+   },
+   {
+    "text": "O projeto de uma pista de corrida usa uma elipse com semieixo maior de 10 metros e semieixo menor de 4 metros. O produto dos eixos é 10 x 4 = 40, e multiplicar por pi dá 3.14159 x 40 = 125.66 metros quadrados. Note que dobrar o semieixo maior de 5 para 10, ao mesmo tempo em que aumenta o semieixo menor de 3 para 4, mais do que dobra a área, porque a área cresce com o produto dos dois eixos.",
+    "title": "Exemplo 2 — Uma elipse maior"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O semieixo maior é o maior raio da elipse, medido do centro até o ponto mais distante da borda. O semieixo menor é o menor raio, medido do centro até o ponto mais próximo da borda. Juntos, eles descrevem completamente o tamanho e a forma da elipse.",
+    "question": "O que são os semieixos maior e menor?"
+   },
+   {
+    "answer": "Sim. Um círculo é um caso especial de uma elipse em que ambos os eixos são iguais ao raio. Se você digitar o mesmo valor para a e b, a fórmula se torna pi vezes r vezes r, que é a conhecida fórmula da área do círculo.",
+    "question": "A fórmula funciona para um círculo?"
+   },
+   {
+    "answer": "Não. Os comprimentos totais dos eixos são o dobro dos semieixos, então usar os comprimentos totais tornaria o resultado quatro vezes maior. Digite sempre a distância do centro até a borda, não a distância de um lado a outro da elipse.",
+    "question": "Posso digitar a largura e a altura totais?"
+   },
+   {
+    "answer": "Se você conhece a largura total e a altura total, divida cada uma por 2 para obter os semieixos. Por exemplo, uma elipse de 12 cm de largura e 8 cm de altura tem um semieixo maior de 6 cm e um semieixo menor de 4 cm, dando uma área de pi x 6 x 4 = 75.40 centímetros quadrados.",
+    "question": "Como encontro os semieixos a partir da largura e da altura totais?"
+   }
+  ],
+  "formula": [
+   "A área de uma elipse é A = pi x a x b, onde a é o semieixo maior e b é o semieixo menor. Esta fórmula é uma extensão natural da fórmula da área do círculo: um círculo tem área pi x r ao quadrado, e uma elipse estica o círculo em duas direções, então o único raio ao quadrado é substituído pelo produto dos dois raios diferentes.",
+   "Como a fórmula apenas multiplica três números, ela é exata para qualquer elipse, quaisquer que sejam suas proporções. Uma elipse muito achatada com um b minúsculo tem uma área pequena, enquanto uma elipse com eixos iguais é um círculo. O resultado é sempre em unidades quadradas, então se você digitar comprimentos em metros, a área sai em metros quadrados."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o semieixo maior a, a maior distância do centro da elipse até sua borda.",
+   "Passo 2: Digite o semieixo menor b, a menor distância do centro até a borda.",
+   "Passo 3: Verifique se ambos os valores usam a mesma unidade, como centímetros ou metros, para que o resultado seja significativo.",
+   "Passo 4: Leia a área instantaneamente. Se a elipse for um círculo, digite o mesmo raio para a e b.",
+   "Passo 5: Para trabalhar com a largura e a altura totais, divida cada uma por 2 primeiro e digite os resultados como a e b."
+  ],
+  "intro": [
+   "Uma elipse é a forma oval que você obtém ao esticar um círculo em uma direção. Ela aparece em todos os lugares: nas órbitas dos planetas, na forma de uma pista de corrida, em espelhos e lentes, e no contorno de uma xícara de café vista de um ângulo. Encontrar a área dentro de uma elipse é um problema comum de geometria, e esta calculadora o resolve em segundos.",
+   "Tudo o que você precisa são os dois semieixos da elipse: o maior raio e o menor raio, medidos do centro até a borda. Digite os dois valores e a calculadora os multiplica por pi para dar a área. Funciona para qualquer elipse, incluindo um círculo, que é simplesmente uma elipse cujos dois eixos são iguais."
+  ],
+  "tips": [
+   "Meça os dois eixos a partir do centro, não de um lado a outro da forma, porque digitar larguras totais dá uma área quatro vezes maior. Se você conhece apenas a área e um eixo, pode rearranjar a fórmula para encontrar o outro eixo dividindo a área por pi vezes o eixo conhecido. Para estimativas aproximadas, lembre-se de que uma elipse com eixos a e b sempre tem uma área menor do que o retângulo a por b que a envolve, pois pi é cerca de 3.14 e o retângulo teria área 4ab."
+  ]
+ },
+ "description": "Calcule a área de uma elipse a partir de seus semieixos maior e menor com a fórmula A = pi x a x b.",
+ "formulaText": "A = pi x a x b, onde a é o semieixo maior e b é o semieixo menor.",
+ "howItWorks": "A área de uma elipse é pi vezes o produto de seus dois semieixos. Digite o maior e o menor raio do centro até a borda, e a calculadora retorna a área em unidades quadradas.",
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Semieixo maior (a)"
+  },
+  {
+   "id": "b",
+   "label": "Semieixo menor (b)"
+  }
+ ],
+ "keywords": [
+  "área de elipse",
+  "elipse",
+  "área oval",
+  "área da elipse",
+  "semieixo maior"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área"
+  }
+ ],
+ "title": "Calculadora de Área de Elipse"
+}

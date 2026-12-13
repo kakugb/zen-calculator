@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu salário bruto mensal é de $5,000, a taxa de imposto é de 15% e seus outros descontos são de $200. O imposto é de $750, e os descontos totais chegam a $950. Seu salário líquido é de $4,050, o que representa 81% do seu salário bruto. Se seu aluguel for de $1,200, sobram $2,850 para todo o resto depois da moradia.",
+    "title": "Exemplo 1 — Um salário bruto mensal de $5,000"
+   },
+   {
+    "text": "Seu salário bruto mensal é de $3,200, a taxa de imposto é de 20% e seus outros descontos são de $150. O imposto é de $640, e os descontos totais chegam a $790. Seu salário líquido é de $2,410. Embora a taxa de imposto seja maior do que no primeiro exemplo, o salário bruto menor significa que o imposto em dólares é menor.",
+    "title": "Exemplo 2 — Um salário bruto mensal de $3,200"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O salário bruto é o que você ganha antes de qualquer desconto. O salário líquido é o que você realmente recebe após impostos e outros descontos, como contribuições para aposentadoria e seguro. O salário líquido é sempre menor do que o salário bruto.",
+    "question": "Qual é a diferença entre salário bruto e salário líquido?"
+   },
+   {
+    "answer": "Qualquer coisa retirada do seu salário além do imposto: contribuições para o fundo de aposentadoria, prêmios de seguro de saúde, taxas sindicais e parcelas de empréstimos pagas pela folha de pagamento. Some tudo e digite o total como outros descontos.",
+    "question": "O que conta como outro desconto?"
+   },
+   {
+    "answer": "Porque o imposto é um percentual do seu salário bruto, então uma taxa maior retira uma fatia maior. Um aumento de 5 pontos na taxa de imposto sobre um salário bruto de $5,000 custa $250 a mais por mês, o que dá $3,000 ao longo de um ano.",
+    "question": "Por que meu salário líquido muda quando minha taxa de imposto muda?"
+   },
+   {
+    "answer": "Não. Os descontos apenas subtraem do salário bruto, então o salário líquido nunca pode ultrapassá-lo. Se o seu contracheque mostrar um valor líquido maior do que o bruto, um dos números está errado e você deve perguntar ao departamento de folha de pagamento.",
+    "question": "Meu salário líquido pode ser maior do que meu salário bruto?"
+   }
+  ],
+  "formula": [
+   "O imposto é o seu salário bruto multiplicado pelo percentual de imposto e dividido por 100. Sobre um salário bruto de $5,000 a 15%, o imposto é $5,000 x 15 / 100, ou seja, $750. Os descontos totais são o imposto mais seus outros descontos, então $750 mais $200 dá $950.",
+   "Seu salário líquido é o salário bruto menos os descontos totais. Neste exemplo, $5,000 menos $950 deixa um salário líquido de $4,050. Este é o valor que você recebe depois que tudo foi retirado, e é o número a usar ao planejar seus gastos."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seu salário bruto do período, por exemplo $5,000 por um mês.",
+   "Passo 2: Digite a taxa de imposto como percentual, como 15%.",
+   "Passo 3: Digite seus outros descontos, por exemplo $200 para aposentadoria ou seguro.",
+   "Passo 4: Leia o valor do imposto, os descontos totais e seu salário líquido instantaneamente.",
+   "Passo 5: Ajuste a taxa de imposto ou os descontos para ver como cada um afeta seu salário a receber."
+  ],
+  "intro": [
+   "Seu contracheque mostra um valor de salário bruto, mas esse não é o valor que cai na sua conta bancária. Impostos e outros descontos são retirados primeiro, e a diferença entre bruto e líquido pode ser surpreendentemente grande.",
+   "Esta calculadora calcula seu salário líquido a partir do salário bruto. Digite o valor bruto, a taxa de imposto e quaisquer outros descontos, e ela mostrará o imposto, os descontos totais e o salário líquido que você realmente recebe."
+  ],
+  "tips": [
+   "Faça sempre o orçamento com base no seu salário líquido, nunca no salário bruto, porque apenas o valor líquido chega à sua conta. Se sua taxa de imposto mudar durante o ano, recalcule seu salário líquido para que seu orçamento continue preciso. Guarde seus contracheques e confira os descontos todos os meses para que um erro no imposto ou no seguro seja detectado cedo."
+  ]
+ },
+ "description": "Calcule seu salário líquido a partir do salário bruto, subtraindo impostos e outros descontos.",
+ "formulaText": "Imposto = salário bruto x % de imposto / 100. Salário líquido = salário bruto - imposto - outros descontos.",
+ "howItWorks": "O imposto é calculado como um percentual do seu salário bruto e somado aos seus outros descontos, como aposentadoria ou seguro. Subtrair todos os descontos do salário bruto resulta no salário líquido, o valor que você realmente recebe.",
+ "inputs": [
+  {
+   "id": "gross",
+   "label": "Salário bruto"
+  },
+  {
+   "id": "taxPercent",
+   "label": "Taxa de imposto"
+  },
+  {
+   "id": "deductions",
+   "label": "Outros descontos"
+  }
+ ],
+ "keywords": [
+  "bruto para líquido",
+  "salário líquido",
+  "salário a receber",
+  "calculadora de contracheque",
+  "descontos salariais"
+ ],
+ "outputs": [
+  {
+   "id": "taxAmount",
+   "label": "Valor do imposto"
+  },
+  {
+   "id": "totalDeductions",
+   "label": "Descontos totais"
+  },
+  {
+   "id": "netPay",
+   "label": "Salário líquido"
+  }
+ ],
+ "title": "Calculadora de Salário Bruto para Líquido"
+}

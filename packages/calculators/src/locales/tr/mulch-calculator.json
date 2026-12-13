@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Yatağınız 5 m uzunluğunda ve 4 m genişliğinde ve malçın 5 cm derinliğinde olmasını istiyorsunuz. Hacim, 5 çarpı 4 çarpı 5 bölü 100, yani 1 metreküptür. 1'i 0,05'e bölmek tam olarak 20 verir; yani her biri 50 litrelik 20 torbaya ihtiyacınız var.",
+    "title": "Örnek 1 — 5 cm malçlı 5 m'ye 4 m yatak"
+   },
+   {
+    "text": "Yatağınız 6 m'ye 3 m ve yabani otları uzak tutmak için 8 cm'lik daha derin bir katman istiyorsunuz. Hacim, 6 çarpı 3 çarpı 8 bölü 100, yani 1,44 metreküptür. 1,44'ü 0,05'e bölmek 28,8 verir; bu da yukarı yuvarlanarak 29 torba olur. Bu fazladan torba, ilk ayda meydana gelen oturmayı kapsar.",
+    "title": "Örnek 2 — 8 cm malçlı 6 m'ye 3 m yatak"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Çoğu çiçek yatağı ve sebze bahçesi için 5 ila 8 cm, yabani ot bastırmanın önemli olduğu yerlerde 8 ila 10 cm hedefleyin. 5 cm'den azı yabani otları durdurmak için pek işe yaramazken, 10 cm'den fazlası ıslak kalabilir ve toprağı havadan mahrum bırakabilir.",
+    "question": "Malç ne kadar derin olmalı?"
+   },
+   {
+    "answer": "Bir metreküp 1.000 litredir. Standart bir 50 litrelik torba bu nedenle 0,05 metreküp tutar; yani 20 torba bir metreküp eder. Toplu malç metreküp başına satılır; bu hesaplayıcının her iki rakamı da göstermesinin nedeni budur.",
+    "question": "Bir metreküpte kaç litre vardır?"
+   },
+   {
+    "answer": "Hayır. Malçı saplardan ve ağaç gövdelerinden birkaç santimetre uzakta tutun, çünkü kabuğa yığılan malç nem tutar ve çürümeye neden olabilir. Her bitkinin etrafında küçük bir boş halka bırakın ve malçı yatağın geri kalanına eşit olarak yayın.",
+    "question": "Malç bitki saplarına değmeli mi?"
+   },
+   {
+    "answer": "Yaklaşık 1 metreküpün veya 20 torbanın üzerindeki her şey için toplu teslimat genellikle metreküp başına çok daha ucuzdur ve çok fazla plastik tasarrufu sağlar. Torbalar küçük yataklar, balkonlar ve mevcut bir katmanı üstten doldurmak için en iyisidir.",
+    "question": "Toplu malç ne zaman torbalardan daha ucuzdur?"
+   }
+  ],
+  "formula": [
+   "Hacim, yatak alanının derinlikle çarpımıdır. Uzunluk ve genişlik metre, derinlik santimetre cinsinden olduğundan, derinlik metreye çevirmek için 100'e bölünür. 5 m'ye 4 m'lik ve 5 cm malçlı bir yatak, 5 çarpı 4 çarpı 5 bölü 100, yani 1 metreküp gerektirir.",
+   "Torba sayısı, hacmin 0,05'e bölünmesidir, çünkü 50 litrelik bir torba 0,05 metreküp tutar ve bir sonraki tam torbaya yukarı yuvarlanır. Yukarı yuvarlamak önemlidir, çünkü malç birkaç hafta sonra oturur ve biraz eksik olan bir yatak yamalı görünür. Fazladan bir torba ucuzdur ve daha sonra üstten doldurmak için kullanışlıdır."
+  ],
+  "howToUse": [
+   "Adım 1: Malçlanacak yatağın veya alanın uzunluğunu ve genişliğini metre cinsinden ölçün.",
+   "Adım 2: Santimetre cinsinden bir malç derinliği seçin; çiçek yatakları için genellikle 5 ila 8 cm, yabani ot bastırma için 8 ila 10 cm.",
+   "Adım 3: Metreküp cinsinden hacmi ve kaç 50 litrelik torbaya ihtiyacınız olduğunu okuyun.",
+   "Adım 4: Büyük alanlar için torba fiyatını, metreküp başına genellikle çok daha ucuz olan toplu teslimatla karşılaştırın.",
+   "Adım 5: Yatağınız düzensiz bir şekle sahipse dikdörtgenlere bölün, her hacmi hesaplayın ve toplayın."
+  ],
+  "intro": [
+   "Malç, bir bahçeyi iyileştirmenin en basit yollarından biridir. Bir kabuk, talaş veya kompost tabakası topraktaki nemi tutar, yabani otları bastırır, kökleri sıcaktan ve soğuktan korur ve parçalandıkça toprağı yavaşça besler. Ancak satın almak kafa karıştırıcıdır: bahçe merkezleri onu litre cinsinden torbayla satarken, toplu tedarikçiler metreküp cinsinden satar.",
+   "Bu hesaplayıcı tahminleri ortadan kaldırır. Yatağın boyutunu ve malçın ne kadar derin olmasını istediğinizi girin; hacmi metreküp cinsinden ve bunun kaç 50 litrelik torbaya eşit olduğunu, eksik kalmamanız için yukarı yuvarlanmış olarak verir."
+  ],
+  "tips": [
+   "Malçlamadan önce toprağı iyice sulayın ve önce yatağı yabani otlardan temizleyin, çünkü malç altında ne varsa onu kilitler. Katmanı yılda bir kez üstten doldurun, çünkü malç parçalanır ve zamanla incelir; bitkilerinize uygun bir malç seçin: çalılar için kabuk, sebzeler için kompost ve kuru, güneşli yataklar için çakıl."
+  ]
+ },
+ "description": "Yatak boyutu ve malç derinliğinden ne kadar malç gerektiğini metreküp cinsinden ve bunun kaç 50 litrelik torba olduğunu hesaplayın.",
+ "formulaText": "Hacim = uzunluk x genişlik x derinlik / 100; derinlik cm cinsindendir. Torba = tavan(hacim / 0,05); çünkü bir 50 L torba 0,05 m³ tutar.",
+ "howItWorks": "Hesaplayıcı, metreküp cinsinden hacmi bulmak için yatak alanını malç derinliğiyle çarpar, ardından 50 litrelik torba başına 0,05 metreküpe böler ve yukarı yuvarlar.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Yatak uzunluğu"
+  },
+  {
+   "id": "width",
+   "label": "Yatak genişliği"
+  },
+  {
+   "id": "depth",
+   "label": "Malç derinliği"
+  }
+ ],
+ "keywords": [
+  "malç hesaplayıcı",
+  "ne kadar malç gerekir",
+  "malç torbası hesaplayıcı",
+  "bahçe malç hacmi"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Malç hacmi"
+  },
+  {
+   "id": "bags",
+   "label": "Gerekli torba (50 L torba)"
+  }
+ ],
+ "title": "Malç Hesaplayıcı"
+}

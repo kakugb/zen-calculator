@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Zemininiz 30 metrekare, bir 5 kg torba 10 metrekare kaplıyor; yani 30 bölü 10 tam olarak 3 torbadır. Toplam ağırlık 3 torba çarpı 5 kg, yani 15 kg'dır. Üç torba tüm zemin için yeterlidir ve depolanacak artık kalmaz.",
+    "title": "Örnek 1 — 30 metrekarelik bir zemine derz"
+   },
+   {
+    "text": "Fayans alanınız 45 metrekare ve her 5 kg torba 12 metrekare kaplıyor. 45'i 12'ye bölmek 3,75 verir; bu da yukarı yuvarlanarak 4 torba olur. Toplam ağırlık 4 torba çarpı 5 kg, yani 20 kg'dır. Dördüncü torba son 9 metrekareyi biraz fazlasıyla kaplar.",
+    "title": "Örnek 2 — 45 metrekarelik banyo ve mutfağa derz"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Fayans boyutuna ve derz genişliğine bağlıdır. 2 ila 3 mm derzli büyük fayanslar çok az derz kullanırken, geniş derzli küçük mozaik fayanslar birkaç kat daha fazla kullanabilir. Torba üzerindeki kapsama standart bir derz varsayar, bu yüzden fayans boyutunuzla karşılaştırarak kontrol edin.",
+    "question": "Metrekare başına ne kadar derz gerekir?"
+   },
+   {
+    "answer": "Derz rengi üretim partileri arasında biraz değişebilir. Tüm torbaları aynı partiden bir kerede almak, tüm zeminde rengi tutarlı tutar; bu, açık veya renkli derzde en çok önemlidir.",
+    "question": "Tüm derzi neden aynı partiden almalıyım?"
+   },
+   {
+    "answer": "Duvar fayansları gibi 3 mm'ye kadar genişlikteki derzler için kumsuz derz, daha geniş zemin derzleri için kumlu derz kullanın, çünkü kum derzin kururken büzülmesini ve çatlamasını engeller. Her zaman fayans üreticisinin önerisini izleyin.",
+    "question": "Kumlu mu yoksa kumsuz derz mi kullanmalıyım?"
+   },
+   {
+    "answer": "Çoğu çimento derzi karıştırıldıktan sonra sıcaklığa bağlı olarak yaklaşık 30 ila 60 dakika işlenebilir kalır. Yalnızca o sürede uygulayabileceğiniz kadar karıştırın ve sertleşmeye başlamış derze asla su eklemeyin, çünkü bu onu zayıflatır.",
+    "question": "Karıştırılmış derz ne kadar süre kullanılabilir kalır?"
+   }
+  ],
+  "formula": [
+   "Torba sayısı, fayans alanının bir torbanın kapsama alanına bölünmesi ve bir sonraki tam torbaya yukarı yuvarlanmasıdır. Torbası 10 metrekare kaplayan 30 metrekarelik bir zemin tam olarak 3 torba gerektirir, ancak 45 metrekarelik bir zemin 4 torba gerektirir, çünkü fazladan 5 metrekare için yine de tam bir torba gerekir.",
+   "Toplam ağırlık, torba sayısının bir torbanın ağırlığıyla çarpımıdır. Bu, derzi yukarı kata taşırken veya teslimat sipariş ederken önemlidir; ayrıca ne kadar kuru toz karıştıracağınızı söyler, bu da işi işlenebilir kalan partiler hâlinde planlamanıza yardımcı olur."
+  ],
+  "howToUse": [
+   "Adım 1: Derz yapmayı planladığınız duvarlar ve zeminler dahil toplam fayans alanını metrekare cinsinden ölçün.",
+   "Adım 2: Torba etiketinde kapsama alanını kontrol edin; genellikle standart derz genişliği için torba başına metrekare cinsinden verilir.",
+   "Adım 3: Bir torbanın ağırlığını girin; küçük torbalar için genellikle 5 kg, büyük torbalar için 10 ila 20 kg.",
+   "Adım 4: Torba sayısını ve toplam ağırlığı okuyun, ardından o kadar torba alın; ideal olarak aynı partiden.",
+   "Adım 5: Derzleriniz standarttan daha genişse veya fayanslarınız küçükse fazladan bir torba bırakın, çünkü her ikisi de daha fazla derz kullanır."
+  ],
+  "intro": [
+   "Derz, fayansları yerinde kilitleyen, derzleri suya karşı kapatan ve bir zemine veya duvara son görünümünü veren son dokunuştur. İşin ortasında derzin bitmesi gerçek bir sorundur, çünkü daha sonra karıştırılan yeni bir parti biraz farklı bir tonda kuruyabilir ve zemininizin ortasında görünür bir yama bırakabilir.",
+   "Bu hesaplayıcı kaç torba derz alacağınızı ve ne kadar ağır olacaklarını söyler. Fayans alanını, torba üzerinde yazan kapsama alanını ve torba ağırlığını girin; işi tek bir tutarlı karışımla bitirmeniz için torba sayısını yukarı yuvarlanmış olarak hesaplar."
+  ],
+  "tips": [
+   "Derzi pürüzsüz, kalın bir macun kıvamında karıştırın ve talimatların belirttiği gibi kullanmadan önce birkaç dakika dinlendirin. Kauçuk mala ile derzlere iyice işleyin, derz kurumadan fayansları nemli bir süngerle silin ve derz tamamen sertleşene kadar odayı kullanıma kapatın."
+  ]
+ },
+ "description": "Fayans alanından, bir torbanın kapsama alanından ve torba ağırlığından kaç torba fayans derzi gerektiğini ve toplam ağırlıklarını hesaplayın.",
+ "formulaText": "Torba = tavan(fayans alanı / torba başına kapsama). Toplam ağırlık = torba x torba ağırlığı.",
+ "howItWorks": "Hesaplayıcı fayans alanını bir torba derzin kapladığı alana böler, tam torbaya yukarı yuvarlar ve taşımak ve karıştırmak için toplam ağırlık için torba ağırlığıyla çarpar.",
+ "inputs": [
+  {
+   "id": "area",
+   "label": "Fayans alanı"
+  },
+  {
+   "id": "coveragePerBag",
+   "label": "Torba başına kapsama"
+  },
+  {
+   "id": "bagWeight",
+   "label": "Torba başına ağırlık"
+  }
+ ],
+ "keywords": [
+  "fayans derz hesaplayıcı",
+  "ne kadar derz gerekir",
+  "derz torbası hesaplayıcı",
+  "derz kapsama"
+ ],
+ "outputs": [
+  {
+   "id": "bags",
+   "label": "Gerekli derz torbası"
+  },
+  {
+   "id": "totalWeight",
+   "label": "Toplam derz ağırlığı"
+  }
+ ],
+ "title": "Fayans Derz Hesaplayıcı"
+}

@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Ses havada 340 m/s hızla ilerler ve orta Do'nun üstündeki La notası 440 Hz frekansa sahiptir. 340'ı 440'a bölmek 0.77 m dalga boyu verir; bu yüzden her dalga yaklaşık 77 santimetre uzunluğundadır. Periyot, 1 bölü 440, yani 0.0023 saniyedir; bu da her saniye 440 dalganın geçtiği anlamına gelir.",
+    "title": "Örnek 1 — Havada 440 Hz ses dalgası"
+   },
+   {
+    "text": "Suda ses çok daha hızlı, yaklaşık 1,500 m/s hızla ilerler. 500 Hz frekans için 1,500'ü 500'e bölmek 3.00 m dalga boyu verir; bu, havadaki benzer bir notadan neredeyse dört kat daha uzundur. Periyot, 1 bölü 500, yani 0.0020 saniyedir.",
+    "title": "Örnek 2 — Suda 500 Hz ses dalgası"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Dalga boyu, ardışık dalgalardaki iki eşleşen nokta arasındaki mesafedir; örneğin tepeden tepeye veya çukurdan çukura. Genellikle Yunan harfi lambda (λ) ile yazılır ve metre cinsinden ölçülür. Uzun dalga boyları, bas notalar ve radyo dalgaları gibi düşük frekanslı dalgalara aittir.",
+    "question": "Dalga boyu nedir?"
+   },
+   {
+    "answer": "Frekans, her saniye bir noktadan kaç dalga döngüsünün geçtiğini sayar; hertz cinsinden ölçülür, dalga boyu ise bir döngünün uzunluğunu metre cinsinden ölçer. Sabit bir dalga hızında ters orantılıdırlar: daha yüksek frekans daha kısa dalga boyu, daha düşük frekans daha uzun dalga boyu anlamına gelir.",
+    "question": "Frekans ile dalga boyu arasındaki fark nedir?"
+   },
+   {
+    "answer": "Evet. Frekans aynı kalır ama yeni ortamda hız değişir; bu yüzden dalga boyu buna uyacak şekilde değişir. Suya giren ses hızlanır ve dalga boyu büyürken, cama giren ışık yavaşlar ve dalga boyu küçülür.",
+    "question": "Dalga boyu, dalga yeni bir ortama girdiğinde değişir mi?"
+   },
+   {
+    "answer": "Görünür ışığın dalga boyları, menekşe için yaklaşık 380 nanometreden kırmızı için yaklaşık 750 nanometreye kadardır. Bu, ses dalgalarından çok daha kısadır; bu yüzden ışık dalgaları, ses dalgalarının ortaya çıkaramadığı ince ayrıntıları ortaya çıkarabilir. Radyo dalgaları ise aksine metrelerce hatta kilometrelerce uzun olabilir.",
+    "question": "Görünür ışığın dalga boyu nedir?"
+   }
+  ],
+  "formula": [
+   "Dalga denklemi v = f × λ'dır; burada v dalga hızı, f frekans ve λ (lambda) dalga boyudur. Yeniden düzenlemek λ = v / f verir: dalga boyu, hızın frekansa bölünmesine eşittir. Periyot T, frekansın tersidir, T = 1 / f ve bir tam döngünün süresini ölçer.",
+   "Belirli bir ortamda hız sabit olduğundan, frekans ve dalga boyu ters orantılıdır: frekansı iki katına çıkarmak dalga boyunu yarıya indirir. Bu yüzden tiz bir ıslık, her ikisi de havada aynı hızla ilerlese de derin bir bas notasından çok daha kısa bir dalga boyuna sahiptir."
+  ],
+  "howToUse": [
+   "Adım 1: Dalga hızını saniyede metre olarak girin. Havadaki ses yaklaşık 340 m/s hızla ilerlerken, ışık yaklaşık 300,000,000 m/s hızla ilerler.",
+   "Adım 2: Frekansı hertz olarak girin, örneğin orta Do'nun üstündeki La notası için 440 Hz.",
+   "Adım 3: Dalga boyunu metre olarak okuyun. Aynı hızda daha düşük frekanslar daha uzun dalga boyları verir.",
+   "Adım 4: Bir tam dalganın bir noktadan geçmesi için geçen süre olan periyodu kontrol edin.",
+   "Adım 5: Dalga boyunun nasıl değiştiğini görmek için sudaki ses gibi farklı bir ortam, yaklaşık 1,500 m/s deneyin."
+  ],
+  "intro": [
+   "Dalga boyu, bir dalga tepesi ile bir sonraki arasındaki mesafedir ve bir dalganın nasıl davrandığının çoğunu belirler. Radyo istasyonları, müzik notaları, ışık renkleri ve ultrason taramaları, dalgaları çok farklı hızlarda ilerlese de dalga boylarıyla tanımlanır.",
+   "Bu hesaplayıcı, dalga boyunu dalga hızından ve frekanstan bulur. Hızı saniyede metre ve frekansı hertz olarak girin; dalga boyunu metre olarak ve bir tam dalga döngüsünün süresi olan periyodu verir."
+  ],
+  "tips": [
+   "Ortam için doğru hızı kullanın: havadaki ses için yaklaşık 340 m/s, suda 1,500 m/s ve boşlukta ışık için 300,000,000 m/s. Bir dalga yeni bir ortama geçtiğinde frekansın asla değişmediğini unutmayın; yalnızca hız ve dalga boyu değişir. Işık için metre sonucunu bir milyarla çarparak nanometreye dönüştürün."
+  ]
+ },
+ "description": "Bir dalganın dalga boyunu hızından ve frekansından, ayrıca dalga periyodunu hesaplayın.",
+ "formulaText": "Dalga boyu = dalga hızı / frekans; burada hız m/s ve frekans hertz cinsindendir.",
+ "howItWorks": "Her dalganın bir hızı, bir frekansı ve bir dalga boyu vardır ve üçü birbirine bağlıdır: daha hızlı dalgalar veya daha düşük frekanslar dalga boyunu uzatır; daha yüksek frekanslar ise aynı mesafeye daha fazla dalga sığdırır.",
+ "inputs": [
+  {
+   "id": "speed",
+   "label": "Dalga hızı"
+  },
+  {
+   "id": "frequency",
+   "label": "Frekans"
+  }
+ ],
+ "keywords": [
+  "dalga boyu",
+  "dalga hızı frekans",
+  "dalga boyu formülü",
+  "dalga periyodu"
+ ],
+ "outputs": [
+  {
+   "id": "wavelength",
+   "label": "Dalga boyu"
+  },
+  {
+   "id": "period",
+   "label": "Periyot"
+  }
+ ],
+ "title": "Dalga Boyu Hesaplayıcı"
+}

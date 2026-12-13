@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "O som viaja a 340 m/s no ar, e a nota Lá acima do Dó central tem uma frequência de 440 Hz. Dividir 340 por 440 dá um comprimento de onda de 0.77 m, então cada onda tem cerca de 77 centímetros de comprimento. O período é 1 dividido por 440, que é 0.0023 segundo, o que significa que 440 ondas passam por segundo.",
+    "title": "Exemplo 1 — Uma onda sonora de 440 Hz no ar"
+   },
+   {
+    "text": "Na água, o som viaja muito mais rápido, a cerca de 1,500 m/s. Para uma frequência de 500 Hz, dividir 1,500 por 500 dá um comprimento de onda de 3.00 m, quase quatro vezes mais longo do que uma nota semelhante no ar. O período é 1 dividido por 500, que é 0.0020 segundo.",
+    "title": "Exemplo 2 — Uma onda sonora de 500 Hz na água"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O comprimento de onda é a distância entre dois pontos correspondentes em ondas consecutivas, como crista a crista ou vale a vale. Geralmente é escrito com a letra grega lambda (λ) e medido em metros. Comprimentos de onda longos pertencem a ondas de baixa frequência, como notas graves e ondas de rádio.",
+    "question": "O que é comprimento de onda?"
+   },
+   {
+    "answer": "A frequência conta quantos ciclos de onda passam por um ponto a cada segundo, medidos em hertz, enquanto o comprimento de onda mede o comprimento de um ciclo em metros. Para uma velocidade de onda fixa, eles são inversamente relacionados: frequência mais alta significa comprimento de onda mais curto, e frequência mais baixa significa comprimento de onda mais longo.",
+    "question": "Qual é a diferença entre frequência e comprimento de onda?"
+   },
+   {
+    "answer": "Sim. A frequência permanece a mesma, mas a velocidade muda no novo meio, então o comprimento de onda muda para acompanhar. O som que entra na água acelera e seu comprimento de onda cresce, enquanto a luz que entra no vidro desacelera e seu comprimento de onda encolhe.",
+    "question": "O comprimento de onda muda quando uma onda entra em um novo meio?"
+   },
+   {
+    "answer": "A luz visível tem comprimentos de onda de cerca de 380 nanômetros para o violeta até cerca de 750 nanômetros para o vermelho. Isso é muito menor do que as ondas sonoras, e é por isso que as ondas de luz podem revelar detalhes finos que as ondas sonoras não podem. As ondas de rádio, por outro lado, podem ter metros ou até quilômetros de comprimento.",
+    "question": "Qual é o comprimento de onda da luz visível?"
+   }
+  ],
+  "formula": [
+   "A equação da onda é v = f × λ, onde v é a velocidade da onda, f é a frequência e λ (lambda) é o comprimento de onda. Reorganizando, obtém-se λ = v / f: o comprimento de onda é igual à velocidade dividida pela frequência. O período T é o inverso da frequência, T = 1 / f, e mede o tempo de um ciclo completo.",
+   "Como a velocidade é fixa em um determinado meio, a frequência e o comprimento de onda são inversamente relacionados: dobrar a frequência reduz o comprimento de onda pela metade. É por isso que um assobio agudo tem um comprimento de onda muito menor do que uma nota grave de baixo, embora ambos viajem pelo ar na mesma velocidade."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a velocidade da onda em metros por segundo. O som no ar viaja a cerca de 340 m/s, enquanto a luz viaja a cerca de 300,000,000 m/s.",
+   "Passo 2: Digite a frequência em hertz, por exemplo 440 Hz para a nota musical Lá acima do Dó central.",
+   "Passo 3: Leia o comprimento de onda em metros. Frequências mais baixas dão comprimentos de onda mais longos na mesma velocidade.",
+   "Passo 4: Verifique o período, o tempo em segundos para uma onda completa passar por um ponto.",
+   "Passo 5: Experimente um meio diferente, como o som na água a cerca de 1,500 m/s, para ver como o comprimento de onda muda."
+  ],
+  "intro": [
+   "O comprimento de onda é a distância entre uma crista de onda e a próxima, e decide grande parte de como uma onda se comporta. Estações de rádio, notas musicais, cores da luz e exames de ultrassom são todos descritos por seu comprimento de onda, embora suas ondas viajem a velocidades muito diferentes.",
+   "Esta calculadora encontra o comprimento de onda a partir da velocidade da onda e da frequência. Digite a velocidade em metros por segundo e a frequência em hertz, e ela retorna o comprimento de onda em metros, junto com o período, que é o tempo de um ciclo completo de onda."
+  ],
+  "tips": [
+   "Use a velocidade correta para o meio: cerca de 340 m/s para o som no ar, 1,500 m/s na água e 300,000,000 m/s para a luz no vácuo. Lembre-se de que a frequência nunca muda quando uma onda atravessa para um novo meio; apenas a velocidade e o comprimento de onda mudam. Para a luz, converta o resultado em metros para nanômetros multiplicando por um bilhão."
+  ]
+ },
+ "description": "Calcule o comprimento de onda de uma onda a partir de sua velocidade e frequência, além do período da onda.",
+ "formulaText": "Comprimento de onda = velocidade da onda / frequência, onde a velocidade está em m/s e a frequência em hertz.",
+ "howItWorks": "Toda onda tem uma velocidade, uma frequência e um comprimento de onda, e os três estão ligados: ondas mais rápidas ou frequências mais baixas estendem o comprimento de onda, enquanto frequências mais altas concentram mais ondas na mesma distância.",
+ "inputs": [
+  {
+   "id": "speed",
+   "label": "Velocidade da onda"
+  },
+  {
+   "id": "frequency",
+   "label": "Frequência"
+  }
+ ],
+ "keywords": [
+  "comprimento de onda",
+  "velocidade de onda frequência",
+  "fórmula de comprimento de onda",
+  "período de onda"
+ ],
+ "outputs": [
+  {
+   "id": "wavelength",
+   "label": "Comprimento de onda"
+  },
+  {
+   "id": "period",
+   "label": "Período"
+  }
+ ],
+ "title": "Calculadora de Comprimento de Onda"
+}

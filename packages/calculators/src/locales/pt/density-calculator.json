@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você tem uma amostra com massa de 500 g e volume de 250 cm³. Dividir 500 por 250 dá uma densidade de 2.00 g/cm³, duas vezes mais densa que a água, então a amostra afundaria. O volume é 250 dividido por 1,000, que é 0.25 litro. Uma densidade de 2 g/cm³ é típica de materiais como vidro ou ligas de alumínio.",
+    "title": "Exemplo 1 — Uma amostra de 500 g em 250 cm³"
+   },
+   {
+    "text": "Um bloco de aço pesa 780 g e ocupa 100 cm³. Dividir 780 por 100 dá uma densidade de 7.80 g/cm³, próxima à densidade conhecida do aço de cerca de 7.85 g/cm³, o que confirma que o bloco é de aço e não de um metal mais leve. O volume se converte em 100 dividido por 1,000, ou 0.10 litro.",
+    "title": "Exemplo 2 — Um bloco de aço de 780 g em 100 cm³"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A densidade é a massa de uma substância por unidade de volume, geralmente escrita como ρ = m / V. Ela descreve o quão compacta está a matéria em um objeto. Materiais densos como o chumbo concentram muita massa em um espaço pequeno, enquanto materiais leves como a espuma espalham pouca massa por um grande volume.",
+    "question": "O que é densidade?"
+   },
+   {
+    "answer": "Um objeto flutua se sua densidade média for menor que a densidade do fluido em que está, e afunda se for maior. A água tem uma densidade de 1 g/cm³, então a madeira, com cerca de 0.6 g/cm³, flutua, enquanto o ferro, com 7.87 g/cm³, afunda. Um navio flutua porque seu casco oco torna sua densidade média menor que a da água.",
+    "question": "Por que algumas coisas flutuam e outras afundam?"
+   },
+   {
+    "answer": "A água pura tem uma densidade de 1 g/cm³ (1,000 kg/m³) a 4°C, onde é mais densa. À temperatura ambiente, é cerca de 0.998 g/cm³. A água do mar é um pouco mais densa, cerca de 1.025 g/cm³, por causa de seus sais dissolvidos.",
+    "question": "Qual é a densidade da água?"
+   },
+   {
+    "answer": "Use o deslocamento de água: encha um cilindro graduado com água, anote o nível, mergulhe o objeto completamente e leia o novo nível. A elevação do nível da água é igual ao volume do objeto em centímetros cúbicos se o cilindro estiver marcado em mililitros, pois 1 mL equivale a 1 cm³.",
+    "question": "Como meço o volume de um objeto irregular?"
+   }
+  ],
+  "formula": [
+   "A densidade é definida como massa dividida por volume, escrita como ρ = m / V. A letra grega rho (ρ) é o símbolo padrão para densidade. Nesta calculadora, a massa é medida em gramas e o volume em centímetros cúbicos, então o resultado sai em gramas por centímetro cúbico (g/cm³).",
+   "Como 1 cm³ de água tem uma massa de exatamente 1 grama, a água tem uma densidade de 1 g/cm³. Materiais mais densos que a água afundam nela, enquanto materiais menos densos que a água flutuam. A mesma fórmula funciona em quaisquer unidades consistentes: quilogramas e metros cúbicos dão kg/m³, que é 1,000 vezes maior que o valor em g/cm³."
+  ],
+  "howToUse": [
+   "Passo 1: Pese o objeto e digite sua massa em gramas, por exemplo 500 g.",
+   "Passo 2: Meça o volume em centímetros cúbicos, por exemplo 250 cm³. Para uma forma regular, meça seus lados e multiplique-os; para um objeto irregular, use o deslocamento de água.",
+   "Passo 3: Leia o resultado da densidade em g/cm³. Um valor próximo de 1 significa que o material é quase tão denso quanto a água.",
+   "Passo 4: Verifique o volume em litros se precisar dele para uma receita, um tanque ou o tamanho de um recipiente.",
+   "Passo 5: Compare o resultado com densidades conhecidas para identificar um material ou verificar se um objeto vai flutuar."
+  ],
+  "intro": [
+   "A densidade é uma das propriedades mais úteis da física e da vida cotidiana. Ela diz quanta massa está comprimida em uma determinada quantidade de espaço e explica por que alguns objetos flutuam enquanto outros afundam, por que o óleo fica sobre a água e por que um pequeno peso de chumbo parece muito mais pesado do que um grande pedaço de espuma.",
+   "Esta calculadora calcula a densidade a partir de apenas duas medidas: massa e volume. Digite a massa em gramas e o volume em centímetros cúbicos, e ela instantaneamente fornece a densidade em gramas por centímetro cúbico, além do volume convertido para litros por conveniência."
+  ],
+  "tips": [
+   "Use sempre unidades correspondentes: gramas com centímetros cúbicos, ou quilogramas com metros cúbicos. Misturar unidades é o erro mais comum. Se precisar de kg/m³, multiplique o resultado em g/cm³ por 1,000. A temperatura também importa, porque a maioria dos materiais se expande e fica um pouco menos densa quando aquecida."
+  ]
+ },
+ "description": "Calcule a densidade de um material a partir de sua massa e volume, e converta o volume para litros.",
+ "formulaText": "Densidade = massa / volume, onde a massa está em gramas e o volume em centímetros cúbicos.",
+ "howItWorks": "A densidade diz quanta massa está concentrada em um determinado volume. Dois objetos podem ter o mesmo tamanho, mas densidades muito diferentes: um bloco de aço é muito mais denso do que um bloco de madeira do mesmo tamanho.",
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "volume",
+   "label": "Volume ocupado"
+  }
+ ],
+ "keywords": [
+  "densidade",
+  "massa volume densidade",
+  "fórmula de densidade",
+  "gravidade específica"
+ ],
+ "outputs": [
+  {
+   "id": "density",
+   "label": "Densidade"
+  },
+  {
+   "id": "volumeLiters",
+   "label": "Volume em litros"
+  }
+ ],
+ "title": "Calculadora de Densidade"
+}

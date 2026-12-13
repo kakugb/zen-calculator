@@ -1,0 +1,126 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Converta 2 gigabytes para megabytes. Multiplique 2 por 1073741824 para obter 2147483648 bytes e depois divida por 1048576, os bytes em um megabyte, o que dá 2048. Então 2 gigabytes são 2048 megabytes. Um arquivo de vídeo de 2 gigabytes, portanto, ocupa 2048 megabytes de armazenamento.",
+    "title": "Exemplo 1 — Dois gigabytes para megabytes"
+   },
+   {
+    "text": "Converta 500 megabytes para gigabytes. Multiplique 500 por 1048576 para obter 524288000 bytes e depois divida por 1073741824, os bytes em um gigabyte, o que dá 0,4883. Então 500 megabytes são cerca de 0,4883 gigabytes, um pouco menos de meio gigabyte. É por isso que um arquivo de 500 megabytes cabe facilmente em um drive de 1 gigabyte.",
+    "title": "Exemplo 2 — 500 megabytes para gigabytes"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Há 1024 megabytes em um gigabyte ao usar unidades binárias, que é o que os sistemas operacionais usam. Alguns fabricantes de discos rígidos citam 1000 megabytes por gigabyte, e é por isso que um drive rotulado como 1 terabyte aparece como cerca de 931 gigabytes no seu computador.",
+    "question": "Quantos megabytes há em um gigabyte?"
+   },
+   {
+    "answer": "Um kilobyte é 1024 bytes no sistema binário usado por computadores. O número 1024 é 2 elevado à potência de 10, e é por isso que o armazenamento do computador salta de 1024 a cada passo em vez de 1000.",
+    "question": "Quantos bytes há em um kilobyte?"
+   },
+   {
+    "answer": "Há 1024 gigabytes em um terabyte. Um drive de 1,5 terabyte, portanto, comporta 1536 gigabytes. Se um fabricante usar unidades decimais, ele pode citar 1000 gigabytes por terabyte, então verifique qual sistema está sendo usado.",
+    "question": "Quantos gigabytes há em um terabyte?"
+   },
+   {
+    "answer": "Usar bytes como uma única etapa intermediária significa que apenas cinco fatores são necessários em vez de um para cada par possível de unidades. Isso também mantém a matemática consistente: multiplique pelo fator de origem, divida pelo fator de destino e a resposta estará sempre correta.",
+    "question": "Por que converter por meio de bytes?"
+   }
+  ],
+  "formula": [
+   "Cada conversão passa por bytes. Cada unidade tem um fator que indica quantos bytes ela equivale: um kilobyte é 1024 bytes, um megabyte é 1048576 bytes, um gigabyte é 1073741824 bytes e um terabyte é 1099511627776 bytes. Para converter, multiplique o valor pelo fator da unidade de origem para obter bytes e depois divida pelo fator da unidade de destino.",
+   "Por exemplo, 2 gigabytes é 2 vezes 1073741824, que é 2147483648 bytes, e dividir por 1048576 dá 2048 megabytes. A mesma regra de duas etapas funciona para cada par de unidades, então apenas cinco fatores são necessários para todas as conversões."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o tamanho de dados que você quer converter, por exemplo 2.",
+   "Passo 2: Escolha a unidade da qual você está convertendo, como gigabytes.",
+   "Passo 3: Escolha a unidade para a qual você está convertendo, como megabytes.",
+   "Passo 4: Leia o valor convertido e troque as unidades para converter de volta e conferir sua resposta.",
+   "Passo 5: Verifique se o seu dispositivo ou serviço usa 1024 ou 1000 por passo, porque alguns fabricantes citam gigabytes decimais."
+  ],
+  "intro": [
+   "Os tamanhos de arquivo e o armazenamento são medidos em bytes, kilobytes, megabytes, gigabytes e terabytes, e os números saltam por um fator de 1024 a cada passo. Isso torna a conversão mental complicada: um vídeo de 500 megabytes é meio gigabyte, e quantos kilobytes há em um arquivo de 2 gigabytes?",
+   "Este conversor muda qualquer tamanho de dados entre bytes, kilobytes, megabytes, gigabytes e terabytes instantaneamente. Escolha a unidade que você tem e a unidade que você quer, digite o valor e o tamanho convertido aparece, calculado por meio de bytes como base comum. É útil para verificar downloads, armazenamento e limites de arquivo."
+  ],
+  "tips": [
+   "Lembre-se da regra dos 1024: cada passo para cima é 1024 vezes maior, então um gigabyte é 1024 megabytes e um megabyte é 1024 kilobytes. Quando um drive parece menor que seu rótulo, geralmente é a diferença entre 1000 e 1024, e não um defeito, então converta com o sistema certo antes de se preocupar."
+  ]
+ },
+ "description": "Converta entre bytes, kilobytes, megabytes, gigabytes e terabytes instantaneamente.",
+ "formulaText": "Converta via bytes: multiplique pelo fator 'de' e divida pelo fator 'para'. Cada passo para cima é 1024 vezes maior.",
+ "howItWorks": "Cada unidade de dados é convertida primeiro por meio de bytes. Por exemplo, 1 gigabyte = 1073741824 bytes, então os gigabytes são multiplicados por 1073741824 e depois divididos por 1048576 para obter megabytes.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Valor"
+  },
+  {
+   "id": "fromUnit",
+   "label": "De",
+   "options": [
+    {
+     "label": "Byte",
+     "value": "B"
+    },
+    {
+     "label": "Quilobyte",
+     "value": "KB"
+    },
+    {
+     "label": "Megabyte",
+     "value": "MB"
+    },
+    {
+     "label": "Gigabyte",
+     "value": "GB"
+    },
+    {
+     "label": "Terabyte",
+     "value": "TB"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Para",
+   "options": [
+    {
+     "label": "Byte",
+     "value": "B"
+    },
+    {
+     "label": "Quilobyte",
+     "value": "KB"
+    },
+    {
+     "label": "Megabyte",
+     "value": "MB"
+    },
+    {
+     "label": "Gigabyte",
+     "value": "GB"
+    },
+    {
+     "label": "Terabyte",
+     "value": "TB"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "conversor de dados",
+  "GB para MB",
+  "MB para GB",
+  "bytes para kilobytes",
+  "conversor de armazenamento"
+ ],
+ "title": "Conversor de Dados",
+ "units": {
+  "B": "Byte",
+  "GB": "Gigabyte",
+  "KB": "Quilobyte",
+  "MB": "Megabyte",
+  "TB": "Terabyte"
+ }
+}

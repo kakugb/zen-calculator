@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Um canteiro de jardim em forma de paralelogramo tem uma base de 8 metros, uma altura vertical de 5 metros e um lado inclinado de 6 metros. A área é base vezes altura, 8 x 5 = 40 metros quadrados. O perímetro é o dobro da base mais o lado, 2 x (8 + 6) = 28 metros. Se você fosse comprar borda para o canteiro, precisaria de 28 metros, e se fosse comprar terra, os 40 metros quadrados diriam quanto terreno cobrir.",
+    "title": "Exemplo 1 — Um canteiro de jardim em paralelogramo"
+   },
+   {
+    "text": "Uma moldura inclinada de painel solar forma um paralelogramo com uma base de 12 metros, uma altura vertical de 7 metros e um lado de 9 metros. Sua área é 12 x 7 = 84 metros quadrados, que é a área que os painéis cobrem quando vistos de cima. O perímetro é 2 x (12 + 9) = 42 metros. Note que a área usa a altura vertical de 7 metros, não o lado inclinado de 9 metros; usar o lado daria erroneamente 108 metros quadrados.",
+    "title": "Exemplo 2 — Uma moldura de painel inclinada"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um paralelogramo é uma forma de quatro lados em que os lados opostos são paralelos e iguais em comprimento. Um retângulo é um caso especial de paralelogramo em que os quatro ângulos são retos. Todo retângulo é um paralelogramo, mas um paralelogramo inclinado não é um retângulo.",
+    "question": "Qual é a diferença entre um paralelogramo e um retângulo?"
+   },
+   {
+    "answer": "Não. A área usa a altura vertical, a distância perpendicular entre a base e o lado oposto. O lado inclinado é mais longo que a altura vertical, então usá-lo superestimaria a área. O comprimento do lado só é necessário para o perímetro.",
+    "question": "Posso usar o comprimento do lado inclinado para a área?"
+   },
+   {
+    "answer": "Sim. Um losango é um paralelogramo com os quatro lados iguais, e um quadrado é um paralelogramo com todos os lados iguais e todos os ângulos retos. As mesmas fórmulas de área e perímetro se aplicam a ambos.",
+    "question": "Isso funciona para um losango ou um quadrado?"
+   },
+   {
+    "answer": "A área é base vezes a altura vertical, então divida a área pela base para obter a altura. Por exemplo, um paralelogramo com área de 40 metros quadrados e base de 8 metros tem uma altura vertical de 40 / 8 = 5 metros.",
+    "question": "Como encontro a altura se conheço a área?"
+   }
+  ],
+  "formula": [
+   "A área de um paralelogramo é A = base x altura, onde a altura é a distância vertical e perpendicular entre a base e o lado oposto. O perímetro é P = 2 x (base + lado), onde o lado é o comprimento da borda inclinada. São as mesmas ideias do retângulo, exceto que a altura e o lado são comprimentos diferentes em uma forma inclinada.",
+   "A razão pela qual a fórmula da área funciona é que você pode cortar um triângulo de uma extremidade do paralelogramo e movê-lo para a outra extremidade, transformando a forma em um retângulo com a mesma base e a mesma altura. Esse retângulo tem área igual a base vezes altura, então o paralelogramo deve ter a mesma área. O perímetro simplesmente soma os quatro lados: duas bases e dois lados inclinados."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a base, o comprimento da borda inferior do paralelogramo.",
+   "Passo 2: Digite a altura vertical, a distância perpendicular da base até o lado oposto.",
+   "Passo 3: Digite o comprimento do lado, o comprimento da borda inclinada, necessário para o perímetro.",
+   "Passo 4: Leia a área e o perímetro instantaneamente.",
+   "Passo 5: Lembre-se de que a área usa a altura vertical, não o lado inclinado, então verifique se você digitou o valor certo em cada caixa."
+  ],
+  "intro": [
+   "Um paralelogramo é uma forma de quatro lados com ambos os pares de lados opostos paralelos, como um retângulo empurrado para o lado. Você o vê em molduras de quadros inclinadas, em telhados inclinados, em padrões de pavimentação e na forma de uma folha de papel segurada em um ângulo. Sua área diz quanta superfície ele cobre, e seu perímetro diz o comprimento total ao redor de sua borda.",
+   "Esta calculadora encontra a área e o perímetro de um paralelogramo a partir de três medidas: a base, a altura vertical e o comprimento do lado inclinado. Digite os três valores e os resultados aparecem instantaneamente, com a distinção importante de que a área depende da altura vertical, não do lado inclinado."
+  ],
+  "tips": [
+   "O erro mais comum com paralelogramos é usar o lado inclinado como altura, o que torna a área grande demais. A altura vertical é sempre menor que o lado inclinado e é medida em ângulo reto com a base. Se você conhece o lado e o ângulo que ele forma com a base, a altura vertical é o comprimento do lado vezes o seno desse ângulo. Uma verificação rápida: a área de um paralelogramo é sempre menor que a área de um retângulo com lados iguais à base e ao lado inclinado."
+  ]
+ },
+ "description": "Calcule a área e o perímetro de um paralelogramo a partir de sua base, altura vertical e comprimento do lado inclinado.",
+ "formulaText": "A = base x altura e P = 2 x (base + lado), onde a altura é a distância perpendicular entre a base e o lado oposto.",
+ "howItWorks": "Um paralelogramo tem a mesma área que um retângulo com a mesma base e altura, porque um triângulo pode ser cortado de uma extremidade e movido para a outra. Digite a base, a altura vertical e o lado para obter a área e o perímetro.",
+ "inputs": [
+  {
+   "id": "base",
+   "label": "Comprimento da base"
+  },
+  {
+   "id": "height",
+   "label": "Altura vertical"
+  },
+  {
+   "id": "side",
+   "label": "Lado inclinado"
+  }
+ ],
+ "keywords": [
+  "área de paralelogramo",
+  "paralelogramo",
+  "área do paralelogramo",
+  "perímetro de paralelogramo",
+  "retângulo inclinado"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área"
+  },
+  {
+   "id": "perimeter",
+   "label": "Perímetro"
+  }
+ ],
+ "title": "Calculadora de Área de Paralelogramo"
+}

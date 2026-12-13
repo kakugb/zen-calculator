@@ -1,0 +1,93 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você compra um carro por $30,000 com uma entrada de $5,000, então o valor do empréstimo é de $25,000. A 7% de juros ao ano por 5 anos, o pagamento mensal é de $495.03. Ao longo de 60 meses, você paga $29,701.80 no total, então o empréstimo custa $4,701.80 em juros. O carro realmente custa $34,701.80 para você quando os juros são contados.",
+    "title": "Exemplo 1 — Um carro de $30,000 em 5 anos"
+   },
+   {
+    "text": "Você compra um carro por $20,000 com uma entrada de $2,000, então o valor do empréstimo é de $18,000. A 5% de juros ao ano por 4 anos, o pagamento mensal é de $414.53. Ao longo de 48 meses, você paga $19,897.44 no total, então o empréstimo custa $1,897.44 em juros. A taxa menor e o prazo mais curto mantêm os juros bem abaixo do primeiro exemplo.",
+    "title": "Exemplo 2 — Um carro de $20,000 em 4 anos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Uma entrada de 20% é uma boa meta, porque reduz o valor que você toma emprestado, corta os juros e evita que você deva mais do que o carro vale. Mesmo 10% ajuda: cada dólar de entrada é um dólar sobre o qual você não paga juros.",
+    "question": "Quanto de entrada devo dar em um carro?"
+   },
+   {
+    "answer": "Ele reduz o pagamento mensal, mas aumenta os juros totais e deixa você pagando por um carro que está perdendo valor. Um prazo de 5 anos é um equilíbrio comum. Um empréstimo de 7 anos para um carro geralmente custa muito mais em juros e pode deixar você devendo mais do que o carro vale.",
+    "question": "Um prazo mais longo de empréstimo para carro é uma boa ideia?"
+   },
+   {
+    "answer": "Sim, bastante. Os credores oferecem taxas menores a tomadores com crédito forte, e uma diferença de apenas 2% muda o pagamento mensal e os juros totais em centenas ou milhares. Verifique seu crédito e corrija qualquer erro antes de solicitar.",
+    "question": "Minha pontuação de crédito afeta a taxa do empréstimo para carro?"
+   },
+   {
+    "answer": "Na maioria dos casos, sim, e qualquer pagamento extra vai para o principal, o que reduz os juros. Verifique primeiro o contrato de empréstimo quanto a multa por pagamento antecipado, porque alguns credores ainda cobram.",
+    "question": "Posso quitar um empréstimo para carro antes do prazo?"
+   }
+  ],
+  "formula": [
+   "O valor do empréstimo é o preço do carro menos a entrada. Em um carro de $30,000 com uma entrada de $5,000, você toma $25,000 emprestados. O pagamento mensal usa a fórmula padrão de empréstimo: pagamento = L x r x (1+r)^n / ((1+r)^n - 1), onde L é o valor do empréstimo, r é a taxa de juros mensal e n é o número de pagamentos mensais.",
+   "Os juros totais são o pagamento mensal multiplicado pelo número de meses, menos o valor do empréstimo. Um prazo mais longo reduz o pagamento mensal, mas aumenta os juros totais, porque você paga juros por mais meses sobre um saldo que cai mais devagar."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o preço total do carro, por exemplo $30,000.",
+   "Passo 2: Digite sua entrada, como $5,000 pagos com economias ou com um carro usado na troca.",
+   "Passo 3: Digite a taxa de juros anual informada pelo credor, como 7%.",
+   "Passo 4: Defina o prazo do empréstimo em anos, usando 5 anos para um empréstimo de carro típico.",
+   "Passo 5: Leia o valor do empréstimo, o pagamento mensal e os juros totais, e experimente uma entrada maior ou um prazo mais curto."
+  ],
+  "intro": [
+   "Um empréstimo para carro transforma uma compra grande em um pagamento mensal, mas o custo real é maior do que o preço no para-brisa. Os juros somam milhares ao longo da vida do empréstimo, e o tamanho da sua entrada e a duração do prazo mudam muito o valor mensal.",
+   "Esta calculadora calcula seu empréstimo para carro a partir do preço, da entrada, da taxa de juros e do prazo. Ela mostra o valor que você precisa pedir emprestado, seu pagamento mensal e o total de juros que você pagará, para que você possa avaliar o que realmente pode pagar."
+  ],
+  "tips": [
+   "Obtenha uma cotação de empréstimo do seu banco antes de visitar a concessionária, para poder comparar taxas em vez de aceitar a primeira oferta. Mantenha o pagamento mensal abaixo de cerca de 15% do seu salário líquido e lembre-se também dos custos de uso: seguro, combustível e manutenção vêm além do empréstimo. Um prazo mais curto e uma entrada maior são as duas formas mais baratas de reduzir o custo total."
+  ]
+ },
+ "description": "Calcule sua parcela mensal de empréstimo para carro, o valor que você precisa pedir emprestado e o total de juros que pagará.",
+ "formulaText": "Valor do empréstimo = preço do carro - entrada. Pagamento mensal = L x r x (1+r)^n / ((1+r)^n - 1), onde r é a taxa mensal e n é o número de meses.",
+ "howItWorks": "O valor do empréstimo é o preço do carro menos a sua entrada. O pagamento mensal é então calculado com a fórmula padrão de empréstimo, distribuindo o valor emprestado e seus juros de forma uniforme ao longo do prazo.",
+ "inputs": [
+  {
+   "id": "price",
+   "label": "Preço do carro"
+  },
+  {
+   "id": "downPayment",
+   "label": "Entrada"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "years",
+   "label": "Prazo do empréstimo"
+  }
+ ],
+ "keywords": [
+  "empréstimo para carro",
+  "financiamento de carro",
+  "parcela do carro",
+  "financiamento de veículo",
+  "parcela mensal do carro"
+ ],
+ "outputs": [
+  {
+   "id": "loanAmount",
+   "label": "Valor do empréstimo"
+  },
+  {
+   "id": "emi",
+   "label": "Pagamento mensal"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Juros totais"
+  }
+ ],
+ "title": "Calculadora de Empréstimo para Carro"
+}

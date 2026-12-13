@@ -1,0 +1,86 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Converta um tamanho de calçado dos EUA de 10 para o tamanho europeu. Some 33 a 10, o que dá 43,0. Então um EUA 10 é um UE 43. Se você estiver comprando calçados em uma loja europeia, peça o tamanho 43 e confira a tabela da marca para confirmar, pois algumas marcas são meio tamanho maiores ou menores.",
+    "title": "Exemplo 1 — EUA 10 para UE"
+   },
+   {
+    "text": "Converta um tamanho de calçado dos EUA de 8 para o tamanho britânico. Subtraia 0,5 de 8, o que dá 7,5. Então um EUA 8 é um RU 7,5. Pedindo em uma loja britânica, você pediria o tamanho 7,5. A mesma regra dá um EUA 10 como um RU 9,5.",
+    "title": "Exemplo 2 — EUA 8 para RU"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Sim, pela conversão padrão: 10 mais 33 é 43. A maioria das tabelas de tamanhos concorda com isso, embora algumas marcas listem o EUA 10 como UE 43 ou 44 dependendo do caimento do calçado. Em caso de dúvida, confira a tabela da própria marca.",
+    "question": "O EUA 10 é realmente UE 43?"
+   },
+   {
+    "answer": "Os sistemas britânico e americano começam em pontos diferentes e usam o mesmo tamanho de passo, então um tamanho britânico é cerca de meio tamanho abaixo do tamanho americano correspondente para homens. A diferença exata varia por marca, e os tamanhos femininos têm seus próprios deslocamentos.",
+    "question": "Por que os tamanhos britânicos são menores que os tamanhos dos EUA?"
+   },
+   {
+    "answer": "Aproximadamente. Os tamanhos femininos dos EUA geralmente são cerca de 1,5 tamanho acima dos tamanhos masculinos dos EUA, então converta seu tamanho feminino dos EUA para o equivalente masculino primeiro, ou use uma tabela feminina. Este conversor usa os deslocamentos padrão masculinos.",
+    "question": "Isso funciona para tamanhos de calçado femininos?"
+   },
+   {
+    "answer": "Arredonde para cima até o próximo tamanho disponível. Calçados um pouco grandes podem ser corrigidos com meias mais grossas ou uma palmilha, enquanto calçados muito pequenos vão machucar. Se a marca oferecer meio tamanho, pegue o meio tamanho mais próximo.",
+    "question": "E se eu estiver entre tamanhos?"
+   }
+  ],
+  "formula": [
+   "O conversor usa duas regras simples: tamanho UE = tamanho EUA + 33, e tamanho RU = tamanho EUA - 0,5. Então um EUA 10 se torna um UE 43 e um RU 9,5. Estas são aproximações padrão para tamanhos masculinos, que a maioria das tabelas usa como base.",
+   "As tabelas de tamanhos reais não são perfeitamente lineares: a diferença entre os tamanhos dos EUA e da UE varia um pouco ao longo da faixa, e os tamanhos femininos usam deslocamentos diferentes. Trate o tamanho convertido como um ponto de partida e confirme-o na tabela da marca, especialmente para calçados caros ou se você estiver nas extremidades da faixa de tamanhos."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seu tamanho de calçado dos EUA, por exemplo 10.",
+   "Passo 2: Escolha o sistema para o qual converter: UE ou RU.",
+   "Passo 3: Leia o tamanho convertido.",
+   "Passo 4: Confira a tabela de tamanhos da própria marca antes de pedir, porque os tamanhos variam um pouco entre fabricantes.",
+   "Passo 5: Se você estiver entre tamanhos, arredonde para cima, porque calçados um pouco grandes são mais confortáveis do que calçados que apertam."
+  ],
+  "intro": [
+   "Os tamanhos de calçado não são os mesmos em todo o mundo, e pedir calçados online torna as diferenças impossíveis de ignorar. Um tamanho 10 dos EUA é um 43 europeu e um 9,5 britânico, então comprar seu número habitual em uma loja europeia garante calçados que não servem. Cada sistema cresceu separadamente, com seu próprio ponto de partida e tamanho de passo.",
+   "Este conversor muda um tamanho de calçado dos EUA para o tamanho europeu ou britânico instantaneamente. Digite seu tamanho dos EUA, escolha o sistema de destino e o tamanho convertido aparece. É um guia rápido para compras online e viagens, para que você possa pedir com confiança em vez de adivinhar."
+  ],
+  "tips": [
+   "Confira sempre a tabela de tamanhos da marca, porque o tamanho varia entre fabricantes mais do que os sistemas de países variam entre si. Meça seus pés em centímetros e compare com a tabela ao comprar calçados caros, e lembre-se de que os pés incham durante o dia, então meça à noite."
+  ]
+ },
+ "description": "Converta um tamanho de calçado dos EUA para o tamanho europeu ou britânico instantaneamente.",
+ "formulaText": "Tamanho UE = tamanho EUA + 33. Tamanho RU = tamanho EUA - 0,5.",
+ "howItWorks": "Os tamanhos de calçado diferem por país: os tamanhos europeus são cerca de 33 maiores que os tamanhos dos EUA, enquanto os tamanhos britânicos são cerca de meio tamanho menores. Este conversor aplica a aproximação padrão para qualquer um dos sistemas de destino.",
+ "inputs": [
+  {
+   "id": "usSize",
+   "label": "Tamanho de calçado dos EUA"
+  },
+  {
+   "id": "target",
+   "label": "Converter para",
+   "options": [
+    {
+     "label": "EU",
+     "value": "eu"
+    },
+    {
+     "label": "UK",
+     "value": "uk"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "conversor de tamanho de calçado",
+  "tamanho de calçado EUA para Europa",
+  "tamanho de calçado EUA para Reino Unido",
+  "tabela de tamanho de calçado"
+ ],
+ "outputs": [
+  {
+   "id": "converted",
+   "label": "Tamanho convertido"
+  }
+ ],
+ "title": "Conversor de Tamanho de Calçado"
+}

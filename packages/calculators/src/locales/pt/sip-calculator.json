@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você investe $5,000 todos os meses durante 10 anos, com um retorno anual esperado de 12%. A taxa mensal é de 1%, e há 120 contribuições mensais. O valor futuro resulta em $1,161,695.38. Você investiu $600,000 no total, então seus ganhos são de $561,695.38, quase tanto quanto você mesmo aplicou. Isso mostra como os juros compostos transformam a poupança constante em riqueza real.",
+    "title": "Exemplo 1 — Investir $5,000 por mês durante 10 anos"
+   },
+   {
+    "text": "Você investe $10,000 todos os meses durante 15 anos, com um retorno anual esperado de 10%. Ao longo de 180 meses, sua contribuição total é de $1,800,000, e o valor futuro chega a $4,179,242.66. Os ganhos de $2,379,242.66 são maiores do que o valor investido, porque os rendimentos obtidos nos anos finais se somam aos rendimentos dos anos anteriores.",
+    "title": "Exemplo 2 — Investir $10,000 por mês durante 15 anos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um Plano de Investimento Sistemático é uma forma de investir um valor fixo em intervalos regulares, geralmente mensais, em um fundo mútuo. Ele distribui seu investimento ao longo do tempo: você compra mais cotas quando os preços estão baixos e menos quando estão altos, o que suaviza as oscilações do mercado.",
+    "question": "O que é um SIP?"
+   },
+   {
+    "answer": "Não. O retorno depende do desempenho do fundo mútuo, e os mercados sobem e descem. A calculadora usa o retorno que você digitou como uma suposição, então trate o resultado como uma estimativa, não como uma promessa. Retornos passados nunca garantem resultados futuros.",
+    "question": "O retorno de um SIP é garantido?"
+   },
+   {
+    "answer": "Muitos investidores aumentam a contribuição mensal em 5% a 10% por ano, à medida que a renda cresce, uma prática chamada SIP progressivo. Mesmo um pequeno aumento anual pode somar uma quantia grande ao valor final ao longo de 15 ou 20 anos.",
+    "question": "Devo aumentar meu SIP todos os anos?"
+   },
+   {
+    "answer": "Você pode parar um SIP a qualquer momento, e o dinheiro já investido continua aplicado e crescendo até você sacá-lo. Parar antes do prazo não faz você perder o que aplicou, mas você perde os juros compostos que os anos restantes teriam acrescentado.",
+    "question": "O que acontece se eu parar meu SIP antes do prazo?"
+   }
+  ],
+  "formula": [
+   "A fórmula do valor futuro do SIP soma cada contribuição mensal com os juros compostos que ela rende. Cada contribuição cresce à taxa mensal, que é o retorno anual dividido por 12, pelos meses restantes até o fim do período. A fórmula é VF = P x ((1 + i)^n - 1) / i x (1 + i), onde P é a contribuição mensal, i é a taxa mensal e n é o número total de meses.",
+   "O fator extra (1 + i) aparece porque as contribuições do SIP geralmente são feitas no início de cada mês, de modo que cada pagamento rende juros por um mês a mais. É por isso que o mesmo valor mensal cresce mais rápido em um SIP do que em um plano em que os pagamentos são feitos no fim de cada mês."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o valor que você planeja investir todos os meses, por exemplo $5,000.",
+   "Passo 2: Digite o retorno anual esperado como percentual, como 12%.",
+   "Passo 3: Defina o período de investimento em anos, usando 10 anos para uma meta de médio prazo ou 20 anos para a aposentadoria.",
+   "Passo 4: Leia o valor futuro, o total investido e seus ganhos instantaneamente.",
+   "Passo 5: Experimente um valor mensal maior ou um período mais longo para ver como os juros compostos recompensam a paciência."
+  ],
+  "intro": [
+   "Um Plano de Investimento Sistemático, ou SIP, permite investir um valor fixo todos os meses em um fundo mútuo, em vez de aplicar uma grande quantia de uma só vez. É uma das formas mais populares de construir patrimônio com constância, porque pequenas contribuições regulares se acumulam com o tempo e o poder dos juros compostos faz o trabalho pesado.",
+   "Esta calculadora mostra quanto seu SIP mensal pode valer ao final do período escolhido. Digite sua contribuição mensal, o retorno anual esperado e o número de anos, e ela mostrará o valor futuro, o total investido e os ganhos que seu dinheiro obteve ao longo do caminho."
+  ],
+  "tips": [
+   "Comece com um valor que você consiga manter todos os meses, mesmo em um mês apertado, porque um SIP funciona melhor quando nunca para. Aumente a contribuição quando seu salário subir e revise o retorno esperado uma vez por ano para que o plano continue realista. O ingrediente mais poderoso é o tempo, então começar cinco anos antes muitas vezes supera investir o dobro mais tarde."
+  ]
+ },
+ "description": "Estime quanto seus investimentos mensais em SIP podem crescer, com o total investido e os ganhos mostrados separadamente.",
+ "formulaText": "VF = P x ((1+i)^n - 1) / i x (1+i), onde P é a contribuição mensal, i é a taxa mensal e n é o número de meses.",
+ "howItWorks": "Um SIP investe um valor fixo todos os meses, e cada contribuição rende juros compostos pelos meses restantes até o fim do período. Quanto mais tempo você investe, mais os próprios rendimentos passam a render.",
+ "inputs": [
+  {
+   "id": "monthly",
+   "label": "Investimento mensal"
+  },
+  {
+   "id": "rate",
+   "label": "Retorno anual esperado"
+  },
+  {
+   "id": "years",
+   "label": "Período de investimento"
+  }
+ ],
+ "keywords": [
+  "sip",
+  "calculadora de sip",
+  "sip em fundo mútuo",
+  "investimento mensal",
+  "rendimento de sip"
+ ],
+ "outputs": [
+  {
+   "id": "futureValue",
+   "label": "Valor futuro"
+  },
+  {
+   "id": "totalInvested",
+   "label": "Total investido"
+  },
+  {
+   "id": "gains",
+   "label": "Ganhos estimados"
+  }
+ ],
+ "title": "Calculadora de SIP"
+}

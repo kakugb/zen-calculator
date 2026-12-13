@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Tansiyonunuz 130/85'tir. Büyük tansiyonunuz 130 mmHg'dir ve nabız basıncınız 130 eksi 85, yani 45 mmHg'dir. Kategoriniz Yüksek'tir; çünkü 130 büyük tansiyon değeri 130'a kadar olan aralığa girer. Daha da yükselmeden önce beslenmeyi, egzersizi ve tuz alımını iyileştirmek için iyi bir zamandır.",
+    "title": "Örnek 1 — 130/85 ölçümü"
+   },
+   {
+    "text": "Tansiyonunuz 118/76'dır. Büyük tansiyonunuz 118 mmHg'dir ve nabız basıncınız 118 eksi 76, yani 42 mmHg'dir. Kategoriniz Normal'dir; çünkü 118 büyük tansiyon değeri 120 veya altındadır. Düzenli egzersize ve dengeli beslenmeye devam etmek, bu aralıkta kalmasına yardımcı olur.",
+    "title": "Örnek 2 — 118/76 ölçümü"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "120'nin altında bir büyük tansiyon ve 80'in altında bir küçük tansiyon normal kabul edilir. 80'in altında küçük tansiyonla 120 ila 129 büyük tansiyon ölçümleri Yüksek olarak sınıflandırılır. Normalin biraz üzerinde tek bir ölçüm bir teşhis değildir; bu yüzden doktorlar yüksek tansiyonu genellikle farklı günlerde birkaç ölçümle doğrular.",
+    "question": "Normal tansiyon nedir?"
+   },
+   {
+    "answer": "Nabız basıncı, büyük ve küçük tansiyon sayılarınız arasındaki farktır. Tipik bir değer yaklaşık 40 mmHg'dir. Yaklaşık 60'ın üzerindeki geniş bir nabız basıncı, sert atardamarları ve daha yüksek kalp sorunu riskini düşündürebilir; çok dar olanı ise bazı kalp hastalıklarında görülebilir. Doktorunuzun iki ana sayının yanında kullandığı bir ipucu daha vardır.",
+    "question": "Nabız basıncı nedir ve neden önemlidir?"
+   },
+   {
+    "answer": "Çoğu zaman evet. Fazla kiloyu vermek, düzenli egzersiz yapmak, tuzu azaltmak, alkolü sınırlamak, sigarayı bırakmak ve bol meyve, sebze ve tam tahıl yemek tansiyonu düşürebilir. Bu değişiklikler, ilaç da gerekli olsa yardımcı olur ve hafif vakalarda tek başlarına yeterli olabilir. Reçete edilen ilacı bırakmak yerine her zaman doktorunuzun tavsiyesine uyun.",
+    "question": "Tansiyonumu ilaçsız düşürebilir miyim?"
+   },
+   {
+    "answer": "180'in üzerinde büyük tansiyon veya 120'nin üzerinde küçük tansiyon ölçümü hipertansif krizdir ve özellikle göğüs ağrısı, şiddetli baş ağrısı, görme değişiklikleri veya nefes darlığı gibi belirtilerle birlikte acil tıbbi müdahale gerektirir. Kendi kendine düşmesini beklemeyin; acil yardım isteyin. Belirtiniz yoksa bile aynı gün bir doktorla iletişime geçin.",
+    "question": "Tansiyon ne zaman acil durumdur?"
+   }
+  ],
+  "formula": [
+   "Nabız basıncı, büyük tansiyondan küçük tansiyonun çıkarılmasıdır. 130/85 ölçümünde nabız basıncı 130 eksi 85, yani 45 mmHg'dir. 40 civarında bir nabız basıncı tipiktir; çok daha geniş bir fark, özellikle yaşlı yetişkinlerde sert atardamarların bir işareti olabilir.",
+   "Kategori esas olarak büyük tansiyon sayısına dayanır: 120'ye kadar Normal, 130'a kadar Yüksek, 140'a kadar Evre 1 hipertansiyon, 180'e kadar Evre 2 hipertansiyon ve 180'in üzeri hipertansif krizdir. Doktorlar küçük tansiyon sayısını da dikkate alır; bu yüzden çok yüksek bir alt sayıya sahip bir ölçüm, yalnızca büyük tansiyon aralığının önerdiğinden daha ciddi sınıflandırılabilir."
+  ],
+  "howToUse": [
+   "Adım 1: Büyük tansiyonunuzu, ölçümünüzün üst sayısını girin, örneğin 130.",
+   "Adım 2: Küçük tansiyonunuzu, alt sayıyı girin, örneğin 85.",
+   "Adım 3: Büyük tansiyon değerinizi, nabız basıncınızı ve tansiyon kategorinizi okuyun.",
+   "Adım 4: Tek bir yüksek ölçüm stres veya yakın zamandaki aktiviteden kaynaklanabileceğinden, farklı günlerde günün aynı saatinde ölçüm yapın.",
+   "Adım 5: Kategoriniz Evre 1 veya daha yüksekse ya da ölçümünüz 180'in üzerindeyse, bundan sonra ne yapacağınız konusunda bir doktorla konuşun."
+  ],
+  "intro": [
+   "Tansiyon, kanınızın atardamarlarınızın duvarlarına ne kadar sert bastığını söyler. İki sayıyla ölçülür: kalp kasıldığında büyük tansiyon ve kalp atımlar arasında gevşediğinde küçük tansiyon. 130/85 ölçümü, 130 büyük tansiyon ve 85 küçük tansiyon anlamına gelir; birimi cıva milimetresidir.",
+   "Bu hesaplayıcı, bu iki sayıdan tansiyon kategorinizi kontrol eder ve ayrıca aralarındaki fark olan nabız basıncınızı da gösterir. Yüksek tansiyonun genellikle hiçbir belirtisi yoktur; bu yüzden kategorinizi düzenli olarak kontrol etmek kalbinizi, beyninizi ve böbreklerinizi korumanın en basit yollarından biridir."
+  ],
+  "tips": [
+   "Tansiyonunuzu doğru ölçün: beş dakika sessizce oturun, ayaklarınızı yere düz basın, kolunuzu kalp hizasında destekleyin ve öncesinde 30 dakika boyunca kahve, egzersiz ve sigaradan kaçının. Bir dakika arayla iki ölçüm yapın ve ortalamasını kaydedin. Evde düzenli olarak kontrol etmek, doktorunuza tek bir klinik ölçümden çok daha iyi bir tablo verir."
+  ]
+ },
+ "description": "Büyük ve küçük tansiyon değerlerinizden tansiyon kategorinizi kontrol edin ve nabız basıncınızı da görün.",
+ "formulaText": "Nabız basıncı = büyük tansiyon - küçük tansiyon. Kategori büyük tansiyon değerine dayanır: 120'ye kadar Normal, 130'a kadar Yüksek, 140'a kadar Evre 1 hipertansiyon, 180'e kadar Evre 2 ve 180'in üzeri hipertansif krizdir.",
+ "howItWorks": "Tansiyon 130/85 gibi iki sayıyla yazılır. Üst sayı, yani büyük tansiyon, kalbiniz attığındaki basınçtır; alt sayı, yani küçük tansiyon, atımlar arasındaki basınçtır. Bu hesaplayıcı nabız basıncınızı, yani iki sayı arasındaki farkı gösterir ve ölçümünüzü standart bir kategoriye yerleştirir.",
+ "inputs": [
+  {
+   "id": "systolic",
+   "label": "Büyük tansiyon (üst sayı)"
+  },
+  {
+   "id": "diastolic",
+   "label": "Küçük tansiyon (alt sayı)"
+  }
+ ],
+ "keywords": [
+  "tansiyon",
+  "tansiyon kategorisi",
+  "hipertansiyon",
+  "nabız basıncı"
+ ],
+ "outputs": [
+  {
+   "id": "systolicValue",
+   "label": "Büyük tansiyon"
+  },
+  {
+   "id": "pulsePressure",
+   "label": "Nabız basıncı"
+  },
+  {
+   "bands": [
+    {
+     "label": "Normal aralık",
+     "max": 120
+    },
+    {
+     "label": "Yüksek",
+     "max": 130
+    },
+    {
+     "label": "Evre 1 hipertansiyon",
+     "max": 140
+    },
+    {
+     "label": "Evre 2 hipertansiyon",
+     "max": 180
+    },
+    {
+     "label": "Hipertansif kriz",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Kategori"
+  }
+ ],
+ "title": "Tansiyon Kategorisi Hesaplayıcı"
+}

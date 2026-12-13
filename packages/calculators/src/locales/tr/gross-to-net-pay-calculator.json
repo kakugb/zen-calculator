@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Aylık brüt maaşınız $5,000, vergi oranı %15 ve diğer kesintileriniz $200'dür. Vergi $750'dir ve toplam kesintiler $950 olur. Net maaşınız $4,050'dir; bu, brüt maaşınızın %81'idir. Kiranız $1,200 ise, konuttan sonra diğer her şey için $2,850 kalır.",
+    "title": "Örnek 1 — Aylık $5,000 brüt maaş"
+   },
+   {
+    "text": "Aylık brüt maaşınız $3,200, vergi oranı %20 ve diğer kesintileriniz $150'dir. Vergi $640'tır ve toplam kesintiler $790 olur. Net maaşınız $2,410'dır. Vergi oranı ilk örnekten daha yüksek olsa da daha küçük brüt maaş, dolar cinsinden verginin daha düşük olması anlamına gelir.",
+    "title": "Örnek 2 — Aylık $3,200 brüt maaş"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Brüt maaş, hiçbir şey çıkarılmadan önce kazandığınız tutardır. Net maaş, vergi ve emeklilik katkıları ile sigorta gibi diğer kesintilerden sonra gerçekten aldığınız tutardır. Net maaş her zaman brüt maaştan düşüktür.",
+    "question": "Brüt maaş ile net maaş arasındaki fark nedir?"
+   },
+   {
+    "answer": "Vergi dışında maaşınızdan alınan her şey: emeklilik fonu katkıları, sağlık sigortası primleri, sendika aidatları ve bordro yoluyla yapılan kredi geri ödemeleri. Hepsini toplayın ve toplamı diğer kesintiler olarak girin.",
+    "question": "Diğer kesinti olarak ne sayılır?"
+   },
+   {
+    "answer": "Çünkü vergi, brüt maaşınızın bir yüzdesidir; daha yüksek bir oran daha büyük bir dilim alır. $5,000 brüt maaşta vergi oranında 5 puanlık bir artış, her ay $250 daha fazla maliyet demektir; bu da bir yılda $3,000 eder.",
+    "question": "Vergi oranım değiştiğinde net maaşım neden değişir?"
+   },
+   {
+    "answer": "Hayır. Kesintiler yalnızca brüt maaştan çıkarılır; bu yüzden net maaş onu asla aşamaz. Maaş bordronuzda net tutar brüt tutardan yüksek görünüyorsa, sayılardan biri yanlıştır ve bordro departmanınıza sormalısınız.",
+    "question": "Net maaşım hiç brüt maaşımdan fazla olabilir mi?"
+   }
+  ],
+  "formula": [
+   "Vergi, brüt maaşınızın vergi yüzdesiyle çarpılıp 100'e bölünmesidir. $5,000 brüt maaşta %15 ile vergi $5,000 x 15 / 100, yani $750'dir. Toplam kesintiler, vergi artı diğer kesintilerinizdir; yani $750 artı $200, $950 eder.",
+   "Net maaşınız, brüt maaştan toplam kesintilerin çıkarılmasıdır. Bu örnekte $5,000 eksi $950, $4,050 net maaş bırakır. Bu, her şey çıkarıldıktan sonra aldığınız tutardır ve harcamalarınızı planlarken kullanmanız gereken tutardır."
+  ],
+  "howToUse": [
+   "Adım 1: Dönem için brüt maaşınızı girin, örneğin bir ay için $5,000.",
+   "Adım 2: Vergi oranını yüzde olarak yazın, örneğin 15%.",
+   "Adım 3: Diğer kesintilerinizi girin, örneğin emeklilik veya sigorta için $200.",
+   "Adım 4: Vergi tutarını, toplam kesintileri ve net maaşınızı anında okuyun.",
+   "Adım 5: Her birinin elinize geçen maaşı nasıl etkilediğini görmek için vergi oranını veya kesintileri ayarlayın."
+  ],
+  "intro": [
+   "Maaş bordronuz bir brüt maaş tutarı gösterir, ancak bu banka hesabınıza yatan tutar değildir. Önce vergi ve diğer kesintiler alınır ve brüt ile net arasındaki fark şaşırtıcı derecede büyük olabilir.",
+   "Bu hesaplayıcı, brüt maaşınızdan elinize geçen maaşı hesaplar. Brüt tutarı, vergi oranını ve diğer kesintileri girin; vergiyi, toplam kesintileri ve gerçekten aldığınız net maaşı gösterir. Bordronuzdaki her kalemi anlamak, maaşınızın nereye gittiğini görmenizi sağlar ve bütçe yaparken sürprizlerle karşılaşmanızı önler."
+  ],
+  "tips": [
+   "Her zaman brüt maaşınızdan değil, net maaşınızdan bütçe yapın; çünkü yalnızca net tutar hesabınıza ulaşır. Vergi oranınız yıl içinde değişirse, bütçeniz doğru kalsın diye net maaşınızı yeniden hesaplayın. Maaş bordrolarınızı saklayın ve vergi veya sigortadaki bir hatayı erken yakalamak için kesintileri her ay kontrol edin. Ayrıca işvereninizin sunduğu yemek, ulaşım veya özel sigorta gibi yan hakların bordroda nasıl göründüğünü öğrenin; çünkü bu haklar bazen net maaşı dolaylı olarak etkiler."
+  ]
+ },
+ "description": "Vergi ve diğer kesintileri çıkararak brüt maaşınızdan elinize geçen maaşı hesaplayın.",
+ "formulaText": "Vergi = brüt maaş x vergi % / 100. Net maaş = brüt maaş - vergi - diğer kesintiler.",
+ "howItWorks": "Vergi, brüt maaşınızın yüzdesi olarak hesaplanır, ardından emeklilik veya sigorta gibi diğer kesintilerinize eklenir. Tüm kesintilerin brüt maaştan çıkarılması net maaşınızı, yani gerçekten aldığınız tutarı verir.",
+ "inputs": [
+  {
+   "id": "gross",
+   "label": "Brüt maaş"
+  },
+  {
+   "id": "taxPercent",
+   "label": "Vergi oranı"
+  },
+  {
+   "id": "deductions",
+   "label": "Diğer kesintiler"
+  }
+ ],
+ "keywords": [
+  "brütten nete",
+  "net maaş",
+  "ele geçen maaş",
+  "maaş bordrosu hesaplayıcı",
+  "maaş kesintileri"
+ ],
+ "outputs": [
+  {
+   "id": "taxAmount",
+   "label": "Vergi tutarı"
+  },
+  {
+   "id": "totalDeductions",
+   "label": "Toplam kesintiler"
+  },
+  {
+   "id": "netPay",
+   "label": "Net maaş"
+  }
+ ],
+ "title": "Brütten Nete Maaş Hesaplayıcı"
+}

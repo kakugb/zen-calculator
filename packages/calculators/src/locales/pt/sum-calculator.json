@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Some 2 + 4 + 4 + 4 + 5 + 5 + 7 + 9 para obter uma soma de 40,00. Há 8 números, então a média é 40 dividido por 8, que é 5,00. Somar os números na ordem inversa dá o mesmo total de 40, que é uma maneira rápida de conferir o resultado.",
+    "title": "Exemplo 1 — 2, 4, 4, 4, 5, 5, 7, 9"
+   },
+   {
+    "text": "Some 12 + 18 + 25 + 30 + 45 para obter uma soma de 130,00. Há 5 números, então a média é 130 dividido por 5, que é 26,00. Se esses fossem cinco gastos diários em dólares, o gasto total seria de $130,00 e o dia médio custaria $26,00.",
+    "title": "Exemplo 2 — 12, 18, 25, 30, 45"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Sim. Digite decimais com um ponto, como 2.5, 3.75, 1.25, e a soma é calculada exatamente. O resultado é mostrado com duas casas decimais, então 2.5 + 3.75 + 1.25 dá 7,50.",
+    "question": "Posso somar números decimais?"
+   },
+   {
+    "answer": "Sim, os números negativos são subtraídos do total. Por exemplo, 10, -3, 5 soma 12,00, porque o -3 cancela parte dos valores positivos. Isso é útil para somar ganhos e perdas juntos.",
+    "question": "Posso somar números negativos?"
+   },
+   {
+    "answer": "Não. A adição é comutativa, então qualquer ordem dá a mesma soma e a mesma média. Digite os números em qualquer ordem que for mais fácil, separados por vírgulas.",
+    "question": "A ordem dos números importa?"
+   },
+   {
+    "answer": "Não há limite prático para o uso diário: listas de centenas de números somam instantaneamente. Para listas muito longas, cole-as de uma planilha com vírgulas entre os valores e confira a contagem para confirmar que nada foi perdido.",
+    "question": "Qual é a maior lista que posso somar?"
+   }
+  ],
+  "formula": [
+   "A soma é encontrada somando todos os números: soma = x1 + x2 + ... + xn. A adição é comutativa, então a ordem dos números não muda o resultado, e agrupá-los de forma diferente também não muda. Isso facilita conferir um total somando os números em uma ordem diferente.",
+   "A média é a soma dividida pela contagem, então um único total dá a média de graça. Se todos os números forem positivos, a soma é maior que qualquer valor individual; se alguns forem negativos, eles cancelam parte dos positivos. A contagem importa porque um valor ausente muda tanto a soma quanto a média."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seus números separados por vírgulas, por exemplo 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Passo 2: Confira a contagem para ter certeza de que nenhum número foi perdido.",
+   "Passo 3: Leia a soma, que é o total de todos os valores.",
+   "Passo 4: Use a média ao lado se você também precisar do valor médio.",
+   "Passo 5: Cole uma lista mais longa de uma planilha, mantendo as vírgulas, para somá-la em uma etapa."
+  ],
+  "intro": [
+   "Somar uma longa lista de números à mão é lento e propenso a erros, especialmente quando a lista tem decimais ou dezenas de entradas. Um número perdido ou um deslize ao carregar muda o total, e conferir o trabalho significa somar tudo de novo.",
+   "Esta calculadora soma qualquer lista de números instantaneamente. Digite os valores separados por vírgulas e ela mostra a soma, quantos números você digitou e a média da lista. É útil para somar despesas, pontuações, medições ou qualquer conjunto de números em que o total importa."
+  ],
+  "tips": [
+   "Confira sempre a contagem antes de confiar em um total, porque um número ausente é o erro de soma mais comum. Ao somar dinheiro, mantenha duas casas decimais o tempo todo para que os centavos nunca se percam, e some os números em uma ordem diferente para conferir um total importante."
+  ]
+ },
+ "description": "Some qualquer lista de números instantaneamente e veja a contagem e a média junto com o total.",
+ "formulaText": "Soma = x1 + x2 + ... + xn. Média = soma / contagem.",
+ "howItWorks": "A soma é o total de todos os números que você digita. A calculadora também conta quantos valores há e divide a soma por essa contagem para dar a média.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Números (separados por vírgula)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  }
+ ],
+ "keywords": [
+  "calculadora de soma",
+  "somar números",
+  "soma de números",
+  "calculadora de total"
+ ],
+ "outputs": [
+  {
+   "id": "sumValue",
+   "label": "Soma"
+  },
+  {
+   "id": "count",
+   "label": "Contagem"
+  },
+  {
+   "id": "mean",
+   "label": "Média"
+  }
+ ],
+ "title": "Calculadora de Soma"
+}

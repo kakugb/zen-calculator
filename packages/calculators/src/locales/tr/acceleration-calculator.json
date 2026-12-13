@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir araç 0 m/s hızla duruştan başlar ve 10 saniyede 100 m/s'ye ulaşır. 100'den 0'ı çıkarıp 10'a bölmek 10.00 m/s² ivme verir; bu, kabaca Dünya'daki serbest düşme ivmesidir. Mesafe 0 × 10 artı 0.5 × 10 × 10 × 10, yani 500.00 metredir.",
+    "title": "Örnek 1 — 10 saniyede duruştan 100 m/s'ye"
+   },
+   {
+    "text": "Bir tren 8 saniyede 20 m/s'den 60 m/s'ye hızlanır. Hız değişimi 40 m/s'dir ve 8'e bölmek 5.00 m/s² ivme verir. Mesafe 20 × 8 artı 0.5 × 5 × 8 × 8, yani 160 artı 160 veya 320.00 metredir.",
+    "title": "Örnek 2 — 8 saniyede 20 m/s'den 60 m/s'ye"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "İvme, hızın zamanla değişme hızıdır; saniye kare başına metre (m/s²) cinsinden ölçülür. Pozitif ivme hızlanmak, negatif ivme, yavaşlama olarak da adlandırılır, yavaşlamak anlamına gelir ve sıfır ivme hızın sabit olduğu anlamına gelir.",
+    "question": "İvme nedir?"
+   },
+   {
+    "answer": "Hayır. Hız, bir şeyin ne kadar hızlı hareket ettiğini söylerken, ivme o hızın ne kadar hızlı değiştiğini söyler. 100 km/sa hızla sabit seyreden hızlı bir arabanın ivmesi sıfırdır; duruştan kalkan yavaş bir arabanın ise düşük hızda bile yüksek ivmesi vardır.",
+    "question": "İvme, hızla aynı mıdır?"
+   },
+   {
+    "answer": "Dünya yüzeyine yakın yerlerde yer çekimi, düşen nesneleri yaklaşık 9.81 m/s² ile ivmelendirir; genellikle 10 m/s²'ye yuvarlanır. Bu, düşen bir nesnenin hava direncini yok sayarak her saniye yaklaşık 9.81 m/s hız kazandığı anlamına gelir. Ay'da yer çekimi yalnızca yaklaşık 1.62 m/s²'dir.",
+    "question": "Yer çekimi ivmesi nedir?"
+   },
+   {
+    "answer": "Evet. Negatif ivme, hızın azaldığı anlamına gelir; bu, fren yaptığınızda olan şeydir. Bir araba 4 saniyede 30 m/s'den 10 m/s'ye yavaşlarsa, ivme (10 − 30) / 4, yani −5 m/s²'dir. Negatif işaret yalnızca değişimin yönünü gösterir.",
+    "question": "İvme negatif olabilir mi?"
+   }
+  ],
+  "formula": [
+   "İvme, hızdaki değişimin geçen süreye bölünmesidir; a = (v − u) / t olarak yazılır; burada u ilk hız, v son hız ve t süredir. Birimi saniye kare başına metredir (m/s²); çünkü m/s cinsinden hız saniye cinsinden süreye bölünür.",
+   "Düzgün ivme sırasında kat edilen mesafe s = u × t + 0.5 × a × t²'dir. İlk kısım yalnızca başlangıç hızından gelen mesafedir ve ikinci kısım, hız arttıkça kazanılan ek mesafeyi ekler. Nesne duruştan başlarsa ilk kısım sıfırdır ve mesafe yalnızca ivmeye ve sürenin karesine bağlıdır."
+  ],
+  "howToUse": [
+   "Adım 1: İlk hızı saniyede metre olarak girin, örneğin duruştan kalkan bir araba için 0 m/s.",
+   "Adım 2: Son hızı saniyede metre olarak girin, örneğin 100 m/s.",
+   "Adım 3: Hızın değiştiği süreyi saniye olarak girin, örneğin 10 saniye.",
+   "Adım 4: İvmeyi saniye kare başına metre (m/s²) olarak okuyun. Pozitif bir değer hızlanmak anlamına gelir.",
+   "Adım 5: İvme sırasında kat edilen mesafeyi kontrol edin; bu, süre boyunca ortalama hızı kullanır."
+  ],
+  "intro": [
+   "İvme, hızın ne kadar hızlı değiştiğidir ve neredeyse her yolculuğu şekillendirir. Bir araba trafik ışığından kalktığında, bir tren istasyona fren yaptığında veya bir taş uçurumdan düştüğünde, değişimi tanımlayan büyüklük ivmedir.",
+   "Bu hesaplayıcı, ivmeyi ilk hız, son hız ve geçen süreden bulur ve ayrıca hız değişirken kat edilen mesafeyi hesaplar. Hızları saniyede metre ve süreyi saniye olarak girin."
+  ],
+  "tips": [
+   "Tüm hızları aynı birimde tutun: burada saniyede metre. km/sa'yı m/s'ye dönüştürmek için 3.6'ya bölün. Süre sıfırdan büyük olmalıdır ve hesaplayıcı, tüm dönem boyunca ivmenin sabit olduğunu varsayar. Değişen ivme için sonuç ortalama ivmedir."
+  ]
+ },
+ "description": "İvmeyi zaman içindeki hız değişiminden, ayrıca ivmelenme sırasında kat edilen mesafeyi hesaplayın.",
+ "formulaText": "İvme = (son hız − ilk hız) / süre; hızlar m/s ve süre saniye cinsindendir.",
+ "howItWorks": "İvme, hızın ne kadar hızlı değiştiğini ölçer. Hızlanan bir araba, yavaşlayan bir top ve fırlatılan bir roketin hepsi ivme içerir ve bu hesaplayıcı bunu başlangıç ve bitiş hızlarından ve geçen süreden bulur.",
+ "inputs": [
+  {
+   "id": "initialVelocity",
+   "label": "İlk hız"
+  },
+  {
+   "id": "finalVelocity",
+   "label": "Son hız"
+  },
+  {
+   "id": "time",
+   "label": "Süre"
+  }
+ ],
+ "keywords": [
+  "ivme",
+  "ivme formülü",
+  "hız zaman",
+  "düzgün ivme"
+ ],
+ "outputs": [
+  {
+   "id": "acceleration",
+   "label": "İvme"
+  },
+  {
+   "id": "distance",
+   "label": "Kat edilen mesafe"
+  }
+ ],
+ "title": "İvme Hesaplayıcı"
+}

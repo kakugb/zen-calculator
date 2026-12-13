@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Üçgen bir bahçe arsasının kenarları 3 metre, 4 metre ve 5 metredir. Önce yarı çevreyi bulun: (3 + 4 + 5) / 2 = 6 metre. Ardından Heron formülünü uygulayın: alan, 6 x (6 - 3) x (6 - 4) x (6 - 5)'in kareköküdür; bu, 6 x 3 x 2 x 1 = 36'nın karekökü = 6 metrekaredir. Bu bir dik üçgendir; çünkü 3'ün karesi artı 4'ün karesi 5'in karesine eşittir ve alan, 3 x 4'ün yarısına da eşittir, yani 6; bu da cevabı doğrular.",
+    "title": "Örnek 1 — 3-4-5 üçgeni"
+   },
+   {
+    "text": "Üçgen bir yelkenin kenarları 5 metre, 5 metre ve 6 metredir. Yarı çevre (5 + 5 + 6) / 2 = 8 metredir. Heron formülü, 8 x (8 - 5) x (8 - 5) x (8 - 6)'nın karekökünü verir; bu, 8 x 3 x 3 x 2 = 144'ün karekökü = 12 metrekaredir. Yelken bezi satın alsaydınız, dikişler ve kenarlar için biraz fazlayla birlikte 12 metrekareye ihtiyacınız olurdu.",
+    "title": "Örnek 2 — İkizkenar üçgen bir yelken"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Yarı çevre, üçgenin çevresinin yarısıdır; üç kenarı toplayıp 2'ye bölerek bulunur. Heron formülü onun üzerine kuruludur: alan, yarı çevrenin, yarı çevrenin sırayla her kenardan çıkarılmasıyla çarpımının kareköküdür.",
+    "question": "Yarı çevre nedir?"
+   },
+   {
+    "answer": "Hayır. Heron formülü yalnızca üç kenar uzunluğuna ihtiyaç duyar; bu da onun büyük avantajıdır. Asla yükseklik veya açı ölçmeniz gerekmez; bu da onu arazi ölçümünde ideal kılar; çünkü üçgen bir arsanın kenarlarını mezurayla ölçmek kolaydır.",
+    "question": "Üçgenin yüksekliğini bilmem gerekir mi?"
+   },
+   {
+    "answer": "Evet, üç kenar gerçekten bir üçgen oluşturabildiği sürece. Her kenar, diğer ikisinin toplamından kısa olmalıdır. En uzun kenar diğer ikisinin toplamına eşit veya daha uzunsa, üçgen yoktur ve formül bozulur.",
+    "question": "Heron formülü herhangi bir üçgen için çalışır mı?"
+   },
+   {
+    "answer": "Evet. Heron formülü, dik üçgenler, ikizkenar üçgenler ve çeşitkenar üçgenler dahil her üçgen için çalışır. 3-4-5 örneği bir dik üçgendir ve formül, taban çarpı yükseklik bölü 2 gibi basit yöntemle aynı cevabı verir.",
+    "question": "Dik üçgen için çalışır mı?"
+   }
+  ],
+  "formula": [
+   "Heron formülü, kenarları a, b ve c olan bir üçgenin alanının A = karekök(s x (s - a) x (s - b) x (s - c)) olduğunu söyler; burada s yarı çevredir, s = (a + b + c) / 2. Formül, adını MS 60 civarında bunu tanımlayan İskenderiyeli Heron'dan alır ve yalnızca kenar uzunluklarından alanı bulması nedeniyle dikkat çekicidir.",
+   "Yarı çevre formülde dört kez görünür: bir kez tek başına ve her kenardan çıkarılarak birer kez. Gerçek bir üçgende s her kenardan büyük olduğundan, her çarpan pozitiftir; bu yüzden karekök gerçek bir sayıdır. Kenarlar bir üçgen oluşturamıyorsa, çarpanlardan biri sıfır veya negatif olur; bu, ölçümlerin imkânsız olduğunun bir işaretidir."
+  ],
+  "howToUse": [
+   "Adım 1: Üç kenardan herhangi biri olan a kenarının uzunluğunu girin.",
+   "Adım 2: İkinci kenar olan b kenarının uzunluğunu girin.",
+   "Adım 3: Üçüncü kenar olan c kenarının uzunluğunu girin.",
+   "Adım 4: Alanı ve yarı çevreyi anında okuyun.",
+   "Adım 5: En uzun kenarın diğer ikisinin toplamından kısa olduğunu kontrol edin; aksi takdirde üç uzunluk gerçek bir üçgen oluşturamaz."
+  ],
+  "intro": [
+   "Heron formülü, geometrinin en zekice sonuçlarından biridir: bir üçgenin alanını yalnızca üç kenar uzunluğundan, yükseklik ve açı gerekmeden bulur. Haritacılar, üçgen tarlaları ölçmek için yüzyıllardır bunu kullanır; çünkü bir arsanın kenarlarını mezurayla ölçmek kolayken, yüksekliği ölçmek çoğu zaman değildir.",
+   "Bu hesaplayıcı, Heron formülünü herhangi bir üçgene uygular. Üç kenar uzunluğunu girin; alanı, formüldeki kilit ara değer olan yarı çevreyle, yani çevrenin yarısıyla birlikte verir. Klasik 3-4-5 dik üçgenden uzun, ince bir çeşitkenar üçgene kadar her türlü üçgen için çalışır."
+  ],
+  "tips": [
+   "Üç kenar üçgen eşitsizliğini sağlamalıdır: en uzun kenar diğer ikisinin toplamından kısa olmalıdır; aksi takdirde üçgen yoktur. Formül başarısız görünüyorsa, ölçümlerinizi bu kurala göre kontrol edin. Heron formülü kesindir; bu yüzden alanı başka bir yoldan, örneğin taban çarpı yükseklik bölü 2 ile bulduğunuz bir alanı kontrol etmek için iyi bir yoldur. Bir dik üçgende, iki kısa kenar taban ve yüksekliktir; bu yüzden çarpımlarının yarısı Heron sonucuyla tam olarak eşleşmelidir."
+  ]
+ },
+ "description": "Heron formülünü kullanarak herhangi bir üçgenin alanını üç kenar uzunluğundan, ayrıca yarı çevreyi hesaplayın.",
+ "formulaText": "A = karekök(s x (s - a) x (s - b) x (s - c)); burada s = (a + b + c) / 2 yarı çevredir.",
+ "howItWorks": "Heron formülü, bir üçgenin alanını yalnızca üç kenarından bulur. Önce yarı çevreyi, yani çevrenin yarısını hesaplayın; ardından s'nin, s eksi her kenarın çarpımının karekökünü alın.",
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Kenar a"
+  },
+  {
+   "id": "b",
+   "label": "Kenar b"
+  },
+  {
+   "id": "c",
+   "label": "Kenar c"
+  }
+ ],
+ "keywords": [
+  "heron formülü",
+  "heron formülü",
+  "kenarlardan üçgen alanı",
+  "heron üçgen alanı",
+  "üçgenin alanı"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Alan"
+  },
+  {
+   "id": "semiperimeter",
+   "label": "Yarı çevre"
+  }
+ ],
+ "title": "Heron Üçgen Alanı Hesaplayıcı"
+}

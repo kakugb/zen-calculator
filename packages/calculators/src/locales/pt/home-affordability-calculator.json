@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você pode pagar $1,500 por mês, a taxa de juros é de 6% e o prazo é de 30 anos. O empréstimo máximo é de $250,187.42. Ao longo de 360 meses, você pagará $540,000 no total, dos quais $289,812.58 são juros. Se você também tiver uma entrada de $50,000, a casa mais cara que você pode comprar custa cerca de $300,187.42.",
+    "title": "Exemplo 1 — Pagar $1,500 por mês durante 30 anos"
+   },
+   {
+    "text": "Você pode pagar $1,000 por mês, a taxa de juros é de 5% e o prazo é de 20 anos. O empréstimo máximo é de $151,525.31. Ao longo de 240 meses, você pagará $240,000 no total, dos quais $88,474.69 são juros. O prazo mais curto e a taxa menor significam que uma parcela muito menor dos seus pagamentos vai para juros do que no primeiro exemplo.",
+    "title": "Exemplo 2 — Pagar $1,000 por mês durante 20 anos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Não. O valor do empréstimo é o que o banco empresta a você. O preço da casa que você pode pagar é o valor do empréstimo mais a sua entrada, e você também deve reservar orçamento para impostos, seguro e custos de fechamento.",
+    "question": "O valor do empréstimo é igual ao preço da casa que posso pagar?"
+   },
+   {
+    "answer": "Uma regra comum é manter o pagamento total da moradia, incluindo impostos e seguro, abaixo de cerca de 28% da sua renda mensal bruta. Sobre uma renda mensal de $6,000, isso é cerca de $1,680. Os credores usam limites semelhantes ao aprovar um empréstimo.",
+    "question": "Que pagamento mensal posso pagar?"
+   },
+   {
+    "answer": "Sim, muito. Uma taxa 1% menor sobre o mesmo pagamento mensal pode aumentar o empréstimo máximo em dezenas de milhares de dólares. É por isso que melhorar sua pontuação de crédito antes de solicitar pode valer mais do que economizar um pouco mais para a entrada.",
+    "question": "Uma taxa de juros menor realmente muda o que posso pagar?"
+   },
+   {
+    "answer": "Um empréstimo de 15 anos tem um pagamento mensal maior, mas juros totais muito menores, enquanto um empréstimo de 30 anos tem um pagamento menor, mas custa muito mais no total. Use esta calculadora com os dois prazos para comparar o empréstimo máximo e os juros totais lado a lado.",
+    "question": "Devo escolher um empréstimo de 15 ou de 30 anos?"
+   }
+  ],
+  "formula": [
+   "O empréstimo máximo é calculado com o inverso da fórmula de pagamento de empréstimo: Empréstimo máximo = P x ((1+r)^n - 1) / (r x (1+r)^n), onde P é o pagamento mensal, r é a taxa de juros mensal e n é o número de meses. Com $1,500 por mês, juros de 6% e 30 anos, isso dá um empréstimo máximo de $250,187.42.",
+   "O total pago é simplesmente o pagamento mensal multiplicado pelo número de meses, que é $540,000 ao longo de 30 anos. Os juros totais são o total pago menos o valor do empréstimo, que é $289,812.58. Mais da metade do que você paga ao longo de 30 anos vai para juros, e é por isso que uma taxa menor ou um prazo mais curto importa tanto."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o pagamento mensal que você pode pagar confortavelmente, por exemplo $1,500.",
+   "Passo 2: Digite a taxa de juros anual do empréstimo, como 6%.",
+   "Passo 3: Defina o prazo do empréstimo em anos, usando 30 anos para uma hipoteca típica.",
+   "Passo 4: Leia o valor máximo do empréstimo, o total que você pagará e os juros totais.",
+   "Passo 5: Some sua entrada ao valor do empréstimo para obter o preço de imóvel mais caro que você pode pagar."
+  ],
+  "intro": [
+   "A busca por uma casa geralmente começa com o preço do imóvel, mas o número que realmente importa é o pagamento mensal. Uma casa que você pode pagar é aquela cuja parcela mensal cabe no seu orçamento mês após mês, por décadas, sem apertar todo o resto da sua vida.",
+   "Esta calculadora começa com o pagamento mensal que você pode pagar e trabalha de trás para frente até o maior empréstimo que esse pagamento pode sustentar. Digite o pagamento, a taxa de juros e o prazo, e ela mostrará o valor máximo do empréstimo, o total que você pagará e os juros totais."
+  ],
+  "tips": [
+   "Calcule seu pagamento acessível a partir do seu orçamento real, não do máximo que um credor aprovará, porque o credor não conhece seus outros objetivos. Lembre-se de que o custo mensal de uma casa é maior do que o pagamento do empréstimo: some imposto sobre a propriedade, seguro e manutenção. Uma entrada maior aumenta o preço da casa que você pode pagar sem aumentar o pagamento mensal."
+  ]
+ },
+ "description": "Descubra o maior empréstimo imobiliário que você pode pagar a partir da parcela mensal que consegue arcar, além do total pago e dos juros.",
+ "formulaText": "Empréstimo máximo = P x ((1+r)^n - 1) / (r x (1+r)^n), onde P é o pagamento mensal, r é a taxa mensal e n é o número de meses.",
+ "howItWorks": "Esta calculadora trabalha de trás para frente a partir do pagamento mensal que você pode pagar. Usando a taxa de juros e o prazo do empréstimo, ela encontra o maior empréstimo cuja parcela mensal é igual ao valor que você digitou.",
+ "inputs": [
+  {
+   "id": "monthlyPayment",
+   "label": "Pagamento mensal que você pode pagar"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "years",
+   "label": "Prazo do empréstimo"
+  }
+ ],
+ "keywords": [
+  "capacidade de compra de imóvel",
+  "quanto de casa",
+  "capacidade de financiamento imobiliário",
+  "empréstimo imobiliário máximo",
+  "orçamento para casa"
+ ],
+ "outputs": [
+  {
+   "id": "maxLoan",
+   "label": "Valor máximo do empréstimo"
+  },
+  {
+   "id": "totalPaid",
+   "label": "Total pago ao longo do prazo"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Juros totais"
+  }
+ ],
+ "title": "Calculadora de Capacidade de Compra de Imóvel"
+}

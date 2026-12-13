@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Duas massas de 1.000 kg cada estão a 10 m de distância. A força é 6,674 × 10⁻¹¹ × 1.000 × 1.000 dividido por 10 × 10, que é 0,0000006674 N. Em micronewtons, isso é 0,67 µN, fraco demais para sentir. Isso mostra por que a gravidade entre objetos do dia a dia passa despercebida.",
+    "title": "Exemplo 1 — Duas massas de 1.000 kg a 10 m de distância"
+   },
+   {
+    "text": "Uma massa de 100 kg e uma massa de 50 kg estão a 2 m de distância. A força é 6,674 × 10⁻¹¹ × 100 × 50 dividido por 2 × 2, que é 0,0000000834 N. Convertida para micronewtons, isso é 0,08 µN. Mesmo a essa curta distância, a atração é apenas uma fração de um micronewton.",
+    "title": "Exemplo 2 — Uma massa de 100 kg e uma de 50 kg a 2 m de distância"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Ela afirma que toda massa atrai toda outra massa com uma força proporcional ao produto das massas e inversamente proporcional ao quadrado da distância entre elas. A fórmula é F = G × m₁ × m₂ / r², em que G é a constante gravitacional, 6,674 × 10⁻¹¹ N·m²/kg².",
+    "question": "O que é a lei da gravitação universal de Newton?"
+   },
+   {
+    "answer": "A constante gravitacional G é extremamente pequena, cerca de 6,674 × 10⁻¹¹, então a força só se torna perceptível quando pelo menos uma massa é enorme, como um planeta. Entre duas pessoas ou dois carros, a atração é milhões de vezes mais fraca do que o atrito ou a resistência do ar, por isso nunca é sentida.",
+    "question": "Por que a gravidade é tão fraca entre objetos do dia a dia?"
+   },
+   {
+    "answer": "A força cai para um quarto do seu valor original, porque a gravidade segue uma lei do inverso do quadrado: ela depende de 1 / r². Dobrar a distância multiplica o denominador por quatro. Triplicar a distância reduziria a força a um nono.",
+    "question": "O que acontece com a gravidade se a distância dobrar?"
+   },
+   {
+    "answer": "Quase, mas não exatamente. A gravidade é cerca de 9,81 m/s² em média, um pouco mais forte nos polos e um pouco mais fraca no equador, porque a Terra é mais larga no equador e gira. Ela também enfraquece com a altitude, pois você está mais longe do centro da Terra.",
+    "question": "A gravidade é a mesma em toda a Terra?"
+   }
+  ],
+  "formula": [
+   "A lei da gravitação universal de Newton é F = G × m₁ × m₂ / r². Aqui m₁ e m₂ são as duas massas, r é a distância entre seus centros e G é a constante gravitacional, 6,674 × 10⁻¹¹ N·m²/kg². A força cresce com as massas e cai com o quadrado da distância.",
+   "Como G é tão minúsculo, a atração entre objetos comuns é quase imperceptível: duas massas de 1.000 kg a 10 m de distância puxam uma à outra com menos de um micronewton. Mas quando uma massa é um planeta, a mesma fórmula dá o peso familiar que sentimos todos os dias, e dobrar a distância reduz a força a um quarto do seu valor."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a primeira massa em quilogramas, por exemplo 1.000 kg.",
+   "Passo 2: Digite a segunda massa em quilogramas, por exemplo 1.000 kg.",
+   "Passo 3: Digite a distância entre os centros das duas massas em metros, por exemplo 10 m.",
+   "Passo 4: Leia a força gravitacional em newtons. Para objetos do dia a dia, ela será extremamente pequena.",
+   "Passo 5: Use o resultado em micronewtons para comparar forças pequenas, pois 1 N equivale a 1.000.000 µN."
+  ],
+  "intro": [
+   "A gravidade é a mais fraca das forças fundamentais, mas molda o universo. Ela mantém você no chão, mantém a Lua em órbita ao redor da Terra e liga as galáxias por bilhões de anos-luz. Isaac Newton a descreveu pela primeira vez como uma atração universal entre todas as massas.",
+   "Esta calculadora aplica a lei da gravitação universal de Newton a quaisquer duas massas. Digite as duas massas em quilogramas e a distância entre seus centros em metros, e ela retorna a força de atração em newtons, além da mesma força em micronewtons para facilitar a leitura quando o valor é minúsculo."
+  ],
+  "tips": [
+   "Use sempre a distância entre os centros das massas, não entre suas superfícies. Para uma pessoa em pé na Terra, essa distância é o raio da Terra, cerca de 6.371 km, e é por isso que a mesma fórmula dá o seu peso. Use quilogramas e metros para que o resultado saia diretamente em newtons. Para massas astronômicas, use notação científica e lembre-se de que a distância também pode ser enorme."
+  ]
+ },
+ "description": "Calcule a força gravitacional entre duas massas usando a lei da gravitação universal de Newton.",
+ "formulaText": "F = G × m₁ × m₂ / r², em que G é 6,674 × 10⁻¹¹ N·m²/kg² e r é a distância entre as massas.",
+ "howItWorks": "Toda massa atrai toda outra massa, desde maçãs caindo na Terra até planetas orbitando o Sol. A lei da gravitação de Newton dá o tamanho exato dessa atração a partir das duas massas e da distância entre elas.",
+ "inputs": [
+  {
+   "id": "mass1",
+   "label": "Primeira massa"
+  },
+  {
+   "id": "mass2",
+   "label": "Segunda massa"
+  },
+  {
+   "id": "distance",
+   "label": "Distância entre os centros"
+  }
+ ],
+ "keywords": [
+  "força gravitacional",
+  "gravitação newton",
+  "calculadora de gravidade",
+  "gravitação universal"
+ ],
+ "outputs": [
+  {
+   "id": "force",
+   "label": "Força gravitacional"
+  },
+  {
+   "id": "forceMicroN",
+   "label": "Força em micronewtons"
+  }
+ ],
+ "title": "Calculadora de Força Gravitacional"
+}

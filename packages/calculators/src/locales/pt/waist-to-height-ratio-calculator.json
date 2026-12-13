@@ -1,0 +1,98 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Sua cintura é de 85 cm e sua altura é de 175 cm. Sua proporção cintura-altura é 85 dividido por 175, ou seja, 0.49. Isso está na faixa Saudável, pois está acima de 0.4 e em ou abaixo de 0.5. Sua cintura está logo abaixo da metade da sua altura, que é a meta a ser buscada.",
+    "title": "Exemplo 1 — Cintura 85 cm, altura 175 cm"
+   },
+   {
+    "text": "Sua cintura é de 95 cm e sua altura é de 170 cm. Sua proporção cintura-altura é 95 dividido por 170, ou seja, 0.56. Isso está na faixa Risco aumentado, pois está acima de 0.5 e em ou abaixo de 0.6. Perder alguns centímetros de cintura traria a proporção de volta à faixa saudável.",
+    "title": "Exemplo 2 — Cintura 95 cm, altura 170 cm"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Manter sua cintura abaixo da metade da sua altura é uma regra simples apoiada por grandes estudos: pessoas acima de 0.5 têm um risco claramente maior de doenças cardíacas, diabetes e morte precoce do que pessoas abaixo desse valor. A regra funciona para homens e mulheres e para a maioria dos grupos étnicos, e é por isso que os médicos a usam cada vez mais junto com o IMC.",
+    "question": "Por que 0.5 é a meta?"
+   },
+   {
+    "answer": "Para muitas pessoas, sim. O IMC usa peso e altura, então não consegue distinguir músculo de gordura, e uma pessoa musculosa pode ser classificada como acima do peso. A proporção cintura-altura mede a gordura abdominal diretamente, que é a gordura mais ligada a doenças. O IMC ainda é útil, mas a proporção acrescenta informações que o IMC perde, especialmente para pessoas com IMC normal, mas cintura grande.",
+    "question": "A proporção cintura-altura é melhor do que o IMC?"
+   },
+   {
+    "answer": "Fique relaxado e envolva uma fita métrica ao redor da cintura na altura do umbigo, sobre a pele nua ou uma camisa fina. Mantenha a fita nivelada e ajustada sem apertar, expire naturalmente e faça a medição. Não encolha a barriga. Meça de manhã antes de comer para obter os resultados mais consistentes.",
+    "question": "Como meço minha cintura corretamente?"
+   },
+   {
+    "answer": "Reduza a gordura abdominal com um déficit calórico moderado, exercício aeróbico regular e treinamento de força, que juntos encolhem a cintura preservando os músculos. Cortar bebidas açucaradas, álcool e alimentos ultraprocessados ajuda, assim como dormir de 7 a 9 horas por noite, pois o sono ruim aumenta os hormônios que impulsionam a gordura abdominal. Busque uma perda lenta e constante de cerca de meio quilograma por semana.",
+    "question": "Como posso reduzir minha proporção cintura-altura?"
+   }
+  ],
+  "formula": [
+   "A fórmula é a circunferência da cintura dividida pela altura, com ambas as medidas na mesma unidade. Uma cintura de 85 cm e uma altura de 175 cm dão 85 dividido por 175, ou seja, 0.49. Isso cai na faixa Saudável, pois está acima de 0.4 e em ou abaixo de 0.5.",
+   "As faixas são: 0.4 ou menos é Baixo, até 0.5 é Saudável, até 0.6 é Risco aumentado e acima de 0.6 é Alto risco. Uma proporção abaixo de 0.4 é incomumente baixa e pode significar muito pouca gordura corporal, enquanto qualquer valor acima de 0.5 é o ponto em que o risco à saúde começa a aumentar."
+  ],
+  "howToUse": [
+   "Passo 1: Meça sua cintura na altura do umbigo, com a fita ajustada, mas não apertada, depois de expirar.",
+   "Passo 2: Digite sua medida de cintura em centímetros.",
+   "Passo 3: Digite sua altura em centímetros.",
+   "Passo 4: Leia sua proporção cintura-altura e sua categoria.",
+   "Passo 5: Se sua proporção estiver acima de 0.5, defina uma meta para reduzi-la gradualmente com dieta e exercício."
+  ],
+  "intro": [
+   "Sua proporção cintura-altura, ou PCA, é a circunferência da sua cintura dividida pela sua altura. É uma das verificações de saúde mais simples que existem: meça sua cintura, divida pela sua altura e compare o resultado com 0.5. A regra famosa é manter sua cintura menor que a metade da sua altura.",
+   "A proporção funciona bem porque capta a gordura abdominal, que é o tipo mais intimamente ligado a doenças cardíacas, diabetes tipo 2 e pressão alta. Ao contrário do IMC, ela não confunde músculo com gordura e funciona para pessoas de diferentes alturas, porque uma pessoa mais alta pode ter uma cintura maior."
+  ],
+  "tips": [
+   "Meça sua cintura uma vez por mês, no mesmo horário, e anote o número para ver a tendência. Uma cintura que encolhe importa mais do que o número na balança, porque significa que você está perdendo a gordura que prejudica sua saúde. Se sua proporção estiver acima de 0.6, converse com um médico sobre um plano, pois o risco nesse nível é significativo."
+  ]
+ },
+ "description": "Verifique sua proporção cintura-altura, uma medida simples de gordura abdominal e risco à saúde que funciona melhor do que o IMC para muitas pessoas.",
+ "formulaText": "Proporção cintura-altura = circunferência da cintura / altura. Ambas as medidas devem usar a mesma unidade.",
+ "howItWorks": "Sua proporção cintura-altura compara o tamanho da sua cintura com a sua altura. Uma regra simples é manter sua cintura abaixo da metade da sua altura. A gordura abdominal está mais intimamente ligada a doenças cardíacas e diabetes do que a gordura em outros lugares, então essa proporção costuma ser mais útil do que o IMC.",
+ "inputs": [
+  {
+   "id": "waist",
+   "label": "Circunferência da cintura"
+  },
+  {
+   "id": "height",
+   "label": "Altura"
+  }
+ ],
+ "keywords": [
+  "proporção cintura altura",
+  "cintura altura",
+  "gordura abdominal",
+  "proporção da cintura"
+ ],
+ "outputs": [
+  {
+   "id": "ratio",
+   "label": "Proporção cintura-altura"
+  },
+  {
+   "bands": [
+    {
+     "label": "Baixo",
+     "max": 0.4
+    },
+    {
+     "label": "Saudável",
+     "max": 0.5
+    },
+    {
+     "label": "Risco aumentado",
+     "max": 0.6
+    },
+    {
+     "label": "Alto risco",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Categoria"
+  }
+ ],
+ "title": "Calculadora de Proporção Cintura-Altura"
+}

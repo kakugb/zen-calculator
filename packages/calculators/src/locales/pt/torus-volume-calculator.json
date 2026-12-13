@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Um anel em forma de rosquinha tem um raio maior de 10 cm, medido do centro do buraco até o centro do tubo, e um raio menor de 2 cm, o raio do próprio tubo. O volume é 2 x pi ao quadrado x 10 x 2 ao quadrado. Como pi ao quadrado é cerca de 9.8696, isso dá 2 x 9.8696 x 10 x 4 = 789.57 centímetros cúbicos. A área de superfície é 4 x pi ao quadrado x 10 x 2 = 789.57 centímetros quadrados. Os dois números são iguais aqui porque o raio menor é 2, o que é uma coincidência, não uma regra.",
+    "title": "Exemplo 1 — Um anel em forma de rosquinha"
+   },
+   {
+    "text": "Um anel de vedação de borracha tem um raio maior de 8 mm e um raio menor de 3 mm. Seu volume é 2 x pi ao quadrado x 8 x 3 ao quadrado = 2 x 9.8696 x 8 x 9 = 1,421.22 milímetros cúbicos. Sua área de superfície é 4 x pi ao quadrado x 8 x 3 = 4 x 9.8696 x 8 x 3 = 947.48 milímetros quadrados. Desta vez, o volume e a área de superfície são diferentes, como geralmente são. A área de superfície diz quanto de borracha está exposta, enquanto o volume diz quanta borracha o anel contém.",
+    "title": "Exemplo 2 — Um anel de vedação de borracha"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O raio maior é a distância do centro do buraco até o centro do tubo. O raio menor é o raio do próprio tubo, a seção transversal redonda que você vê se cortar o toro ao meio. O raio maior deve ser sempre maior que o raio menor, ou a forma se sobreporia.",
+    "question": "O que são os raios maior e menor?"
+   },
+   {
+    "answer": "Sim. Uma rosquinha, um bagel, uma boia salva-vidas e um anel de vedação são todos toros na vida cotidiana. As mesmas fórmulas se aplicam a qualquer um deles, desde que você meça o raio maior até o centro do tubo e o raio menor através do tubo.",
+    "question": "Uma rosquinha é realmente um toro?"
+   },
+   {
+    "answer": "Pode acontecer para valores específicos, e não é um erro. O volume depende do quadrado do raio menor, enquanto a área de superfície depende do próprio raio menor, então os dois são iguais exatamente quando o raio menor é de 2 unidades. Com qualquer outro raio menor, eles diferem.",
+    "question": "Por que o volume e a área de superfície foram iguais no primeiro exemplo?"
+   },
+   {
+    "answer": "Divida o diâmetro externo por 2 e subtraia o raio menor. Por exemplo, se o anel tem 24 cm de largura por fora e o tubo tem 4 cm de espessura, o raio menor é de 2 cm e o raio maior é 12 - 2 = 10 cm.",
+    "question": "Como encontro o raio maior a partir do diâmetro externo?"
+   }
+  ],
+  "formula": [
+   "O volume de um toro é V = 2 x pi ao quadrado x R x r ao quadrado, onde R é o raio maior e r é o raio menor. A área de superfície é A = 4 x pi ao quadrado x R x r. Ambas as fórmulas vêm do teorema do centroide de Pappus, que diz que o volume e a área de superfície de uma forma feita girando um círculo em torno de um eixo dependem da distância percorrida pelo centro do círculo e da área ou circunferência do próprio círculo.",
+   "O centro do tubo percorre um círculo completo de raio R, uma distância de 2 x pi x R. Multiplicar essa distância pela área da seção transversal do tubo, pi x r ao quadrado, dá o volume. Multiplicá-la pela circunferência da seção transversal do tubo, 2 x pi x r, dá a área de superfície. É por isso que pi aparece ao quadrado em ambas as fórmulas."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o raio maior R, a distância do centro do buraco até o centro do tubo.",
+   "Passo 2: Digite o raio menor r, o raio da seção transversal redonda do tubo.",
+   "Passo 3: Certifique-se de que o raio maior seja maior que o raio menor, ou a forma se cruzaria.",
+   "Passo 4: Leia o volume e a área de superfície instantaneamente.",
+   "Passo 5: Use o volume para a quantidade de material no anel e a área de superfície para a quantidade de revestimento, tinta ou superfície exposta."
+  ],
+  "intro": [
+   "Um toro é o nome matemático para o formato de rosquinha: um anel formado ao pegar um círculo e girá-lo em torno de um eixo. Você encontra toros todos os dias em rosquinhas, boias salva-vidas, anéis de vedação de borracha e boias infláveis, e os engenheiros precisam de seu volume e área de superfície para calcular quanto material um anel contém e quanto dele está exposto.",
+   "Esta calculadora encontra o volume e a área de superfície de um toro a partir de duas medidas: o raio maior, do centro do buraco até o centro do tubo, e o raio menor, o raio do próprio tubo. Digite os dois valores e os resultados aparecem instantaneamente, usando as fórmulas exatas baseadas em pi ao quadrado."
+  ],
+  "tips": [
+   "Não confunda os dois raios: o raio maior vai até o centro do tubo, não até a borda externa. Se você medir o diâmetro externo, divida-o pela metade e subtraia o raio menor para obter o raio maior. Mantenha as duas medidas na mesma unidade e lembre-se de que o volume cresce com o quadrado do raio menor."
+  ]
+ },
+ "description": "Calcule o volume e a área de superfície de um toro (formato de rosquinha) a partir de seu raio maior e raio menor.",
+ "formulaText": "V = 2 x pi^2 x R x r^2 e A = 4 x pi^2 x R x r, onde R é o raio maior e r é o raio menor.",
+ "howItWorks": "Um toro é um círculo girado em torno de um eixo. Seu volume e sua área de superfície vêm do teorema do centroide de Pappus: o centro do tubo percorre um círculo de raio R, então o volume é essa distância vezes a área da seção transversal do tubo.",
+ "inputs": [
+  {
+   "id": "majorRadius",
+   "label": "Raio maior (R)"
+  },
+  {
+   "id": "minorRadius",
+   "label": "Raio menor (r)"
+  }
+ ],
+ "keywords": [
+  "volume de toro",
+  "toro",
+  "volume de rosquinha",
+  "volume de anel",
+  "área de superfície de toro"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume do toro"
+  },
+  {
+   "id": "surfaceArea",
+   "label": "Área de superfície"
+  }
+ ],
+ "title": "Calculadora de Volume de Toro"
+}

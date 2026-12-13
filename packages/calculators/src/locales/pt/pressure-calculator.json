@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma força de 100 N pressiona uma área de 0.5 m². Dividir 100 por 0.5 dá uma pressão de 200.00 Pa. Convertendo para quilopascais, 200 dividido por 1,000 é 0.20 kPa. Esta é uma pressão suave, muito abaixo da pressão atmosférica de cerca de 101.3 kPa.",
+    "title": "Exemplo 1 — Uma força de 100 N sobre 0.5 m²"
+   },
+   {
+    "text": "Uma força de 500 N atua sobre uma área de 0.25 m², talvez uma pessoa em pé sobre uma pequena plataforma. Dividir 500 por 0.25 dá 2,000.00 Pa, que é 2.00 kPa. Reduzir a área novamente pela metade, para 0.125 m², dobraria a pressão para 4,000 Pa, mostrando como a área controla fortemente a pressão.",
+    "title": "Exemplo 2 — Uma força de 500 N sobre 0.25 m²"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um pascal (Pa) é a unidade SI de pressão, igual a um newton de força distribuído sobre um metro quadrado. É uma unidade pequena, então as pressões cotidianas geralmente são dadas em quilopascais (kPa) ou bares. A pressão atmosférica padrão ao nível do mar é de cerca de 101,325 Pa, ou 101.3 kPa.",
+    "question": "O que é um pascal?"
+   },
+   {
+    "answer": "Uma borda afiada tem uma área de contato muito menor do que uma borda cega. Com a mesma força de empurrão, a área menor produz uma pressão muito maior, o que é suficiente para separar o material. A fórmula da pressão P = F / A explica isso diretamente: menor A significa maior P.",
+    "question": "Por que uma faca afiada corta melhor do que uma cega?"
+   },
+   {
+    "answer": "A força é um empurrão ou puxão medido em newtons, enquanto a pressão é essa força dividida pela área sobre a qual atua, medida em pascais. A mesma força de 500 N parece muito diferente espalhada por um colchão do que concentrada na cabeça de um alfinete, porque a pressão é completamente diferente.",
+    "question": "Como a pressão difere da força?"
+   },
+   {
+    "answer": "A pressão atmosférica é o peso do ar acima de você pressionando para baixo, cerca de 101.3 kPa ao nível do mar. Ela cai com a altitude, e é por isso que seus ouvidos estalam em uma montanha ou em um avião. Os mapas meteorológicos geralmente relatam a pressão em hectopascais, onde 1 hPa equivale a 100 Pa.",
+    "question": "O que é pressão atmosférica?"
+   }
+  ],
+  "formula": [
+   "A pressão é definida como força dividida por área, escrita como P = F / A. A unidade SI de pressão é o pascal (Pa), nomeado em homenagem a Blaise Pascal, e um pascal equivale a um newton atuando sobre um metro quadrado. Como um pascal é uma unidade pequena, os quilopascais são comuns: 1 kPa equivale a 1,000 Pa.",
+   "A fórmula mostra que a pressão aumenta quando a força aumenta ou a área diminui. Reduzir a área pela metade dobra a pressão para a mesma força. É por isso que um salto agulha amassa um piso de madeira enquanto um sapato plano não amassa, e por que as ferramentas de corte são afiadas até uma borda fina."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a força em newtons, por exemplo 100 N. Se você conhece um peso em quilogramas, multiplique-o por 9.81 para obter newtons.",
+   "Passo 2: Digite a área em metros quadrados sobre a qual a força atua, por exemplo 0.5 m².",
+   "Passo 3: Leia a pressão em pascais. Um pascal é um newton por metro quadrado.",
+   "Passo 4: Use o resultado em quilopascais para comparações práticas, pois as pressões cotidianas geralmente são de milhares de pascais.",
+   "Passo 5: Experimente uma área menor com a mesma força para ver como a pressão aumenta bruscamente."
+  ],
+  "intro": [
+   "A pressão está em todos os lugares: no ar ao seu redor, nos pneus do seu carro, na água no fundo de uma piscina e sob seus pés a cada passo. Ela mede o quão concentrada está uma força, e até uma força modesta pode produzir uma pressão enorme quando concentrada em uma área minúscula.",
+   "Esta calculadora encontra a pressão a partir de dois valores: a força em newtons e a área em metros quadrados. Ela fornece o resultado em pascais (Pa) e em quilopascais (kPa), a unidade mais usada para pressão de pneus, previsões do tempo e trabalhos de engenharia."
+  ],
+  "tips": [
+   "Mantenha as unidades consistentes: força em newtons e área em metros quadrados dão pascais diretamente. Se sua área estiver em centímetros quadrados, divida-a por 10,000 para obter metros quadrados antes de calcular. Para valores de pneus ou do tempo, o resultado em quilopascais geralmente é o número mais útil."
+  ]
+ },
+ "description": "Calcule a pressão a partir da força e da área, em pascais e quilopascais, com a fórmula simples P = F / A.",
+ "formulaText": "Pressão = força / área, onde a força está em newtons e a área em metros quadrados.",
+ "howItWorks": "A pressão é a força distribuída sobre uma área. A mesma força cria uma pressão muito maior quando atua sobre uma área pequena, e é por isso que uma faca afiada corta e um sapato largo de neve evita que você afunde.",
+ "inputs": [
+  {
+   "id": "force",
+   "label": "Força"
+  },
+  {
+   "id": "area",
+   "label": "Área"
+  }
+ ],
+ "keywords": [
+  "pressão",
+  "fórmula de pressão",
+  "pascal",
+  "força área pressão"
+ ],
+ "outputs": [
+  {
+   "id": "pressure",
+   "label": "Pressão"
+  },
+  {
+   "id": "pressureKpa",
+   "label": "Pressão em quilopascais"
+  }
+ ],
+ "title": "Calculadora de Pressão"
+}

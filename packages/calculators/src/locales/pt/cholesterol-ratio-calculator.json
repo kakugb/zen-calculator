@@ -1,0 +1,94 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu exame de sangue mostra colesterol total de 200 mg/dL e HDL de 50 mg/dL. Sua proporção é 200 dividido por 50, ou seja, 4.0. Isso está na faixa Bom, pois está acima de 3.5 e em ou abaixo de 5. Seus números são razoáveis, embora um HDL mais alto empurrasse a proporção para Ideal.",
+    "title": "Exemplo 1 — Total 200, HDL 50"
+   },
+   {
+    "text": "Seu exame de sangue mostra colesterol total de 180 mg/dL e HDL de 60 mg/dL. Sua proporção é 180 dividido por 60, ou seja, 3.0. Isso está na faixa Ideal, pois está em ou abaixo de 3.5. Um HDL alto em relação ao seu total é exatamente o que os médicos gostam de ver.",
+    "title": "Exemplo 2 — Total 180, HDL 60"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Uma proporção de 3.5 ou menos é Ideal, até 5 é Bom e acima de 5 é Alto. A proporção média é de cerca de 4.5 para homens e 4.0 para mulheres. Quanto menor, melhor, e a proporção importa junto com os números individuais: um LDL muito alto ainda pode ser um problema mesmo quando a proporção parece razoável.",
+    "question": "O que é uma boa proporção de colesterol?"
+   },
+   {
+    "answer": "Aumentar o HDL ajuda a proporção diretamente, e o exercício aeróbico regular é a forma mais confiável de fazer isso. Perder o excesso de peso, parar de fumar e comer gorduras saudáveis de azeite, nozes e peixes oleosos também ajudam. Baixar o colesterol total com menos gordura saturada e mais fibra melhora a proporção pelo outro lado.",
+    "question": "Como posso melhorar minha proporção de colesterol?"
+   },
+   {
+    "answer": "Ela acrescenta informações úteis, mas não substitui os números individuais. A proporção mostra o equilíbrio entre o colesterol total e o colesterol protetor, que o colesterol total sozinho esconde. Os médicos olham para a proporção junto com LDL, HDL, triglicerídeos, pressão arterial e outros fatores de risco antes de decidir sobre o tratamento.",
+    "question": "A proporção é melhor do que o colesterol total sozinho?"
+   },
+   {
+    "answer": "Um HDL baixo, abaixo de 40 mg/dL para homens ou abaixo de 50 mg/dL para mulheres, aumenta sua proporção e seu risco cardíaco mesmo que seu colesterol total pareça normal. Exercício, perda de peso e parar de fumar são as formas mais eficazes de aumentar o HDL. Alguns medicamentos podem aumentá-lo um pouco, mas as mudanças no estilo de vida são o principal tratamento que seu médico sugerirá primeiro.",
+    "question": "E se meu HDL for muito baixo?"
+   }
+  ],
+  "formula": [
+   "A fórmula é o colesterol total dividido pelo colesterol HDL. Com um total de 200 mg/dL e um HDL de 50 mg/dL, a proporção é 200 dividido por 50, ou seja, 4.0. Isso cai na faixa Bom, pois está acima de 3.5 e em ou abaixo de 5. O mesmo total de 200 com um HDL de 60 daria uma proporção de 3.3, que é Ideal.",
+   "As faixas são: 3.5 ou menos é Ideal, até 5 é Bom e acima de 5 é Alto. A proporção é útil porque aumentar o HDL a melhora mesmo quando o colesterol total permanece o mesmo, e é por isso que exercício e perda de peso importam tanto quanto baixar o total."
+  ],
+  "howToUse": [
+   "Passo 1: Encontre seu colesterol total no resultado do exame de sangue, em mg/dL.",
+   "Passo 2: Encontre seu colesterol HDL, o colesterol bom, no mesmo resultado.",
+   "Passo 3: Digite os dois números na calculadora.",
+   "Passo 4: Leia sua proporção de colesterol e sua categoria.",
+   "Passo 5: Compare seu resultado com exames anteriores para ver se sua proporção está melhorando com o tempo."
+  ],
+  "intro": [
+   "O colesterol circula no sangue em diferentes formas. O colesterol LDL pode se acumular nas paredes das artérias, enquanto o colesterol HDL ajuda a levar o colesterol para longe das artérias e de volta ao fígado. Seu colesterol total sozinho não conta toda a história, porque um total alto pode ser menos preocupante se seu HDL também for alto.",
+   "A proporção total para HDL combina os dois números em um único valor que os médicos usam para avaliar o risco cardíaco. É simplesmente seu colesterol total dividido pelo seu colesterol HDL, e uma proporção menor é melhor. Esta calculadora o calcula e classifica o resultado."
+  ],
+  "tips": [
+   "Peça um painel lipídico completo, não apenas o colesterol total, para obter também HDL, LDL e triglicerídeos. Refaça o exame após três a seis meses de mudanças no estilo de vida para ver o efeito e leve sempre o resultado ao seu médico em vez de avaliá-lo sozinho. Continue se exercitando regularmente: até 30 minutos de caminhada rápida na maioria dos dias podem elevar o HDL e melhorar sua proporção."
+  ]
+ },
+ "description": "Calcule sua proporção de colesterol total para HDL, uma medida simples de risco cardíaco que os médicos usam junto com seus números de colesterol.",
+ "formulaText": "Proporção de colesterol = colesterol total / colesterol HDL.",
+ "howItWorks": "Sua proporção de colesterol divide seu colesterol total pelo seu HDL, o colesterol bom protetor. Uma proporção menor é melhor: significa que você tem relativamente mais HDL removendo o colesterol. Os médicos usam a proporção junto com os números individuais para avaliar o risco cardíaco.",
+ "inputs": [
+  {
+   "id": "total",
+   "label": "Colesterol total"
+  },
+  {
+   "id": "hdl",
+   "label": "Colesterol HDL (bom)"
+  }
+ ],
+ "keywords": [
+  "proporção de colesterol",
+  "proporção total hdl",
+  "colesterol",
+  "risco cardíaco"
+ ],
+ "outputs": [
+  {
+   "id": "ratio",
+   "label": "Proporção de colesterol total/HDL"
+  },
+  {
+   "bands": [
+    {
+     "label": "Ótimo",
+     "max": 3.5
+    },
+    {
+     "label": "Bom",
+     "max": 5
+    },
+    {
+     "label": "Alto",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Categoria"
+  }
+ ],
+ "title": "Calculadora de Proporção de Colesterol"
+}

@@ -1,0 +1,103 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma conta poupança informa uma taxa nominal de 8% com capitalização mensal. A taxa anual efetiva é de 8.30%, porque os juros de cada mês rendem juros nos meses seguintes. Um investimento de $10,000 cresce $830.00 em um ano, chegando a $10,830.00. Os 0.30% extras sobre a taxa nominal são os juros ganhos sobre juros.",
+    "title": "Exemplo 1 — Taxa nominal de 8%, capitalização mensal"
+   },
+   {
+    "text": "Um título informa uma taxa nominal de 6% com capitalização trimestral. A taxa anual efetiva é de 6.14%, calculada por (1 + 0.06 / 4)^4 - 1. Um investimento de $10,000 cresce $614.00 em um ano, chegando a $10,614.00. A capitalização trimestral soma 0.14% sobre a taxa nominal, o que é menos do que a capitalização mensal somaria, porque os juros são adicionados ao saldo apenas quatro vezes por ano.",
+    "title": "Exemplo 2 — Taxa nominal de 6%, capitalização trimestral"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A taxa nominal é a taxa anual informada antes de contar a capitalização. A taxa anual efetiva inclui o efeito da capitalização, então é a taxa que você realmente ganha ou paga. A taxa efetiva é sempre igual ou superior à taxa nominal.",
+    "question": "Qual é a diferença entre uma taxa nominal e uma taxa efetiva?"
+   },
+   {
+    "answer": "Os juros que são adicionados ao seu saldo começam a render juros por conta própria. Quando os juros são adicionados mensalmente em vez de uma vez por ano, eles têm mais tempo para render juros extras, então a taxa efetiva aumenta. A capitalização diária rende um pouco mais do que a capitalização mensal para a mesma taxa nominal.",
+    "question": "Por que a frequência de capitalização importa?"
+   },
+   {
+    "answer": "Sim, para fins práticos. APY, ou rendimento percentual anual, é a taxa anual efetiva expressa como rendimento de uma conta poupança. Ambos dizem o que você realmente ganha em um ano após a capitalização.",
+    "question": "A taxa anual efetiva é igual ao APY?"
+   },
+   {
+    "answer": "Compare a taxa anual efetiva, porque ela mostra o verdadeiro custo anual, incluindo a capitalização. Dois empréstimos com a mesma taxa nominal podem ter taxas efetivas diferentes se um capitalizar mensalmente e o outro diariamente.",
+    "question": "Qual taxa devo comparar ao escolher um empréstimo?"
+   }
+  ],
+  "formula": [
+   "A taxa anual efetiva é calculada com a fórmula TAE = (1 + taxa nominal / n)^n - 1, onde n é o número de períodos de capitalização por ano. Com uma taxa nominal de 8% capitalizada mensalmente, n é 12, então o cálculo é (1 + 0.08 / 12)^12 - 1, que é 0.0830, ou 8.30%.",
+   "Quanto mais frequentemente os juros são capitalizados, maior é a taxa efetiva, porque os juros começam a render juros mais cedo. A capitalização anual dá uma taxa efetiva igual à taxa nominal, enquanto a capitalização diária sobre os mesmos 8% dá cerca de 8.33%. A diferença é pequena em um ano, mas ao longo de muitos anos e valores grandes ela se acumula."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a taxa anual nominal, por exemplo 8%.",
+   "Passo 2: Escolha a frequência com que os juros são capitalizados: anual, semestral, trimestral, mensal ou diária.",
+   "Passo 3: Leia a taxa anual efetiva e o crescimento de $10,000 ao longo de um ano.",
+   "Passo 4: Mude a frequência de capitalização para ver como uma capitalização mais frequente aumenta a taxa efetiva.",
+   "Passo 5: Use a taxa efetiva, e não a taxa nominal, ao comparar contas, empréstimos e cartões de crédito."
+  ],
+  "intro": [
+   "Duas contas podem informar a mesma taxa de juros e ainda assim pagar valores diferentes a você. O motivo é a capitalização: a frequência com que os juros são adicionados ao seu saldo durante o ano muda quanto de juros você ganha sobre seus juros.",
+   "Esta calculadora converte uma taxa anual nominal na taxa anual efetiva, que é a taxa real que você realmente ganha ou paga ao longo de um ano. Escolha a frequência com que os juros são capitalizados, e ela mostrará a taxa efetiva e quanto $10,000 cresceriam em um ano."
+  ],
+  "tips": [
+   "Compare sempre contas e empréstimos pela taxa anual efetiva, nunca apenas pela taxa nominal. Quando um banco informa uma taxa nominal alta, verifique a frequência de capitalização para ver quanto dela é real. Para poupança de longo prazo, até uma diferença de 0.3% na taxa efetiva se transforma em um valor grande ao longo de 20 ou 30 anos."
+  ]
+ },
+ "description": "Converta uma taxa de juros nominal na verdadeira taxa anual efetiva, mostrando como a frequência de capitalização altera o retorno.",
+ "formulaText": "TAE = (1 + taxa nominal / n)^n - 1, onde n é o número de períodos de capitalização por ano.",
+ "howItWorks": "Uma taxa nominal ignora a capitalização, mas os juros ganhos durante o ano também rendem juros. A taxa anual efetiva conta esses juros sobre juros, então é a verdadeira taxa anual que você realmente ganha ou paga.",
+ "inputs": [
+  {
+   "id": "nominalRate",
+   "label": "Taxa anual nominal"
+  },
+  {
+   "id": "compoundsPerYear",
+   "label": "Frequência de capitalização",
+   "options": [
+    {
+     "label": "Anual",
+     "value": 1
+    },
+    {
+     "label": "Semestral",
+     "value": 2
+    },
+    {
+     "label": "Trimestral",
+     "value": 4
+    },
+    {
+     "label": "Mensal",
+     "value": 12
+    },
+    {
+     "label": "Diária",
+     "value": 365
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "taxa anual efetiva",
+  "taxa efetiva",
+  "taxa nominal",
+  "capitalização",
+  "rendimento percentual anual"
+ ],
+ "outputs": [
+  {
+   "id": "ear",
+   "label": "Taxa anual efetiva"
+  },
+  {
+   "id": "growthOn10000",
+   "label": "Crescimento de $10,000 em um ano"
+  }
+ ],
+ "title": "Calculadora de Taxa Anual Efetiva"
+}

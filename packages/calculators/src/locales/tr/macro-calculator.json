@@ -1,0 +1,92 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Hedefiniz 2000 kalori; %30 protein, %40 karbonhidrat ve %30 yağ. Protein, 2000 çarpı 30 bölü 100 bölü 4, yani 150.0 gramdır. Karbonhidrat, 2000 çarpı 40 bölü 100 bölü 4, yani 200.0 gramdır. Yağ, 2000 çarpı 30 bölü 100 bölü 9, yani 66.7 gramdır.",
+    "title": "Örnek 1 — 2000 kalori, 30/40/30"
+   },
+   {
+    "text": "Hedefiniz 1800 kalori; %30 protein, %50 karbonhidrat ve %20 yağ. Protein, 1800 çarpı 30 bölü 100 bölü 4, yani 135.0 gramdır. Karbonhidrat, 1800 çarpı 50 bölü 100 bölü 4, yani 225.0 gramdır. Yağ, 1800 çarpı 20 bölü 100 bölü 9, yani 40.0 gramdır. Bu daha yüksek karbonhidratlı dağılım, dayanıklılık antrenmanına uygundur.",
+    "title": "Örnek 2 — 1800 kalori, 30/50/20"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Çünkü yediğiniz her kalori protein, karbonhidrat veya yağdan gelir; bu yüzden üç pay tüm kalorilerinizi kapsamalıdır. Toplam 100'den azsa bazı kaloriler hesaba katılmaz; 100'den fazlaysa hedefler kalori hedefinizi aşar. Gram hedeflerini kullanmadan önce sayıları toplam tam 100 olacak şekilde ayarlayın.",
+    "question": "Yüzdelerin toplamı neden 100 olmalı?"
+   },
+   {
+    "answer": "Yaygın bir başlangıç noktası %30 protein, %40 karbonhidrat ve %30 yağdır. Kas yapan kişiler proteini genellikle %30 veya %35'e çıkarırken, dayanıklılık sporcuları karbonhidratı %50 veya daha fazlasına çıkarabilir. En iyi dağılım hedeflerinize, antrenmanınıza ve sürdürebileceğiniz şeye bağlıdır; bu yüzden ilk dağılımı bir başlangıç noktası olarak görün ve birkaç hafta sonra ayarlayın.",
+    "question": "İyi bir makro dağılımı nedir?"
+   },
+   {
+    "answer": "Çoğu aktif yetişkin, günde vücut ağırlığının kilogramı başına 1.6 ila 2.2 gram proteinle iyi sonuç alır. 70 kg bir kişi için bu yaklaşık 112 ila 154 gramdır. Daha fazla protein, kilo verirken kası korumaya yardımcı olur; ancak kilogram başına yaklaşık 2.2 gramın ötesinde, çoğu kişi için ek fayda küçüktür.",
+    "question": "Günde ne kadar proteine ihtiyacım var?"
+   },
+   {
+    "answer": "Kaloriler kilo alıp almayacağınıza karar verir; makrolar ise nasıl hissettiğinize ve ne kadar kas koruduğunuza karar verir. Yalnızca kalorileri takip etmek basit kilo kaybı için yeterlidir ama makroları takip etmek, çok antrenman yapıyorsanız, yağ kaybederken kası korumak istiyorsanız veya mevcut dağılımınızda sürekli aç hissediyorsanız yardımcı olur. Birkaç hafta ikisini de takip etmeyi deneyin, ardından sürdürebileceğiniz alışkanlığı koruyun.",
+    "question": "Makroları mı yoksa yalnızca kalorileri mi takip etmeliyim?"
+   }
+  ],
+  "formula": [
+   "Dönüşüm basittir: protein ve karbonhidrat gram başına 4 kalori sağlar ve yağ gram başına 9 kalori sağlar. 2000 kaloride %30 proteinle protein kalorileri 2000 çarpı 30 bölü 100, yani 600 kaloridir ve 4'e bölmek 150 gram verir. Aynı adımlar %40'tan 200 gram karbonhidrat ve %30'dan 66.7 gram yağ verir.",
+   "Üç yüzdenin toplamı 100 olmalıdır; çünkü her kalori üç makrodan birinden gelir. Toplam 100'den azsa hesaplayıcı girdiğiniz her payı yine de dönüştürür ama gramlar tüm kalorilerinizi karşılamaz; bu yüzden sonuçları kullanmadan önce toplamı kontrol edin."
+  ],
+  "howToUse": [
+   "Adım 1: Günlük kalori hedefinizi girin, örneğin 2000 kalori.",
+   "Adım 2: Proteinden gelen kalori yüzdesini girin, örneğin 30%.",
+   "Adım 3: Karbonhidrattan gelen yüzdeyi girin, örneğin 40%.",
+   "Adım 4: Yağdan gelen yüzdeyi girin, örneğin 30%; üç yüzdenin toplamının 100 olduğundan emin olun.",
+   "Adım 5: Günlük protein, karbonhidrat ve yağ gramlarınızı okuyun ve öğünleri planlarken bunları hedef olarak kullanın."
+  ],
+  "intro": [
+   "Kaloriler ne kadar enerji yediğinizi söyler ama makrolar bu enerjinin neyden oluştuğunu söyler. Protein kasları oluşturur ve onarır, karbonhidrat antrenmanı ve günlük aktiviteyi yakıtlar ve yağ hormonları destekler ve vitaminlerin emilmesine yardımcı olur. Aynı kaloriye sahip iki diyet, üçü arasındaki dağılıma bağlı olarak çok farklı hissettirebilir.",
+   "Bu hesaplayıcı, günlük kalori hedefinizi ve seçtiğiniz yüzdelerinizi protein, karbonhidrat ve yağ gramlarına dönüştürür. Bu gram hedefleri, öğünleri kaydederken gerçekten takip ettiğiniz şeydir; bu yüzden belirsiz bir planı takip edebileceğiniz günlük sayılara dönüştürür."
+  ],
+  "tips": [
+   "Protein hedefinize önce ulaşın; çünkü en çok eksik tüketilen makro odur ve hepsini akşam yemeğinde yemek yerine öğünlerinize yayın. Gram hedeflerinizin gerçek yiyecek olarak nasıl göründüğünü öğrenmek için ilk iki hafta bir yiyecek takip uygulaması kullanın. Bir seferde bir makroyu ayarlayın ve her değişikliği yargılamadan önce iki veya üç hafta verin."
+  ]
+ },
+ "description": "Günlük kalorinizi, seçtiğiniz yüzdelerden protein, karbonhidrat ve yağ gramlarına bölün.",
+ "formulaText": "Protein gramı = kalori x protein % / 100 / 4. Karbonhidrat gramı = kalori x karbonhidrat % / 100 / 4. Yağ gramı = kalori x yağ % / 100 / 9. Protein ve karbonhidrat gram başına 4 kalori sağlar; yağ 9 kalori sağlar.",
+ "howItWorks": "Makrolar, enerji sağlayan üç besindir: protein, karbonhidrat ve yağ. Protein ve karbonhidrat gram başına 4 kalori sağlarken, yağ 9 kalori sağlar. Bu hesaplayıcı, günlük kalorinizi seçtiğiniz yüzdelerle böler ve her payı, gıda etiketlerinin ve öğün planlarının ölçtüğü şekilde grama dönüştürür.",
+ "inputs": [
+  {
+   "id": "calories",
+   "label": "Günlük kalori"
+  },
+  {
+   "id": "proteinPercent",
+   "label": "Protein yüzdesi"
+  },
+  {
+   "id": "carbPercent",
+   "label": "Karbonhidrat"
+  },
+  {
+   "id": "fatPercent",
+   "label": "Yağ"
+  }
+ ],
+ "keywords": [
+  "makro hesaplayıcı",
+  "makrolar",
+  "protein karbonhidrat yağ",
+  "makro dağılımı"
+ ],
+ "outputs": [
+  {
+   "id": "protein",
+   "label": "Protein (g)"
+  },
+  {
+   "id": "carbs",
+   "label": "Karbonhidrat"
+  },
+  {
+   "id": "fat",
+   "label": "Yağ"
+  }
+ ],
+ "title": "Makro Hesaplayıcı"
+}

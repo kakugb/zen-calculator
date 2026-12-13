@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Kütlesi 500 g ve hacmi 250 cm³ olan bir numuneniz var. 500'ü 250'ye bölmek, 2.00 g/cm³ yoğunluk verir; bu, sudan iki kat yoğundur; bu yüzden numune batar. Hacim, 250 bölü 1,000, yani 0.25 litredir. 2 g/cm³ yoğunluk, cam veya alüminyum alaşımları gibi malzemeler için tipiktir.",
+    "title": "Örnek 1 — 250 cm³ içinde 500 g'lık bir numune"
+   },
+   {
+    "text": "Bir çelik blok 780 g ağırlığında ve 100 cm³ yer kaplıyor. 780'i 100'e bölmek, 7.80 g/cm³ yoğunluk verir; bu, çeliğin yaklaşık 7.85 g/cm³ olan bilinen yoğunluğuna yakındır; bu da bloğun daha hafif bir metal yerine çelik olduğunu doğrular. Hacim, 100 bölü 1,000, yani 0.10 litreye dönüşür.",
+    "title": "Örnek 2 — 100 cm³ içinde 780 g'lık bir çelik blok"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Yoğunluk, bir maddenin birim hacim başına kütlesidir; genellikle ρ = m / V olarak yazılır. Bir nesnedeki maddenin ne kadar sıkı paketlendiğini tanımlar. Kurşun gibi yoğun malzemeler küçük bir alana çok fazla kütle sığdırırken, köpük gibi hafif malzemeler az kütleyi büyük bir hacme yayar.",
+    "question": "Yoğunluk nedir?"
+   },
+   {
+    "answer": "Bir nesne, ortalama yoğunluğu içinde bulunduğu sıvının yoğunluğundan düşükse yüzer, yüksekse batar. Suyun yoğunluğu 1 g/cm³'tür; bu yüzden yaklaşık 0.6 g/cm³ olan tahta yüzerken, 7.87 g/cm³ olan demir batar. Bir gemi yüzer; çünkü içi boş gövdesi ortalama yoğunluğunu sudan düşük yapar.",
+    "question": "Bazı şeyler neden yüzer, diğerleri neden batar?"
+   },
+   {
+    "answer": "Saf suyun yoğunluğu, en yoğun olduğu 4°C'de 1 g/cm³'tür (1,000 kg/m³). Oda sıcaklığında yaklaşık 0.998 g/cm³'tür. Deniz suyu, çözünmüş tuzları nedeniyle biraz daha yoğundur; yaklaşık 1.025 g/cm³.",
+    "question": "Suyun yoğunluğu nedir?"
+   },
+   {
+    "answer": "Su taşırma yöntemini kullanın: bir ölçüm silindirini suyla doldurun, seviyeyi not edin, nesneyi tamamen batırın ve yeni seviyeyi okuyun. Su seviyesindeki yükselme, silindir mililitre olarak işaretlenmişse nesnenin santimetreküp cinsinden hacmine eşittir; çünkü 1 mL, 1 cm³'e eşittir.",
+    "question": "Düzensiz bir nesnenin hacmini nasıl ölçerim?"
+   }
+  ],
+  "formula": [
+   "Yoğunluk, kütlenin hacme bölünmesi olarak tanımlanır; ρ = m / V olarak yazılır. Yunan harfi rho (ρ), yoğunluğun standart sembolüdür. Bu hesaplayıcıda kütle gram ve hacim santimetreküp olarak ölçülür; bu yüzden sonuç gram bölü santimetreküp (g/cm³) olarak çıkar.",
+   "1 cm³ suyun kütlesi tam olarak 1 gram olduğundan, suyun yoğunluğu 1 g/cm³'tür. Sudan daha yoğun malzemeler içinde batar, sudan daha az yoğun malzemeler ise yüzer. Aynı formül herhangi bir tutarlı birimde çalışır: kilogram ve metreküp kg/m³ verir; bu, g/cm³ değerinin 1,000 katı daha büyüktür."
+  ],
+  "howToUse": [
+   "Adım 1: Nesneyi tartın ve kütlesini gram olarak girin, örneğin 500 g.",
+   "Adım 2: Hacmi santimetreküp olarak ölçün, örneğin 250 cm³. Düzenli bir şekil için kenarlarını ölçün ve çarpın; düzensiz bir nesne için su taşırma yöntemini kullanın.",
+   "Adım 3: Yoğunluk sonucunu g/cm³ olarak okuyun. 1'e yakın bir değer, malzemenin su kadar yoğun olduğu anlamına gelir.",
+   "Adım 4: Bir tarif, tank veya kap boyutu için ihtiyacınız varsa hacmi litre olarak kontrol edin.",
+   "Adım 5: Bir malzemeyi tanımlamak veya bir nesnenin yüzüp yüzmeyeceğini kontrol etmek için sonucu bilinen yoğunluklarla karşılaştırın."
+  ],
+  "intro": [
+   "Yoğunluk, fizikte ve günlük hayatta en faydalı özelliklerden biridir. Belirli bir alana ne kadar kütlenin sıkıştırıldığını söyler ve bazı nesnelerin neden yüzdüğünü, diğerlerinin neden battığını, yağın neden suyun üstünde durduğunu ve küçük bir kurşun ağırlığın neden büyük bir köpük parçasından çok daha ağır hissettirdiğini açıklar.",
+   "Bu hesaplayıcı, yoğunluğu yalnızca iki ölçümden hesaplar: kütle ve hacim. Kütleyi gram ve hacmi santimetreküp olarak girin; yoğunluğu gram bölü santimetreküp olarak anında verir; ayrıca kolaylık için hacmi litreye dönüştürülmüş olarak verir."
+  ],
+  "tips": [
+   "Her zaman eşleşen birimler kullanın: santimetreküple gram veya metreküple kilogram. Birimleri karıştırmak en yaygın hatadır. kg/m³ gerekiyorsa, g/cm³ sonucunu 1,000 ile çarpın. Sıcaklık da önemlidir; çünkü çoğu malzeme ısıtıldığında genleşir ve biraz daha az yoğun hale gelir."
+  ]
+ },
+ "description": "Bir malzemenin yoğunluğunu kütlesinden ve hacminden hesaplayın ve hacmi litreye dönüştürün.",
+ "formulaText": "Yoğunluk = kütle / hacim; burada kütle gram ve hacim santimetreküp cinsindendir.",
+ "howItWorks": "Yoğunluk, belirli bir hacme ne kadar kütle sıkıştırıldığını söyler. İki nesne aynı boyutta olabilir ama çok farklı yoğunluklara sahip olabilir: bir çelik blok, aynı boyuttaki bir tahta bloktan çok daha yoğundur.",
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Kütle"
+  },
+  {
+   "id": "volume",
+   "label": "Hacim"
+  }
+ ],
+ "keywords": [
+  "yoğunluk",
+  "kütle hacim yoğunluk",
+  "yoğunluk formülü",
+  "özgül ağırlık"
+ ],
+ "outputs": [
+  {
+   "id": "density",
+   "label": "Yoğunluk"
+  },
+  {
+   "id": "volumeLiters",
+   "label": "Litre cinsinden hacim"
+  }
+ ],
+ "title": "Yoğunluk Hesaplayıcı"
+}

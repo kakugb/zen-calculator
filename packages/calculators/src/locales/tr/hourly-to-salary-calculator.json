@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Saatte $25 kazanıyor ve her hafta 40 saat çalışıyorsunuz. Haftalık ödemeniz $1,000'dır ve 52 hafta boyunca yıllık maaşınız $52,000'dır. Aylık maaşınız $4,333.33'tür. Bu, yaklaşık yılda $52,000'lık maaşlı bir teklifle karşılaştırılacak tutardır; maaşlı rollerin ücretli izin ve diğer yan haklar içerebileceğini unutmayın.",
+    "title": "Örnek 1 — Saatte $25, haftada 40 saat"
+   },
+   {
+    "text": "Saatte $18.50 kazanıyor ve her hafta 35 saat çalışıyorsunuz. Haftalık ödemeniz $647.50'dir ve yıllık maaşınız $33,670'dır. Aylık maaşınız $2,805.83'tür. Aynı oranla 40 saatlik haftaya geçseydiniz yıllık maaşınız $38,480'a yükselirdi; bu da haftada her fazladan saatin bir yıl boyunca ne kadar değerli olduğunu gösterir.",
+    "title": "Örnek 2 — Saatte $18.50, haftada 35 saat"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Hesaplama, aynı saatlerle 52 hafta boyunca ödeme aldığınızı varsayar; bu, ücretli izinli bir işe karşılık gelir. Ücretsiz izin alırsanız o haftaları çıkarın: 52 yerine gerçekten çalıştığınız hafta sayısıyla çarpın.",
+    "question": "Bu, ücretli tatilleri içeriyor mu?"
+   },
+   {
+    "answer": "Fazla mesai genellikle daha yüksek bir oranla ödenir; çoğu zaman bir buçuk katıyla, bu yüzden burada dahil edilmemiştir. Önce normal yıllık maaşınızı hesaplayın, ardından fazla mesaiyi fazla saatler için fazla mesai oranıyla ayrı ayrı ekleyin.",
+    "question": "Fazla mesai ücreti ne olacak?"
+   },
+   {
+    "answer": "Saatlik ücreti bu hesaplayıcıyla yıllık maaşa dönüştürün, ardından toplamları karşılaştırın. Yan hakları da tartın: maaşlı roller genellikle ücretli izin, sağlık güvencesi ve emeklilik katkıları içerir; saatlik bir ücret bunları içermeyebilir.",
+    "question": "Saatlik bir işi maaşlı bir işle nasıl karşılaştırırım?"
+   },
+   {
+    "answer": "Çünkü çoğu ayda dörtten fazla hafta vardır. Bir yılda 52 hafta vardır; bu yüzden ortalama bir ay yaklaşık 4.33 haftadır. Yıllık maaşı 12'ye bölmek doğru aylık tutarı verir.",
+    "question": "Aylık maaş neden haftalık ödemenin dört katı değil?"
+   }
+  ],
+  "formula": [
+   "Yıllık maaş, saatlik ücretinizin haftada çalıştığınız saatle ve bir yıldaki 52 haftayla çarpılmasıdır. Yani haftada 40 saat için saatte $25 ile hesaplama $25 x 40 x 52, yani yılda $52,000'dır. Haftalık ödemeniz, saatlik ücretin haftalık saatle çarpımıdır; bu $1,000'dır.",
+   "Aylık maaş, yıllık maaşın 12'ye bölünmesidir; bu, yılda $52,000 ile $4,333.33 olur. Bu, vergi ve kesintiler öncesi brüt bir tutardır ve tatiller dahil yılın her haftası aynı saat çalıştığınızı varsayar."
+  ],
+  "howToUse": [
+   "Adım 1: Saatlik ücretinizi dolar cinsinden girin, örneğin $25.",
+   "Adım 2: Her hafta çalıştığınız saat sayısını girin, örneğin tam zamanlı bir iş için 40.",
+   "Adım 3: Yıllık maaşınızı, aylık maaşınızı ve haftalık ödemenizi anında okuyun.",
+   "Adım 4: Yarı zamanlı çalışmanın veya fazla mesainin yıllık toplamı nasıl değiştirdiğini görmek için saatleri değiştirin.",
+   "Adım 5: Yeni bir rolü kabul etmeden önce yıllık tutarı maaşlı iş teklifleriyle karşılaştırın."
+  ],
+  "intro": [
+   "Saatlik işler ve maaşlı işler doğrudan karşılaştırılması zordur; çünkü biri saat başına bir oran, diğeri yılda bir toplam belirtir. $25 saatlik ücret mütevazı görünür ama tam bir çalışma yılında sağlam bir maaşa ulaşır.",
+   "Bu hesaplayıcı, saatlik ücreti yıllık maaş, aylık maaş ve haftalık ödeme tutarına dönüştürür. Saatlik ücretinizi ve haftada çalıştığınız saati girin; saatlik teklifleri maaşlı tekliflerle eşit şartlarda karşılaştırabilirsiniz."
+  ],
+  "tips": [
+   "Teklifleri karşılaştırırken her zaman yıllık toplamları ve yan hakları birlikte karşılaştırın; yalnızca manşet oranını değil. Saatlik ücretinizdeki $1'lık artış, haftada 40 saatte yılda $2,080 değerindedir; bu yüzden küçük artışlar bile önemlidir. Haftalık ödeme alıyorsanız, işvereninizin yıllık tutarının bu hesaplayıcıyla eşleştiğini kontrol etmek için haftalık ödemenizi 52 ile çarpın. Bir teklifin gerçekten daha iyi olup olmadığını anlamak için her zaman toplam yıllık kazancı, izin günlerini ve sunulan diğer yan hakları birlikte değerlendirin."
+  ]
+ },
+ "description": "Saatlik ücretinizi yıllık maaş, aylık maaş ve haftalık ödeme olarak saniyeler içinde dönüştürün.",
+ "formulaText": "Yıllık maaş = saatlik ücret x haftalık saat x 52 hafta. Aylık maaş = yıllık maaş / 12.",
+ "howItWorks": "Bir yılda 52 hafta vardır; bu yüzden saatlik ücretinizi haftada çalıştığınız saatle ve ardından 52 ile çarpmak yıllık toplamı verir. Bunun 12'ye bölünmesi aylık karşılığı verir.",
+ "inputs": [
+  {
+   "id": "hourlyRate",
+   "label": "Saatlik ücret"
+  },
+  {
+   "id": "hoursPerWeek",
+   "label": "Haftalık çalışma saati"
+  }
+ ],
+ "keywords": [
+  "saatlikten maaşa",
+  "saatlik ücret",
+  "yıllık maaş",
+  "ücret dönüştürücü",
+  "saatlik maaş"
+ ],
+ "outputs": [
+  {
+   "id": "annualSalary",
+   "label": "Yıllık maaş"
+  },
+  {
+   "id": "monthlySalary",
+   "label": "Aylık maaş"
+  },
+  {
+   "id": "weeklyPay",
+   "label": "Haftalık ödeme"
+  }
+ ],
+ "title": "Saatlik Ücretten Maaşa Hesaplayıcı"
+}

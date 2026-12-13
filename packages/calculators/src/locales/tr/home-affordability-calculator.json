@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Ayda $1,500 karşılayabiliyorsunuz, faiz oranı %6 ve vade 30 yıldır. En yüksek kredi $250,187.42'dir. 360 ay boyunca toplam $540,000 ödeyeceksiniz; bunun $289,812.58'i faizdir. Ayrıca $50,000 peşinatınız varsa, alabileceğiniz en pahalı ev yaklaşık $300,187.42'dir.",
+    "title": "Örnek 1 — 30 yıl boyunca ayda $1,500 ödeme"
+   },
+   {
+    "text": "Ayda $1,000 karşılayabiliyorsunuz, faiz oranı %5 ve vade 20 yıldır. En yüksek kredi $151,525.31'dir. 240 ay boyunca toplam $240,000 ödeyeceksiniz; bunun $88,474.69'u faizdir. Daha kısa vade ve daha düşük oran, ödemelerinizin çok daha küçük bir payının faize gitmesi anlamına gelir.",
+    "title": "Örnek 2 — 20 yıl boyunca ayda $1,000 ödeme"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Hayır. Kredi tutarı, bankanın size ödünç verdiği tutardır. Karşılayabileceğiniz ev fiyatı, kredi tutarı artı peşinatınızdır ve ayrıca vergi, sigorta ve kapanış masraflarını da bütçelemelisiniz.",
+    "question": "Kredi tutarı, karşılayabileceğim ev fiyatıyla aynı mı?"
+   },
+   {
+    "answer": "Yaygın bir kural, vergi ve sigorta dahil toplam konut ödemenizi brüt aylık gelirinizin yaklaşık %28'inin altında tutmaktır. $6,000 aylık gelirde bu yaklaşık $1,680'dir. Kredi verenler, krediyi onaylarken benzer sınırlar kullanır.",
+    "question": "Ne kadar aylık ödeme karşılayabilirim?"
+   },
+   {
+    "answer": "Evet, çok değiştirir. Aynı aylık ödemede %1 daha düşük bir oran, en yüksek krediyi on binlerce dolar artırabilir. Bu yüzden başvurmadan önce kredi puanınızı iyileştirmek, peşinat için biraz daha fazla biriktirmekten daha değerli olabilir.",
+    "question": "Daha düşük bir faiz oranı gerçekten karşılayabileceğim tutarı değiştirir mi?"
+   },
+   {
+    "answer": "15 yıllık kredi daha yüksek aylık ödemeye sahiptir ama çok daha az toplam faiz içerir; 30 yıllık kredi daha düşük ödemeye sahiptir ama toplamda çok daha pahalıya mal olur. En yüksek krediyi ve toplam faizi yan yana karşılaştırmak için bu hesaplayıcıyı her iki vadeyle de kullanın.",
+    "question": "15 yıllık mı yoksa 30 yıllık mı kredi seçmeliyim?"
+   }
+  ],
+  "formula": [
+   "En yüksek kredi, kredi ödeme formülünün tersiyle hesaplanır: En yüksek kredi = Ö x ((1+r)^n - 1) / (r x (1+r)^n); burada Ö aylık ödeme, r aylık faiz oranı ve n ay sayısıdır. Ayda $1,500, %6 faiz ve 30 yıl ile bu, $250,187.42 en yüksek kredi verir.",
+   "Toplam ödenen tutar, aylık ödemenin ay sayısıyla çarpımıdır; bu, 30 yıl boyunca $540,000'dır. Toplam faiz, toplam ödenen tutardan kredi tutarının çıkarılmasıdır; bu $289,812.58'dir. 30 yıl boyunca ödediğiniz tutarın yarısından fazlası faize gider; bu yüzden daha düşük bir oran veya daha kısa bir vade çok önemlidir."
+  ],
+  "howToUse": [
+   "Adım 1: Rahatça karşılayabileceğiniz aylık ödemeyi girin, örneğin $1,500.",
+   "Adım 2: Kredinin yıllık faiz oranını yazın, örneğin 6%.",
+   "Adım 3: Kredi vadesini yıl olarak belirleyin; tipik bir konut kredisi için 30 yıl kullanın.",
+   "Adım 4: En yüksek kredi tutarını, ödeyeceğiniz toplamı ve toplam faizi okuyun.",
+   "Adım 5: Karşılayabileceğiniz en pahalı ev fiyatını bulmak için peşinatınızı kredi tutarına ekleyin."
+  ],
+  "intro": [
+   "Ev aramak genellikle evin fiyatıyla başlar, ancak gerçekten önemli olan sayı aylık ödemedir. Karşılayabileceğiniz bir ev, aylık ödemesi onlarca yıl boyunca ay ay bütçenize uyan ve hayatınızdaki diğer her şeyi sıkıştırmayan evdir.",
+   "Bu hesaplayıcı, karşılayabileceğiniz aylık ödemeden başlar ve bu ödemenin destekleyebileceği en büyük krediye geriye doğru ulaşır. Ödemeyi, faiz oranını ve vadeyi girin; en yüksek kredi tutarını, ödeyeceğiniz toplamı ve toplam faizi gösterir."
+  ],
+  "tips": [
+   "Karşılayabileceğiniz ödemeyi, bir kredi verenin onaylayacağı en yüksek tutardan değil, gerçek bütçenizden hesaplayın; çünkü kredi veren diğer hedeflerinizi bilmez. Bir evin aylık maliyetinin kredi ödemesinden fazla olduğunu unutmayın: emlak vergisi, sigorta ve bakım ekleyin. Daha büyük bir peşinat, aylık ödemeyi hiç artırmadan karşılayabileceğiniz ev fiyatını yükseltir."
+  ]
+ },
+ "description": "Ödeyebileceğiniz aylık ödemeden alabileceğiniz en büyük konut kredisini, toplam ödenen tutarı ve faizi bulun.",
+ "formulaText": "En yüksek kredi = Ö x ((1+r)^n - 1) / (r x (1+r)^n); burada Ö aylık ödeme, r aylık oran ve n ay sayısıdır.",
+ "howItWorks": "Bu hesaplayıcı, ödeyebileceğiniz aylık ödemeden geriye doğru çalışır. Faiz oranını ve kredi vadesini kullanarak, aylık ödemesi girdiğiniz tutara eşit olan en büyük krediyi bulur.",
+ "inputs": [
+  {
+   "id": "monthlyPayment",
+   "label": "Ödeyebileceğiniz aylık ödeme"
+  },
+  {
+   "id": "rate",
+   "label": "Yıllık faiz oranı"
+  },
+  {
+   "id": "years",
+   "label": "Kredi vadesi"
+  }
+ ],
+ "keywords": [
+  "konut ödeme gücü",
+  "ne kadar ev",
+  "konut kredisi ödeme gücü",
+  "en yüksek konut kredisi",
+  "ev bütçesi"
+ ],
+ "outputs": [
+  {
+   "id": "maxLoan",
+   "label": "En yüksek kredi tutarı"
+  },
+  {
+   "id": "totalPaid",
+   "label": "Vade boyunca ödenen toplam"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Toplam faiz"
+  }
+ ],
+ "title": "Konut Ödeme Gücü Hesaplayıcı"
+}

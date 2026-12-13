@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma fatia de pizza é um setor de um círculo com raio de 6 polegadas e ângulo central de 90 graus. O setor é um quarto do círculo inteiro, pois 90 / 360 = 0.25. A área é 0.25 x pi x 6 ao quadrado = 0.25 x 3.14159 x 36 = 28.27 polegadas quadradas. A crosta curva, o arco, tem 0.25 x 2 x pi x 6 = 9.42 polegadas de comprimento. Um quarto de uma pizza de 12 polegadas é uma fatia generosa.",
+    "title": "Exemplo 1 — Uma fatia de pizza de um quarto"
+   },
+   {
+    "text": "Um aspersor de jardim rega um setor com raio de 10 metros e ângulo de 120 graus. O setor é um terço de um círculo completo, pois 120 / 360 = 0.3333. A área regada é 0.3333 x pi x 10 ao quadrado = 0.3333 x 3.14159 x 100 = 104.72 metros quadrados. O arco na borda externa da área regada tem 0.3333 x 2 x pi x 10 = 20.94 metros de comprimento. Conhecer a área ajuda você a calcular quanta água o gramado recebe.",
+    "title": "Exemplo 2 — Um setor de aspersor"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um setor é uma fatia de um círculo, como uma fatia de pizza: dois raios retos do centro até a borda, mais o arco curvo que os une. O ângulo central é o ângulo entre os dois raios no centro do círculo, medido em graus.",
+    "question": "O que é um setor circular?"
+   },
+   {
+    "answer": "A área do setor é a mesma fração da área do círculo inteiro que o ângulo é de 360 graus. Um setor de 90 graus é um quarto do círculo, um setor de 180 graus é a metade e um setor de 360 graus é o círculo inteiro.",
+    "question": "Por que você divide o ângulo por 360?"
+   },
+   {
+    "answer": "Sim. Um semicírculo é um setor com um ângulo central de 180 graus. Digite 180 como ângulo e a calculadora dará metade da área do círculo completo e metade da circunferência como comprimento do arco.",
+    "question": "Isso pode calcular um semicírculo?"
+   },
+   {
+    "answer": "Não. O comprimento do arco é a fração da circunferência que pertence ao setor, enquanto o perímetro do setor também inclui os dois raios retos. Para a fatia de pizza acima, o arco é de 9.42 polegadas, mas o perímetro total da fatia é 9.42 + 6 + 6 = 21.42 polegadas.",
+    "question": "O comprimento do arco é igual ao perímetro do setor?"
+   }
+  ],
+  "formula": [
+   "A área de um setor circular é A = (ângulo / 360) x pi x r ao quadrado, onde r é o raio e o ângulo é medido em graus. O comprimento do arco é C = (ângulo / 360) x 2 x pi x r. Ambas as fórmulas partem do círculo inteiro e tomam a mesma fração dele: o ângulo dividido por 360, que é a fração de uma volta completa que o setor cobre.",
+   "Um círculo completo tem área pi x r ao quadrado e circunferência 2 x pi x r. Um setor que abrange um quarto do círculo, 90 graus, tem um quarto dessa área e um quarto dessa circunferência como seu arco. Como ambos os resultados usam a mesma fração, o ângulo deve estar em graus; se seu ângulo estiver em radianos, converta-o primeiro multiplicando por 180 / pi."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o raio do círculo, a distância do centro até a borda.",
+   "Passo 2: Digite o ângulo central em graus, entre 0 e 360.",
+   "Passo 3: Verifique se o ângulo está em graus, não em radianos, antes de continuar.",
+   "Passo 4: Leia a área do setor e o comprimento do arco instantaneamente.",
+   "Passo 5: Se precisar do perímetro total da fatia, some o dobro do raio ao comprimento do arco."
+  ],
+  "intro": [
+   "Um setor é uma fatia de um círculo, a forma de uma fatia de pizza, de um leque ou da área que um aspersor rega ao varrer um ângulo. Encontrar a área de um setor e o comprimento de sua borda curva é uma tarefa cotidiana de geometria na culinária, jardinagem, construção e design, e só precisa de duas medidas: o raio e o ângulo central.",
+   "Esta calculadora calcula a área do setor e o comprimento de seu arco a partir do raio e do ângulo em graus. Ela trata o setor como uma fração do círculo inteiro, então os resultados são exatos para qualquer ângulo, de uma fatia fina até os 360 graus completos."
+  ],
+  "tips": [
+   "Certifique-se de que o ângulo esteja em graus: 90 graus é um quarto de círculo, 180 é a metade e 360 é o círculo inteiro. Se seu ângulo estiver em radianos, multiplique por 57.2958 para converter para graus primeiro. O comprimento do arco é apenas a parte curva da borda; os dois raios retos não estão incluídos, então some-os se precisar da distância total ao redor da fatia. Como verificação, um setor de 360 graus deve dar exatamente a área e a circunferência do círculo completo."
+  ]
+ },
+ "description": "Calcule a área e o comprimento do arco de um setor circular a partir de seu raio e ângulo central em graus.",
+ "formulaText": "A = (ângulo / 360) x pi x r^2 e C = (ângulo / 360) x 2 x pi x r, onde o ângulo está em graus.",
+ "howItWorks": "Um setor é uma fração de um círculo completo, igual ao seu ângulo central dividido por 360. A mesma fração da área do círculo é a área do setor, e a mesma fração de sua circunferência é o comprimento do arco.",
+ "inputs": [
+  {
+   "id": "radius",
+   "label": "Raio"
+  },
+  {
+   "id": "angle",
+   "label": "Ângulo central"
+  }
+ ],
+ "keywords": [
+  "área de setor circular",
+  "área de setor",
+  "comprimento do arco",
+  "setor de um círculo",
+  "área de fatia de pizza"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área do setor"
+  },
+  {
+   "id": "arcLength",
+   "label": "Comprimento do arco"
+  }
+ ],
+ "title": "Calculadora de Área de Setor Circular"
+}

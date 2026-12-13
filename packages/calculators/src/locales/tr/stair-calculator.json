@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Kattan kata yüksekliğiniz 270 cm, 18 cm basamaklar istiyorsunuz ve basamaklarınız 25 cm derinliğinde. 270'i 18'e bölmek tam olarak 15 basamak verir. Toplam gidiş, 15 basamak çarpı 25 cm, yani 375 cm'dir ve gerçek basamak yüksekliği 270 bölü 15, tam olarak 18 cm'dir. Merdiven 3,75 metre zemin alanı gerektirir.",
+    "title": "Örnek 1 — 270 cm yükselen bir merdiven"
+   },
+   {
+    "text": "Toplam yüksekliğiniz 300 cm ve 28 cm basamaklarla 17 cm basamak hedefliyorsunuz. 300'ü 17'ye bölmek 17,65 verir; bu da yukarı yuvarlanarak 18 basamak olur. Toplam gidiş 18 çarpı 28 cm, yani 504 cm'dir ve gerçek basamak yüksekliği 300 bölü 18, yani 16,67 cm'dir. Yukarı yuvarlamak her basamağı 17 cm hedefinizin altında tutar.",
+    "title": "Örnek 2 — 17 cm basamaklarla 300 cm yükselen bir merdiven"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Çoğu yapı yönetmeliği ve tasarımcı, 25 ila 28 cm basamaklarla 17 ila 19 cm arası basamakları hedefler. Yaygın bir pratik kural, iki basamak artı bir basamağın toplamının yaklaşık 60 ila 65 cm olması gerektiğidir; bu, doğal yürüyüş adımına uyar.",
+    "question": "Rahat bir basamak yüksekliği nedir?"
+   },
+   {
+    "answer": "Basamağın bir kısmını inşa edemezsiniz, bu yüzden sonuç tam sayı olmalıdır. Yukarı yuvarlamak, biraz daha kısa basamaklarla bir basamak fazlası verir; bu, aşağı yuvarlayıp hedefinizden daha yüksek basamaklarla sonuçlanmaktan daha güvenlidir.",
+    "question": "Basamak sayısı neden yukarı yuvarlanır?"
+   },
+   {
+    "answer": "İnsanlar ilk birkaç basamaktan sonra merdivenleri kas hafızasıyla çıkar. Bir basamak diğerlerinden bir santimetre bile daha yüksek veya daha alçaksa ritmi bozar ve takılıp düşmeye neden olur. Bu hesaplayıcı, toplam yüksekliği eşit olarak dağıtarak her basamağın eşleşmesini sağlar.",
+    "question": "Tüm basamaklar neden tam olarak aynı yükseklikte olmalıdır?"
+   },
+   {
+    "answer": "Basamak sayısını azaltmak için daha yüksek basamaklar kullanabilir, daha dik bir basamağa geçebilir veya merdiveni sahanlıkla bölerek iki daha kısa kola ayırabilirsiniz. Sahanlıklı L veya U şeklindeki bir merdiven çok daha küçük bir alana sığar.",
+    "question": "Toplam gidiş alanıma sığmazsa ne yapmalıyım?"
+   }
+  ],
+  "formula": [
+   "Basamak sayısı, toplam yüksekliğin hedef basamak yüksekliğine bölünmesi ve bir sonraki tam sayıya yukarı yuvarlanmasıdır, çünkü basamağın bir kısmını inşa edemezsiniz. Yukarı yuvarlamak, gerçek basamak yüksekliğinin hedeften biraz daha küçük olması anlamına gelir; bu, çok yüksek bir basamaktan daha güvenli ve daha rahattır.",
+   "Basamak sayısı bilindikten sonra toplam gidiş, basamak sayısının basamak derinliğiyle çarpımıdır ve gerçek basamak yüksekliği, toplam yüksekliğin basamak sayısına bölünmesidir. Yüksekliği tüm basamaklara eşit olarak bölmek her basamağı aynı tutar; bu çok önemlidir: basamaklar arasındaki küçük bir fark bile takılma tehlikesidir."
+  ],
+  "howToUse": [
+   "Adım 1: Toplam yüksekliği, aşağıdaki bitmiş zeminden yukarıdaki bitmiş zemine olan dikey mesafeyi ölçün, örneğin 270 cm.",
+   "Adım 2: Hedef basamak yüksekliğinizi girin, örneğin çoğu ev için rahat bir yükseklik olan 18 cm.",
+   "Adım 3: Basamak derinliğini, her basamağın yatay derinliğini girin; rahat bir ayak yerleşimi için genellikle 25 cm veya daha fazla.",
+   "Adım 4: Basamak sayısını, toplam gidişi ve gerçek basamak yüksekliğini okuyun; ardından gidişin mevcut zemin alanınıza sığdığını kontrol edin.",
+   "Adım 5: Gidiş çok uzunsa basamak sayısını azaltmak için biraz daha yüksek bir basamak deneyin veya merdiveni bölmek için bir sahanlık planlayın."
+  ],
+  "intro": [
+   "Rahat bir merdiven, doğru basamak sayısıyla başlar. Basamaklar çok yüksekse merdiven dik ve yorucu hissettirir; çok kısaysa çok daha fazla basamak gerekir ve merdiven çok daha fazla zemin alanı kaplar. Dengeyi doğru kurmak güvenlik, konfor ve genellikle basamak yüksekliğini 17 ila 19 santimetre civarında sınırlayan yapı yönetmelikleri için önemlidir.",
+   "Bu hesaplayıcı, katlar arasındaki toplam yükseklikten ve hedef basamak yüksekliğinizden kaç basamağa ihtiyacınız olduğunu bulur. Ayrıca merdivenin toplam gidişini ve gerçek basamak yüksekliğini verir, böylece her basamağın eşit olduğunu ve merdivenin sahip olduğunuz alana sığdığını kontrol edebilirsiniz."
+  ],
+  "tips": [
+   "Toplam yüksekliği her zaman çıplak döşemeler arasında değil, fayans veya zemin kaplaması dahil bitmiş zemin yüzeyleri arasında ölçün. İnşa etmeden önce yerel yapı yönetmeliğinizde izin verilen maksimum basamak yüksekliğini ve minimum basamak derinliğini kontrol edin ve merdivenin dibinde net bir sahanlık alanı için yer bırakın."
+  ]
+ },
+ "description": "Toplam yükseklik, basamak yüksekliği ve basamak derinliğinden bir merdivenin basamak sayısını, toplam gidişini ve gerçek basamak yüksekliğini hesaplayın.",
+ "formulaText": "Basamak sayısı = tavan(toplam yükseklik / basamak yüksekliği). Toplam gidiş = basamak sayısı x basamak derinliği. Gerçek basamak = toplam yükseklik / basamak sayısı.",
+ "howItWorks": "Hesaplayıcı, toplam yüksekliği hedef basamak yüksekliğinize böler ve tam basamak sayısına yukarı yuvarlar; ardından yüksekliği bu basamaklara eşit olarak dağıtarak her basamağın tam olarak aynı yükseklikte olmasını sağlar.",
+ "inputs": [
+  {
+   "id": "totalRise",
+   "label": "Toplam yükseklik (kattan kata)"
+  },
+  {
+   "id": "riserHeight",
+   "label": "Hedef basamak yüksekliği"
+  },
+  {
+   "id": "treadDepth",
+   "label": "Basamak derinliği"
+  }
+ ],
+ "keywords": [
+  "merdiven hesaplayıcı",
+  "merdiven basamakları",
+  "basamak yüksekliği",
+  "merdiven gidişi",
+  "kaç basamak"
+ ],
+ "outputs": [
+  {
+   "id": "steps",
+   "label": "Basamak sayısı"
+  },
+  {
+   "id": "totalRun",
+   "label": "Toplam gidiş"
+  },
+  {
+   "id": "actualRiser",
+   "label": "Gerçek basamak yüksekliği"
+  }
+ ],
+ "title": "Merdiven Hesaplayıcı"
+}

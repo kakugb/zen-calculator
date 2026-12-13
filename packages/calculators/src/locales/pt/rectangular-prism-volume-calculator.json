@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma caixa de remessa tem 4 cm de comprimento, 3 cm de largura e 5 cm de altura. Seu volume é 4 x 3 x 5 = 60 centímetros cúbicos, que é quanto ela pode conter. Sua área de superfície é 2 x (4 x 3 + 4 x 5 + 3 x 5) = 2 x (12 + 20 + 15) = 2 x 47 = 94 centímetros quadrados, que é a área total de papelão necessária para fazê-la. O volume diz a capacidade; a área de superfície diz o material.",
+    "title": "Exemplo 1 — Uma caixa de remessa"
+   },
+   {
+    "text": "Um aquário tem 6 unidades de comprimento, 2 unidades de largura e 8 unidades de altura. Seu volume é 6 x 2 x 8 = 96 unidades cúbicas, então ele contém 96 unidades de água. Sua área de superfície é 2 x (6 x 2 + 6 x 8 + 2 x 8) = 2 x (12 + 48 + 16) = 2 x 76 = 152 unidades quadradas, a área total de vidro. Se o tanque fosse aberto na parte superior, você subtrairia a face superior, 6 x 2 = 12 unidades quadradas, restando 140 unidades quadradas de vidro.",
+    "title": "Exemplo 2 — Um aquário"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um prisma retangular é uma forma de caixa tridimensional com seis faces retangulares, como um tijolo, um livro ou uma caixa de remessa. Suas faces opostas são retângulos idênticos e todos os seus cantos são ângulos retos. Um cubo é um prisma retangular especial em que todas as arestas são iguais.",
+    "question": "O que é um prisma retangular?"
+   },
+   {
+    "answer": "A área de superfície conta as seis faces: a parte superior e a inferior, a frente e as costas e as duas extremidades. Cada par tem a mesma área, então a fórmula soma as três áreas de face diferentes, comprimento vezes largura, comprimento vezes altura e largura vezes altura, e depois dobra o total.",
+    "question": "Por que a fórmula da área de superfície tem um 2 na frente?"
+   },
+   {
+    "answer": "Sim. Um cubo é um prisma retangular com comprimento, largura e altura todos iguais. Digite o mesmo valor para os três e o volume se torna o lado ao cubo, enquanto a área de superfície se torna seis vezes o lado ao quadrado.",
+    "question": "Isso funciona para um cubo?"
+   },
+   {
+    "answer": "Se a caixa for aberta na parte superior, subtraia a área da face superior, que é comprimento vezes largura, da área de superfície. O volume não muda, porque uma caixa aberta contém a mesma quantidade que uma fechada.",
+    "question": "E se minha caixa for aberta na parte superior?"
+   }
+  ],
+  "formula": [
+   "O volume de um prisma retangular é V = comprimento x largura x altura. A área de superfície é A = 2 x (comprimento x largura + comprimento x altura + largura x altura). O volume multiplica os três comprimentos de aresta juntos, porque o prisma pode ser pensado como camadas de retângulos empilhadas até a altura total.",
+   "A área de superfície soma as seis faces. Há duas faces de cada tamanho: a parte superior e a inferior são comprimento por largura, a frente e as costas são comprimento por altura e as duas extremidades são largura por altura. Somar as três áreas de face diferentes e dobrar a soma conta as seis faces exatamente uma vez. O volume está em unidades cúbicas e a área de superfície em unidades quadradas."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o comprimento do prisma, sua borda horizontal mais longa.",
+   "Passo 2: Digite a largura, a outra borda horizontal.",
+   "Passo 3: Digite a altura, a borda vertical.",
+   "Passo 4: Leia o volume e a área de superfície instantaneamente.",
+   "Passo 5: Use o volume para a capacidade, como quanto uma caixa ou tanque contém, e a área de superfície para o material, como papelão, vidro ou tinta."
+  ],
+  "intro": [
+   "Um prisma retangular é a conhecida forma de caixa: um tijolo, um livro, uma caixa de remessa ou um aquário. É uma das formas mais comuns na vida cotidiana, e dois números o descrevem para a maioria dos fins práticos. O volume diz quanto ele pode conter, e a área de superfície diz quanto material é necessário para construí-lo ou cobri-lo.",
+   "Esta calculadora encontra o volume e a área de superfície de um prisma retangular a partir de seu comprimento, largura e altura. Digite os três comprimentos de aresta e ambos os resultados aparecem instantaneamente, em unidades cúbicas para o volume e unidades quadradas para a área de superfície."
+  ],
+  "tips": [
+   "Mantenha as três medidas na mesma unidade, ou o volume não terá sentido. Para problemas de embalagem, lembre-se de que o volume é o máximo que a caixa pode conter, mas a forma dos itens dentro pode desperdiçar espaço. Para pintura ou embrulho, a área de superfície conta as seis faces, então subtraia a face superior se a caixa estiver aberta. Uma verificação rápida: se as três arestas forem iguais, você tem um cubo, e a área de superfície deve ser exatamente seis vezes o quadrado da aresta."
+  ]
+ },
+ "description": "Calcule o volume e a área de superfície de um prisma retangular (caixa) a partir de seu comprimento, largura e altura.",
+ "formulaText": "V = comprimento x largura x altura e A = 2 x (comprimento x largura + comprimento x altura + largura x altura).",
+ "howItWorks": "Um prisma retangular é uma caixa com seis faces retangulares. Multiplique os três comprimentos de aresta para o volume e some as três áreas de face diferentes, dobradas, para a área de superfície.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Comprimento"
+  },
+  {
+   "id": "width",
+   "label": "Largura"
+  },
+  {
+   "id": "height",
+   "label": "Altura"
+  }
+ ],
+ "keywords": [
+  "volume de prisma retangular",
+  "prisma retangular",
+  "volume de caixa",
+  "volume de cuboide",
+  "área de superfície de prisma"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Volume do prisma"
+  },
+  {
+   "id": "surfaceArea",
+   "label": "Área de superfície"
+  }
+ ],
+ "title": "Calculadora de Volume de Prisma Retangular"
+}

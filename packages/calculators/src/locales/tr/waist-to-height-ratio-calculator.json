@@ -1,0 +1,98 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Beliniz 85 cm ve boyunuz 175 cm'dir. Bel-boy oranınız 85 bölü 175, yani 0.49'dur. Bu, 0.4'ün üzerinde ve 0.5 veya altında olduğu için Sağlıklı aralığındadır. Beliniz boyunuzun yarısının hemen altındadır; bu, hedeflenmesi gereken değerdir.",
+    "title": "Örnek 1 — Bel 85 cm, boy 175 cm"
+   },
+   {
+    "text": "Beliniz 95 cm ve boyunuz 170 cm'dir. Bel-boy oranınız 95 bölü 170, yani 0.56'dır. Bu, 0.5'in üzerinde ve 0.6 veya altında olduğu için Artmış risk aralığındadır. Belinizden birkaç santimetre vermek, oranı sağlıklı aralığa geri getirir.",
+    "title": "Örnek 2 — Bel 95 cm, boy 170 cm"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Belinizi boyunuzun yarısının altında tutmak, büyük çalışmalarla desteklenen basit bir kuraldır: 0.5'in üzerindeki kişiler, altındakilere göre kalp hastalığı, diyabet ve erken ölüm riski belirgin biçimde daha yüksektir. Kural erkekler ve kadınlar için ve çoğu etnik grup için geçerlidir; bu yüzden doktorlar bunu BMI'nın yanında giderek daha fazla kullanır.",
+    "question": "0.5 neden hedef?"
+   },
+   {
+    "answer": "Birçok kişi için evet. BMI ağırlık ve boy kullanır; bu yüzden kası yağdan ayırt edemez ve kaslı bir kişi fazla kilolu olarak puan alabilir. Bel-boy oranı, hastalıkla en çok ilişkili yağ olan karın yağını doğrudan ölçer. BMI hâlâ faydalıdır ama oran, BMI'nın kaçırdığı bilgileri ekler; özellikle normal BMI'lı ama büyük belli kişiler için.",
+    "question": "Bel-boy oranı BMI'dan daha mı iyi?"
+   },
+   {
+    "answer": "Rahat durun ve mezurayı göbek deliğinizin hizasında belinizin etrafına, çıplak ten veya ince bir gömlek üzerine sarın. Mezurayı düz ve sıkı ama sıkıştırmadan tutun, doğal olarak nefes verin ve ölçümü yapın. Karnınızı içeri çekmeyin. En tutarlı sonuçlar için sabah yemek yemeden önce ölçün.",
+    "question": "Belimi nasıl doğru ölçerim?"
+   },
+   {
+    "answer": "Orta düzeyde bir kalori açığı, düzenli aerobik egzersiz ve kuvvet antrenmanıyla karın yağını azaltın; bunlar birlikte kası korurken beli küçültür. Şekerli içecekleri, alkolü ve ultra işlenmiş gıdayı azaltmak yardımcı olur; gecede 7 ila 9 saat uyumak da öyle, çünkü kötü uyku karın yağını artıran hormonları yükseltir. Haftada yaklaşık yarım kilogramlık yavaş ve istikrarlı bir kaybı hedefleyin.",
+    "question": "Bel-boy oranımı nasıl düşürebilirim?"
+   }
+  ],
+  "formula": [
+   "Formül, bel çevresinin boya bölünmesidir; her iki ölçüm de aynı birimdedir. 85 cm bel ve 175 cm boy, 85 bölü 175, yani 0.49 verir. Bu, 0.4'ün üzerinde ve 0.5 veya altında olduğu için Sağlıklı aralığına girer.",
+   "Aralıklar şöyledir: 0.4 veya altı Düşük, 0.5'e kadar Sağlıklı, 0.6'ya kadar Artmış risk ve 0.6'nın üzeri Yüksek risktir. 0.4'ün altındaki bir oran alışılmadık derecede düşüktür ve çok az vücut yağı anlamına gelebilir; 0.5'in üzerindeki herhangi bir şey ise sağlık riskinin artmaya başladığı noktadır."
+  ],
+  "howToUse": [
+   "Adım 1: Belinizi göbek deliğinizin hizasında, mezura sıkı ama dar olmayacak şekilde, nefes verdikten sonra ölçün.",
+   "Adım 2: Bel ölçünüzü santimetre olarak girin.",
+   "Adım 3: Boyunuzu santimetre olarak girin.",
+   "Adım 4: Bel-boy oranınızı ve kategorisini okuyun.",
+   "Adım 5: Oranınız 0.5'in üzerindeyse, diyet ve egzersizle bunu kademeli olarak düşürme hedefi belirleyin."
+  ],
+  "intro": [
+   "Bel-boy oranınız veya WHtR, bel çevrenizin boyunuza bölünmesidir. En basit sağlık kontrollerinden biridir: belinizi ölçün, boyunuza bölün ve sonucu 0.5 ile karşılaştırın. Ünlü kural, belinizi boyunuzun yarısından az tutmaktır.",
+   "Oran iyi çalışır; çünkü kalp hastalığı, tip 2 diyabet ve yüksek tansiyonla en yakından ilişkili yağ türü olan karın yağını yakalar. BMI'nın aksine kası yağla karıştırmaz ve farklı boydaki insanlar için çalışır; çünkü daha uzun bir kişinin daha büyük bir bele sahip olmasına izin verilir."
+  ],
+  "tips": [
+   "Belinizi ayda bir, günün aynı saatinde ölçün ve eğilimi görebilmek için sayıyı yazın. Küçülen bir bel, tartıdaki sayıdan daha önemlidir; çünkü sağlığınıza zarar veren yağı kaybettiğiniz anlamına gelir. Oranınız 0.6'nın üzerindeyse, bu düzeydeki risk önemli olduğundan bir plan hakkında bir doktorla konuşun."
+  ]
+ },
+ "description": "Bel-boy oranınızı kontrol edin; birçok kişi için BMI'dan daha iyi çalışan basit bir karın yağı ve sağlık riski ölçüsüdür.",
+ "formulaText": "Bel-boy oranı = bel çevresi / boy. Her iki ölçüm de aynı birimi kullanmalıdır.",
+ "howItWorks": "Bel-boy oranınız, bel ölçünüzü boyunuzla karşılaştırır. Basit bir kural, belinizi boyunuzun yarısından az tutmaktır. Karın yağı, kalp hastalığı ve diyabetle başka yerlerdeki yağdan daha yakından ilişkilidir; bu yüzden bu oran genellikle BMI'dan daha faydalıdır.",
+ "inputs": [
+  {
+   "id": "waist",
+   "label": "Bel çevresi"
+  },
+  {
+   "id": "height",
+   "label": "Boy"
+  }
+ ],
+ "keywords": [
+  "bel boy oranı",
+  "bel boy",
+  "karın yağı",
+  "bel oranı"
+ ],
+ "outputs": [
+  {
+   "id": "ratio",
+   "label": "Bel-boy oranı"
+  },
+  {
+   "bands": [
+    {
+     "label": "Düşük",
+     "max": 0.4
+    },
+    {
+     "label": "Sağlıklı",
+     "max": 0.5
+    },
+    {
+     "label": "Artmış risk",
+     "max": 0.6
+    },
+    {
+     "label": "Yüksek risk",
+     "max": null
+    }
+   ],
+   "id": "category",
+   "label": "Kategori"
+  }
+ ],
+ "title": "Bel-Boy Oranı Hesaplayıcı"
+}

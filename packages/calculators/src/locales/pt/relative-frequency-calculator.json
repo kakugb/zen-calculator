@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma loja descobre que 12 de 50 clientes compraram a camisa azul. A proporção é 12 dividido por 50, que é 0,24, e a frequência relativa é 0,24 vezes 100, que é 24,00%. Então cerca de um cliente em cada quatro escolheu azul. Se as outras cores representarem os 76% restantes, as porcentagens somam corretamente.",
+    "title": "Exemplo 1 — 12 de 50"
+   },
+   {
+    "text": "Em uma turma de 40 alunos, 18 dizem que matemática é sua matéria favorita. A proporção é 18 dividido por 40, que é 0,45, e a frequência relativa é 45,00%. Quase metade da turma prefere matemática. Comparar 45% com os 24% do primeiro exemplo é justo, mesmo que a turma e a loja tivessem totais diferentes.",
+    "title": "Exemplo 2 — 18 de 40"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A frequência é a contagem bruta de quantas vezes algo aconteceu, como 12. A frequência relativa é essa contagem como uma parcela do total, como 24%. A contagem bruta depende do tamanho da amostra, enquanto a frequência relativa pode ser comparada entre amostras de tamanhos diferentes.",
+    "question": "Qual é a diferença entre frequência e frequência relativa?"
+   },
+   {
+    "answer": "Elas estão intimamente relacionadas. A frequência relativa é o que realmente aconteceu nos dados observados, enquanto a probabilidade é o que a teoria prevê que deveria acontecer. À medida que o número de observações cresce, a frequência relativa geralmente se aproxima da verdadeira probabilidade.",
+    "question": "Qual é a diferença entre frequência relativa e probabilidade?"
+   },
+   {
+    "answer": "Sim, se cada observação for contada em exatamente uma categoria. Se suas porcentagens somarem menos de 100%, falta uma categoria; se somarem mais, algumas observações foram contadas duas vezes. Pequenas diferenças de arredondamento de 0,01% são normais.",
+    "question": "Todas as frequências relativas devem somar 100%?"
+   },
+   {
+    "answer": "Não. Sem nenhuma observação, não há nada para dividir, então a frequência relativa é indefinida. Digite um total de pelo menos 1 e uma frequência que não seja maior que o total.",
+    "question": "O total pode ser zero?"
+   }
+  ],
+  "formula": [
+   "A frequência relativa é a frequência dividida pelo total, multiplicada por 100: frequência relativa = (frequência / total) x 100. A proporção é a mesma divisão sem a multiplicação, então é um decimal entre 0 e 1. Para 12 de 50, a proporção é 12 / 50 = 0,24 e a frequência relativa é 0,24 x 100 = 24%.",
+   "As frequências relativas são úteis porque removem o efeito do tamanho da amostra. Uma contagem de 12 significa algo diferente em uma pesquisa com 50 pessoas do que em uma pesquisa com 500, mas 24% significa a mesma coisa em ambas. Somar as frequências relativas de todas as categorias sempre dá 100%, o que é uma boa verificação de que nada foi perdido."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a frequência, o número de vezes que o evento aconteceu, por exemplo 12.",
+   "Passo 2: Digite o número total de observações, por exemplo 50.",
+   "Passo 3: Leia a frequência relativa como uma porcentagem.",
+   "Passo 4: Leia a proporção ao lado se precisar da forma decimal para cálculos posteriores.",
+   "Passo 5: Repita para as outras categorias e verifique se todas as porcentagens somam 100%."
+  ],
+  "intro": [
+   "A frequência relativa responde a uma pergunta simples: de tudo o que foi observado, com que frequência essa coisa em particular aconteceu? Se 12 de 50 clientes escolheram a camisa azul, a frequência relativa é de 24%, o que é muito mais fácil de entender e comparar do que a contagem bruta de 12.",
+   "Esta calculadora transforma uma frequência e um total em uma porcentagem de frequência relativa e uma proporção. É o bloco básico de tabelas de frequência, histogramas e probabilidade, e permite comparar grupos de tamanhos diferentes de forma justa, porque as porcentagens sempre compartilham a mesma escala."
+  ],
+  "tips": [
+   "Use frequências relativas sempre que comparar grupos de tamanhos diferentes, porque as contagens brutas vão enganá-lo. Confira sempre se suas categorias cobrem todas as observações e se as porcentagens somam 100%, o que detecta dados ausentes ou contados duas vezes antes que causem problemas."
+  ]
+ },
+ "description": "Encontre a frequência relativa de um evento como porcentagem e como proporção, a partir de sua frequência e do total.",
+ "formulaText": "Frequência relativa = frequência / total x 100. Proporção = frequência / total.",
+ "howItWorks": "A frequência relativa é a frequência com que algo acontece, expressa como uma parcela de todas as observações. Divida a frequência pelo total para obter a proporção e multiplique por 100 para obter a porcentagem.",
+ "inputs": [
+  {
+   "id": "frequency",
+   "label": "Frequência"
+  },
+  {
+   "id": "total",
+   "label": "Número total de observações"
+  }
+ ],
+ "keywords": [
+  "frequência relativa",
+  "calculadora de frequência relativa",
+  "porcentagem de frequência",
+  "calculadora de proporção"
+ ],
+ "outputs": [
+  {
+   "id": "relativeFrequency",
+   "label": "Frequência relativa"
+  },
+  {
+   "id": "proportion",
+   "label": "Proporção"
+  }
+ ],
+ "title": "Calculadora de Frequência Relativa"
+}

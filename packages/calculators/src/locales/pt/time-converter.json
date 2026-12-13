@@ -1,0 +1,125 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Converta 2 horas para minutos. Multiplique 2 por 3600 para obter 7200 segundos e depois divida 7200 por 60, os segundos em um minuto, o que dá 120. Então 2 horas são 120 minutos. Um filme de duas horas, portanto, dura 120 minutos, e convertendo de volta, 120 minutos divididos por 60 dão 2 horas novamente.",
+    "title": "Exemplo 1 — Duas horas para minutos"
+   },
+   {
+    "text": "Converta 1 semana para dias. Multiplique 1 por 604800 para obter 604800 segundos e depois divida por 86400, os segundos em um dia, o que dá 7. Então 1 semana é 7 dias. Um feriado de duas semanas é de 14 dias, e uma reunião de 90 minutos é 1,5 horas, o que mostra como o mesmo método lida com qualquer par de unidades.",
+    "title": "Exemplo 2 — Uma semana para dias"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Há 86400 segundos em um dia: 24 horas vezes 60 minutos vezes 60 segundos. Uma semana tem 604800 segundos, que é 7 vezes 86400. Esses são os fatores que o conversor usa para dias e semanas.",
+    "question": "Quantos segundos há em um dia?"
+   },
+   {
+    "answer": "Divida por 60. 90 dividido por 60 é 1,5, então 90 minutos são 1,5 horas, ou uma hora e meia. Para ir ao contrário, multiplique as horas por 60 para obter minutos.",
+    "question": "Como converto 90 minutos para horas?"
+   },
+   {
+    "answer": "Usar segundos como uma única etapa intermediária significa que apenas cinco fatores são necessários em vez de um para cada par possível de unidades. Isso também mantém a matemática consistente: multiplique pelo fator de origem, divida pelo fator de destino e a resposta estará sempre correta.",
+    "question": "Por que converter por meio de segundos?"
+   },
+   {
+    "answer": "Há 10080 minutos em uma semana: 7 dias vezes 24 horas vezes 60 minutos. Um único dia tem 1440 minutos. Esses números são úteis para planejar horários e limites de tempo de tela.",
+    "question": "Quantos minutos há em uma semana?"
+   }
+  ],
+  "formula": [
+   "Cada conversão passa por segundos. Cada unidade tem um fator que indica quantos segundos ela equivale: um minuto é 60 segundos, uma hora é 3600 segundos, um dia é 86400 segundos e uma semana é 604800 segundos. Para converter, multiplique o valor pelo fator da unidade de origem para obter segundos e depois divida pelo fator da unidade de destino.",
+   "Por exemplo, 2 horas é 2 vezes 3600, que é 7200 segundos, e 7200 dividido por 60 dá 120 minutos. A mesma regra de duas etapas funciona para cada par de unidades, então apenas cinco fatores são necessários para todas as conversões."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o valor de tempo que você quer converter, por exemplo 2.",
+   "Passo 2: Escolha a unidade da qual você está convertendo, como horas.",
+   "Passo 3: Escolha a unidade para a qual você está convertendo, como minutos.",
+   "Passo 4: Leia o valor convertido e troque as unidades para converter de volta e conferir sua resposta.",
+   "Passo 5: Para um tempo misto como 90 minutos, converta para horas para vê-lo como 1,5 horas, ou mantenha-o em minutos se isso for mais claro."
+  ],
+  "intro": [
+   "O tempo é medido em segundos, minutos, horas, dias e semanas, e a conversão entre eles surge constantemente: transformar a duração de um filme de minutos em horas, um turno de trabalho de horas em minutos ou um feriado de semanas em dias. Os fatores são simples, mas multiplicar e dividir por 60, 3600 e 86400 à mão é fácil de errar.",
+   "Este conversor muda qualquer valor de tempo entre segundos, minutos, horas, dias e semanas instantaneamente. Escolha a unidade que você tem e a unidade que você quer, digite o valor e o tempo convertido aparece, calculado por meio de segundos como base comum."
+  ],
+  "tips": [
+   "Para estimativas rápidas, lembre-se de que uma hora é 60 minutos, um dia é 24 horas e uma semana é 7 dias. Quando uma conversão der um decimal, como 1,5 horas, leia-o como uma hora e 30 minutos multiplicando a parte decimal por 60."
+  ]
+ },
+ "description": "Converta entre segundos, minutos, horas, dias e semanas instantaneamente.",
+ "formulaText": "Converta via segundos: multiplique pelo fator 'de' e divida pelo fator 'para'.",
+ "howItWorks": "Cada unidade de tempo é convertida primeiro por meio de segundos. Por exemplo, 1 hora = 3600 segundos, então as horas são multiplicadas por 3600 e depois divididas por 60 para obter minutos.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Valor"
+  },
+  {
+   "id": "fromUnit",
+   "label": "De",
+   "options": [
+    {
+     "label": "Segundos",
+     "value": "s"
+    },
+    {
+     "label": "Minutos",
+     "value": "min"
+    },
+    {
+     "label": "Horas",
+     "value": "h"
+    },
+    {
+     "label": "Dias",
+     "value": "day"
+    },
+    {
+     "label": "Semanas",
+     "value": "week"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Para",
+   "options": [
+    {
+     "label": "Segundos",
+     "value": "s"
+    },
+    {
+     "label": "Minutos",
+     "value": "min"
+    },
+    {
+     "label": "Horas",
+     "value": "h"
+    },
+    {
+     "label": "Dias",
+     "value": "day"
+    },
+    {
+     "label": "Semanas",
+     "value": "week"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "conversor de tempo",
+  "horas para minutos",
+  "minutos para segundos",
+  "dias para horas"
+ ],
+ "title": "Conversor de Tempo",
+ "units": {
+  "day": "Dias",
+  "h": "Horas",
+  "min": "Minutos",
+  "s": "Segundos",
+  "week": "Semanas"
+ }
+}

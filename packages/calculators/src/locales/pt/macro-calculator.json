@@ -1,0 +1,92 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Sua meta é de 2000 calorias com 30% de proteína, 40% de carboidrato e 30% de gordura. A proteína é 2000 vezes 30 dividido por 100 dividido por 4, ou seja, 150.0 gramas. O carboidrato é 2000 vezes 40 dividido por 100 dividido por 4, ou seja, 200.0 gramas. A gordura é 2000 vezes 30 dividido por 100 dividido por 9, ou seja, 66.7 gramas.",
+    "title": "Exemplo 1 — 2000 calorias a 30/40/30"
+   },
+   {
+    "text": "Sua meta é de 1800 calorias com 30% de proteína, 50% de carboidrato e 20% de gordura. A proteína é 1800 vezes 30 dividido por 100 dividido por 4, ou seja, 135.0 gramas. O carboidrato é 1800 vezes 50 dividido por 100 dividido por 4, ou seja, 225.0 gramas. A gordura é 1800 vezes 20 dividido por 100 dividido por 9, ou seja, 40.0 gramas. Esta divisão com mais carboidrato é adequada para treino de resistência.",
+    "title": "Exemplo 2 — 1800 calorias a 30/50/20"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Porque cada caloria que você come vem de proteína, carboidrato ou gordura, então as três partes devem cobrir todas as suas calorias. Se somarem menos de 100, algumas calorias ficam sem contabilizar; se somarem mais de 100, as metas excedem sua meta de calorias. Ajuste os números até totalizarem exatamente 100 antes de usar as metas em gramas.",
+    "question": "Por que os percentuais devem somar 100?"
+   },
+   {
+    "answer": "Um ponto de partida comum é 30% de proteína, 40% de carboidrato e 30% de gordura. Pessoas que constroem músculos geralmente elevam a proteína para 30 ou 35%, enquanto atletas de resistência podem elevar o carboidrato para 50% ou mais. A melhor divisão depende dos seus objetivos, do seu treino e do que você consegue manter, então trate a primeira divisão como um ponto de partida e ajuste após algumas semanas.",
+    "question": "O que é uma boa divisão de macros?"
+   },
+   {
+    "answer": "A maioria dos adultos ativos se sai bem com 1.6 a 2.2 gramas de proteína por quilograma de peso corporal por dia. Para uma pessoa de 70 kg, isso é aproximadamente 112 a 154 gramas. Mais proteína ajuda a preservar os músculos durante a perda de peso, mas além de cerca de 2.2 gramas por quilograma o benefício extra é pequeno para a maioria das pessoas.",
+    "question": "De quanta proteína preciso por dia?"
+   },
+   {
+    "answer": "As calorias decidem se você ganha ou perde peso, enquanto os macros decidem como você se sente e quanto músculo você mantém. Acompanhar apenas as calorias é suficiente para uma perda de peso simples, mas acompanhar os macros ajuda se você treina intensamente, quer manter os músculos enquanto perde gordura ou continua sentindo fome com sua divisão atual. Experimente acompanhar os dois por algumas semanas e depois mantenha o hábito que conseguir sustentar.",
+    "question": "Devo acompanhar macros ou apenas calorias?"
+   }
+  ],
+  "formula": [
+   "A conversão é simples: proteína e carboidrato fornecem 4 calorias por grama, e a gordura fornece 9 calorias por grama. Com 2000 calorias e 30 por cento de proteína, as calorias de proteína são 2000 vezes 30 dividido por 100, ou seja, 600 calorias, e dividir por 4 dá 150 gramas. Os mesmos passos dão 200 gramas de carboidrato a partir de 40 por cento e 66.7 gramas de gordura a partir de 30 por cento.",
+   "Os três percentuais devem somar 100, porque cada caloria vem de um dos três macros. Se somarem menos de 100, a calculadora ainda converte cada parte que você digitou, mas as gramas não cobrirão todas as suas calorias, então verifique o total antes de usar os resultados."
+  ],
+  "howToUse": [
+   "Passo 1: Digite sua meta diária de calorias, por exemplo 2000 calorias.",
+   "Passo 2: Digite o percentual de calorias da proteína, como 30%.",
+   "Passo 3: Digite o percentual do carboidrato, como 40%.",
+   "Passo 4: Digite o percentual da gordura, como 30%, garantindo que os três percentuais somem 100.",
+   "Passo 5: Leia suas gramas diárias de proteína, carboidrato e gordura e use-as como metas ao planejar as refeições."
+  ],
+  "intro": [
+   "As calorias dizem quanta energia você come, mas os macros dizem do que essa energia é feita. A proteína constrói e repara os músculos, o carboidrato alimenta o treino e a atividade diária, e a gordura apoia os hormônios e ajuda a absorver vitaminas. Duas dietas com as mesmas calorias podem parecer muito diferentes dependendo da divisão entre os três.",
+   "Esta calculadora transforma sua meta diária de calorias e seus percentuais escolhidos em gramas de proteína, carboidrato e gordura. Essas metas em gramas são o que você realmente acompanha ao registrar as refeições, então elas transformam um plano vago em números diários que você pode seguir."
+  ],
+  "tips": [
+   "Atinja sua meta de proteína primeiro, pois é o macro que a maioria das pessoas menos consome, e distribua-a entre suas refeições em vez de comê-la toda no jantar. Use um aplicativo de registro de alimentos nas duas primeiras semanas para aprender como suas metas em gramas se parecem como comida de verdade. Ajuste um macro de cada vez e dê a cada mudança duas ou três semanas antes de avaliá-la."
+  ]
+ },
+ "description": "Divida suas calorias diárias em gramas de proteína, carboidrato e gordura a partir dos percentuais que você escolher.",
+ "formulaText": "Gramas de proteína = calorias x % de proteína / 100 / 4. Gramas de carboidrato = calorias x % de carboidrato / 100 / 4. Gramas de gordura = calorias x % de gordura / 100 / 9. Proteína e carboidrato fornecem 4 calorias por grama; gordura fornece 9.",
+ "howItWorks": "Os macros são os três nutrientes que fornecem energia: proteína, carboidrato e gordura. Proteína e carboidrato fornecem 4 calorias por grama, enquanto a gordura fornece 9. Esta calculadora divide suas calorias diárias pelos percentuais escolhidos e converte cada parte em gramas, que é como os rótulos de alimentos e os planos de refeições os medem.",
+ "inputs": [
+  {
+   "id": "calories",
+   "label": "Calorias diárias"
+  },
+  {
+   "id": "proteinPercent",
+   "label": "Proteína"
+  },
+  {
+   "id": "carbPercent",
+   "label": "Carboidratos"
+  },
+  {
+   "id": "fatPercent",
+   "label": "Gordura"
+  }
+ ],
+ "keywords": [
+  "calculadora de macros",
+  "macros",
+  "proteína carboidrato gordura",
+  "divisão de macros"
+ ],
+ "outputs": [
+  {
+   "id": "protein",
+   "label": "Proteína"
+  },
+  {
+   "id": "carbs",
+   "label": "Carboidratos"
+  },
+  {
+   "id": "fat",
+   "label": "Gordura"
+  }
+ ],
+ "title": "Calculadora de Macros"
+}

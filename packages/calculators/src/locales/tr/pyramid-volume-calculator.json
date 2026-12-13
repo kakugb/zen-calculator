@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Kare tabanlı bir piramit süsünün tabanı 6 cm uzunluğunda ve 4 cm genişliğindedir ve 9 cm yüksekliğindedir. Taban alanı 6 x 4 = 24 santimetrekaredir. Hacim, taban alanının üçte biri çarpı yüksekliktir: 24 x 9 / 3 = 72 santimetreküp. Yani süs 72 santimetreküp malzeme tutar ve tabanı 24 santimetrekare kaplar.",
+    "title": "Örnek 1 — Küçük bir piramit süsü"
+   },
+   {
+    "text": "Piramit biçimli bir çadırın dikdörtgen tabanı 5 metre uzunluğunda ve 5 metre genişliğindedir ve dikey yüksekliği 12 metredir. Taban alanı 5 x 5 = 25 metrekaredir. Hacim 25 x 12 / 3 = 100 metreküptür; bu, çadırın içindeki hava miktarıdır. Aynı taban ve yüksekliğe sahip bir kutu 300 metreküp tutardı; bu tam olarak üç katıdır ve 3'e bölmenin neden önemli olduğunu gösterir.",
+    "title": "Örnek 2 — Bir piramit çadır"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Çünkü bir piramit, geniş bir tabandan tek bir noktaya doğru inceldiği için onu çevreleyecek kutunun yalnızca üçte birini doldurur. Bu, tabanının şekli ne olursa olsun her piramit için geçerlidir ve formülün 3'e bölmesinin nedenidir.",
+    "question": "Piramit hacmi formülünde neden 3'e bölüyorsunuz?"
+   },
+   {
+    "answer": "Evet, yükseklik, tabanın merkezinden tepe noktasına düz yukarı ölçülen dikey yükseklik olduğu sürece, bir yüz boyunca eğik uzunluk değil. Dikey yükseklik, hacim formülünde görünen yüksekliktir.",
+    "question": "Bu, üçgen tabanlı bir piramit için çalışır mı?"
+   },
+   {
+    "answer": "Hayır. Dikdörtgen bir piramit için taban alanı basitçe uzunluk çarpı genişliktir; bu hesaplayıcı bunu ikinci bir sonuç olarak gösterir. Üçgen bir taban için taban alanı, tabanın yarısı çarpı üçgenin yüksekliği olurdu ve hacim yine o taban alanının üçte biri çarpı dikey yükseklik olurdu.",
+    "question": "Taban alanı her zaman uzunluk çarpı genişlik midir?"
+   },
+   {
+    "answer": "Hacmi 3 ile çarpın ve taban alanına bölün. Örneğin, hacmi 72 santimetreküp ve taban alanı 24 santimetrekare olan bir piramidin yüksekliği 72 x 3 / 24 = 9 santimetredir.",
+    "question": "Hacmi biliyorsam yüksekliği nasıl bulurum?"
+   }
+  ],
+  "formula": [
+   "Dikdörtgen bir piramidin hacmi H = (uzunluk x genişlik x yükseklik) / 3'tür. Uzunluk çarpı genişlik kısmı dikdörtgen tabanın alanıdır; bu yüzden formül H = (taban alanı x yükseklik) / 3 olarak da yazılabilir. 3'e bölme, şeklin geometrisinden gelir: bir piramit, aynı tabana ve aynı yüksekliğe sahip dikdörtgen bir kutunun hacminin tam olarak üçte birini kaplar.",
+   "Bu formüldeki yükseklik, tabana dik olarak tabanın merkezinden tepe noktasına ölçülen dikey yüksekliktir. Üçgen bir yüz boyunca eğik yükseklik farklı bir uzunluktur ve burada kullanılmamalıdır. Taban alanı sonucu, örneğin bir piramit çadırın veya çatının ne kadar zemin kaplayacağını bilmeniz gerektiğinde kendi başına faydalı olduğu için ayrı gösterilir."
+  ],
+  "howToUse": [
+   "Adım 1: Dikdörtgen tabanın uzunluğunu girin.",
+   "Adım 2: Dikdörtgen tabanın genişliğini girin.",
+   "Adım 3: Bir yüz boyunca eğik yükseklik değil, tabandan tepe noktasına dikey yüksekliği girin.",
+   "Adım 4: Hacmi ve taban alanını anında okuyun.",
+   "Adım 5: Piramidin ayak izine ihtiyacınız varsa taban alanını, kapasitesine veya içerdiği malzeme miktarına ihtiyacınız varsa hacmi kullanın."
+  ],
+  "intro": [
+   "Piramit, Mısır'ın antik piramitlerinden modern piramit çatılara, çadırlara ve ambalajlara kadar geometrinin en tanınabilir şekillerinden biridir. Hacmi, ne kadar alan kapladığını söyler; bu, bir anıttaki taş miktarını, bir çadırın içindeki havayı veya dekoratif bir piramit dökmek için gereken malzemeyi tahmin ediyor olsanız da önemlidir.",
+   "Bu hesaplayıcı, dikdörtgen tabanlı bir piramidin hacmini yalnızca üç ölçümden hesaplar: tabanın uzunluğu ve genişliği ile dikey yükseklik. Ayrıca tabanın alanını da gösterir; bu yüzden piramidin hem taban alanını hem de kapasitesini tek adımda alırsınız."
+  ],
+  "tips": [
+   "Her zaman tabandan uca düz yukarı ölçülen dikey yüksekliği kullanın. Yalnızca bir yüz boyunca eğik yüksekliği biliyorsanız, Pisagor teoremiyle dikey yüksekliği bulmak için tabanın merkezinden o yüzün kenarına olan mesafeye ihtiyacınız olacaktır. Üçte bir faktörünü unutmayın: bir piramit, aynı taban ve yüksekliğe sahip bir kutunun hacminin tam olarak üçte birini tutar; bu yüzden cevabınız çok büyük görünüyorsa 3'e böldüğünüzü kontrol edin."
+  ]
+ },
+ "description": "Dikdörtgen tabanlı bir piramidin hacmini taban uzunluğu, taban genişliği ve dikey yüksekliğinden, ayrıca taban alanını hesaplayın.",
+ "formulaText": "H = (uzunluk x genişlik x yükseklik) / 3; burada yükseklik, tabandan tepe noktasına dikey yüksekliktir.",
+ "howItWorks": "Bir piramit, aynı tabana ve yüksekliğe sahip kutunun tam olarak üçte birini doldurur. Hacmi ve taban alanını elde etmek için taban uzunluğunu, taban genişliğini ve dikey yüksekliği girin.",
+ "inputs": [
+  {
+   "id": "length",
+   "label": "Taban uzunluğu"
+  },
+  {
+   "id": "width",
+   "label": "Taban genişliği"
+  },
+  {
+   "id": "height",
+   "label": "Dikey yükseklik"
+  }
+ ],
+ "keywords": [
+  "piramit hacmi",
+  "piramit",
+  "piramit hacmi",
+  "dikdörtgen piramit",
+  "piramit hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Hacim"
+  },
+  {
+   "id": "baseArea",
+   "label": "Taban alanı"
+  }
+ ],
+ "title": "Piramit Hacmi Hesaplayıcı"
+}

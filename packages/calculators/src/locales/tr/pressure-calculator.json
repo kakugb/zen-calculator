@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "100 N'luk bir kuvvet 0.5 m²'lik bir alana bastırır. 100'ü 0.5'e bölmek 200.00 Pa basınç verir. Kilopaskala dönüştürmek, 200 bölü 1,000, yani 0.20 kPa'dır. Bu, yaklaşık 101.3 kPa olan atmosfer basıncının çok altında, hafif bir basınçtır.",
+    "title": "Örnek 1 — 0.5 m² üzerinde 100 N kuvvet"
+   },
+   {
+    "text": "500 N'luk bir kuvvet 0.25 m²'lik bir alana etki eder; belki küçük bir platformda duran bir kişi. 500'ü 0.25'e bölmek 2,000.00 Pa verir; bu 2.00 kPa'dır. Alanı tekrar yarıya, 0.125 m²'ye indirmek basıncı 4,000 Pa'ya iki katına çıkarır; bu da alanın basıncı ne kadar güçlü kontrol ettiğini gösterir.",
+    "title": "Örnek 2 — 0.25 m² üzerinde 500 N kuvvet"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Paskal (Pa), basıncın SI birimidir; bir metrekareye yayılmış bir newton kuvvete eşittir. Küçük bir birimdir; bu yüzden günlük basınçlar genellikle kilopaskal (kPa) veya bar olarak verilir. Deniz seviyesinde standart atmosfer basıncı yaklaşık 101,325 Pa veya 101.3 kPa'dır.",
+    "question": "Paskal nedir?"
+   },
+   {
+    "answer": "Keskin bir kenar, kör bir kenardan çok daha küçük bir temas alanına sahiptir. Aynı itme kuvvetiyle daha küçük alan çok daha yüksek basınç üretir; bu da malzemeyi ayırmaya yeter. Basınç formülü P = F / A bunu doğrudan açıklar: daha küçük A, daha büyük P anlamına gelir.",
+    "question": "Keskin bir bıçak, kör bir bıçaktan neden daha iyi keser?"
+   },
+   {
+    "answer": "Kuvvet, newton cinsinden ölçülen bir itme veya çekmedir; basınç ise o kuvvetin etki ettiği alana bölünmesi, paskal cinsinden ölçülür. Aynı 500 N kuvvet, bir şiltenin üzerine yayıldığında iğne ucunda yoğunlaştığından çok farklı hissettirir; çünkü basınç tamamen farklıdır.",
+    "question": "Basınç, kuvvetten nasıl farklıdır?"
+   },
+   {
+    "answer": "Atmosfer basıncı, üzerinizdeki havanın ağırlığının aşağı bastırmasıdır; deniz seviyesinde yaklaşık 101.3 kPa'dır. Yükseklikle düşer; bu yüzden dağda veya uçakta kulaklarınız tıkanır. Hava durumu haritaları genellikle basıncı hektopaskal olarak bildirir; burada 1 hPa, 100 Pa'ya eşittir.",
+    "question": "Atmosfer basıncı nedir?"
+   }
+  ],
+  "formula": [
+   "Basınç, kuvvetin alana bölünmesi olarak tanımlanır; P = F / A olarak yazılır. Basıncın SI birimi paskaldır (Pa); adını Blaise Pascal'dan alır ve bir paskal, bir metrekareye etki eden bir newtona eşittir. Bir paskal küçük bir birim olduğundan, kilopaskallar yaygındır: 1 kPa, 1,000 Pa'ya eşittir.",
+   "Formül, kuvvet arttığında veya alan azaldığında basıncın yükseldiğini gösterir. Alanı yarıya indirmek, aynı kuvvet için basıncı iki katına çıkarır. Bu yüzden ince topuklu bir ayakkabı ahşap zemini ezerken düz bir ayakkabı ezmez ve kesme aletleri ince bir kenara bilenir."
+  ],
+  "howToUse": [
+   "Adım 1: Kuvveti newton olarak girin, örneğin 100 N. Kilogram cinsinden bir ağırlık biliyorsanız, newton elde etmek için 9.81 ile çarpın.",
+   "Adım 2: Kuvvetin etki ettiği alanı metrekare olarak girin, örneğin 0.5 m².",
+   "Adım 3: Basıncı paskal olarak okuyun. Bir paskal, metrekare başına bir newtondur.",
+   "Adım 4: Pratik karşılaştırmalar için kilopaskal sonucunu kullanın; çünkü günlük basınçlar genellikle binlerce paskaldır.",
+   "Adım 5: Basıncın ne kadar keskin yükseldiğini görmek için aynı kuvvetle daha küçük bir alan deneyin."
+  ],
+  "intro": [
+   "Basınç her yerdedir: çevrenizdeki havada, araba lastiklerinizde, bir yüzme havuzunun dibindeki suda ve her adımda ayaklarınızın altında. Bir kuvvetin ne kadar yoğunlaştığını ölçer ve mütevazı bir kuvvet bile küçük bir alana odaklandığında muazzam bir basınç üretebilir.",
+   "Bu hesaplayıcı, basıncı iki değerden bulur: newton cinsinden kuvvet ve metrekare cinsinden alan. Sonucu paskal (Pa) ve kilopaskal (kPa) cinsinden verir; kilopaskal, lastik basıncı, hava durumu raporları ve mühendislik işleri için en sık kullanılan birimdir."
+  ],
+  "tips": [
+   "Birimleri tutarlı tutun: newton cinsinden kuvvet ve metrekare cinsinden alan, doğrudan paskal verir. Alanınız santimetrekare cinsindeyse, hesaplamadan önce metrekare elde etmek için 10,000'e bölün. Lastik veya hava durumu değerleri için kilopaskal sonucu genellikle daha faydalı sayıdır."
+  ]
+ },
+ "description": "Basıncı kuvvet ve alandan, P = F / A formülüyle paskal ve kilopaskal cinsinden hesaplayın.",
+ "formulaText": "Basınç = kuvvet / alan; burada kuvvet newton ve alan metrekare cinsindendir.",
+ "howItWorks": "Basınç, bir alana yayılmış kuvvettir. Aynı kuvvet, küçük bir alana etki ettiğinde çok daha yüksek basınç oluşturur; bu yüzden keskin bir bıçak keser ve geniş bir kar ayakkabısı batmanızı engeller.",
+ "inputs": [
+  {
+   "id": "force",
+   "label": "Kuvvet"
+  },
+  {
+   "id": "area",
+   "label": "Alan"
+  }
+ ],
+ "keywords": [
+  "basınç",
+  "basınç formülü",
+  "paskal",
+  "kuvvet alan basınç"
+ ],
+ "outputs": [
+  {
+   "id": "pressure",
+   "label": "Basınç"
+  },
+  {
+   "id": "pressureKpa",
+   "label": "Kilopaskal cinsinden basınç"
+  }
+ ],
+ "title": "Basınç Hesaplayıcı"
+}

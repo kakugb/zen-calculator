@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "O som viaja a 340 m/s no ar, e a onda tem 0.77 m de comprimento. Dividir 340 por 0.77 dá uma frequência de 441.56 Hz, muito próxima dos 440 Hz da nota musical Lá acima do Dó central. O período é 1 dividido por 441.56, que é 0.0023 segundo por ciclo.",
+    "title": "Exemplo 1 — Uma onda sonora de 0.77 m no ar"
+   },
+   {
+    "text": "Uma onda viaja a 300 m/s com um comprimento de onda de 1.5 m. Dividir 300 por 1.5 dá uma frequência de 200.00 Hz, um tom baixo próximo à parte inferior da faixa da voz humana. O período é 1 dividido por 200, que é 0.0050 segundo, então cada ciclo leva cinco milésimos de segundo.",
+    "title": "Exemplo 2 — Uma onda de 1.5 m a 300 m/s"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A frequência é medida em hertz (Hz), nomeada em homenagem a Heinrich Hertz. Um hertz significa um ciclo por segundo, então 440 Hz significa que 440 ciclos passam por um ponto a cada segundo. Frequências mais altas geralmente são dadas em quilohertz (kHz) ou megahertz (MHz), onde 1 kHz é 1,000 Hz e 1 MHz é 1,000,000 Hz.",
+    "question": "Em que a frequência é medida?"
+   },
+   {
+    "answer": "Para o som, a frequência é o que ouvimos como tom. Uma frequência mais alta soa mais aguda, e uma frequência mais baixa soa mais grave. Dobrar a frequência eleva o tom em uma oitava, e é por isso que o Lá acima do Dó central a 440 Hz soa uma oitava acima do Lá a 220 Hz.",
+    "question": "Qual é a relação entre frequência e tom?"
+   },
+   {
+    "answer": "Não. A audição humana cobre aproximadamente 20 Hz a 20,000 Hz, e o alcance diminui com a idade. Sons abaixo de 20 Hz são chamados de infrassom, e sons acima de 20,000 Hz são chamados de ultrassom. Os cães podem ouvir frequências mais altas do que os humanos, e os morcegos usam ultrassom para navegar.",
+    "question": "Os humanos podem ouvir todas as frequências?"
+   },
+   {
+    "answer": "O período é o tempo de um ciclo completo de onda, medido em segundos. É o inverso da frequência: T = 1 / f. Uma onda de 100 Hz tem um período de 0.01 segundo, enquanto uma onda de 1,000 Hz tem um período de apenas 0.001 segundo.",
+    "question": "O que é o período de uma onda?"
+   }
+  ],
+  "formula": [
+   "A equação da onda é v = f × λ, onde v é a velocidade da onda, f é a frequência e λ (lambda) é o comprimento de onda. Reorganizando, obtém-se f = v / λ: a frequência é igual à velocidade dividida pelo comprimento de onda. O período T é o inverso da frequência, T = 1 / f.",
+   "A frequência e o comprimento de onda são inversamente relacionados a uma velocidade fixa: reduzir o comprimento de onda pela metade dobra a frequência. É por isso que uma corda curta de um violão vibra mais rápido e soa mais aguda do que uma corda longa, e por que a luz azul tem uma frequência maior do que a luz vermelha."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a velocidade da onda em metros por segundo. O som no ar é de cerca de 340 m/s, e a luz no vácuo é de cerca de 300,000,000 m/s.",
+   "Passo 2: Digite o comprimento de onda em metros, por exemplo 0.77 m para uma onda sonora.",
+   "Passo 3: Leia a frequência em hertz. Um hertz significa um ciclo de onda por segundo.",
+   "Passo 4: Verifique o período, o tempo em segundos para um único ciclo de onda passar.",
+   "Passo 5: Compare as ondas experimentando um comprimento de onda menor para ver a frequência subir."
+  ],
+  "intro": [
+   "A frequência é o batimento cardíaco de cada onda. Ela diz quantos ciclos de onda passam por um ponto fixo a cada segundo, e é o que seu ouvido ouve como tom, o que um sintonizador de rádio seleciona como estação e o que um forno de micro-ondas usa para aquecer alimentos.",
+   "Esta calculadora encontra a frequência a partir da velocidade da onda e do comprimento de onda. Digite a velocidade em metros por segundo e o comprimento de onda em metros, e ela retorna a frequência em hertz, além do período, que é o tempo de um ciclo completo."
+  ],
+  "tips": [
+   "Combine suas unidades antes de calcular: velocidade em metros por segundo e comprimento de onda em metros dão hertz diretamente. Se um comprimento de onda for dado em centímetros, divida por 100 primeiro. Para ondas de rádio e luz, o resultado da frequência pode ser enorme, então converta hertz para megahertz dividindo por um milhão."
+  ]
+ },
+ "description": "Calcule a frequência de uma onda a partir de sua velocidade e comprimento de onda, além do período da onda.",
+ "formulaText": "Frequência = velocidade da onda / comprimento de onda, onde a velocidade está em m/s e o comprimento de onda em metros.",
+ "howItWorks": "A frequência conta quantos ciclos de onda passam por um ponto a cada segundo. Dadas a velocidade da onda e o comprimento de uma onda, esta calculadora encontra quantas ondas cabem em cada segundo de viagem.",
+ "inputs": [
+  {
+   "id": "speed",
+   "label": "Velocidade da onda"
+  },
+  {
+   "id": "wavelength",
+   "label": "Comprimento de onda"
+  }
+ ],
+ "keywords": [
+  "frequência",
+  "frequência de onda",
+  "fórmula de frequência",
+  "calculadora de hertz"
+ ],
+ "outputs": [
+  {
+   "id": "frequency",
+   "label": "Frequência"
+  },
+  {
+   "id": "period",
+   "label": "Período"
+  }
+ ],
+ "title": "Calculadora de Frequência"
+}

@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "4 kişi arasında bölünen ve %15 bahşişli 120 $'lık bir hesap, 120 çarpı 15 bölü 100 olan 18,00 $ bahşiş verir. Bahşişli toplam 138,00 $'dır ve her kişi 138 bölü 4, yani 34,50 $ öder. 34,50 $'lık dört ödeme tam olarak 138,00 $ eder; yani hesap tamamen karşılanır.",
+    "title": "Örnek 1 — 120 $ hesap, 4 kişi, %15 bahşiş"
+   },
+   {
+    "text": "3 kişi arasında bölünen ve %20 bahşişli 85 $'lık bir hesap, 85 çarpı 20 bölü 100 olan 17,00 $ bahşiş verir. Bahşişli toplam 102,00 $'dır ve her kişi 102 bölü 3, yani 34,00 $ öder. Cömert bir %20 bahşiş, bahşişsiz duruma kıyasla her kişiye yalnızca 5,67 $ fazlaya mal olur.",
+    "title": "Örnek 2 — 85 $ hesap, 3 kişi, %20 bahşiş"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Genellikle vergi öncesi tutar üzerinden, çoğu yerde adet böyledir. Bazı insanlar vergiyi içeren toplam üzerinden bahşiş verir; bu biraz daha büyük bir bahşiş verir. Her iki durumda da herkesin aynı rakamı kullanması için hesaplamadan önce anlaşın.",
+    "question": "Bahşiş vergiden önce mi sonra mı hesaplanmalı?"
+   },
+   {
+    "answer": "Hesaplayıcı her payı iki ondalık basamağa yuvarlar. Yuvarlanmış paylar toplamdan bir sent fazla veya az ederse bir kişi fazladan senti öder veya grup yukarı yuvarlar ve bozukluğu bahşişin bir parçası olarak bırakır.",
+    "question": "Hesap eşit bölünmezse ne olur?"
+   },
+   {
+    "answer": "İyi hizmet için Amerika Birleşik Devletleri'nde %15 ila %20 standarttır, diğer birçok ülkede %10 yaygındır ve bazı yerlerde hizmet bedeli zaten dahildir. Üzerine bahşiş eklemeden önce hesapta hizmet bedeli olup olmadığını kontrol edin.",
+    "question": "Standart bahşiş yüzdesi nedir?"
+   },
+   {
+    "answer": "Bu hesaplayıcı hesabı eşit böler; bu, grubun yemeği paylaştığı durumlara uygundur. Eşit olmayan bölmeler için her kişinin kendi kalemlerini ayrı ayrı hesaplayın ve hesaplayıcıyı yalnızca paylaşılan yemekler, vergi ve bahşiş için kullanın.",
+    "question": "Hesabı eşit olmayan şekilde bölebilir miyim?"
+   }
+  ],
+  "formula": [
+   "Bahşiş, hesap toplamının bahşiş yüzdesiyle çarpılıp 100'e bölünmesidir: bahşiş = toplam x bahşiş% / 100. 120 $'lık bir hesapta %15 bahşiş için bu, 120 x 15 / 100 = 18,00 $'dır. Bahşişli toplam, hesap artı bahşiş, 138,00 $'dır ve kişi başına pay, toplamın kişi sayısına bölünmesi, 138 / 4 = 34,50 $'dır.",
+   "Herkes eşit bölmede aynı payı öder; bu, grup yemeği paylaştığında adil kalır. Bir kişi diğerlerinden çok daha fazla sipariş verdiyse yalnızca paylaşılan kalemleri eşit bölün ve bireysel siparişleri ayrı olarak halledin."
+  ],
+  "howToUse": [
+   "Adım 1: Hesap toplamını girin, örneğin 120 $.",
+   "Adım 2: Hesabı kaç kişinin böldüğünü girin, örneğin 4.",
+   "Adım 3: Bahşiş yüzdesini ayarlayın, örneğin %15.",
+   "Adım 4: Bahşiş tutarını ve bahşişli toplamı okuyun.",
+   "Adım 5: Her kişi gösterilen kişi başına tutarı öder ve tutarlar tam toplama ulaşır."
+  ],
+  "intro": [
+   "Bir restoran hesabını arkadaşlar arasında bölmek basit olmalı, ancak bahşiş her zaman işi karmaşıklaştırır. Birinin 120 $'ın %15'ini hesaplaması, hesaba eklemesi ve dört kişiye bölmesi gerekir; genellikle garson beklerken ve herkes telefonuna uzanırken. Baskı altında zihinsel matematik yuvarlama hatalarına ve garip eksiklere yol açar.",
+   "Bu hesaplayıcı tüm bölmeyi tek adımda yapar. Hesap toplamını, kişi sayısını ve bahşiş yüzdesini girin; bahşişi, bahşişli toplamı ve her kişinin tam olarak ne ödediğini gösterir. Artık tahmin yok, kimin ne borçlu olduğu konusunda tartışma yok."
+  ],
+  "tips": [
+   "Kimse hesaplamaya başlamadan önce bahşiş yüzdesi konusunda anlaşın ve iki kez bahşiş vermemek için hesapta zaten bir hizmet bedeli olup olmadığını kontrol edin. Her kişinin payını en yakın dolara yukarı yuvarlamak, küçük hataları karşılamanın ve garsona biraz fazladan bırakmanın kolay bir yoludur."
+  ]
+ },
+ "description": "Bir restoran hesabını arkadaşlar arasında, bahşiş dahil bölün ve her kişinin tam olarak ne ödediğini görün.",
+ "formulaText": "Bahşiş = toplam x bahşiş% / 100. Bahşişli toplam = toplam + bahşiş. Kişi başına = bahşişli toplam / kişi sayısı.",
+ "howItWorks": "Bahşiş, hesabın yüzdesi olarak hesaplanır, toplamı vermek için hesaba eklenir ve ardından toplam kişi sayısına eşit olarak bölünür.",
+ "inputs": [
+  {
+   "id": "total",
+   "label": "Hesap toplamı"
+  },
+  {
+   "id": "people",
+   "label": "Kişi sayısı"
+  },
+  {
+   "id": "tipPercent",
+   "label": "Bahşiş"
+  }
+ ],
+ "keywords": [
+  "hesap bölme",
+  "hesap bölme hesaplayıcı",
+  "hesap bölücü",
+  "restoran hesabı bölme"
+ ],
+ "outputs": [
+  {
+   "id": "tip",
+   "label": "Bahşiş tutarı"
+  },
+  {
+   "id": "totalWithTip",
+   "label": "Bahşişli toplam"
+  },
+  {
+   "id": "perPerson",
+   "label": "Kişi başına"
+  }
+ ],
+ "title": "Hesap Bölme Hesaplayıcı"
+}

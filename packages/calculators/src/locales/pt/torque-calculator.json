@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você empurra uma chave inglesa com 50 N de força em um ponto a 0,4 m do parafuso. Multiplicar 50 por 0,4 dá um torque de 20,00 N·m. Convertendo para libras-pé, 20 vezes 0,737562 é 14,75 lb·ft. Isso é suficiente para apertar um parafuso pequeno, mas a porca de uma roda de carro precisa de muito mais.",
+    "title": "Exemplo 1 — Uma força de 50 N em uma chave de 0,4 m"
+   },
+   {
+    "text": "Um mecânico puxa um cabo mais curto com 120 N a 0,25 m do ponto de apoio. Multiplicar 120 por 0,25 dá um torque de 30,00 N·m. Em libras-pé, 30 vezes 0,737562 é 22,13 lb·ft. Dobrar o comprimento do cabo para 0,5 m dobraria o torque para 60 N·m com o mesmo esforço.",
+    "title": "Exemplo 2 — Uma força de 120 N em um cabo de 0,25 m"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O torque é o equivalente rotacional da força: ele mede com que intensidade uma força torce um objeto em torno de um ponto de apoio. Ele depende tanto do tamanho da força quanto da distância do ponto de apoio em que ela é aplicada. Uma força pequena longe do ponto de apoio pode produzir o mesmo torque que uma força grande perto dele.",
+    "question": "O que é torque?"
+   },
+   {
+    "answer": "A força empurra ou puxa um objeto em linha reta, medida em newtons, enquanto o torque torce um objeto em torno de um ponto de apoio, medido em newton-metros. O torque sempre precisa de um braço de alavanca: a mesma força cria mais torque quando atua mais longe do ponto de apoio.",
+    "question": "Qual é a diferença entre torque e força?"
+   },
+   {
+    "answer": "O torque do motor é a força de torção que o motor entrega às rodas, e ele decide com que intensidade um carro acelera a partir de baixa velocidade. Um torque alto em baixa rotação do motor faz o carro parecer potente ao arrancar ou subir ladeiras, enquanto a potência importa mais para a velocidade máxima.",
+    "question": "Por que o torque é importante nos motores de carro?"
+   },
+   {
+    "answer": "Um newton-metro (N·m) é a unidade SI de torque: um newton de força aplicado a um metro do ponto de apoio. É a unidade padrão na maior parte do mundo. Nos Estados Unidos, o torque é frequentemente citado em libras-pé (lb·ft), em que 1 N·m equivale a cerca de 0,7376 lb·ft.",
+    "question": "O que é um newton-metro?"
+   }
+  ],
+  "formula": [
+   "O torque é a força multiplicada pela distância do braço de alavanca, escrito como τ = F × r, em que F é a força e r é a distância do ponto de apoio. A unidade é o newton-metro (N·m). Um newton-metro equivale a cerca de 0,737562 libras-pé, que é como o segundo resultado é calculado.",
+   "A fórmula pressupõe que a força atue em ângulo reto com a alavanca, o que dá o torque máximo. Se a força for aplicada em um ângulo, apenas a parte perpendicular conta, então o torque é F × r × sen(θ). É por isso que empurrar ao longo do cabo da chave inglesa, em vez de atravessá-lo, quase não produz efeito de giro."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a força em newtons, por exemplo 50 N. Uma força de cerca de 10 N é aproximadamente o peso de um objeto de 1 kg.",
+   "Passo 2: Digite a distância do ponto de apoio em metros, por exemplo 0,4 m para o cabo de uma chave inglesa.",
+   "Passo 3: Leia o torque em newton-metros. Isso pressupõe que a força seja aplicada em ângulo reto com a alavanca.",
+   "Passo 4: Use o resultado em libras-pé ao comparar com especificações de motores ou ferramentas classificadas em unidades imperiais.",
+   "Passo 5: Experimente uma distância maior com a mesma força para ver como o torque aumenta."
+  ],
+  "intro": [
+   "O torque é o que faz as coisas girarem. Toda vez que você abre uma porta, aperta um parafuso, pedala uma bicicleta ou liga um motor, o torque está trabalhando, torcendo uma parte contra outra. Sem ele, as rodas não girariam e os motores não poderiam impulsionar um carro para frente.",
+   "Esta calculadora encontra o torque a partir de dois valores: a força aplicada em newtons e a distância do ponto de apoio em metros. Ela fornece o resultado em newton-metros (N·m) e em libras-pé (lb·ft), a unidade comumente usada para motores de carro nos Estados Unidos."
+  ],
+  "tips": [
+   "Meça a distância do ponto de apoio até o ponto exato onde a força é aplicada e aplique a força em ângulo reto para obter o torque máximo. Para as porcas das rodas do carro, use sempre uma chave de torque ajustada para a especificação do fabricante: torque insuficiente deixa a porca soltar, e torque excessivo pode esticar ou quebrar o parafuso. Calibre suas ferramentas regularmente e confira sempre os valores de torque no manual do fabricante."
+  ]
+ },
+ "description": "Calcule o torque a partir da força e da distância do braço de alavanca, em newton-metros e libras-pé.",
+ "formulaText": "Torque = força × distância, em que a força está em newtons e a distância é o braço de alavanca em metros.",
+ "howItWorks": "O torque é o efeito de giro de uma força. Empurrar uma chave inglesa longe do parafuso gira muito mais facilmente do que empurrar perto dele, porque o braço de alavanca mais longo multiplica a mesma força em mais torque.",
+ "inputs": [
+  {
+   "id": "force",
+   "label": "Força"
+  },
+  {
+   "id": "distance",
+   "label": "Distância do ponto de apoio"
+  }
+ ],
+ "keywords": [
+  "torque",
+  "fórmula de torque",
+  "newton metro",
+  "torque braço de alavanca"
+ ],
+ "outputs": [
+  {
+   "id": "torque",
+   "label": "Torque resultante"
+  },
+  {
+   "id": "torqueLbFt",
+   "label": "Torque em libras-pé"
+  }
+ ],
+ "title": "Calculadora de Torque"
+}

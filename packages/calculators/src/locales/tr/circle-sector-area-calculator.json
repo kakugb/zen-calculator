@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir pizza dilimi, yarıçapı 6 inç ve merkez açısı 90 derece olan bir dairenin dilimidir. Dilim, tüm dairenin dörtte biridir; çünkü 90 / 360 = 0.25. Alan 0.25 x pi x 6 kare = 0.25 x 3.14159 x 36 = 28.27 inçkaredir. Kavisli kenar, yani yay, 0.25 x 2 x pi x 6 = 9.42 inç uzunluğundadır. 12 inçlik bir pizzanın dörtte biri cömert bir dilimdir.",
+    "title": "Örnek 1 — Çeyrek pizza dilimi"
+   },
+   {
+    "text": "Bir bahçe fıskiyesi, yarıçapı 10 metre ve açısı 120 derece olan bir dilimi sular. Dilim, tam dairenin üçte biridir; çünkü 120 / 360 = 0.3333. Sulanan alan 0.3333 x pi x 10 kare = 0.3333 x 3.14159 x 100 = 104.72 metrekaredir. Sulanan alanın dış kenarındaki yay 0.3333 x 2 x pi x 10 = 20.94 metre uzunluğundadır. Alanı bilmek, çimin ne kadar su aldığını hesaplamanıza yardımcı olur.",
+    "title": "Örnek 2 — Bir fıskiye dilimi"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Dilim, pizza dilimi gibi bir dairenin dilimidir: merkezden kenara iki düz yarıçap artı onları birleştiren kavisli yay. Merkez açı, dairenin merkezinde iki yarıçap arasındaki açıdır; derece cinsinden ölçülür.",
+    "question": "Daire dilimi nedir?"
+   },
+   {
+    "answer": "Dilimin alanı, tüm dairenin alanının, açının 360 derecenin aynı kesri kadarıdır. 90 derecelik bir dilim dairenin dörtte biri, 180 derecelik bir dilim yarısı ve 360 derecelik bir dilim tüm dairedir.",
+    "question": "Açıyı neden 360'a bölüyorsunuz?"
+   },
+   {
+    "answer": "Evet. Yarım daire, merkez açısı 180 derece olan bir dilimdir. Açı olarak 180 girin; hesaplayıcı tam dairenin alanının yarısını ve çevresinin yarısını yay uzunluğu olarak verir.",
+    "question": "Bu, yarım daire hesaplayabilir mi?"
+   },
+   {
+    "answer": "Hayır. Yay uzunluğu, dilime ait çevrenin kesridir; dilimin çevresi ise iki düz yarıçapı da içerir. Yukarıdaki pizza dilimi için yay 9.42 inçtir ama dilimin tam çevresi 9.42 + 6 + 6 = 21.42 inçtir.",
+    "question": "Yay uzunluğu, dilimin çevresiyle aynı mı?"
+   }
+  ],
+  "formula": [
+   "Bir daire diliminin alanı A = (açı / 360) x pi x r karedir; burada r yarıçap ve açı derece cinsinden ölçülür. Yay uzunluğu Y = (açı / 360) x 2 x pi x r'dir. Her iki formül de tüm daireden başlar ve onun aynı kesrini alır: 360'a bölünen açı, dilimin kapsadığı tam dönüşün kesridir.",
+   "Tam bir dairenin alanı pi x r kare ve çevresi 2 x pi x r'dir. Dairenin dörtte birini kapsayan 90 derecelik bir dilim, alanın dörtte birine ve çevresinin dörtte birini yay olarak sahiptir. Her iki sonuç da aynı kesri kullandığından, açı derece cinsinden olmalıdır; açınız radyansa önce 180 / pi ile çarparak dönüştürün."
+  ],
+  "howToUse": [
+   "Adım 1: Dairenin yarıçapını, merkezden kenara mesafeyi girin.",
+   "Adım 2: Merkez açıyı derece olarak, 0 ile 360 arasında girin.",
+   "Adım 3: Devam etmeden önce açının radyan değil, derece cinsinden olduğunu kontrol edin.",
+   "Adım 4: Dilim alanını ve yay uzunluğunu anında okuyun.",
+   "Adım 5: Dilimin tam çevresine ihtiyacınız varsa, yay uzunluğuna yarıçapın iki katını ekleyin."
+  ],
+  "intro": [
+   "Bir dilim, bir dairenin dilimidir; pizza dilimi, yelpaze veya bir fıskiyenin bir açıyla süpürürken suladığı alanın şeklidir. Bir dilimin alanını ve kavisli kenarının uzunluğunu bulmak, yemek pişirme, bahçe işleri, inşaat ve tasarımda günlük bir geometri görevidir ve yalnızca iki ölçüm gerektirir: yarıçap ve merkez açı.",
+   "Bu hesaplayıcı, yarıçap ve derece cinsinden açıdan hem dilimin alanını hem de yayının uzunluğunu hesaplar. Dilimi tüm dairenin bir kesri olarak ele alır; bu yüzden sonuçlar ince bir dilimden tam 360 dereceye kadar herhangi bir açı için kesindir."
+  ],
+  "tips": [
+   "Açının derece cinsinden olduğundan emin olun: 90 derece çeyrek daire, 180 yarım ve 360 tam dairedir. Açınız radyansa, önce dereceye dönüştürmek için 57.2958 ile çarpın. Yay uzunluğu yalnızca kenarın kavisli kısmıdır; iki düz yarıçap dahil değildir; bu yüzden dilimin etrafındaki toplam mesafeye ihtiyacınız varsa onları ekleyin. Bir kontrol olarak, 360 derecelik bir dilim tam dairenin alanını ve çevresini tam olarak vermelidir."
+  ]
+ },
+ "description": "Bir daire diliminin alanını ve yay uzunluğunu yarıçapından ve derece cinsinden merkez açısından hesaplayın.",
+ "formulaText": "A = (açı / 360) x pi x r^2 ve Y = (açı / 360) x 2 x pi x r; burada açı derece cinsindendir.",
+ "howItWorks": "Bir dilim, merkez açısının 360'a bölünmesine eşit olan tam dairenin bir kesridir. Dairenin alanının aynı kesri dilim alanıdır ve çevresinin aynı kesri yay uzunluğudur.",
+ "inputs": [
+  {
+   "id": "radius",
+   "label": "Yarıçap"
+  },
+  {
+   "id": "angle",
+   "label": "Merkez açı"
+  }
+ ],
+ "keywords": [
+  "daire dilimi alanı",
+  "dilim alanı",
+  "yay uzunluğu",
+  "daire dilimi",
+  "pizza dilimi alanı"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Dilim alanı"
+  },
+  {
+   "id": "arcLength",
+   "label": "Yay uzunluğu"
+  }
+ ],
+ "title": "Daire Dilimi Alanı Hesaplayıcı"
+}

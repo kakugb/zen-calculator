@@ -1,0 +1,95 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Esses oito números têm uma média de 5,00 e um desvio padrão amostral de 2,14. O erro padrão é 2,14 dividido pela raiz quadrada de 8, cerca de 2,83, que é 0,76. Multiplicar pelo valor z de 95% de 1,96 dá uma margem de erro de 1,48. O intervalo de confiança de 95% para a média verdadeira é, portanto, 5,00 mais ou menos 1,48, ou aproximadamente 3,52 a 6,48.",
+    "title": "Exemplo 1 — 2, 4, 4, 4, 5, 5, 7, 9 com 95% de confiança"
+   },
+   {
+    "text": "Esses cinco números têm uma média de 30,00 e um desvio padrão amostral de 15,81. O erro padrão é 15,81 dividido pela raiz quadrada de 5, cerca de 2,24, que é 7,07. Multiplicar por 1,96 dá uma margem de erro de 13,86. O intervalo de confiança de 95% é 30,00 mais ou menos 13,86, ou cerca de 16,14 a 43,86, um intervalo amplo porque a amostra é pequena e dispersa.",
+    "title": "Exemplo 2 — 10, 20, 30, 40, 50 com 95% de confiança"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Significa que, se você repetisse a amostragem muitas vezes, cerca de 95% dos intervalos que você calculou conteriam a verdadeira média populacional. Não significa que há 95% de chance de que este intervalo a contenha, mas para fins práticos é a maneira padrão de expressar a incerteza de uma estimativa.",
+    "question": "O que significa um nível de confiança de 95%?"
+   },
+   {
+    "answer": "Porque o valor z é maior: 2,576 em vez de 1,96. Para ter mais confiança, você deve permitir uma faixa mais ampla de valores plausíveis para a média verdadeira. Não há como aumentar a confiança sem ampliar o intervalo, a menos que você colete mais dados.",
+    "question": "Por que 99% de confiança dá uma margem de erro maior?"
+   },
+   {
+    "answer": "Pegue a média da amostra e some e subtraia a margem de erro. Para uma média de 5,00 e uma margem de erro de 1,48, o intervalo é de 3,52 a 6,48. A verdadeira média populacional está plausivelmente em qualquer lugar dentro dessa faixa.",
+    "question": "Como uso a margem de erro para construir um intervalo de confiança?"
+   },
+   {
+    "answer": "Colete uma amostra maior. A margem de erro cai com a raiz quadrada do tamanho da amostra, então você precisa de quatro vezes mais observações para reduzi-la pela metade. Reduzir o nível de confiança também a encolhe, mas isso significa aceitar menos certeza.",
+    "question": "Como posso reduzir a margem de erro?"
+   }
+  ],
+  "formula": [
+   "A margem de erro é ME = z x s / raiz quadrada(n), em que s é o desvio padrão amostral, n é o tamanho da amostra e z é o valor para o nível de confiança escolhido: 1,645 para 90%, 1,96 para 95% e 2,576 para 99%. A parte s / raiz quadrada(n) é o erro padrão, e multiplicar por z o estende em um intervalo que deve conter a média verdadeira com a confiança declarada.",
+   "Uma confiança maior sempre significa um intervalo mais amplo, porque a única maneira de ter mais certeza é permitir uma faixa maior. A margem de erro diminui à medida que a amostra cresce, mas apenas com a raiz quadrada de n, então reduzir a margem pela metade precisa de quatro vezes mais observações."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seus números separados por vírgulas, por exemplo 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Passo 2: Escolha um nível de confiança: 90%, 95% ou 99%.",
+   "Passo 3: Leia a margem de erro, o resultado principal.",
+   "Passo 4: Some e subtraia-a da sua média amostral para obter o intervalo de confiança.",
+   "Passo 5: Experimente um nível de confiança mais alto e observe a margem de erro crescer, porque mais confiança precisa de um intervalo mais amplo."
+  ],
+  "intro": [
+   "Pesquisas e enquetes nunca relatam um único número sem uma margem de erro, porque qualquer resultado de uma amostra poderia ter saído diferente com uma amostra diferente. A margem de erro diz quão longe o resultado da amostra pode estar da verdade, então uma pesquisa mostrando 52% com uma margem de erro de 3 pontos realmente significa que o valor verdadeiro provavelmente está entre 49% e 55%.",
+   "Esta calculadora encontra a margem de erro para uma média amostral. Digite seus números, escolha um nível de confiança, e ela multiplica o erro padrão pelo valor z correspondente. Ela também mostra o próprio erro padrão, para que você possa ver quanto da margem vem da dispersão dos dados e quanto do nível de confiança."
+  ],
+  "tips": [
+   "Escolha 95% de confiança, a menos que você tenha um motivo para fazer o contrário, porque é o padrão na maioria das pesquisas e enquetes. Relate sempre a margem de erro ao lado de qualquer resultado amostral e lembre-se de que um intervalo amplo é honesto: ele diz que os dados não podem sustentar uma afirmação precisa."
+  ]
+ },
+ "description": "Calcule a margem de erro para uma média amostral com 90%, 95% ou 99% de confiança, com o erro padrão.",
+ "formulaText": "Margem de erro = z x s / raiz quadrada(n), em que z é 1,645 para 90%, 1,96 para 95% e 2,576 para 99% de confiança.",
+ "howItWorks": "A margem de erro é o erro padrão multiplicado por um valor z escolhido pelo nível de confiança. Some e subtraia-a da média amostral para obter o intervalo de confiança para a verdadeira média populacional.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Números (separados por vírgula)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  },
+  {
+   "id": "confidence",
+   "label": "Nível de confiança",
+   "options": [
+    {
+     "label": "90%",
+     "value": 1.645
+    },
+    {
+     "label": "95%",
+     "value": 1.96
+    },
+    {
+     "label": "99%",
+     "value": 2.576
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "margem de erro",
+  "calculadora de margem de erro",
+  "intervalo de confiança",
+  "fórmula da margem de erro"
+ ],
+ "outputs": [
+  {
+   "id": "moe",
+   "label": "Margem de erro"
+  },
+  {
+   "id": "standardError",
+   "label": "Erro padrão"
+  }
+ ],
+ "title": "Calculadora de Margem de Erro"
+}

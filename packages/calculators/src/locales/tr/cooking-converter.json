@@ -1,0 +1,134 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "3 fincanı mililitreye çevirin. 3'ü 236,588 ile çarparak 709,764 mililitre elde edin; yani 3 fincan 709,764 ml'dir. Bir tarif 3 fincan süt gerektiriyorsa yaklaşık 710 ml ölçün. Geri dönüştürürken 709,764 bölü 236,588 tam olarak 3 fincan verir.",
+    "title": "Örnek 1 — Üç fincan - mililitre"
+   },
+   {
+    "text": "2 yemek kaşığını çay kaşığına çevirin. 2'yi 14,7868 ile çarparak 29,5736 mililitre elde edin, ardından bir çay kaşığındaki mililitre olan 4,92892'ye bölün; bu da 6 verir. Yani 2 yemek kaşığı 6 çay kaşığıdır. Bu, bir yemek kaşığının üç çay kaşığına eşit olduğu mutfak kuralıyla uyuşur; bunu hatırlamaya değer.",
+    "title": "Örnek 2 — İki yemek kaşığı - çay kaşığı"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Bir yemek kaşığında tam olarak 3 çay kaşığı vardır: 14,7868 bölü 4,92892, 3'tür. Yani 2 yemek kaşığı 6 çay kaşığıdır ve yarım yemek kaşığı 1,5 çay kaşığıdır. Bu, ezberlenecek en kullanışlı mutfak dönüşümlerinden biridir.",
+    "question": "Bir yemek kaşığında kaç çay kaşığı vardır?"
+   },
+   {
+    "answer": "Bir ABD fincanı 236,588 mililitredir ve tariflerde genellikle 240 ml'ye yuvarlanır. Avustralya'da ve diğer bazı ülkelerde kullanılan metrik fincan tam olarak 250 ml'dir; bu yüzden dönüştürmeden önce tarifinizin hangi fincanı kastettiğini kontrol edin.",
+    "question": "Bir fincanda kaç mililitre vardır?"
+   },
+   {
+    "answer": "Hayır. Sıvı ons hacmi ölçer, yaklaşık 29,5735 mililitre; ons ise ağırlığı ölçer, yaklaşık 28,35 gram. Su için yakındırlar, çünkü 1 sıvı ons su yaklaşık 1 ons ağırlığındadır, ancak çoğu diğer malzeme için farklıdırlar.",
+    "question": "Sıvı ons, ons ile aynı mıdır?"
+   },
+   {
+    "answer": "Mililitreyi tek bir orta adım olarak kullanmak, her olası birim çifti için bir çarpan yerine yalnızca altı çarpan gerektiği anlamına gelir. Ayrıca matematiği tutarlı tutar: kaynak çarpanıyla çarpın, hedef çarpanına bölün ve cevap her zaman doğru olur.",
+    "question": "Neden mililitre üzerinden dönüştürülür?"
+   }
+  ],
+  "formula": [
+   "Her dönüşüm mililitre üzerinden yapılır. Her birimin kaç mililitreye eşit olduğunu veren bir çarpanı vardır: bir çay kaşığı 4,92892 mililitre, bir yemek kaşığı 14,7868 mililitre, bir fincan 236,588 mililitre, bir sıvı ons 29,5735 mililitre ve bir litre 1000 mililitredir. Dönüştürmek için değeri mililitreyi bulmak için kaynak birim çarpanıyla çarpın, ardından hedef birim çarpanına bölün.",
+   "Örneğin 3 fincan, 3 çarpı 236,588, yani 709,764 mililitredir. Aynı iki adımlı kural her birim çifti için geçerlidir; bu yüzden tüm dönüşümler için yalnızca altı çarpan gerekir. Burada ABD fincanının kullanıldığını unutmayın; 250 mililitrelik metrik fincanlar biraz daha büyüktür."
+  ],
+  "howToUse": [
+   "Adım 1: Dönüştürmek istediğiniz miktarı girin, örneğin 3.",
+   "Adım 2: Dönüştürdüğünüz birimi seçin, örneğin fincan.",
+   "Adım 3: Dönüştürmek istediğiniz birimi seçin, örneğin mililitre.",
+   "Adım 4: Dönüştürülmüş değeri okuyun ve ölçüp çıkarın.",
+   "Adım 5: Fırıncılık için mümkünse her şeyi mililitreye veya grama dönüştürün, çünkü hacim ölçüleri tartmaktan daha az hassastır."
+  ],
+  "intro": [
+   "Farklı ülkelerden gelen tarifler farklı hacim ölçüleri kullanır: Amerika Birleşik Devletleri'nde fincan ve yemek kaşığı, Avrupa'nın çoğunda mililitre ve litre ve küçük miktarlar için her yerde çay kaşığı. 3 fincan süt isteyen bir tarif, sürahınız mililitreyle işaretliyse işe yaramaz ve tahmin etmek bir keki mahvedebilir.",
+   "Bu dönüştürücü, herhangi bir yemek pişirme hacmini mililitre, çay kaşığı, yemek kaşığı, fincan, sıvı ons ve litre arasında anında değiştirir. Sahip olduğunuz birimi ve istediğiniz birimi seçin, değeri girin; dönüştürülmüş miktar, ortak taban olarak mililitre üzerinden hesaplanarak görünür."
+  ],
+  "tips": [
+   "Fırıncılık için tarif ağırlık veriyorsa malzemeleri hacimle ölçmek yerine tartın, çünkü bir fincan un nasıl kaşıklandığına bağlı olarak %20 değişebilir. Dönüştürürken mantıklı bir miktara yuvarlayın: pratikte 709,764 ml süt yalnızca 710 ml'dir."
+  ]
+ },
+ "description": "Yemek pişirme ölçülerini mililitre, çay kaşığı, yemek kaşığı, fincan, sıvı ons ve litre arasında dönüştürün.",
+ "formulaText": "Mililitre üzerinden dönüştürün: 'kaynak' çarpanıyla çarpın, 'hedef' çarpanına bölün.",
+ "howItWorks": "Her yemek pişirme hacmi önce mililitre üzerinden dönüştürülür. Örneğin 1 fincan = 236,588 mililitredir; bu yüzden fincanlar 236,588 ile çarpılır ve ardından çay kaşığı elde etmek için 4,92892'ye bölünür.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Değer"
+  },
+  {
+   "id": "fromUnit",
+   "label": "Kaynak",
+   "options": [
+    {
+     "label": "Mililitre",
+     "value": "ml"
+    },
+    {
+     "label": "Çay kaşığı",
+     "value": "tsp"
+    },
+    {
+     "label": "Yemek kaşığı",
+     "value": "tbsp"
+    },
+    {
+     "label": "Fincan",
+     "value": "cup"
+    },
+    {
+     "label": "Sıvı ons",
+     "value": "floz"
+    },
+    {
+     "label": "Litre",
+     "value": "L"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Hedef",
+   "options": [
+    {
+     "label": "Mililitre",
+     "value": "ml"
+    },
+    {
+     "label": "Çay kaşığı",
+     "value": "tsp"
+    },
+    {
+     "label": "Yemek kaşığı",
+     "value": "tbsp"
+    },
+    {
+     "label": "Fincan",
+     "value": "cup"
+    },
+    {
+     "label": "Sıvı ons",
+     "value": "floz"
+    },
+    {
+     "label": "Litre",
+     "value": "L"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "yemek pişirme dönüştürücü",
+  "fincan - ml",
+  "yemek kaşığı - çay kaşığı",
+  "tarif dönüştürücü"
+ ],
+ "title": "Yemek Pişirme Dönüştürücü",
+ "units": {
+  "L": "Litre",
+  "cup": "Fincan",
+  "floz": "Sıvı ons",
+  "ml": "Mililitre",
+  "tbsp": "Yemek kaşığı",
+  "tsp": "Çay kaşığı"
+ }
+}

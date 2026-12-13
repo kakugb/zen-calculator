@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Mevcut maaşınız $60,000 ve işvereniniz %5 zam teklif ediyor. Zam yılda $3,000 değerindedir ve yeni yıllık maaşınızı $63,000'a çıkarır. Yeni brüt aylık maaşınız $5,250'dir; bu, zamdan önceki aydan $250 daha fazladır. Bir yıl boyunca o fazladan $250'lık aylık tutar, tam $3,000'a ulaşır.",
+    "title": "Örnek 1 — $60,000 maaşta %5 zam"
+   },
+   {
+    "text": "Mevcut maaşınız $48,000 ve %7.5 zam için pazarlık yapıyorsunuz. Zam yılda $3,600 değerindedir ve yeni yıllık maaşınızı $51,600'a çıkarır. Yeni brüt aylık maaşınız $4,300'dür; bu, ayda $300 daha fazladır. Yüzde ilk örnekten daha yüksek olsa da dolar cinsinden zam yalnızca biraz daha büyüktür; çünkü başlangıç maaşı daha düşüktür.",
+    "title": "Örnek 2 — $48,000 maaşta %7.5 zam"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Maaşınıza bağlıdır. Yüzde zam maaşınızla birlikte büyür; bu yüzden yüksek bir maaşta küçük bir yüzde bile sabit bir tutarı geçebilir. Düşük bir maaşta sabit dolar zammı daha değerli olabilir. Karar vermeden önce ikisini de dolar cinsinden karşılaştırın.",
+    "question": "Yüzde zam, sabit dolar zammından daha mı iyidir?"
+   },
+   {
+    "answer": "Genellikle yalnızca taban maaşınıza uygulanır. İkramiyeler genellikle ayrı hesaplanır; ancak bazı işverenler ikramiyeyi maaşın yüzdesi olarak belirler; bu durumda zam ikramiyenizi de artırır. İşvereninize zammın ikramiye veya fazla mesai ücretini nasıl etkilediğini sorun.",
+    "question": "Zam ikramiyelere de uygulanır mı?"
+   },
+   {
+    "answer": "Brüt tutardan daha azını; çünkü vergi ve diğer kesintiler bir pay alır. Vergi oranınız 20% ise $3,000'lık zam, yıl boyunca eve götürdüğünüz tutara yaklaşık $2,400 ekler. Tam tutarı hesaplamak için brütten nete maaş hesaplayıcısını kullanın.",
+    "question": "Zammın ne kadarını gerçekten eve götüreceğim?"
+   },
+   {
+    "answer": "Birçok sektörde tipik bir yıllık zam yaklaşık 3 ila 5%'tir; bu, kabaca enflasyona ayak uydurur ve performansı ödüllendirir. Bir terfi veya yeni bir işe geçiş genellikle daha büyük bir artış getirir; bazen 10% veya daha fazla.",
+    "question": "Tipik bir yıllık zam nedir?"
+   }
+  ],
+  "formula": [
+   "Zam tutarı, mevcut maaşınızın zam yüzdesiyle çarpılıp 100'e bölünmesidir. Yani $60,000 maaşta %5 zam, $60,000 x 5 / 100, yani $3,000'dır. Yeni maaşınız, eski maaşınız artı zamdır; bu örnekte $63,000'dır.",
+   "Yeni aylık maaşınız, yeni yıllık maaşın 12'ye bölünmesidir. Bu, vergi ve diğer kesintiler öncesi brüt tutardır; bu yüzden bankanıza gerçekten yatan tutar daha düşük olacaktır. Hesaplayıcı brüt aylık maaşı gösterir; çünkü vergi ve kesintiler kişiden kişiye değişir."
+  ],
+  "howToUse": [
+   "Adım 1: Zamdan önceki mevcut yıllık maaşınızı girin, örneğin $60,000.",
+   "Adım 2: Zammı yüzde olarak yazın, örneğin 5%.",
+   "Adım 3: Dolar cinsinden zam tutarını, yeni yıllık maaşınızı ve yeni aylık maaşınızı okuyun.",
+   "Adım 4: Yeni aylık maaşı mevcut maaşınızla karşılaştırarak bütçenizdeki gerçek değişimi görün.",
+   "Adım 5: Teklifleri karşılaştırmak veya bir maaş görüşmesine hazırlanmak için farklı yüzdeler deneyin."
+  ],
+  "intro": [
+   "Maaş zammı genellikle yüzde olarak belirtilir; bu da bütçeniz için gerçekte ne anlama geldiğini hayal etmeyi zorlaştırır. %5 zam küçük görünebilir ama iyi bir maaşta yılda binlerce dolar ekleyebilir ve her aylık maaş bordrosuna faydalı bir tutar katabilir.",
+   "Bu hesaplayıcı, yüzde zammı gerçek sayılara çevirir. Mevcut yıllık maaşınızı ve zam yüzdesini girin; zam tutarını dolar cinsinden, yeni yıllık maaşınızı ve yeni aylık maaşınızı gösterir; böylece teklifin tam olarak ne kadar değerli olduğunu görürsünüz."
+  ],
+  "tips": [
+   "Maaş görüşmesinden önce bölgenizde benzer rollerin ne kadar ödediğini kontrol edin; böylece isteyeceğiniz adil yüzdeyi bilirsiniz. Zam bileşik olarak artar: bu yılki %5 zam, gelecek yılki zammın tabanını da yükseltir. Yürürlük tarihini de sorun; çünkü üç ay sonra başlayan bir zam, yıl boyunca şimdi başlayandan daha az değerlidir."
+  ]
+ },
+ "description": "Maaş artışınızı dolar cinsinden, yeni yıllık maaşınızı ve yeni aylık net maaşınızı hesaplayın.",
+ "formulaText": "Zam = mevcut maaş x zam % / 100. Yeni maaş = mevcut maaş + zam.",
+ "howItWorks": "Yüzde zam, mevcut yıllık maaşınıza uygulanır. Hesaplayıcı bu yüzdeyi dolar tutarına çevirir, maaşınıza ekler ve sonucu 12'ye bölerek yeni aylık maaşınızı gösterir.",
+ "inputs": [
+  {
+   "id": "salary",
+   "label": "Mevcut yıllık maaş"
+  },
+  {
+   "id": "raisePercent",
+   "label": "Zam yüzdesi"
+  }
+ ],
+ "keywords": [
+  "maaş zammı",
+  "maaş artışı",
+  "zam hesaplayıcı",
+  "maaş yükseltme",
+  "yeni maaş"
+ ],
+ "outputs": [
+  {
+   "id": "raiseAmount",
+   "label": "Zam tutarı"
+  },
+  {
+   "id": "newSalary",
+   "label": "Yeni yıllık maaş"
+  },
+  {
+   "id": "newMonthly",
+   "label": "Yeni aylık maaş"
+  }
+ ],
+ "title": "Maaş Zammı Hesaplayıcı"
+}

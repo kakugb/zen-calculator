@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você aquece 2 kg de água em 10 °C. A água tem um calor específico de 4.186 J/kg°C, então a energia é 2 × 4.186 × 10, que é 83.720,00 J. Dividir por 1.000 dá 83,72 kJ. Essa é a energia que uma chaleira de 1.000 W usa em cerca de 84 segundos.",
+    "title": "Exemplo 1 — Aquecer 2 kg de água em 10 °C"
+   },
+   {
+    "text": "Você aquece 0,5 kg de alumínio em 50 °C. O alumínio tem um calor específico de cerca de 900 J/kg°C, então a energia é 0,5 × 900 × 50, que é 22.500,00 J, ou 22,50 kJ. A mesma massa de água aquecida na mesma quantidade precisaria de quase cinco vezes mais energia.",
+    "title": "Exemplo 2 — Aquecer 0,5 kg de alumínio em 50 °C"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A capacidade de calor específico é a energia necessária para elevar a temperatura de um quilograma de uma substância em um grau Celsius, medida em J/kg°C. A água tem um valor alto de 4.186, enquanto os metais são muito mais baixos: o ferro é cerca de 450 e o alumínio cerca de 900, então os metais aquecem mais rápido do que a água.",
+    "question": "O que é capacidade de calor específico?"
+   },
+   {
+    "answer": "A temperatura mede o quão quente algo está, enquanto o calor é a energia transferida por causa de uma diferença de temperatura. Dois objetos podem estar na mesma temperatura, mas conter quantidades muito diferentes de energia térmica se suas massas ou materiais diferirem, assim como uma banheira e um copo podem conter água a 40 °C.",
+    "question": "Qual é a diferença entre calor e temperatura?"
+   },
+   {
+    "answer": "A água tem uma das maiores capacidades de calor específico de qualquer substância comum, 4.186 J/kg°C, então precisa de muita energia para cada grau de aquecimento. Isso também significa que ela esfria lentamente, e é por isso que uma bolsa de água quente permanece quente por horas e os oceanos moderam o clima.",
+    "question": "Por que a água demora tanto para aquecer?"
+   },
+   {
+    "answer": "Não. Esta fórmula cobre apenas mudanças de temperatura dentro de um estado da matéria, sólido, líquido ou gasoso. Derreter e ferver precisam de calor latente extra a uma temperatura constante, que é calculado separadamente com a fórmula do calor latente Q = m × L.",
+    "question": "Esta fórmula funciona para derreter ou ferver?"
+   }
+  ],
+  "formula": [
+   "A fórmula da energia térmica é Q = m × c × ΔT, em que Q é a energia em joules, m é a massa em quilogramas, c é a capacidade de calor específico em J/kg°C e ΔT é a variação de temperatura em graus Celsius. A capacidade de calor específico é a energia necessária para elevar um quilograma de uma substância em um grau.",
+   "A água tem um calor específico excepcionalmente alto de 4.186 J/kg°C, e é por isso que ela é usada em sistemas de aquecimento e por que os climas costeiros são amenos: a água absorve e libera grandes quantidades de calor com apenas pequenas mudanças de temperatura. Os metais, com calores específicos próximos de 450 a 900 J/kg°C, aquecem e esfriam muito mais rápido."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a massa em quilogramas, por exemplo 2 kg de água.",
+   "Passo 2: Digite a capacidade de calor específico. A água é 4.186 J/kg°C, o alumínio é cerca de 900 e o ferro é cerca de 450.",
+   "Passo 3: Digite a variação de temperatura em graus Celsius, por exemplo 10 °C.",
+   "Passo 4: Leia a energia térmica em joules. Um joule é uma unidade pequena, então grandes quantidades são mais fáceis em quilojoules.",
+   "Passo 5: Confira o resultado em quilojoules para comparar cozimento, aquecimento ou contas de energia."
+  ],
+  "intro": [
+   "Aquecer água para o chá, aquecer uma casa no inverno ou fundir metal em um forno, tudo se resume à mesma pergunta: quanta energia térmica é necessária? A resposta depende da massa, do material e de quanto a temperatura precisa mudar.",
+   "Esta calculadora usa a fórmula da energia térmica Q = m × c × ΔT. Digite a massa em quilogramas, a capacidade de calor específico em joules por quilograma por grau Celsius e a variação de temperatura em graus Celsius, e ela retorna a energia em joules e quilojoules."
+  ],
+  "tips": [
+   "Use o calor específico correto para o seu material: 4.186 para a água, cerca de 900 para o alumínio, 450 para o ferro e 385 para o cobre. A variação de temperatura é a diferença entre as temperaturas inicial e final, então aquecer água de 20 °C para 80 °C significa uma variação de 60 °C. Para resfriamento, a mesma fórmula dá a energia liberada. Ao comparar materiais diferentes, use sempre as mesmas unidades e confira o resultado em quilojoules."
+  ]
+ },
+ "description": "Calcule a energia térmica necessária para mudar a temperatura de uma substância, em joules e quilojoules.",
+ "formulaText": "Energia térmica Q = m × c × ΔT, em que m é a massa em kg, c é o calor específico em J/kg°C e ΔT é a variação de temperatura.",
+ "howItWorks": "Aquecer uma substância consome energia, e a quantidade depende de quanto há dela, do que ela é feita e de quanto sua temperatura precisa subir. A água precisa de muito mais calor do que o metal para o mesmo aumento de temperatura.",
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Massa"
+  },
+  {
+   "id": "specificHeat",
+   "label": "Capacidade de calor específico"
+  },
+  {
+   "id": "tempChange",
+   "label": "Variação de temperatura"
+  }
+ ],
+ "keywords": [
+  "energia térmica",
+  "calor específico",
+  "energia térmica",
+  "calculadora de capacidade térmica"
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Energia térmica"
+  },
+  {
+   "id": "energyKj",
+   "label": "Energia térmica em quilojoules"
+  }
+ ],
+ "title": "Calculadora de Energia Térmica"
+}

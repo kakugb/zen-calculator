@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você ganha $25 por hora e trabalha 40 horas por semana. Seu pagamento semanal é de $1,000, e ao longo de 52 semanas seu salário anual é de $52,000. Seu salário mensal é de $4,333.33. Este é o valor a comparar com uma oferta assalariada de cerca de $52,000 por ano, lembrando que cargos assalariados podem incluir licença remunerada e outros benefícios.",
+    "title": "Exemplo 1 — $25 por hora, 40 horas por semana"
+   },
+   {
+    "text": "Você ganha $18.50 por hora e trabalha 35 horas por semana. Seu pagamento semanal é de $647.50, e seu salário anual é de $33,670. Seu salário mensal é de $2,805.83. Se você passasse para uma semana de 40 horas com a mesma taxa, seu salário anual subiria para $38,480, o que mostra quanto vale cada hora extra por semana ao longo de um ano.",
+    "title": "Exemplo 2 — $18.50 por hora, 35 horas por semana"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O cálculo pressupõe que você receba por 52 semanas com as mesmas horas, o que corresponde a um emprego com licença remunerada. Se você tirar folga não remunerada, subtraia essas semanas: multiplique pelas semanas que você realmente trabalha, em vez de 52.",
+    "question": "Isso inclui feriados remunerados?"
+   },
+   {
+    "answer": "As horas extras geralmente são pagas a uma taxa mais alta, muitas vezes uma vez e meia, por isso não estão incluídas aqui. Calcule primeiro seu salário anual regular e depois some as horas extras separadamente, à taxa de horas extras, pelas horas adicionais.",
+    "question": "E quanto ao pagamento de horas extras?"
+   },
+   {
+    "answer": "Converta a taxa por hora em salário anual com esta calculadora e depois compare os totais. Considere também os benefícios: cargos assalariados geralmente incluem licença remunerada, plano de saúde e contribuições para aposentadoria, que uma taxa por hora pode não incluir.",
+    "question": "Como comparo um emprego por hora com um emprego assalariado?"
+   },
+   {
+    "answer": "Porque a maioria dos meses tem mais de quatro semanas. Há 52 semanas em um ano, então o mês médio tem cerca de 4.33 semanas. Dividir o salário anual por 12 dá o valor mensal correto.",
+    "question": "Por que o salário mensal não é o pagamento semanal vezes quatro?"
+   }
+  ],
+  "formula": [
+   "O salário anual é a sua taxa por hora multiplicada pelas horas trabalhadas por semana, multiplicada por 52 semanas no ano. Assim, a $25 por hora por 40 horas semanais, o cálculo é $25 x 40 x 52, ou seja, $52,000 por ano. Seu pagamento semanal é simplesmente a taxa por hora vezes as horas por semana, que é $1,000.",
+   "O salário mensal é o salário anual dividido por 12, o que dá $4,333.33 com $52,000 por ano. Este é um valor bruto, antes de impostos e descontos, e pressupõe que você trabalhe as mesmas horas todas as semanas do ano, incluindo feriados."
+  ],
+  "howToUse": [
+   "Passo 1: Digite sua taxa por hora em dólares, por exemplo $25.",
+   "Passo 2: Digite o número de horas que você trabalha por semana, como 40 para um emprego em tempo integral.",
+   "Passo 3: Leia seu salário anual, salário mensal e pagamento semanal instantaneamente.",
+   "Passo 4: Altere as horas para ver como o trabalho em meio período ou as horas extras mudam o total anual.",
+   "Passo 5: Compare o valor anual com ofertas de emprego assalariado antes de aceitar uma nova função."
+  ],
+  "intro": [
+   "Empregos por hora e empregos assalariados são difíceis de comparar diretamente, porque um informa uma taxa por hora e o outro, um total por ano. Uma taxa de $25 por hora parece modesta, mas ao longo de um ano completo de trabalho soma um salário sólido.",
+   "Esta calculadora converte um salário por hora em salário anual, salário mensal e valor de pagamento semanal. Digite sua taxa por hora e as horas que você trabalha por semana, e você poderá comparar ofertas por hora com ofertas assalariadas em igualdade de condições."
+  ],
+  "tips": [
+   "Ao comparar ofertas, compare sempre os totais anuais e os benefícios juntos, e não apenas a taxa anunciada. Um aumento de $1 na sua taxa por hora vale $2,080 por ano com 40 horas semanais, então até pequenos aumentos importam. Se você recebe semanalmente, multiplique seu pagamento semanal por 52 para verificar se o valor anual do seu empregador corresponde ao desta calculadora."
+  ]
+ },
+ "description": "Converta seu salário por hora em salário anual, salário mensal e pagamento semanal em segundos.",
+ "formulaText": "Salário anual = taxa por hora x horas por semana x 52 semanas. Salário mensal = salário anual / 12.",
+ "howItWorks": "Um ano tem 52 semanas, então multiplicar sua taxa por hora pelas horas trabalhadas por semana e depois por 52 dá o total anual. Dividir isso por 12 dá o equivalente mensal.",
+ "inputs": [
+  {
+   "id": "hourlyRate",
+   "label": "Taxa por hora"
+  },
+  {
+   "id": "hoursPerWeek",
+   "label": "Horas por semana"
+  }
+ ],
+ "keywords": [
+  "hora para salário",
+  "salário por hora",
+  "salário anual",
+  "conversor de salário",
+  "pagamento por hora"
+ ],
+ "outputs": [
+  {
+   "id": "annualSalary",
+   "label": "Salário anual"
+  },
+  {
+   "id": "monthlySalary",
+   "label": "Salário mensal"
+  },
+  {
+   "id": "weeklyPay",
+   "label": "Pagamento semanal"
+  }
+ ],
+ "title": "Calculadora de Salário por Hora para Salário Anual"
+}

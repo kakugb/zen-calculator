@@ -1,0 +1,134 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Converta 3 xícaras para mililitros. Multiplique 3 por 236,588 para obter 709,764 mililitros, então 3 xícaras são 709,764 ml. Se uma receita precisa de 3 xícaras de leite, meça cerca de 710 ml. Convertendo de volta, 709,764 dividido por 236,588 retorna exatamente 3 xícaras.",
+    "title": "Exemplo 1 — Três xícaras para mililitros"
+   },
+   {
+    "text": "Converta 2 colheres de sopa para colheres de chá. Multiplique 2 por 14,7868 para obter 29,5736 mililitros e depois divida por 4,92892, os mililitros em uma colher de chá, o que dá 6. Então 2 colheres de sopa são 6 colheres de chá. Isso corresponde à regra de cozinha de que uma colher de sopa equivale a três colheres de chá, que vale a pena lembrar.",
+    "title": "Exemplo 2 — Duas colheres de sopa para colheres de chá"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Há exatamente 3 colheres de chá em uma colher de sopa: 14,7868 dividido por 4,92892 é 3. Então 2 colheres de sopa são 6 colheres de chá e meia colher de sopa é 1,5 colher de chá. Esta é uma das conversões de cozinha mais úteis para memorizar.",
+    "question": "Quantas colheres de chá há em uma colher de sopa?"
+   },
+   {
+    "answer": "Uma xícara americana é 236,588 mililitros, geralmente arredondada para 240 ml em receitas. Uma xícara métrica, usada na Austrália e em alguns outros países, é exatamente 250 ml, então verifique qual xícara sua receita quer dizer antes de converter.",
+    "question": "Quantos mililitros há em uma xícara?"
+   },
+   {
+    "answer": "Não. Uma onça fluida mede volume, cerca de 29,5735 mililitros, enquanto uma onça mede peso, cerca de 28,35 gramas. Elas são próximas para a água, porque 1 onça fluida de água pesa cerca de 1 onça, mas diferem para a maioria dos outros ingredientes.",
+    "question": "Uma onça fluida é o mesmo que uma onça?"
+   },
+   {
+    "answer": "Usar mililitros como uma única etapa intermediária significa que apenas seis fatores são necessários em vez de um para cada par possível de unidades. Isso também mantém a matemática consistente: multiplique pelo fator de origem, divida pelo fator de destino e a resposta estará sempre correta.",
+    "question": "Por que converter por meio de mililitros?"
+   }
+  ],
+  "formula": [
+   "Cada conversão passa por mililitros. Cada unidade tem um fator que indica quantos mililitros ela equivale: uma colher de chá é 4,92892 mililitros, uma colher de sopa é 14,7868 mililitros, uma xícara é 236,588 mililitros, uma onça fluida é 29,5735 mililitros e um litro é 1000 mililitros. Para converter, multiplique o valor pelo fator da unidade de origem para obter mililitros e depois divida pelo fator da unidade de destino.",
+   "Por exemplo, 3 xícaras é 3 vezes 236,588, que é 709,764 mililitros. A mesma regra de duas etapas funciona para cada par de unidades, então apenas seis fatores são necessários para todas as conversões. Note que uma xícara americana é usada aqui; as xícaras métricas de 250 mililitros são um pouco maiores."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a quantidade que você quer converter, por exemplo 3.",
+   "Passo 2: Escolha a unidade da qual você está convertendo, como xícaras.",
+   "Passo 3: Escolha a unidade para a qual você está convertendo, como mililitros.",
+   "Passo 4: Leia o valor convertido e meça-o.",
+   "Passo 5: Para assar, converta tudo para mililitros ou gramas sempre que possível, porque as medidas de volume são menos precisas do que pesar."
+  ],
+  "intro": [
+   "Receitas de diferentes países usam medidas de volume diferentes: xícaras e colheres de sopa nos Estados Unidos, mililitros e litros na maior parte da Europa e colheres de chá em todos os lugares para pequenas quantidades. Uma receita que pede 3 xícaras de leite não serve se a sua jarra estiver marcada em mililitros, e adivinhar pode arruinar um bolo.",
+   "Este conversor muda qualquer volume de cozinha entre mililitros, colheres de chá, colheres de sopa, xícaras, onças fluidas e litros instantaneamente. Escolha a unidade que você tem e a unidade que você quer, digite o valor e a quantidade convertida aparece, calculada por meio de mililitros como base comum."
+  ],
+  "tips": [
+   "Para assar, pese os ingredientes em vez de medir por volume sempre que a receita der pesos, porque uma xícara de farinha pode variar em 20% dependendo de como é colhida. Ao converter, arredonde para uma quantidade sensata: 709,764 ml de leite são apenas 710 ml na prática."
+  ]
+ },
+ "description": "Converta medidas de cozinha entre mililitros, colheres de chá, colheres de sopa, xícaras, onças fluidas e litros.",
+ "formulaText": "Converta via mililitros: multiplique pelo fator 'de' e divida pelo fator 'para'.",
+ "howItWorks": "Cada volume de cozinha é convertido primeiro por meio de mililitros. Por exemplo, 1 xícara = 236,588 mililitros, então as xícaras são multiplicadas por 236,588 e depois divididas por 4,92892 para obter colheres de chá.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Valor"
+  },
+  {
+   "id": "fromUnit",
+   "label": "De",
+   "options": [
+    {
+     "label": "Mililitros",
+     "value": "ml"
+    },
+    {
+     "label": "Colheres de chá",
+     "value": "tsp"
+    },
+    {
+     "label": "Colheres de sopa",
+     "value": "tbsp"
+    },
+    {
+     "label": "Xícaras",
+     "value": "cup"
+    },
+    {
+     "label": "Onças fluidas",
+     "value": "floz"
+    },
+    {
+     "label": "Litros",
+     "value": "L"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Para",
+   "options": [
+    {
+     "label": "Mililitros",
+     "value": "ml"
+    },
+    {
+     "label": "Colheres de chá",
+     "value": "tsp"
+    },
+    {
+     "label": "Colheres de sopa",
+     "value": "tbsp"
+    },
+    {
+     "label": "Xícaras",
+     "value": "cup"
+    },
+    {
+     "label": "Onças fluidas",
+     "value": "floz"
+    },
+    {
+     "label": "Litros",
+     "value": "L"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "conversor de cozinha",
+  "xícaras para ml",
+  "colheres de sopa para colheres de chá",
+  "conversor de receitas"
+ ],
+ "title": "Conversor de Cozinha",
+ "units": {
+  "L": "Litros",
+  "cup": "Xícaras",
+  "floz": "Onças fluidas",
+  "ml": "Mililitros",
+  "tbsp": "Colheres de sopa",
+  "tsp": "Colheres de chá"
+ }
+}

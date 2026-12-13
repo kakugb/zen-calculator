@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir mağaza, 50 müşteriden 12'sinin mavi gömleği aldığını buluyor. Oran 12 bölü 50, yani 0,24 ve bağıl frekans 0,24 çarpı 100, yani %24,00'tür. Yani yaklaşık her dört müşteriden biri maviyi seçti. Diğer renkler kalan %76'yı oluşturuyorsa yüzdeler doğru toplanır.",
+    "title": "Örnek 1 — 50'de 12"
+   },
+   {
+    "text": "40 öğrencilik bir sınıfta 18'i matematiğin en sevdikleri ders olduğunu söylüyor. Oran 18 bölü 40, yani 0,45 ve bağıl frekans %45,00'tir. Sınıfın neredeyse yarısı matematiği tercih ediyor. %45'i ilk örnekteki %24 ile karşılaştırmak, sınıfın ve mağazanın toplamları farklı olmasına rağmen adildir.",
+    "title": "Örnek 2 — 40'ta 18"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Frekans, bir şeyin kaç kez olduğunun ham sayısıdır, örneğin 12. Bağıl frekans, bu sayının toplamın payı olarak ifadesidir, örneğin %24. Ham sayı örneklemin büyüklüğüne bağlıyken, bağıl frekans farklı büyüklükteki örneklemler arasında karşılaştırılabilir.",
+    "question": "Frekans ile bağıl frekans arasındaki fark nedir?"
+   },
+   {
+    "answer": "Birbirleriyle yakından ilişkilidirler. Bağıl frekans, gözlemlenen verilerde gerçekte olan şeydir, olasılık ise teorinin olması gerektiğini öngördüğü şeydir. Gözlem sayısı arttıkça bağıl frekans genellikle gerçek olasılığa yaklaşır.",
+    "question": "Bağıl frekans ile olasılık arasındaki fark nedir?"
+   },
+   {
+    "answer": "Evet, eğer her gözlem tam olarak bir kategoride sayılıyorsa. Yüzdeleriniz %100'den az toplanıyorsa bir kategori eksiktir; fazlaya toplanıyorsa bazı gözlemler iki kez sayılmıştır. %0,01'lik küçük yuvarlama farkları normaldir.",
+    "question": "Tüm bağıl frekanslar %100'e toplanmalı mı?"
+   },
+   {
+    "answer": "Hayır. Hiç gözlem yoksa bölünecek bir şey yoktur; bu yüzden bağıl frekans tanımsızdır. En az 1 toplam girin ve frekansın toplamdan büyük olmadığından emin olun.",
+    "question": "Toplam sıfır olabilir mi?"
+   }
+  ],
+  "formula": [
+   "Bağıl frekans, frekansın toplama bölünüp 100 ile çarpılmasıdır: bağıl frekans = (frekans / toplam) x 100. Oran, çarpmadan yapılan aynı bölmedir; yani 0 ile 1 arasında bir ondalıktır. 50'de 12 için oran 12 / 50 = 0,24 ve bağıl frekans 0,24 x 100 = %24'tür.",
+   "Bağıl frekanslar faydalıdır, çünkü örneklem büyüklüğünün etkisini ortadan kaldırırlar. 12 sayısı, 50 kişilik bir ankette 500 kişilik bir ankettekinden farklı bir anlama gelir, ancak %24 her ikisinde de aynı anlama gelir. Tüm kategorilerin bağıl frekanslarını toplamak her zaman %100 verir; bu, hiçbir şeyin kaçırılmadığını kontrol etmek için iyi bir yoldur."
+  ],
+  "howToUse": [
+   "Adım 1: Olayın kaç kez olduğunu, frekansı girin, örneğin 12.",
+   "Adım 2: Toplam gözlem sayısını girin, örneğin 50.",
+   "Adım 3: Bağıl frekansı yüzde olarak okuyun.",
+   "Adım 4: Daha ileri hesaplamalar için ondalık biçime ihtiyacınız varsa yanındaki oranı okuyun.",
+   "Adım 5: Diğer kategoriler için tekrarlayın ve tüm yüzdelerin toplamının %100 ettiğini kontrol edin."
+  ],
+  "intro": [
+   "Bağıl frekans basit bir soruyu yanıtlar: gözlemlenen her şeyin içinde bu belirli şey ne sıklıkla oldu? 50 müşteriden 12'si mavi gömleği seçtiyse bağıl frekans %24'tür; bu, ham 12 sayısından çok daha kolay anlaşılır ve karşılaştırılır.",
+   "Bu hesaplayıcı bir frekansı ve bir toplamı bağıl frekans yüzdesine ve bir orana dönüştürür. Frekans tablolarının, histogramların ve olasılığın temel yapı taşıdır ve farklı büyüklükteki grupları adil bir şekilde karşılaştırmanızı sağlar, çünkü yüzdeler her zaman aynı ölçeği paylaşır."
+  ],
+  "tips": [
+   "Farklı büyüklükteki grupları karşılaştırırken her zaman bağıl frekansları kullanın, çünkü ham sayılar sizi yanıltır. Kategorilerinizin her gözlemi kapsadığını ve yüzdelerin toplamının %100 ettiğini her zaman kontrol edin; bu, sorun çıkarmadan önce eksik veya iki kez sayılmış verileri yakalar. Yüzdeleri bir grafikte gösterirken her kategoriyi etiketleyin ve toplamın yüzde 100 olduğunu grafiğin altına yazın; böylece okuyan herkes payları bir bakışta anlar."
+  ]
+ },
+ "description": "Bir olayın bağıl frekansını yüzde ve oran olarak, frekansından ve toplamdan bulun.",
+ "formulaText": "Bağıl frekans = frekans / toplam x 100. Oran = frekans / toplam.",
+ "howItWorks": "Bağıl frekans, bir şeyin ne sıklıkla olduğunu, tüm gözlemlerin payı olarak ifade eder. Oranı bulmak için frekansı toplama bölün, ardından yüzdeyi bulmak için 100 ile çarpın.",
+ "inputs": [
+  {
+   "id": "frequency",
+   "label": "Frekans"
+  },
+  {
+   "id": "total",
+   "label": "Toplam gözlem sayısı"
+  }
+ ],
+ "keywords": [
+  "bağıl frekans",
+  "bağıl frekans hesaplayıcı",
+  "frekans yüzdesi",
+  "oran hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "relativeFrequency",
+   "label": "Bağıl frekans"
+  },
+  {
+   "id": "proportion",
+   "label": "Oran"
+  }
+ ],
+ "title": "Bağıl Frekans Hesaplayıcı"
+}

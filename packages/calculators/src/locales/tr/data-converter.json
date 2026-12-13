@@ -1,0 +1,126 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "2 gigabaytı megabayta çevirin. 2'yi 1073741824 ile çarparak 2147483648 bayt elde edin, ardından bir megabayttaki bayt olan 1048576'ya bölün; bu da 2048 verir. Yani 2 gigabayt 2048 megabayttır. 2 gigabaytlık bir video dosyası bu nedenle 2048 megabayt depolama kaplar.",
+    "title": "Örnek 1 — İki gigabayt - megabayt"
+   },
+   {
+    "text": "500 megabaytı gigabayta çevirin. 500'ü 1048576 ile çarparak 524288000 bayt elde edin, ardından bir gigabayttaki bayt olan 1073741824'e bölün; bu da 0,4883 verir. Yani 500 megabayt yaklaşık 0,4883 gigabayttır; yarım gigabaytın biraz altındadır. Bu yüzden 500 megabaytlık bir dosya 1 gigabaytlık bir sürücüye kolayca sığar.",
+    "title": "Örnek 2 — 500 megabayt - gigabayt"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "İşletim sistemlerinin kullandığı ikili birimler kullanıldığında bir gigabaytta 1024 megabayt vardır. Bazı sabit disk üreticileri bunun yerine gigabayt başına 1000 megabayt belirtir; bu yüzden 1 terabayt olarak etiketlenen bir sürücü bilgisayarınızda yaklaşık 931 gigabayt olarak görünür.",
+    "question": "Bir gigabaytta kaç megabayt vardır?"
+   },
+   {
+    "answer": "Bilgisayarların kullandığı ikili sistemde bir kilobayt 1024 bayttır. 1024 sayısı 2'nin 10. kuvvetidir; bu yüzden bilgisayar depolaması her adımda 1000 yerine 1024 kat artar.",
+    "question": "Bir kilobaytta kaç bayt vardır?"
+   },
+   {
+    "answer": "Bir terabaytta 1024 gigabayt vardır. 1,5 terabaytlık bir sürücü bu nedenle 1536 gigabayt tutar. Bir üretici ondalık birimler kullanıyorsa terabayt başına 1000 gigabayt belirtebilir; bu yüzden hangi sistemin kullanıldığını kontrol edin.",
+    "question": "Bir terabaytta kaç gigabayt vardır?"
+   },
+   {
+    "answer": "Baytı tek bir orta adım olarak kullanmak, her olası birim çifti için bir çarpan yerine yalnızca beş çarpan gerektiği anlamına gelir. Ayrıca matematiği tutarlı tutar: kaynak çarpanıyla çarpın, hedef çarpanına bölün ve cevap her zaman doğru olur.",
+    "question": "Neden bayt üzerinden dönüştürülür?"
+   }
+  ],
+  "formula": [
+   "Her dönüşüm bayt üzerinden yapılır. Her birimin kaç bayta eşit olduğunu veren bir çarpanı vardır: bir kilobayt 1024 bayt, bir megabayt 1048576 bayt, bir gigabayt 1073741824 bayt ve bir terabayt 1099511627776 bayttır. Dönüştürmek için değeri baytı bulmak için kaynak birim çarpanıyla çarpın, ardından hedef birim çarpanına bölün.",
+   "Örneğin 2 gigabayt, 2 çarpı 1073741824, yani 2147483648 bayttır ve 1048576'ya bölmek 2048 megabayt verir. Aynı iki adımlı kural her birim çifti için geçerlidir; bu yüzden tüm dönüşümler için yalnızca beş çarpan gerekir."
+  ],
+  "howToUse": [
+   "Adım 1: Dönüştürmek istediğiniz veri boyutunu girin, örneğin 2.",
+   "Adım 2: Dönüştürdüğünüz birimi seçin, örneğin gigabayt.",
+   "Adım 3: Dönüştürmek istediğiniz birimi seçin, örneğin megabayt.",
+   "Adım 4: Dönüştürülmüş değeri okuyun ve cevabınızı kontrol etmek için birimleri değiştirerek geri dönüştürün.",
+   "Adım 5: Cihazınızın veya hizmetinizin adım başına 1024 mü yoksa 1000 mi kullandığını kontrol edin, çünkü bazı üreticiler ondalık gigabayt belirtir."
+  ],
+  "intro": [
+   "Dosya boyutları ve depolama bayt, kilobayt, megabayt, gigabayt ve terabayt cinsinden ölçülür ve sayılar her adımda 1024 kat artar. Bu, zihinsel dönüşümü zorlaştırır: 500 megabaytlık bir video yarım gigabayt mıdır ve 2 gigabaytlık bir dosyada kaç kilobayt vardır?",
+   "Bu dönüştürücü, herhangi bir veri boyutunu bayt, kilobayt, megabayt, gigabayt ve terabayt arasında anında değiştirir. Sahip olduğunuz birimi ve istediğiniz birimi seçin, değeri girin; dönüştürülmüş boyut, ortak taban olarak bayt üzerinden hesaplanarak görünür. İndirmeleri, depolamayı ve dosya sınırlarını kontrol etmek için faydalıdır."
+  ],
+  "tips": [
+   "1024 kuralını unutmayın: her bir üst basamak 1024 kat daha büyüktür; yani bir gigabayt 1024 megabayt ve bir megabayt 1024 kilobayttır. Bir sürücü etiketinden daha küçük göründüğünde bu genellikle bir arıza değil, 1000'e karşı 1024 farkıdır; bu yüzden endişelenmeden önce doğru sistemle dönüştürün."
+  ]
+ },
+ "description": "Bayt, kilobayt, megabayt, gigabayt ve terabayt arasında anında dönüştürün.",
+ "formulaText": "Bayt üzerinden dönüştürün: 'kaynak' çarpanıyla çarpın, 'hedef' çarpanına bölün. Her bir üst basamak 1024 kat daha büyüktür.",
+ "howItWorks": "Her veri birimi önce bayt üzerinden dönüştürülür. Örneğin 1 gigabayt = 1073741824 bayttır; bu yüzden gigabaytlar 1073741824 ile çarpılır ve ardından megabayt elde etmek için 1048576'ya bölünür.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Değer"
+  },
+  {
+   "id": "fromUnit",
+   "label": "Kaynak",
+   "options": [
+    {
+     "label": "Bayt",
+     "value": "B"
+    },
+    {
+     "label": "Kilobayt",
+     "value": "KB"
+    },
+    {
+     "label": "Megabayt",
+     "value": "MB"
+    },
+    {
+     "label": "Gigabayt",
+     "value": "GB"
+    },
+    {
+     "label": "Terabayt",
+     "value": "TB"
+    }
+   ]
+  },
+  {
+   "id": "toUnit",
+   "label": "Hedef",
+   "options": [
+    {
+     "label": "Bayt",
+     "value": "B"
+    },
+    {
+     "label": "Kilobayt",
+     "value": "KB"
+    },
+    {
+     "label": "Megabayt",
+     "value": "MB"
+    },
+    {
+     "label": "Gigabayt",
+     "value": "GB"
+    },
+    {
+     "label": "Terabayt",
+     "value": "TB"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "veri dönüştürücü",
+  "GB - MB",
+  "MB - GB",
+  "bayt - kilobayt",
+  "depolama dönüştürücü"
+ ],
+ "title": "Veri Dönüştürücü",
+ "units": {
+  "B": "Bayt",
+  "GB": "Gigabayt",
+  "KB": "Kilobayt",
+  "MB": "Megabayt",
+  "TB": "Terabayt"
+ }
+}

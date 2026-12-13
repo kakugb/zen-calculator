@@ -1,0 +1,93 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir aracı $30,000'a alıyorsunuz ve $5,000 peşinat veriyorsunuz; bu yüzden kredi tutarı $25,000'dır. 5 yıl boyunca %7 yıllık faizle aylık ödeme $495.03'tür. 60 ay boyunca toplam $29,701.80 ödersiniz; bu yüzden kredi faize $4,701.80'e mal olur. Faiz sayıldığında araç size gerçekten $34,701.80'e mal olur.",
+    "title": "Örnek 1 — 5 yılda $30,000'lık araç"
+   },
+   {
+    "text": "Bir aracı $20,000'a alıyorsunuz ve $2,000 peşinat veriyorsunuz; bu yüzden kredi tutarı $18,000'dır. 4 yıl boyunca %5 yıllık faizle aylık ödeme $414.53'tür. 48 ay boyunca toplam $19,897.44 ödersiniz; bu yüzden kredi faize $1,897.44'e mal olur. Daha düşük oran ve daha kısa vade, faizi ilk örneğin çok altında tutar.",
+    "title": "Örnek 2 — 4 yılda $20,000'lık araç"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "%20 peşinat iyi bir hedeftir; çünkü borçlandığınız tutarı düşürür, faizi azaltır ve aracın değerinden daha fazla borçlu kalmanızı önler. %10 bile yardımcı olur: peşinatın her doları, faiz ödemediğiniz bir dolardır.",
+    "question": "Araç için ne kadar peşinat ödemeliyim?"
+   },
+   {
+    "answer": "Aylık ödemeyi düşürür ama toplam faizi artırır ve değer kaybeden bir araç için ödeme yapmaya devam etmenize neden olur. 5 yıllık vade yaygın bir dengedir. Araçta 7 yıllık bir kredi genellikle faizde çok daha pahalıya mal olur ve aracın değerinden daha fazla borçlu kalmanıza yol açabilir.",
+    "question": "Daha uzun bir araç kredisi vadesi iyi bir fikir mi?"
+   },
+   {
+    "answer": "Evet, çok etkiler. Kredi verenler, güçlü kredisi olan borçlulara daha düşük oranlar sunar ve yalnızca %2'lik bir fark bile aylık ödemeyi ve toplam faizi yüzlerce veya binlerce değiştirir. Başvurmadan önce kredi durumunuzu kontrol edin ve hataları düzeltin.",
+    "question": "Kredi puanım araç kredisi oranını etkiler mi?"
+   },
+   {
+    "answer": "Çoğu durumda evet ve herhangi bir ek ödeme anaparaya gider; bu da faizi azaltır. Önce erken ödeme cezası için kredi sözleşmesini kontrol edin; çünkü birkaç kredi veren hâlâ ceza almaktadır.",
+    "question": "Araç kredisini erken kapatabilir miyim?"
+   }
+  ],
+  "formula": [
+   "Kredi tutarı, araç fiyatından peşinatın çıkarılmasıdır. $30,000'lık bir araçta $5,000 peşinatla $25,000 borçlanırsınız. Aylık ödeme standart kredi formülünü kullanır: ödeme = K x r x (1+r)^n / ((1+r)^n - 1); burada K kredi tutarı, r aylık faiz oranı ve n aylık ödeme sayısıdır.",
+   "Toplam faiz, aylık ödemenin ay sayısıyla çarpılıp kredi tutarının çıkarılmasıdır. Daha uzun bir vade aylık ödemeyi düşürür ama toplam faizi artırır; çünkü daha yavaş düşen bir bakiye üzerinden daha fazla ay faiz ödersiniz."
+  ],
+  "howToUse": [
+   "Adım 1: Aracın tam fiyatını girin, örneğin $30,000.",
+   "Adım 2: Peşinatınızı girin, örneğin birikimden ödenen $5,000 veya takas değeri.",
+   "Adım 3: Kredi verenin belirttiği yıllık faiz oranını yazın, örneğin 7%.",
+   "Adım 4: Kredi vadesini yıl olarak belirleyin; tipik bir araç kredisi için 5 yıl kullanın.",
+   "Adım 5: Kredi tutarını, aylık ödemeyi ve toplam faizi okuyun; ardından daha büyük bir peşinat veya daha kısa bir vade deneyin."
+  ],
+  "intro": [
+   "Araç kredisi, büyük bir satın almayı aylık ödemeye dönüştürür; ancak gerçek maliyet, camdaki fiyattan daha fazladır. Faiz, kredi ömrü boyunca binlerce ekler ve peşinatınızın büyüklüğü ile vadenin uzunluğu aylık tutarı çok değiştirir.",
+   "Bu hesaplayıcı, araç kredinizi fiyat, peşinat, faiz oranı ve vadeden hesaplar. Borçlanmanız gereken tutarı, aylık ödemenizi ve ödeyeceğiniz toplam faizi gösterir; böylece gerçekten neyi karşılayabileceğinize karar verebilirsiniz."
+  ],
+  "tips": [
+   "Satıcıya gitmeden önce bankanızdan bir kredi teklifi alın; böylece ilk teklifi kabul etmek yerine oranları karşılaştırabilirsiniz. Aylık ödemeyi elinize geçen maaşın yaklaşık %15'inin altında tutun ve işletme maliyetlerini de unutmayın: sigorta, yakıt ve bakım kredinin üzerindedir. Daha kısa bir vade ve daha büyük bir peşinat, toplam maliyeti azaltmanın en ucuz iki yoludur."
+  ]
+ },
+ "description": "Aylık araç kredisi ödemenizi, borçlanmanız gereken tutarı ve ödeyeceğiniz toplam faizi hesaplayın.",
+ "formulaText": "Kredi tutarı = araç fiyatı - peşinat. Aylık ödeme = K x r x (1+r)^n / ((1+r)^n - 1); burada r aylık oran ve n ay sayısıdır.",
+ "howItWorks": "Kredi tutarı, araç fiyatından peşinatınızın çıkarılmasıdır. Aylık ödeme, standart kredi formülüyle hesaplanır; ödünç alınan tutar ve faizi kredi vadesine eşit olarak yayılır.",
+ "inputs": [
+  {
+   "id": "price",
+   "label": "Araç fiyatı"
+  },
+  {
+   "id": "downPayment",
+   "label": "Peşinat"
+  },
+  {
+   "id": "rate",
+   "label": "Yıllık faiz oranı"
+  },
+  {
+   "id": "years",
+   "label": "Kredi vadesi"
+  }
+ ],
+ "keywords": [
+  "araç kredisi",
+  "taşıt kredisi",
+  "araç ödemesi",
+  "araç finansmanı",
+  "aylık araç ödemesi"
+ ],
+ "outputs": [
+  {
+   "id": "loanAmount",
+   "label": "Kredi tutarı"
+  },
+  {
+   "id": "emi",
+   "label": "Aylık ödeme"
+  },
+  {
+   "id": "totalInterest",
+   "label": "Toplam faiz"
+  }
+ ],
+ "title": "Araç Kredisi Hesaplayıcı"
+}

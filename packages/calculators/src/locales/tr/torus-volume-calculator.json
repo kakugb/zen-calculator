@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Simit biçimli bir halkanın büyük yarıçapı 10 cm'dir; deliğin merkezinden tüpün merkezine ölçülür ve küçük yarıçapı 2 cm'dir; tüpün kendisinin yarıçapıdır. Hacim 2 x pi kare x 10 x 2 karedir. Pi kare yaklaşık 9.8696 olduğundan, bu 2 x 9.8696 x 10 x 4 = 789.57 santimetreküp verir. Yüzey alanı 4 x pi kare x 10 x 2 = 789.57 santimetrekaredir. İki sayı burada eşit çıkar; çünkü küçük yarıçap 2'dir; bu bir tesadüftür, kural değildir.",
+    "title": "Örnek 1 — Simit biçimli bir halka"
+   },
+   {
+    "text": "Bir kauçuk O-ring'in büyük yarıçapı 8 mm ve küçük yarıçapı 3 mm'dir. Hacmi 2 x pi kare x 8 x 3 kare = 2 x 9.8696 x 8 x 9 = 1,421.22 milimetreküptür. Yüzey alanı 4 x pi kare x 8 x 3 = 4 x 9.8696 x 8 x 3 = 947.48 milimetrekaredir. Bu sefer hacim ve yüzey alanı farklıdır; genellikle de öyledir. Yüzey alanı, ne kadar kauçuğun açıkta olduğunu söylerken, hacim halkanın ne kadar kauçuk içerdiğini söyler.",
+    "title": "Örnek 2 — Bir kauçuk O-ring"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Büyük yarıçap, deliğin merkezinden tüpün merkezine olan mesafedir. Küçük yarıçap, tüpün kendisinin yarıçapıdır; torusu ikiye keserseniz gördüğünüz yuvarlak kesittir. Büyük yarıçap her zaman küçük yarıçaptan büyük olmalıdır; aksi takdirde şekil kendisiyle çakışır.",
+    "question": "Büyük ve küçük yarıçaplar nedir?"
+   },
+   {
+    "answer": "Evet. Simit, poğaça, can simidi ve O-ring günlük hayatta toroslardır. Aynı formüller, büyük yarıçapı tüpün merkezine ve küçük yarıçapı tüp boyunca ölçtüğünüz sürece herhangi biri için geçerlidir.",
+    "question": "Simit gerçekten bir torus mu?"
+   },
+   {
+    "answer": "Belirli değerler için olabilir ve bu bir hata değildir. Hacim, küçük yarıçapın karesine bağlıyken, yüzey alanı küçük yarıçapın kendisine bağlıdır; bu yüzden ikisi, küçük yarıçap tam olarak 2 birim olduğunda eşittir. Başka herhangi bir küçük yarıçapta farklıdırlar.",
+    "question": "İlk örnekte hacim ve yüzey alanı neden eşit çıktı?"
+   },
+   {
+    "answer": "Dış çapı 2'ye bölün ve küçük yarıçapı çıkarın. Örneğin, halka dıştan 24 cm genişliğindeyse ve tüp 4 cm kalınlığındaysa, küçük yarıçap 2 cm'dir ve büyük yarıçap 12 - 2 = 10 cm'dir.",
+    "question": "Dış çaptan büyük yarıçapı nasıl bulurum?"
+   }
+  ],
+  "formula": [
+   "Bir torusun hacmi H = 2 x pi kare x R x r karedir; burada R büyük yarıçap ve r küçük yarıçaptır. Yüzey alanı A = 4 x pi kare x R x r'dir. Her iki formül de Pappus'un merkez teoreminden gelir; bu teorem, bir dairenin bir eksen etrafında döndürülmesiyle oluşan bir şeklin hacminin ve yüzey alanının, dairenin merkezinin kat ettiği mesafeye ve dairenin alanına veya çevresine bağlı olduğunu söyler.",
+   "Tüpün merkezi R yarıçaplı tam bir daire çizer; bu, 2 x pi x R mesafesidir. Bu mesafenin tüpün kesit alanıyla, pi x r kareyle çarpılması hacmi verir. Tüpün kesitinin çevresiyle, 2 x pi x r ile çarpılması yüzey alanını verir. Her iki formülde de pi'nin karesinin görünmesinin nedeni budur."
+  ],
+  "howToUse": [
+   "Adım 1: Büyük yarıçap R'yi, deliğin merkezinden tüpün merkezine olan mesafeyi girin.",
+   "Adım 2: Küçük yarıçap r'yi, tüpün yuvarlak kesitinin yarıçapını girin.",
+   "Adım 3: Büyük yarıçapın küçük yarıçaptan büyük olduğundan emin olun; aksi takdirde şekil kendisiyle kesişir.",
+   "Adım 4: Hacmi ve yüzey alanını anında okuyun.",
+   "Adım 5: Halkanın içindeki malzeme miktarı için hacmi, kaplama, boya veya açıkta kalan yüzey miktarı için yüzey alanını kullanın."
+  ],
+  "intro": [
+   "Torus, simit şeklinin matematiksel adıdır: bir dairenin alınıp bir eksen etrafında döndürülmesiyle oluşan bir halka. Simit, can simidi, kauçuk O-ring ve şişme yüzme halkası gibi toroslarla her gün karşılaşırsınız ve mühendislerin bir halkanın ne kadar malzeme içerdiğini ve ne kadarının açıkta olduğunu bulmak için hacmine ve yüzey alanına ihtiyacı vardır.",
+   "Bu hesaplayıcı, bir torusun hem hacmini hem de yüzey alanını iki ölçümden bulur: büyük yarıçap, deliğin merkezinden tüpün merkezine ve küçük yarıçap, tüpün kendisinin yarıçapı. Her iki değeri de girin; sonuçlar pi kareye dayalı tam formüller kullanılarak anında görünür."
+  ],
+  "tips": [
+   "İki yarıçapı karıştırmayın: büyük yarıçap tüpün merkezine gider, dış kenara değil. Bunun yerine dış çapı ölçerseniz, büyük yarıçapı elde etmek için onu ikiye bölün ve küçük yarıçapı çıkarın. Her iki ölçümü de aynı birimde tutun ve hacmin küçük yarıçapın karesiyle büyüdüğünü unutmayın; bu yüzden biraz daha kalın bir tüp çok fazla malzeme ekler."
+  ]
+ },
+ "description": "Bir torusun (simit şekli) hacmini ve yüzey alanını büyük yarıçapından ve küçük yarıçapından hesaplayın.",
+ "formulaText": "H = 2 x pi^2 x R x r^2 ve A = 4 x pi^2 x R x r; burada R büyük yarıçap ve r küçük yarıçaptır.",
+ "howItWorks": "Torus, bir eksen etrafında döndürülen bir dairedir. Hacmi ve yüzey alanı ikisi de Pappus'un merkez teoreminden gelir: tüpün merkezi R yarıçaplı bir daire çizer; bu yüzden hacim, bu mesafe çarpı tüpün kesit alanıdır.",
+ "inputs": [
+  {
+   "id": "majorRadius",
+   "label": "Büyük yarıçap (R)"
+  },
+  {
+   "id": "minorRadius",
+   "label": "Küçük yarıçap (r)"
+  }
+ ],
+ "keywords": [
+  "torus hacmi",
+  "torus",
+  "simit hacmi",
+  "halka hacmi",
+  "torus yüzey alanı"
+ ],
+ "outputs": [
+  {
+   "id": "volume",
+   "label": "Hacim"
+  },
+  {
+   "id": "surfaceArea",
+   "label": "Yüzey alanı"
+  }
+ ],
+ "title": "Torus Hacmi Hesaplayıcı"
+}

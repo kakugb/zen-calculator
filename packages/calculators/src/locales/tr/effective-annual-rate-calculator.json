@@ -1,0 +1,103 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bir tasarruf hesabı, aylık bileşik faizle %8 nominal oran belirtir. Efektif yıllık oran %8.30'dur; çünkü her ayın faizi, sonraki aylarda faiz kazanır. $10,000'lık bir yatırım bir yılda $830.00 büyür ve $10,830.00'a ulaşır. Nominal oranın üzerindeki fazladan %0.30, faiz üzerinden kazanılan faizdir.",
+    "title": "Örnek 1 — %8 nominal oran, aylık bileşik faiz"
+   },
+   {
+    "text": "Bir tahvil, üç aylık bileşik faizle %6 nominal oran belirtir. Efektif yıllık oran (1 + 0.06 / 4)^4 - 1 işleminden %6.14'tür. $10,000'lık bir yatırım bir yılda $614.00 büyür ve $10,614.00'a ulaşır. Üç aylık bileşik faiz, nominal oranın üzerine %0.14 ekler; bu, aylık bileşik faizin ekleyeceğinden daha azdır; çünkü faiz yılda yalnızca dört kez bakiyeye eklenir.",
+    "title": "Örnek 2 — %6 nominal oran, üç aylık bileşik faiz"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Nominal oran, bileşik faiz sayılmadan önce belirtilen yıllık orandır. Efektif yıllık oran, bileşik faizin etkisini içerir; bu yüzden gerçekten kazandığınız veya ödediğiniz orandır. Efektif oran her zaman nominal orana eşit veya daha yüksektir.",
+    "question": "Nominal oran ile efektif oran arasındaki fark nedir?"
+   },
+   {
+    "answer": "Bakiyenize eklenen faiz, kendisi de faiz kazanmaya başlar. Faiz yılda bir kez yerine aylık eklendiğinde, ek faiz kazanmak için daha fazla zamanı olur; bu yüzden efektif oran yükselir. Günlük bileşik faiz, aynı nominal oranda aylık bileşik faizden biraz daha fazla kazandırır.",
+    "question": "Bileşik faiz sıklığı neden önemlidir?"
+   },
+   {
+    "answer": "Evet, pratik amaçlar için aynıdır. APY veya yıllık yüzde getiri, bir tasarruf hesabındaki getiri olarak ifade edilen efektif yıllık orandır. İkisi de bileşik faizden sonra bir yılda gerçekte ne kazandığınızı söyler.",
+    "question": "Efektif yıllık oran APY ile aynı mıdır?"
+   },
+   {
+    "answer": "Efektif yıllık oranı karşılaştırın; çünkü bileşik faiz dahil gerçek yıllık maliyeti gösterir. Aynı nominal orana sahip iki kredinin, biri aylık diğeri günlük bileşik faiz kullanıyorsa, farklı efektif oranları olabilir.",
+    "question": "Kredi seçerken hangi oranı karşılaştırmalıyım?"
+   }
+  ],
+  "formula": [
+   "Efektif yıllık oran, EYO = (1 + nominal oran / n)^n - 1 formülüyle hesaplanır; burada n yıldaki bileşik dönem sayısıdır. %8 nominal oran aylık bileşik faizle n 12'dir; bu yüzden hesaplama (1 + 0.08 / 12)^12 - 1, yani 0.0830 veya 8.30%'dur.",
+   "Faiz ne kadar sık bileşik hale gelirse, efektif oran o kadar yüksek olur; çünkü faiz daha erken faiz kazanmaya başlar. Yıllık bileşik faiz, nominal orana eşit bir efektif oran verir; aynı %8'de günlük bileşik faiz ise yaklaşık 8.33% verir. Fark bir yılda küçüktür ama uzun yıllar ve büyük tutarlarda birikir."
+  ],
+  "howToUse": [
+   "Adım 1: Nominal yıllık oranı girin, örneğin 8%.",
+   "Adım 2: Faizin ne sıklıkla bileşik hale geldiğini seçin: yıllık, altı aylık, üç aylık, aylık veya günlük.",
+   "Adım 3: Efektif yıllık oranı ve $10,000'ın bir yıldaki büyümesini okuyun.",
+   "Adım 4: Daha sık bileşik faizin efektif oranı nasıl yükselttiğini görmek için bileşik faiz sıklığını değiştirin.",
+   "Adım 5: Hesapları, kredileri ve kredi kartlarını karşılaştırırken nominal oran yerine efektif oranı kullanın."
+  ],
+  "intro": [
+   "İki hesap aynı faiz oranını belirtebilir ama yine de size farklı tutarlar ödeyebilir. Nedeni bileşik faizdir: faizin yıl içinde bakiyenize ne sıklıkla eklendiği, faiziniz üzerinden ne kadar faiz kazandığınızı değiştirir.",
+   "Bu hesaplayıcı, nominal yıllık oranı bir yıl boyunca gerçekten kazandığınız veya ödediğiniz gerçek oran olan efektif yıllık orana dönüştürür. Faizin ne sıklıkla bileşik hale geldiğini seçin; efektif oranı ve $10,000'ın bir yılda ne kadar büyüyeceğini gösterir."
+  ],
+  "tips": [
+   "Hesapları ve kredileri her zaman efektif yıllık oranlarıyla karşılaştırın; yalnızca nominal oranla asla karşılaştırmayın. Bir banka yüksek bir nominal oran belirttiğinde, ne kadarının gerçek olduğunu görmek için bileşik faiz sıklığını kontrol edin. Uzun vadeli tasarruflar için efektif orandaki %0.3'lük bir fark bile 20 veya 30 yıl boyunca büyük bir tutara dönüşür."
+  ]
+ },
+ "description": "Nominal faiz oranını gerçek efektif yıllık orana dönüştürün; bileşik faizin getiriyi nasıl değiştirdiğini görün.",
+ "formulaText": "EYO = (1 + nominal oran / n)^n - 1; burada n yıldaki bileşik dönem sayısıdır.",
+ "howItWorks": "Nominal oran bileşik faizi yok sayar, ancak yıl içinde kazanılan faiz de faiz kazanır. Efektif yıllık oran, bu faiz üstüne faizi sayar; bu yüzden gerçekten kazandığınız veya ödediğiniz gerçek yıllık orandır.",
+ "inputs": [
+  {
+   "id": "nominalRate",
+   "label": "Nominal yıllık oran"
+  },
+  {
+   "id": "compoundsPerYear",
+   "label": "Bileşik faiz sıklığı",
+   "options": [
+    {
+     "label": "Yıllık",
+     "value": 1
+    },
+    {
+     "label": "Altı aylık",
+     "value": 2
+    },
+    {
+     "label": "Üç aylık",
+     "value": 4
+    },
+    {
+     "label": "Aylık",
+     "value": 12
+    },
+    {
+     "label": "Günlük",
+     "value": 365
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "efektif yıllık oran",
+  "efektif oran",
+  "nominal oran",
+  "bileşik faiz",
+  "yıllık yüzde getiri"
+ ],
+ "outputs": [
+  {
+   "id": "ear",
+   "label": "Efektif yıllık oran"
+  },
+  {
+   "id": "growthOn10000",
+   "label": "$10,000'ın bir yıldaki büyümesi"
+  }
+ ],
+ "title": "Efektif Yıllık Oran Hesaplayıcı"
+}

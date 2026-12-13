@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Esses oito números têm uma média de 5,00 e um desvio padrão amostral de 2,14. A raiz quadrada de 8 é cerca de 2,83, então o erro padrão é 2,14 dividido por 2,83, que é 0,76. Isso significa que a média amostral de 5,00 está tipicamente a cerca de 0,76 da verdadeira média populacional. Com apenas oito valores, a estimativa é bastante aproximada.",
+    "title": "Exemplo 1 — 2, 4, 4, 4, 5, 5, 7, 9"
+   },
+   {
+    "text": "Esses cinco números têm uma média de 30,00 e um desvio padrão amostral de 15,81. A raiz quadrada de 5 é cerca de 2,24, então o erro padrão é 15,81 dividido por 2,24, que é 7,07. A dispersão dos dados é grande, então mesmo a média de cinco valores carrega um erro padrão de cerca de 7,07. Adicionar mais valores próximos de 30 reduziria isso.",
+    "title": "Exemplo 2 — 10, 20, 30, 40, 50"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O desvio padrão mede quão dispersos os valores individuais estão, enquanto o erro padrão mede quão precisa é a média da amostra. O erro padrão é sempre menor, porque equivale ao desvio padrão dividido pela raiz quadrada do tamanho da amostra.",
+    "question": "Qual é a diferença entre desvio padrão e erro padrão?"
+   },
+   {
+    "answer": "Porque os valores que você digita geralmente são uma amostra de uma população maior, e não toda a população. O desvio padrão amostral divide por n menos 1, o que dá uma estimativa não enviesada da dispersão populacional e, portanto, um erro padrão correto.",
+    "question": "Por que esta calculadora usa o desvio padrão amostral?"
+   },
+   {
+    "answer": "Significa que a média da amostra está tipicamente a cerca de 0,76 da verdadeira média populacional. Aproximadamente dois erros padrão de cada lado da média amostral dão um intervalo de confiança aproximado de 95%, então a média verdadeira provavelmente está a cerca de 1,52 da média amostral.",
+    "question": "O que significa um erro padrão de 0,76?"
+   },
+   {
+    "answer": "Colete mais dados. O erro padrão cai com a raiz quadrada do tamanho da amostra, então quadruplicar a amostra reduz o erro padrão pela metade. Reduzir a dispersão das medições, por exemplo com um instrumento mais preciso, também ajuda.",
+    "question": "Como posso reduzir o erro padrão?"
+   }
+  ],
+  "formula": [
+   "O erro padrão da média é EP = s / raiz quadrada(n), em que s é o desvio padrão amostral e n é o número de valores. O desvio padrão amostral mede a dispersão dos dados, e dividir pela raiz quadrada de n leva em conta o fato de que a média de muitos valores cancela parte da variação aleatória.",
+   "O desvio padrão amostral usa n menos 1 em seu denominador, o que corrige o fato de que uma amostra tende a subestimar a dispersão de toda a população. Como a raiz quadrada de n cresce lentamente, dobrar a precisão de uma estimativa precisa de quatro vezes mais observações, e não duas vezes mais."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seus números separados por vírgulas, por exemplo 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Passo 2: Confira a contagem para ter certeza de que cada valor foi digitado.",
+   "Passo 3: Leia o erro padrão, que é o resultado principal.",
+   "Passo 4: Compare o erro padrão com o desvio padrão amostral para ver o quanto o tamanho da amostra apertou a estimativa.",
+   "Passo 5: Adicione mais valores à sua lista e observe o erro padrão diminuir à medida que a amostra cresce."
+  ],
+  "intro": [
+   "O erro padrão diz quão precisa é a média de uma amostra. Sempre que você tira uma amostra de uma população maior, a média da amostra diferirá um pouco da verdadeira média populacional, e o erro padrão mede quão grande essa diferença provavelmente será. Um erro padrão pequeno significa que a média da amostra é uma estimativa confiável; um grande significa que ela pode estar bem distante.",
+   "Esta calculadora encontra o erro padrão a partir de qualquer lista de números. Digite seus valores e ela divide o desvio padrão amostral pela raiz quadrada do tamanho da amostra, mostrando o erro padrão, o desvio padrão amostral e a contagem. Ela é usada em pesquisas, experimentos e controle de qualidade, em qualquer lugar em que uma média é estimada a partir de uma amostra."
+  ],
+  "tips": [
+   "Nunca relate uma média sem seu erro padrão quando os dados vêm de uma amostra, porque a média sozinha esconde quão incerta ela é. Lembre-se de que o erro padrão diminui apenas com a raiz quadrada do tamanho da amostra, então planeje quatro vezes mais dados se quiser o dobro da precisão."
+  ]
+ },
+ "description": "Calcule o erro padrão da média a partir de uma lista de números, além do desvio padrão amostral e da contagem.",
+ "formulaText": "EP = s / raiz quadrada(n), em que s é o desvio padrão amostral e n é o número de valores.",
+ "howItWorks": "O erro padrão mede quão longe a média de uma amostra provavelmente está da verdadeira média populacional. É o desvio padrão amostral dividido pela raiz quadrada do tamanho da amostra, então amostras maiores dão erros padrão menores.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Números (separados por vírgula)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  }
+ ],
+ "keywords": [
+  "erro padrão",
+  "erro padrão da média",
+  "calculadora de erro padrão",
+  "desvio padrão amostral"
+ ],
+ "outputs": [
+  {
+   "id": "se",
+   "label": "Erro padrão"
+  },
+  {
+   "id": "sampleStdev",
+   "label": "Desvio padrão amostral"
+  },
+  {
+   "id": "count",
+   "label": "Contagem"
+  }
+ ],
+ "title": "Calculadora de Erro Padrão"
+}

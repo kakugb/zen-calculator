@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "30 yaşındasınız ve dinlenme kalp hızınız dakikada 62 atım. Tahmini maksimum kalp hızınız 220 eksi 30, yani 190 bpm'dir. VO2 max değeriniz 15.3 çarpı 190 bölü 62, yani 46.9 ml/kg/dk'dır. Bu, 45'in üzerinde ve 55'in altında olduğu için Mükemmel aralığındadır.",
+    "title": "Örnek 1 — Dinlenme kalp hızı 62 olan 30 yaşında bir kişi"
+   },
+   {
+    "text": "40 yaşındasınız ve dinlenme kalp hızınız dakikada 68 atım. Tahmini maksimum kalp hızınız 220 eksi 40, yani 180 bpm'dir. VO2 max değeriniz 15.3 çarpı 180 bölü 68, yani 40.5 ml/kg/dk'dır. Bu, 38'in üzerinde ve 45'in altında olduğu için İyi aralığındadır.",
+    "title": "Örnek 2 — Dinlenme kalp hızı 68 olan 40 yaşında bir kişi"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Yaşa ve cinsiyete bağlıdır ama kabaca bir kılavuz olarak 30'un altı Zayıf, 30 ila 38 Ortalamanın altı, 38 ila 45 İyi, 45 ila 55 Mükemmel ve 55'in üzeri genel nüfus için Üstündür. Antrenmanlı dayanıklılık sporcuları genellikle 60'ın üzerinde puan alır ve elit sporcular 70'i aşabilir. Kendinizi kendi yaş ve cinsiyet grubunuzdaki kişilerle karşılaştırmak en adil tabloyu verir.",
+    "question": "İyi bir VO2 max nedir?"
+   },
+   {
+    "answer": "Sabah ilk iş, hâlâ yatakta yatarken, kahve, yemek veya egzersizden önce ölçün. Nabzınızı 60 saniye sayın veya bir saat ya da göğüs bandı kullanın. Üç sabah tekrarlayın ve ortalamasını alın; çünkü stres, hastalık ve kötü uyku hepsi geçici olarak yükseltebilir.",
+    "question": "Dinlenme kalp hızımı nasıl doğru ölçerim?"
+   },
+   {
+    "answer": "Evet. Düzenli aerobik egzersiz, özellikle kısa sert efor patlamalarıyla yapılan aralıklı antrenman, VO2 max değerini birkaç ay içinde %10 ila %20 artırabilir. Herhangi bir tek antrenmandan çok tutarlılık önemlidir ve kazançlar, daha düşük bir kondisyon düzeyinden başlıyorsanız daha hızlı gelir. Şu anda hareketsizseniz tempolu yürüyüş bile yardımcı olur.",
+    "question": "VO2 max değerimi iyileştirebilir miyim?"
+   },
+   {
+    "answer": "Zaman içinde kendi kondisyonunuzu takip etmek için makul bir tahmindir ama tıbbi bir ölçüm değildir. 220 eksi yaş formülü, bir kişi için 10 atım veya daha fazla sapabilir ve 15.3 formülü bir yaklaşımdır. Tam bir sayı gerekiyorsa, egzersiz sırasında nefesinizi ölçen maskeli bir laboratuvar testi altın standarttır.",
+    "question": "Bu tahmin ne kadar doğru?"
+   }
+  ],
+  "formula": [
+   "Hesaplamanın iki adımı vardır. Önce maksimum kalp hızınız, çoğu insan için iyi çalışan basit bir kural olan 220 eksi yaşınız olarak tahmin edilir. Ardından VO2 max değeriniz, 15.3 çarpı maksimum kalp hızınız bölü dinlenme kalp hızınız olarak tahmin edilir. Dinlenme kalp hızınız ne kadar düşükse sonuç o kadar yüksek olur.",
+   "Örneğin, dinlenme kalp hızı 62 olan 30 yaşındaki bir kişinin tahmini maksimum kalp hızı dakikada 190 atımdır ve VO2 max değeri 15.3 çarpı 190 bölü 62, yani 46.9 ml/kg/dk'dır. Bu, Mükemmel aralığa girer. Tahmin, eğilimleri takip etmek için faydalıdır; ancak tam bir değer için bir laboratuvar testi gereklidir."
+  ],
+  "howToUse": [
+   "Adım 1: Yaşınızı yıl olarak girin.",
+   "Adım 2: Dinlenme kalp hızınızı sabah ilk iş, yataktan çıkmadan önce ölçün ve dakikadaki atım olarak girin.",
+   "Adım 3: Tahmini maksimum kalp hızınızı ve tahmini VO2 max değerinizi okuyun.",
+   "Adım 4: Sonucunuzun tipik değerlerle nasıl karşılaştırıldığını görmek için kondisyon aralığını kontrol edin.",
+   "Adım 5: Antrenmanınızın kondisyonunuzu iyileştirip iyileştirmediğini takip etmek için testi birkaç haftada bir tekrarlayın."
+  ],
+  "intro": [
+   "VO2 max, vücudunuzun zorlu egzersiz sırasında alıp kullanabileceği oksijen miktarını, vücut ağırlığının kilogramı başına dakikada mililitre cinsinden ölçer. Daha yüksek bir VO2 max, kalbinizin ve akciğerlerinizin oksijeni daha verimli ilettiği anlamına gelir; bu yüzden yorulmanızdan önce daha hızlı ve daha uzun süre koşabilir, bisiklete binebilir veya yüzebilirsiniz. Sporcular ve doktorlar tarafından kardiyovasküler kondisyonun bir ölçüsü olarak yaygın biçimde kullanılır.",
+   "Bu hesaplayıcı, VO2 max değerinizi yalnızca iki sayıdan tahmin eder: yaşınız ve dinlenme kalp hızınız. Düşük bir dinlenme kalp hızı genellikle her atımda daha fazla kan pompalayan daha güçlü bir kalp anlamına gelir; bu yüzden daha fit kişilerin dinlenme kalp hızları daha düşük ve VO2 max değerleri daha yüksek olma eğilimindedir."
+  ],
+  "tips": [
+   "Dinlenme kalp hızınızı her sabah aynı saatte takip edin; çünkü birkaç hafta boyunca düşen bir dinlenme kalp hızı, kondisyonunuzun iyileştiğinin iyi bir işaretidir. VO2 max değerinizi daha hızlı yükseltmek için haftada bir veya iki aralıklı seans ekleyin; örneğin kolay toparlanma koşularıyla kısa hızlı koşular. Egzersiz sırasında göğüs ağrısı, baş dönmesi veya olağandışı nefes darlığı hissederseniz durun ve bir doktora görünün."
+  ]
+ },
+ "description": "Yaşınızdan ve dinlenme kalp hızınızdan aerobik kondisyonun temel ölçüsü olan VO2 max değerinizi tahmin edin.",
+ "formulaText": "Maksimum kalp hızı = 220 - yaş. VO2 max = 15.3 x maksimum kalp hızı / dinlenme kalp hızı.",
+ "howItWorks": "VO2 max, vücudunuzun yoğun egzersiz sırasında kullanabileceği maksimum oksijen miktarıdır ve aerobik kondisyonun en iyi tek ölçülerinden biridir. Bu hesaplayıcı, yaşınızdan ve dinlenme kalp hızınızdan, düşük dinlenme kalp hızını güçlü ve verimli bir kalple ilişkilendiren bilinen bir formülle tahmin eder.",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Yaş"
+  },
+  {
+   "id": "restingHeartRate",
+   "label": "Dinlenme kalp hızı"
+  }
+ ],
+ "keywords": [
+  "vo2 max",
+  "aerobik kondisyon",
+  "kardiyo kondisyonu",
+  "maksimum kalp hızı"
+ ],
+ "outputs": [
+  {
+   "id": "maxHeartRate",
+   "label": "Tahmini maksimum kalp hızı"
+  },
+  {
+   "id": "vo2max",
+   "label": "Tahmini VO2 max"
+  },
+  {
+   "bands": [
+    {
+     "label": "Zayıf",
+     "max": 30
+    },
+    {
+     "label": "Ortalamanın altı",
+     "max": 38
+    },
+    {
+     "label": "İyi",
+     "max": 45
+    },
+    {
+     "label": "Mükemmel",
+     "max": 55
+    },
+    {
+     "label": "Üstün",
+     "max": null
+    }
+   ],
+   "id": "fitness",
+   "label": "Kondisyon düzeyi"
+  }
+ ],
+ "title": "VO2 Max Hesaplayıcı"
+}

@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu piso tem 30 metros quadrados, um saco de 5 kg cobre 10 metros quadrados, então 30 dividido por 10 é exatamente 3 sacos. O peso total é 3 sacos vezes 5 kg, que é 15 kg. Três sacos são suficientes para todo o piso, sem sobra para guardar.",
+    "title": "Exemplo 1 — Rejuntar um piso de 30 metros quadrados"
+   },
+   {
+    "text": "Sua área azulejada é de 45 metros quadrados e cada saco de 5 kg cobre 12 metros quadrados. Dividir 45 por 12 dá 3,75, que arredonda para cima para 4 sacos. O peso total é 4 sacos vezes 5 kg, que é 20 kg. O quarto saco cobre os últimos 9 metros quadrados com um pouco de sobra.",
+    "title": "Exemplo 2 — Rejuntar um banheiro e uma cozinha de 45 metros quadrados"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Depende do tamanho do azulejo e da largura da junta. Azulejos grandes com juntas de 2 a 3 mm usam muito pouco rejunte, enquanto pequenos azulejos de mosaico com juntas largas podem usar várias vezes mais. A cobertura no saco pressupõe uma junta padrão, então confira-a em relação ao tamanho do seu azulejo.",
+    "question": "Quanto rejunte eu preciso por metro quadrado?"
+   },
+   {
+    "answer": "A cor do rejunte pode variar ligeiramente entre lotes de produção. Comprar todos os seus sacos de uma vez do mesmo lote mantém a cor consistente em todo o piso, o que importa mais com rejunte claro ou colorido.",
+    "question": "Por que comprar todo o rejunte do mesmo lote?"
+   },
+   {
+    "answer": "Use rejunte sem areia para juntas de até 3 mm de largura, como azulejos de parede, e rejunte com areia para juntas de piso mais largas, porque a areia impede que o rejunte encolha e rache ao secar. Siga sempre a recomendação do fabricante do azulejo.",
+    "question": "Devo usar rejunte com areia ou sem areia?"
+   },
+   {
+    "answer": "A maioria dos rejuntes de cimento permanece trabalhável por cerca de 30 a 60 minutos após a mistura, dependendo da temperatura. Misture apenas o quanto você consegue aplicar nesse tempo, e nunca adicione água ao rejunte que começou a endurecer, porque isso o enfraquece.",
+    "question": "Quanto tempo o rejunte misturado permanece utilizável?"
+   }
+  ],
+  "formula": [
+   "O número de sacos é a área azulejada dividida pela cobertura de um saco, arredondada para cima até o próximo saco inteiro. Um piso de 30 metros quadrados com um saco que cobre 10 metros quadrados precisa de exatamente 3 sacos, mas um piso de 45 metros quadrados precisa de 4 sacos, porque os 5 metros quadrados extras ainda precisam de um saco inteiro extra.",
+   "O peso total é simplesmente o número de sacos multiplicado pelo peso de um saco. Isso importa quando você está carregando o rejunte escada acima ou pedindo uma entrega, e também diz quanto pó seco você vai misturar, o que ajuda a planejar o trabalho em lotes que permanecem trabalháveis."
+  ],
+  "howToUse": [
+   "Passo 1: Meça a área total azulejada em metros quadrados, incluindo paredes e pisos que você planeja rejuntar.",
+   "Passo 2: Confira no rótulo do saco a cobertura, geralmente dada em metros quadrados por saco para uma largura de junta padrão.",
+   "Passo 3: Digite o peso de um saco, comumente 5 kg para sacos pequenos ou 10 a 20 kg para sacos grandes.",
+   "Passo 4: Leia o número de sacos e o peso total, e compre essa quantidade de sacos, de preferência do mesmo lote.",
+   "Passo 5: Se suas juntas forem mais largas que o padrão ou seus azulejos forem pequenos, reserve um saco extra, pois ambos usam mais rejunte."
+  ],
+  "intro": [
+   "O rejunte é o toque final que trava os azulejos no lugar, sela as juntas contra a água e dá a um piso ou parede sua aparência final. Ficar sem rejunte no meio de um trabalho é um problema real, porque um novo lote misturado depois pode secar em um tom ligeiramente diferente, deixando um remendo visível no meio do seu piso.",
+   "Esta calculadora diz quantos sacos de rejunte comprar e quanto eles pesarão. Digite a área azulejada, a cobertura impressa no saco e o peso do saco, e ela calcula a quantidade de sacos arredondada para cima, para que você termine o trabalho com uma única mistura consistente."
+  ],
+  "tips": [
+   "Misture o rejunte até obter uma pasta lisa e espessa e deixe-o descansar por alguns minutos antes de usar, conforme as instruções. Trabalhe-o firmemente nas juntas com uma desempenadeira de borracha, limpe os azulejos com uma esponja úmida antes que o rejunte seque e mantenha o cômodo fora de uso até que o rejunte esteja totalmente curado."
+  ]
+ },
+ "description": "Calcule quantos sacos de rejunte para azulejos você precisa e o peso total deles, a partir da área azulejada, da cobertura de um saco e do peso do saco.",
+ "formulaText": "Sacos = teto(área azulejada / cobertura por saco). Peso total = sacos x peso do saco.",
+ "howItWorks": "A calculadora divide a área azulejada pela área que um saco de rejunte cobre, arredonda para cima até um saco inteiro e multiplica pelo peso do saco para obter o peso total a carregar e misturar.",
+ "inputs": [
+  {
+   "id": "area",
+   "label": "Área azulejada"
+  },
+  {
+   "id": "coveragePerBag",
+   "label": "Cobertura por saco"
+  },
+  {
+   "id": "bagWeight",
+   "label": "Peso por saco"
+  }
+ ],
+ "keywords": [
+  "calculadora de rejunte para azulejos",
+  "quanto rejunte eu preciso",
+  "calculadora de sacos de rejunte",
+  "cobertura de rejunte"
+ ],
+ "outputs": [
+  {
+   "id": "bags",
+   "label": "Sacos de rejunte necessários"
+  },
+  {
+   "id": "totalWeight",
+   "label": "Peso total do rejunte"
+  }
+ ],
+ "title": "Calculadora de Rejunte para Azulejos"
+}

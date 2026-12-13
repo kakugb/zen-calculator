@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "100 kg bench press'i 5 tekrar yapıyorsunuz. Tahmini bir tekrar maksimumunuz, 100 çarpı 1 artı 5 bölü 30, yani 116.7 kg'dır. %80 antrenman ağırlığınız 116.7 çarpı 0.8, yani 93.4 kg'dır ve %90 ağırlığınız 116.7 çarpı 0.9, yani 105.0 kg'dır. Bir kuvvet programı, 5'li setler için 93.4 kg kullanabilir.",
+    "title": "Örnek 1 — 5 tekrar için 100 kg"
+   },
+   {
+    "text": "80 kg squat'ı 8 tekrar yapıyorsunuz. Tahmini bir tekrar maksimumunuz, 80 çarpı 1 artı 8 bölü 30, yani 101.3 kg'dır. %80 antrenman ağırlığınız 101.3 çarpı 0.8, yani 81.0 kg'dır ve %90 ağırlığınız 101.3 çarpı 0.9, yani 91.2 kg'dır. Çalışma setleriniz için 81.0 kg kullanın ve 91.2 kg'ı ağır günler için saklayın.",
+    "title": "Örnek 2 — 8 tekrar için 80 kg"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Antrenman ağırlıklarınızı belirler. Çoğu program, yükleri 1RM'inizin yüzdesi olarak belirler; örneğin 5'li kuvvet setleri için %80 veya ağır ikililer için %90. 1RM'inizi bilmek tahmin etmeyi bırakmanızı sağlar ve antrenmanınızı ilerlemeli hale getirir; çünkü tahmini maksimumunuz yükseldiğinde ağırlık ekleyebilirsiniz.",
+    "question": "Bir tekrar maksimum ne için kullanılır?"
+   },
+   {
+    "answer": "1 ila 10 tekrarlık setler için oldukça doğrudur; genellikle gerçek test edilmiş maksimumun birkaç yüzdesi içindedir. Doğruluk, 10 ila 12 tekrarın üzerinde düşer; çünkü dayanıklılık kuvvet kadar önem kazanmaya başlar. En iyi tahmin için, iyi formla başarısızlığa yakın 3 ila 6 tekrar kaldırabileceğiniz bir ağırlıkla test edin.",
+    "question": "Epley formülü ne kadar doğru?"
+   },
+   {
+    "answer": "Yalnızca deneyimliyseniz ve bir gözetmeniniz varsa. Gerçek bir maksimum denemesi sakatlanma riski taşır; özellikle bench press ve squat'ta ve çok yorucudur. Çoğu kaldırıcı için 5 tekrarlık bir setten yapılan tahmin yeterince doğrudur ve çok daha güvenlidir. Yarışmacı kaldırıcılar gerçek maksimumlarını ara sıra kontrollü koşullar altında test eder.",
+    "question": "Bunun yerine gerçek bir tekrar maksimumumu test etmeli miyim?"
+   },
+   {
+    "answer": "Her 6 ila 8 haftada bir veya olağan çalışma ağırlığınızda planlanandan belirgin biçimde daha fazla tekrar yapabildiğinizde. Güçlendikçe eski yüzdeleriniz çok hafif kalır ve antrenman duraklar. Her antrenman bloğundan sonra tahmini güncelleyin ve program ağırlıklarınızı yeni sayılara göre ayarlayın.",
+    "question": "1RM'imi ne sıklıkla güncellemeliyim?"
+   }
+  ],
+  "formula": [
+   "Epley formülü, bir tekrar maksimumunuzu, kaldırılan ağırlığın bir artı tekrar sayısının 30'a bölümüyle çarpımı olarak tahmin eder. 100 kg'ı 5 tekrar kaldırmak, 100 çarpı 1 artı 5 bölü 30, yani 100 çarpı 1.1667 veya 116.7 kg verir. Her ek tekrar tahmine yaklaşık yüzde 3.3 ekler.",
+   "Antrenman ağırlıkları doğrudan tahminden gelir: 116.7 kg'ın yüzde 80'i 93.4 kg ve yüzde 90'ı 105.0 kg'dır. Formül, 1 ila 10 tekrarlık setler için en doğrudur; yaklaşık 12 tekrarın ötesinde tahmin daha az güvenilir hale gelir; bu yüzden en iyi sonuç için daha ağır bir ağırlık ve daha az tekrar kullanın."
+  ],
+  "howToUse": [
+   "Adım 1: Başarısızlığa yakın bir sette kaldırdığınız ağırlığı kilogram olarak girin.",
+   "Adım 2: O ağırlıkla tamamladığınız tekrar sayısını girin.",
+   "Adım 3: Tahmini bir tekrar maksimumunuzu okuyun.",
+   "Adım 4: Kuvvet setleri için %80 ağırlığı, ağır tekler veya ikililer için %90 ağırlığı kullanın.",
+   "Adım 5: Programınızı güncel tutmak için her 6 ila 8 haftada bir ya da belirli bir ağırlıkta tekrarlarınız belirgin biçimde arttığında yeniden test edin."
+  ],
+  "intro": [
+   "Bir tekrar maksimumunuz veya 1RM, squat, bench press veya deadlift gibi bir egzersizi tek bir tekrar için kaldırabileceğiniz maksimum ağırlıktır. Standart kuvvet ölçüsüdür ve çoğu antrenman programı çalışma ağırlıklarınızı bunun yüzdesi olarak belirler: ağır kuvvet çalışması yaklaşık %80 ila %90, daha hafif hipertrofi çalışması ise yaklaşık %65 ila %75 civarındadır.",
+   "Gerçek bir bir tekrar maksimumu test etmek yorucu ve risklidir; bu yüzden çoğu kaldırıcı bunun yerine tahmin eder. 100 kg'ı 5 tekrar kaldırabiliyorsanız, maksimumunuz 100 kg'dan yüksektir ve bir formül ne kadar yüksek olduğunu tahmin edebilir. Bu hesaplayıcı bu tahmini yapar ve programınız için ihtiyaç duyduğunuz antrenman ağırlıklarını gösterir."
+  ],
+  "tips": [
+   "Ağır bir setten önce her zaman iyice ısının ve bench press ile squat denemeleri için bir gözetmen veya güvenlik barları kullanın. Formunuzu katı tutun: özensiz bir ek tekrar tahmini şişirir ve antrenman ağırlıklarınızı çok yüksek belirler. Tek bir seansta tahmini maksimumunuza atlamak yerine haftalar boyunca küçük miktarlarda ağırlık ekleyerek kademeli olarak ilerleyin."
+  ]
+ },
+ "description": "Maksimal altı bir kaldırmadan bir tekrar maksimumunuzu tahmin edin ve maksimumunuzun %80 ve %90'ı için antrenman ağırlıklarını görün.",
+ "formulaText": "Bir tekrar maksimum = kaldırılan ağırlık x (1 + tekrar / 30). Bu, kuvvet antrenmanında kullanılan standart bir tahmin olan Epley formülüdür.",
+ "howItWorks": "Bir tekrar maksimumunuz (1RM), iyi formla bir kez kaldırabileceğiniz en ağır ağırlıktır. Bunu doğrudan test etmek risklidir; bu yüzden kaldırıcılar genellikle bunu daha hafif bir ağırlıkla birkaç tekrar kaldırarak tahmin eder. Bu hesaplayıcı, en yaygın kullanılan tahmin olan Epley formülünü kullanır ve maksimumunuzun %80 ve %90'ı için ağırlıkları gösterir.",
+ "inputs": [
+  {
+   "id": "weight",
+   "label": "Kaldırılan ağırlık"
+  },
+  {
+   "id": "reps",
+   "label": "Tamamlanan tekrar"
+  }
+ ],
+ "keywords": [
+  "bir tekrar maksimum",
+  "1rm",
+  "maksimum kaldırış",
+  "kuvvet antrenmanı"
+ ],
+ "outputs": [
+  {
+   "id": "oneRepMax",
+   "label": "Tahmini bir tekrar maksimum"
+  },
+  {
+   "id": "training80",
+   "label": "%80 1RM (kuvvet antrenmanı)"
+  },
+  {
+   "id": "training90",
+   "label": "%90 1RM (ağır antrenman)"
+  }
+ ],
+ "title": "Bir Tekrar Maksimum Hesaplayıcı"
+}

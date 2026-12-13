@@ -1,0 +1,93 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você pegou $200,000 emprestados a 8% de juros ao ano por 20 anos e já fez 60 pagamentos mensais. A EMI é de $1,672.88. Após 60 pagamentos, seu saldo restante é de $175,051.18, embora você já tenha pago $100,372.80 no total. Apenas cerca de $24,948.82 do principal foram quitados, porque a maior parte dos pagamentos iniciais foi para os juros.",
+    "title": "Exemplo 1 — Um empréstimo de $200,000 após 60 pagamentos"
+   },
+   {
+    "text": "Você pegou $100,000 emprestados a 6% de juros ao ano por 10 anos e já fez 24 pagamentos mensais. A EMI é de $1,110.21, e você já pagou $26,645.04 até agora. Seu saldo restante é de $84,481.17. Com um prazo mais curto e uma taxa menor, uma parte maior de cada pagamento vai para o principal, então o saldo cai mais rápido do que no primeiro exemplo.",
+    "title": "Exemplo 2 — Um empréstimo de $100,000 após 24 pagamentos"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Os juros são cobrados sobre o saldo devedor, que é maior no início. Nos primeiros anos, a maior parte de cada pagamento cobre os juros, então o principal diminui devagar. O saldo só começa a cair rapidamente na segunda metade do prazo do empréstimo.",
+    "question": "Por que meu saldo ainda está tão alto depois de anos de pagamentos?"
+   },
+   {
+    "answer": "Sim. Qualquer pagamento extra vai diretamente para o principal, o que reduz o saldo e diminui todos os juros futuros. Verifique primeiro se o credor cobra multa por pagamento antecipado, pois alguns empréstimos cobram.",
+    "question": "Posso quitar meu empréstimo antes do prazo para reduzir o saldo?"
+   },
+   {
+    "answer": "Não. O saldo restante é apenas o principal que você ainda deve. Os juros futuros ainda não foram cobrados, então não fazem parte do saldo. Seu custo total restante é o saldo mais os juros dos pagamentos futuros.",
+    "question": "O saldo inclui juros que ainda não paguei?"
+   },
+   {
+    "answer": "Digite seu saldo atual como valor do empréstimo em um novo cálculo para comparar. Se a taxa ou o prazo do novo empréstimo for melhor, o refinanciamento pode reduzir seu pagamento ou custo total, mas lembre-se de contar as taxas de refinanciamento.",
+    "question": "Como uso isso ao refinanciar?"
+   }
+  ],
+  "formula": [
+   "O saldo após k pagamentos é encontrado aumentando o principal original pela taxa de juros mensal durante k meses e, em seguida, subtraindo os pagamentos feitos, também acrescidos de juros. A fórmula é Saldo = P x (1+r)^k - EMI x ((1+r)^k - 1) / r, onde r é a taxa mensal e EMI é o pagamento mensal fixo.",
+   "Como os pagamentos iniciais cobrem principalmente os juros, o saldo cai devagar no início e mais rápido depois. Após cinco anos de um empréstimo de 20 anos, por exemplo, você já pagou um quarto das parcelas, mas ainda deve muito mais do que três quartos do principal. É por isso que pagamentos extras no início do empréstimo economizam tantos juros."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o valor original do empréstimo, por exemplo $200,000 para um empréstimo imobiliário.",
+   "Passo 2: Digite a taxa de juros anual do empréstimo, como 8%.",
+   "Passo 3: Defina o prazo total do empréstimo em anos, usando 20 anos para uma hipoteca típica.",
+   "Passo 4: Digite quantos pagamentos mensais você já fez até agora, por exemplo 60 pagamentos após cinco anos.",
+   "Passo 5: Leia seu saldo restante, sua EMI e o total pago até hoje."
+  ],
+  "intro": [
+   "Depois de anos pagando um empréstimo, é natural se perguntar quanto ainda falta. O saldo restante não é simplesmente o valor original menos o que você já pagou, porque cada pagamento é dividido entre juros e principal, e essa divisão muda a cada mês.",
+   "Esta calculadora calcula o saldo restante do seu empréstimo após qualquer número de pagamentos. Digite o valor original do empréstimo, a taxa de juros, o prazo e quantos pagamentos você já fez, e ela mostrará sua EMI mensal, o saldo ainda pendente e o total pago até agora."
+  ],
+  "tips": [
+   "Confira seu saldo pelo menos uma vez por ano e compare com o extrato do credor para detectar qualquer erro cedo. Se puder fazer um pagamento extra por ano, destine-o ao principal nos primeiros anos do empréstimo, quando ele economiza mais juros. Um pequeno pagamento extra no início vale muito mais do que o mesmo valor pago perto do fim."
+  ]
+ },
+ "description": "Descubra quanto você ainda deve do seu empréstimo após vários pagamentos, além da sua parcela mensal (EMI) e do total já pago.",
+ "formulaText": "Saldo = P x (1+r)^k - EMI x ((1+r)^k - 1) / r, onde r é a taxa mensal e k é o número de pagamentos realizados.",
+ "howItWorks": "Cada pagamento mensal cobre os juros daquele mês mais uma parte do principal. O saldo após qualquer número de pagamentos é o principal original acrescido de juros, menos os pagamentos realizados acrescidos dos mesmos juros.",
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Valor original do empréstimo"
+  },
+  {
+   "id": "rate",
+   "label": "Taxa de juros anual"
+  },
+  {
+   "id": "years",
+   "label": "Prazo do empréstimo"
+  },
+  {
+   "id": "paymentsMade",
+   "label": "Pagamentos realizados"
+  }
+ ],
+ "keywords": [
+  "saldo de empréstimo",
+  "saldo restante do empréstimo",
+  "quitação de empréstimo",
+  "empréstimo pendente",
+  "extrato de empréstimo"
+ ],
+ "outputs": [
+  {
+   "id": "emi",
+   "label": "EMI mensal"
+  },
+  {
+   "id": "balance",
+   "label": "Saldo restante"
+  },
+  {
+   "id": "totalPaid",
+   "label": "Total pago até agora"
+  }
+ ],
+ "title": "Calculadora de Saldo de Empréstimo"
+}

@@ -1,0 +1,95 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Bu sekiz sayının ortalaması 5,00 ve örneklem standart sapması 2,14'tür. Standart hata, 2,14 bölü 8'in karekökü, yaklaşık 2,83, yani 0,76'dır. %95 z değeri olan 1,96 ile çarpmak 1,48'lik bir hata payı verir. Gerçek ortalama için %95 güven aralığı bu nedenle 5,00 artı veya eksi 1,48, yani kabaca 3,52 ile 6,48 arasındadır.",
+    "title": "Örnek 1 — %95 güvenle 2, 4, 4, 4, 5, 5, 7, 9"
+   },
+   {
+    "text": "Bu beş sayının ortalaması 30,00 ve örneklem standart sapması 15,81'dir. Standart hata, 15,81 bölü 5'in karekökü, yaklaşık 2,24, yani 7,07'dir. 1,96 ile çarpmak 13,86'lık bir hata payı verir. %95 güven aralığı 30,00 artı veya eksi 13,86, yani yaklaşık 16,14 ile 43,86 arasındadır; örneklem küçük ve dağınık olduğu için geniş bir aralıktır.",
+    "title": "Örnek 2 — %95 güvenle 10, 20, 30, 40, 50"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Örneklemeyi birçok kez tekrarlasaydınız, hesapladığınız aralıkların yaklaşık %95'inin gerçek popülasyon ortalamasını içereceği anlamına gelir. Bu tek aralığın onu içerdiğine %95 olasılık olduğu anlamına gelmez, ancak pratik amaçlar için bir tahminin belirsizliğini ifade etmenin standart yoludur.",
+    "question": "%95 güven düzeyi ne anlama gelir?"
+   },
+   {
+    "answer": "Çünkü z değeri daha büyüktür: 1,96 yerine 2,576. Daha emin olmak için gerçek ortalama için daha geniş bir makul değer aralığına izin vermelisiniz. Daha fazla veri toplamadan güveni artırmanın hiçbir yolu yoktur.",
+    "question": "%99 güven neden daha büyük bir hata payı verir?"
+   },
+   {
+    "answer": "Örneklem ortalamasını alın, ardından hata payını ekleyip çıkarın. Ortalaması 5,00 ve hata payı 1,48 olan bir örnek için aralık 3,52 ile 6,48 arasındadır. Gerçek popülasyon ortalaması makul olarak bu aralığın içinde herhangi bir yerdedir.",
+    "question": "Hata payını kullanarak güven aralığını nasıl oluştururum?"
+   },
+   {
+    "answer": "Daha büyük bir örneklem toplayın. Hata payı, örneklem büyüklüğünün kareköküyle düşer; bu yüzden yarıya indirmek için dört kat daha fazla gözlem gerekir. Güven düzeyini düşürmek de onu küçültür, ancak bu daha az kesinlik kabul etmek anlamına gelir.",
+    "question": "Hata payını nasıl azaltabilirim?"
+   }
+  ],
+  "formula": [
+   "Hata payı HP = z x s / karekök(n)'dir; burada s örneklem standart sapması, n örneklem büyüklüğü ve z seçilen güven düzeyi için değerdir: %90 için 1,645, %95 için 1,96 ve %99 için 2,576. s / karekök(n) kısmı standart hatadır ve z ile çarpmak onu, belirtilen güvenle gerçek ortalamayı içermesi gereken bir aralığa genişletir.",
+   "Daha yüksek güven her zaman daha geniş bir aralık anlamına gelir, çünkü daha emin olmanın tek yolu daha büyük bir aralığa izin vermektir. Hata payı örneklem büyüdükçe küçülür, ancak yalnızca n'nin kareköküyle; bu yüzden hata payını yarıya indirmek dört kat daha fazla gözlem gerektirir."
+  ],
+  "howToUse": [
+   "Adım 1: Sayılarınızı virgülle ayrılmış olarak girin, örneğin 2, 4, 4, 4, 5, 5, 7, 9.",
+   "Adım 2: Bir güven düzeyi seçin: %90, %95 veya %99.",
+   "Adım 3: Ana sonuç olan hata payını okuyun.",
+   "Adım 4: Güven aralığını elde etmek için onu örneklem ortalamanıza ekleyip çıkarın.",
+   "Adım 5: Daha yüksek bir güven düzeyi deneyin ve hata payının büyüdüğünü izleyin, çünkü daha fazla güven daha geniş bir aralık gerektirir."
+  ],
+  "intro": [
+   "Anketler ve yoklamalar asla hata payı olmadan tek bir sayı rapor etmez, çünkü bir örneklemden alınan herhangi bir sonuç farklı bir örneklemle farklı çıkabilirdi. Hata payı, örneklem sonucunun gerçekten ne kadar uzakta olabileceğini söyler; bu yüzden %52 gösteren ve hata payı 3 puan olan bir yoklama, gerçek rakamın muhtemelen %49 ile %55 arasında olduğu anlamına gelir.",
+   "Bu hesaplayıcı, bir örneklem ortalaması için hata payını bulur. Sayılarınızı girin, bir güven düzeyi seçin ve standart hatayı eşleşen z değeriyle çarpar. Ayrıca standart hatanın kendisini de gösterir, böylece payın ne kadarının verilerin yayılımından ve ne kadarının güven düzeyinden geldiğini görebilirsiniz."
+  ],
+  "tips": [
+   "Aksi yönde bir nedeniniz yoksa %95 güveni seçin, çünkü çoğu araştırma ve yoklamada standarttır. Hata payını her zaman herhangi bir örneklem sonucunun yanında rapor edin ve geniş bir aralığın dürüst olduğunu unutmayın: verilerin kesin bir iddiayı destekleyemediğini söyler."
+  ]
+ },
+ "description": "%90, %95 veya %99 güven düzeyinde bir örneklem ortalaması için hata payını, standart hatayla birlikte hesaplayın.",
+ "formulaText": "Hata payı = z x s / karekök(n); burada z, %90 için 1,645, %95 için 1,96 ve %99 güven için 2,576'dır.",
+ "howItWorks": "Hata payı, güven düzeyine göre seçilen bir z değeriyle çarpılmış standart hatadır. Örneklem ortalamasına ekleyip çıkararak gerçek popülasyon ortalaması için güven aralığını elde edin.",
+ "inputs": [
+  {
+   "id": "values",
+   "label": "Sayılar (virgülle ayrılmış)",
+   "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+  },
+  {
+   "id": "confidence",
+   "label": "Güven düzeyi",
+   "options": [
+    {
+     "label": "90%",
+     "value": 1.645
+    },
+    {
+     "label": "95%",
+     "value": 1.96
+    },
+    {
+     "label": "99%",
+     "value": 2.576
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "hata payı",
+  "hata payı hesaplayıcı",
+  "güven aralığı",
+  "hata payı formülü"
+ ],
+ "outputs": [
+  {
+   "id": "moe",
+   "label": "Hata payı"
+  },
+  {
+   "id": "standardError",
+   "label": "Standart hata"
+  }
+ ],
+ "title": "Hata Payı Hesaplayıcı"
+}

@@ -1,0 +1,77 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Eliptik bir bahçe yatağının yarı büyük ekseni 5 metre ve yarı küçük ekseni 3 metredir. İki ekseni birlikte çarpın: 5 x 3 = 15, ardından pi ile çarpın: 3.14159 x 15 = 47.12. Bahçe yatağı 47.12 metrekare kaplar. Bunu metrekare başına sabit bir tutara mal olan bir derinlikte malçla kaplamak isteseydiniz, bu alan fiyatla çarpacağınız sayı olurdu.",
+    "title": "Örnek 1 — Eliptik bir bahçe yatağı"
+   },
+   {
+    "text": "Bir koşu pisti tasarımı, yarı büyük ekseni 10 metre ve yarı küçük ekseni 4 metre olan bir elips kullanır. Eksenlerin çarpımı 10 x 4 = 40'tır ve pi ile çarpmak 3.14159 x 40 = 125.66 metrekare verir. Yarı büyük ekseni 5'ten 10'a iki katına çıkarmanın ve yarı küçük ekseni 3'ten 4'e çıkarmanın alanı iki kattan fazla artırdığına dikkat edin; çünkü alan, iki eksenin çarpımıyla büyür.",
+    "title": "Örnek 2 — Daha büyük bir elips"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Yarı büyük eksen, elipsin merkezinden kenardaki en uzak noktaya ölçülen en uzun yarıçaptır. Yarı küçük eksen, merkezden kenardaki en yakın noktaya ölçülen en kısa yarıçaptır. Birlikte elipsin boyutunu ve şeklini tamamen tanımlarlar.",
+    "question": "Yarı büyük ve yarı küçük eksenler nedir?"
+   },
+   {
+    "answer": "Evet. Daire, her iki eksenin de yarıçapa eşit olduğu elipsin özel bir durumudur. a ve b için aynı değeri girerseniz formül pi çarpı r çarpı r olur; bu da bilinen daire alanı formülüdür.",
+    "question": "Formül bir daire için çalışır mı?"
+   },
+   {
+    "answer": "Hayır. Eksenlerin tam uzunlukları yarı eksenlerin iki katıdır; bu yüzden tam uzunlukları kullanmak sonucu dört kat fazla yapar. Her zaman merkezden kenara olan mesafeyi girin, elipsin tamamı boyunca olan mesafeyi değil.",
+    "question": "Bunun yerine tam genişlik ve yüksekliği girebilir miyim?"
+   },
+   {
+    "answer": "Tam genişliği ve tam yüksekliği biliyorsanız, yarı eksenleri elde etmek için her birini 2'ye bölün. Örneğin, 12 cm genişliğinde ve 8 cm yüksekliğinde bir elipsin yarı büyük ekseni 6 cm ve yarı küçük ekseni 4 cm'dir; bu da pi x 6 x 4 = 75.40 santimetrekare alan verir.",
+    "question": "Tam genişlik ve yükseklikten yarı eksenleri nasıl bulurum?"
+   }
+  ],
+  "formula": [
+   "Bir elipsin alanı A = pi x a x b'dir; burada a yarı büyük eksen ve b yarı küçük eksendir. Bu formül, daire alanı formülünün doğal bir uzantısıdır: bir dairenin alanı pi x r kare'dir ve bir elips daireyi iki yönde uzatır; bu yüzden tek yarıçapın karesi, iki farklı yarıçapın çarpımıyla değiştirilir.",
+   "Formül yalnızca üç sayıyı çarptığı için oranları ne olursa olsun her elips için kesindir. b'si çok küçük olan çok yassı bir elipsin alanı küçüktür; eşit eksenli bir elips ise dairedir. Sonuç her zaman kare birimdir; bu yüzden uzunlukları metre olarak girerseniz alan metrekare olarak çıkar."
+  ],
+  "howToUse": [
+   "Adım 1: Yarı büyük eksen a'yı, elipsin merkezinden kenarına en uzun mesafeyi girin.",
+   "Adım 2: Yarı küçük eksen b'yi, merkezden kenara en kısa mesafeyi girin.",
+   "Adım 3: Sonucun anlamlı olması için her iki değerin de santimetre veya metre gibi aynı birimi kullandığını kontrol edin.",
+   "Adım 4: Alanı anında okuyun. Elips bir daireyse, a ve b için aynı yarıçapı girin.",
+   "Adım 5: Tam genişlik ve yükseklikle çalışmak için önce her birini 2'ye bölün ve sonuçları a ve b olarak girin."
+  ],
+  "intro": [
+   "Elips, bir daireyi bir yönde uzattığınızda elde ettiğiniz oval şekildir. Her yerde karşımıza çıkar: gezegenlerin yörüngelerinde, bir koşu pistinin şeklinde, aynalarda ve merceklerde ve açıyla görülen bir kahve fincanının ana hatlarında. Bir elipsin içindeki alanı bulmak yaygın bir geometri problemidir ve bu hesaplayıcı bunu saniyeler içinde çözer.",
+   "İhtiyacınız olan tek şey elipsin iki yarı eksenidir: merkezden kenara en uzun yarıçap ve en kısa yarıçap. Her iki değeri de girin; hesaplayıcı bunları pi ile çarparak alanı verir. İki ekseni eşit olan bir daire de dahil olmak üzere her elips için çalışır."
+  ],
+  "tips": [
+   "Her iki ekseni de tüm şekil boyunca değil, merkezden ölçün; çünkü tam genişlikleri girmek alanı dört kat fazla verir. Yalnızca alanı ve bir ekseni biliyorsanız, diğer ekseni bulmak için formülü yeniden düzenleyebilir ve alanı pi çarpı bilinen eksene bölerek bulabilirsiniz. Kabaca tahminler için, a ve b eksenli bir elipsin alanının, onu çevreleyen a'ya b dikdörtgeninin alanından her zaman daha küçük olduğunu unutmayın; çünkü pi yaklaşık 3.14'tür ve dikdörtgenin alanı 4ab olur."
+  ]
+ },
+ "description": "Elipsin alanını yarı büyük ve yarı küçük eksenlerinden A = pi x a x b formülüyle hesaplayın.",
+ "formulaText": "A = pi x a x b; burada a yarı büyük eksen ve b yarı küçük eksendir.",
+ "howItWorks": "Bir elipsin alanı, iki yarı ekseninin çarpımının pi katıdır. Merkezden kenara en uzun ve en kısa yarıçapları girin; hesaplayıcı alanı kare birim cinsinden verir.",
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Yarı büyük eksen (a)"
+  },
+  {
+   "id": "b",
+   "label": "Yarı küçük eksen (b)"
+  }
+ ],
+ "keywords": [
+  "elips alanı",
+  "elips",
+  "oval alan",
+  "elipsin alanı",
+  "yarı büyük eksen"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Alan"
+  }
+ ],
+ "title": "Elips Alanı Hesaplayıcı"
+}

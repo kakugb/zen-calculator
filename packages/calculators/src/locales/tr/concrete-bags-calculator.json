@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "2 metreküp betona ihtiyacınız var, her torba 0,025 metreküp üretiyor ve %10 israf payı bırakıyorsunuz. Düzeltilmiş hacim, 2 çarpı 110 bölü 100, yani 2,2 metreküptür. 2,2'yi 0,025'e bölmek tam olarak 88 verir, yani 88 torbaya ihtiyacınız var. 89 torba almak size bir yedek verir.",
+    "title": "Örnek 1 — 2 metreküp gerektiren küçük bir döşeme"
+   },
+   {
+    "text": "Yolunuz 1,5 metreküp gerektiriyor, her torba 0,04 metreküp üretiyor ve %10 israf payı bırakıyorsunuz. Düzeltilmiş hacim, 1,5 çarpı 110 bölü 100, yani 1,65 metreküptür. 1,65'i 0,04'e bölmek 41,25 verir; bu da yukarı yuvarlanarak 42 torba olur. Bu 42 torba 1,68 metreküp üretir; işi kapsamak için tam yeterlidir.",
+    "title": "Örnek 2 — 1,5 metreküp gerektiren bir bahçe yolu"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Torba boyutuna ve karışıma bağlıdır. Standart beton karışımının 25 kg'lık bir torbası genellikle yaklaşık 0,012 ila 0,015 metreküp üretirken, 40 kg'lık bir torba yaklaşık 0,02 ila 0,025 metreküp üretir. Markalar farklı olduğundan torba üzerinde yazan verimi her zaman kontrol edin.",
+    "question": "Bir torba ne kadar beton üretir?"
+   },
+   {
+    "answer": "Düz zeminde düzgün kalıp için %5, tipik bir döşeme veya yol için %10 ve pürüzlü zemin, derin temeller veya el ile karıştırma için %15 veya daha fazla bırakın; buralarda dökülme ve düzensiz kazı yaygındır. Birkaç fazla torba almak, dökümün ortasında durmaktan daha ucuzdur.",
+    "question": "Ne kadar israf payı bırakmalıyım?"
+   },
+   {
+    "answer": "Yaklaşık 1 metreküpten büyük işler için hazır beton kamyonu genellikle metreküp başına daha ucuzdur ve çok daha az iştir, çünkü düzinelerce torbayı elle karıştırmaktan kurtulursunuz. Torbalar küçük işler, uzak alanlar ve birkaç güne yayılan dökümler için en iyisidir.",
+    "question": "Hazır beton ne zaman torbalardan daha ucuzdur?"
+   },
+   {
+    "answer": "Birçok mağaza açılmamış, hasarsız torbaların iadesini kabul eder, ancak satın almadan önce politikayı kontrol edin. Yedek torbaları kuru ve yerden yüksekte tutun, çünkü azıcık nem bile torbanın içindeki karışımı sertleştirip bozabilir.",
+    "question": "Kullanılmayan torbaları iade edebilir miyim?"
+   }
+  ],
+  "formula": [
+   "Önce hesaplayıcı net hacmi israf yüzdesiyle artırır. %10 israf ile 2 metreküp gerektiren bir iş, 2 çarpı 110 bölü 100, yani 2,2 metreküp olur. Bu pay, dökülme, fazla kazı ve tam düz olmayan zemin nedeniyle kaybolan betonu kapsar.",
+   "Ardından düzeltilmiş hacmi bir torbanın ürettiği hacme böler ve bir sonraki tam torbaya yukarı yuvarlar. Yukarı yuvarlamak önemlidir, çünkü yarım torbalık bir eksiklik bile döşemenizde soğuk derz bırakabilir; fazladan bir torba ise ucuz bir sigortadır ve iade edilebilir veya küçük bir onarım için saklanabilir."
+  ],
+  "howToUse": [
+   "Adım 1: İşiniz için metreküp cinsinden net beton hacmini hesaplayın, örneğin uzunluk çarpı genişlik çarpı kalınlık.",
+   "Adım 2: Torba etiketinde bir torbanın ürettiği hacmi kontrol edin; 25 kg'lık bir torba için genellikle yaklaşık 0,025 metreküp.",
+   "Adım 3: Dökülme ve düzensiz zemin için genellikle döşemelerde %10, düzgün kalıpta %5 olan bir israf payı ekleyin.",
+   "Adım 4: Düzeltilmiş hacmi ve torba sayısını okuyun, ardından güvenlik için o kadar torba artı bir yedek alın.",
+   "Adım 5: Yaklaşık 1 metreküpten büyük işler için torba fiyatını, genellikle daha ucuz olan hazır beton teslimatıyla karşılaştırın."
+  ],
+  "intro": [
+   "Torbalı beton karışımı, çit direkleri, bahçe yolları ve küçük döşemeler gibi küçük işleri dökmek için en kolay yoldur, ancak torba sayısını tahmin etmek genellikle ya mağazaya boşa bir gidişle ya da yarım kalmış bir dökümle sonuçlanır. Standart karışımın tek bir torbası yalnızca yaklaşık 0,02 ila 0,03 metreküp beton üretir, bu yüzden mütevazı bir döşeme bile düzinelerce torba gerektirir.",
+   "Bu hesaplayıcı tam olarak kaç torba almanız gerektiğini söyler. İhtiyacınız olan hacmi, bir torbanın ürettiği hacmi ve dökülme ile düzensiz zemin için bir israf payını girin; düzeltilmiş hacmi ve bir sonraki tam torbaya yuvarlanmış torba sayısını hesaplar."
+  ],
+  "tips": [
+   "Kalıbınızı dikkatlice ölçün ve sipariş vermeden önce hacmi iki kez kontrol edin, çünkü kalınlıktaki küçük bir hata büyük bir alanda hızla büyür. Betonu küçük partiler hâlinde karıştırın ki işlenebilir kalsın ve akması için asla fazladan su eklemeyin, çünkü bu bitmiş betonu zayıflatır. Döküm gününde hava durumunu kontrol edin ve karıştırmaya başlamadan önce tüm torbaların hazır olduğundan emin olun."
+  ]
+ },
+ "description": "Hacim ve bir torbanın kapsama alanından, israf payı dahil bir proje için kaç torba beton karışımı gerektiğini hesaplayın.",
+ "formulaText": "Düzeltilmiş hacim = hacim x (100 + israf%) / 100. Torba = tavan(düzeltilmiş hacim / torba başına kapsama).",
+ "howItWorks": "Hesaplayıcı, israf payınızı net hacme ekler, ardından bir torbanın ürettiği beton miktarına böler ve yukarı yuvarlar, çünkü torbanın bir kısmını satın alamazsınız.",
+ "inputs": [
+  {
+   "id": "volume",
+   "label": "Gerekli beton hacmi"
+  },
+  {
+   "id": "coveragePerBag",
+   "label": "Torba başına hacim"
+  },
+  {
+   "id": "waste",
+   "label": "Israf payı"
+  }
+ ],
+ "keywords": [
+  "beton torbası hesaplayıcı",
+  "kaç torba beton",
+  "beton karışımı torbaları",
+  "çimento torbaları"
+ ],
+ "outputs": [
+  {
+   "id": "adjustedVolume",
+   "label": "Israf dahil hacim"
+  },
+  {
+   "id": "bags",
+   "label": "Gerekli torba sayısı"
+  }
+ ],
+ "title": "Beton Torbası Hesaplayıcı"
+}

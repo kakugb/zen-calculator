@@ -1,0 +1,106 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Você pesa 70 kg e corre por 30 minutos. A corrida tem um valor MET de 8, então as calorias queimadas são 8 vezes 70 vezes 0.5 hora, o que dá 280 calorias. Sua taxa de queima é de 560 calorias por hora nesse ritmo, então dobrar a corrida para uma hora completa queimaria cerca de 560 calorias.",
+    "title": "Exemplo 1 — Correr por 30 minutos com 70 kg"
+   },
+   {
+    "text": "Você pesa 80 kg e caminha por 60 minutos. A caminhada tem um valor MET de 3.5, então as calorias queimadas são 3.5 vezes 80 vezes 1 hora, o que dá 280 calorias. Sua taxa de queima é de 280 calorias por hora, metade da taxa da corrida, e é por isso que caminhar leva o dobro do tempo para queimar a mesma energia.",
+    "title": "Exemplo 2 — Caminhar por 60 minutos com 80 kg"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um MET, ou equivalente metabólico, mede quanta energia uma atividade usa em comparação com ficar sentado em repouso. O repouso é 1 MET, caminhar é cerca de 3.5 METs e correr é cerca de 8 METs. Quanto maior o valor MET, mais calorias você queima por minuto com o mesmo peso corporal.",
+    "question": "O que é um valor MET?"
+   },
+   {
+    "answer": "Mover um corpo mais pesado exige mais energia, então a mesma atividade na mesma velocidade queima mais calorias para uma pessoa mais pesada. É por isso que a fórmula multiplica o valor MET pelo peso corporal. Isso também significa que, à medida que você perde peso, o mesmo treino queima um pouco menos de calorias, então você pode precisar se exercitar por mais tempo para manter a mesma queima.",
+    "question": "Por que uma pessoa mais pesada queima mais calorias?"
+   },
+   {
+    "answer": "É uma boa estimativa, geralmente dentro de cerca de 10 a 20 por cento do valor real. A queima real de calorias também depende da sua forma física, da sua velocidade, do terreno e da sua composição corporal. Um relógio fitness que mede a frequência cardíaca pode dar uma estimativa mais pessoal, mas o método MET é o padrão usado em pesquisas.",
+    "question": "Quão precisa é esta estimativa?"
+   },
+   {
+    "answer": "Sim, o total inclui as calorias que seu corpo teria queimado em repouso durante esse tempo. A queima extra do exercício em si é um pouco menor do que o total mostrado. Para a maioria dos fins de planejamento, como a perda de peso, o valor total é o útil, pois é o custo total de energia daquele período.",
+    "question": "Isso inclui as calorias que eu queimaria de qualquer forma?"
+   }
+  ],
+  "formula": [
+   "A fórmula é: calorias queimadas é igual ao valor MET da atividade multiplicado pelo peso corporal em quilogramas multiplicado pela duração em horas. Um MET de 1 significa repouso, então correr a 8 METs usa cerca de oito vezes a energia de ficar sentado sem se mover. O resultado é uma estimativa, porque a queima real também depende da forma física, da velocidade e do terreno.",
+   "Por exemplo, correr a 8 METs por 30 minutos com 70 kg dá 8 vezes 70 vezes 0.5 hora, o que é 280 calorias. Os mesmos 30 minutos de caminhada a 3.5 METs para uma pessoa de 80 kg dão 3.5 vezes 80 vezes 1 hora, o que é 280 calorias para uma hora completa. Duração e intensidade são importantes."
+  ],
+  "howToUse": [
+   "Passo 1: Escolha sua atividade na lista, como corrida, ciclismo, natação, caminhada ou musculação.",
+   "Passo 2: Digite seu peso corporal em quilogramas.",
+   "Passo 3: Digite quantos minutos você se exercitou.",
+   "Passo 4: Leia o total de calorias queimadas e as calorias que você queimaria por hora nesse ritmo.",
+   "Passo 5: Compare as atividades para ver qual treino oferece a melhor queima para o tempo que você tem."
+  ],
+  "intro": [
+   "Saber quantas calorias você queima durante o exercício ajuda a planejar a perda de peso, equilibrar a ingestão de alimentos e definir metas de treino realistas. Uma corrida de 30 minutos queima muito mais do que uma caminhada de 30 minutos, e uma pessoa mais pesada queima mais do que uma pessoa mais leve fazendo a mesma atividade, porque mover mais peso corporal exige mais energia.",
+   "Esta calculadora estima as calorias que você queima a partir da atividade escolhida, do seu peso corporal e de quanto tempo você se exercita. Ela usa valores MET, a medida padrão de intensidade de exercício usada por cientistas do esporte, então a estimativa se baseia no mesmo método que os pesquisadores usam."
+  ],
+  "tips": [
+   "Combine o exercício com uma alimentação sensata para perder peso, porque é muito mais fácil deixar de comer 300 calorias do que queimar 300 calorias correndo. Misture sessões de maior intensidade com caminhada e trabalho de força, e aumente a duração gradualmente para evitar lesões. Acompanhe seus treinos por algumas semanas e você aprenderá rapidamente quais atividades dão o melhor retorno pelo seu tempo."
+  ]
+ },
+ "description": "Estime quantas calorias você queima durante o exercício a partir da atividade, do seu peso corporal e da duração do treino.",
+ "formulaText": "Calorias queimadas = valor MET da atividade x peso corporal em kg x duração em horas.",
+ "howItWorks": "Cada atividade tem um valor MET, uma medida de quanta energia ela usa em comparação com o repouso. Caminhar é cerca de 3.5 METs, correr cerca de 8. Multiplique o valor MET pelo seu peso e pelo tempo gasto, e você obtém as calorias queimadas.",
+ "inputs": [
+  {
+   "id": "activity",
+   "label": "Atividade",
+   "options": [
+    {
+     "label": "Caminhada",
+     "value": 3.5
+    },
+    {
+     "label": "Corrida",
+     "value": 8
+    },
+    {
+     "label": "Ciclismo",
+     "value": 7.5
+    },
+    {
+     "label": "Natação",
+     "value": 6
+    },
+    {
+     "label": "Musculação",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "Peso corporal"
+  },
+  {
+   "id": "minutes",
+   "label": "Duração"
+  }
+ ],
+ "keywords": [
+  "calorias queimadas",
+  "calorias de exercício",
+  "calorias MET",
+  "calorias de treino"
+ ],
+ "outputs": [
+  {
+   "id": "calories",
+   "label": "Calorias queimadas"
+  },
+  {
+   "id": "perHour",
+   "label": "Calorias queimadas por hora"
+  }
+ ],
+ "title": "Calculadora de Calorias Queimadas"
+}

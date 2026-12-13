@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Seu salário atual é de $60,000 e seu empregador oferece um aumento de 5%. O aumento vale $3,000 por ano, elevando seu novo salário anual para $63,000. Seu novo salário mensal bruto é de $5,250, ou seja, $250 a mais por mês do que antes do aumento. Ao longo de um ano, esses $250 extras por mês somam os $3,000 completos.",
+    "title": "Exemplo 1 — Um aumento de 5% sobre um salário de $60,000"
+   },
+   {
+    "text": "Seu salário atual é de $48,000 e você negocia um aumento de 7.5%. O aumento vale $3,600 por ano, elevando seu novo salário anual para $51,600. Seu novo salário mensal bruto é de $4,300, ou seja, $300 a mais por mês. Embora o percentual seja maior do que no primeiro exemplo, o aumento em dólares é apenas um pouco maior, porque o salário inicial é menor.",
+    "title": "Exemplo 2 — Um aumento de 7.5% sobre um salário de $48,000"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Depende do seu salário. Um aumento percentual cresce junto com seu salário, então sobre um salário alto, até um pequeno percentual pode superar um valor fixo. Sobre um salário baixo, um aumento fixo em dólares pode valer mais. Compare os dois em dólares antes de decidir.",
+    "question": "Um aumento percentual é melhor do que um aumento fixo em dólares?"
+   },
+   {
+    "answer": "Geralmente, apenas ao seu salário-base. Os bônus costumam ser calculados separadamente, mas alguns empregadores calculam o bônus como um percentual do salário; nesse caso, um aumento também eleva seu bônus. Pergunte ao seu empregador como o aumento afeta qualquer bônus ou pagamento de horas extras.",
+    "question": "O aumento também se aplica aos bônus?"
+   },
+   {
+    "answer": "Menos do que o valor bruto, porque impostos e outros descontos ficam com uma parte. Se sua alíquota for de 20%, um aumento de $3,000 soma cerca de $2,400 ao seu salário líquido ao longo do ano. Use a calculadora de salário bruto para líquido para obter o valor exato.",
+    "question": "Quanto do aumento eu realmente vou levar para casa?"
+   },
+   {
+    "answer": "Em muitos setores, um aumento anual típico fica em torno de 3% a 5%, o que acompanha aproximadamente a inflação e recompensa o desempenho. Uma promoção ou uma mudança para um novo emprego costuma trazer um salto maior, às vezes de 10% ou mais.",
+    "question": "Qual é um aumento anual típico?"
+   }
+  ],
+  "formula": [
+   "O valor do aumento é o seu salário atual multiplicado pelo percentual de aumento e dividido por 100. Assim, um aumento de 5% sobre um salário de $60,000 é $60,000 x 5 / 100, ou seja, $3,000. Seu novo salário é simplesmente o salário antigo mais o aumento, que neste caso é $63,000.",
+   "Seu novo salário mensal é o novo salário anual dividido por 12. Este é o valor bruto, antes de impostos e outros descontos, então o valor que realmente cai na sua conta será menor. A calculadora mostra o salário mensal bruto porque impostos e descontos variam de pessoa para pessoa."
+  ],
+  "howToUse": [
+   "Passo 1: Digite seu salário anual atual antes do aumento, por exemplo $60,000.",
+   "Passo 2: Digite o aumento como percentual, como 5%.",
+   "Passo 3: Leia o valor do aumento em dólares, seu novo salário anual e seu novo salário mensal.",
+   "Passo 4: Compare o novo salário mensal com o atual para ver a mudança real no seu orçamento.",
+   "Passo 5: Experimente percentuais diferentes para comparar ofertas ou se preparar para uma conversa sobre salário."
+  ],
+  "intro": [
+   "Um aumento salarial geralmente é informado como um percentual, o que dificulta imaginar o que ele realmente significa para o seu orçamento. Um aumento de 5% parece pequeno, mas sobre um bom salário pode somar milhares de dólares por ano e um valor útil a cada contracheque mensal.",
+   "Esta calculadora transforma um aumento percentual em números reais. Digite seu salário anual atual e o percentual de aumento, e ela mostrará o aumento em dólares, seu novo salário anual e seu novo salário mensal, para que você veja exatamente quanto vale a oferta."
+  ],
+  "tips": [
+   "Antes de uma conversa sobre salário, verifique quanto cargos semelhantes pagam na sua região, para saber qual percentual justo pedir. Lembre-se de que um aumento é cumulativo: um aumento de 5% neste ano também eleva a base para o aumento do próximo ano. Pergunte também sobre a data de vigência, porque um aumento que começa daqui a três meses vale menos ao longo do ano do que um que começa agora."
+  ]
+ },
+ "description": "Calcule seu aumento em dólares, seu novo salário anual e seu novo salário mensal líquido.",
+ "formulaText": "Aumento = salário atual x % de aumento / 100. Novo salário = salário atual + aumento.",
+ "howItWorks": "Um aumento percentual é aplicado ao seu salário anual atual. A calculadora transforma esse percentual em um valor em dólares, soma ao seu salário e divide o resultado por 12 para mostrar seu novo salário mensal.",
+ "inputs": [
+  {
+   "id": "salary",
+   "label": "Salário anual atual"
+  },
+  {
+   "id": "raisePercent",
+   "label": "Percentual de aumento"
+  }
+ ],
+ "keywords": [
+  "aumento salarial",
+  "aumento de salário",
+  "calculadora de aumento",
+  "reajuste salarial",
+  "novo salário"
+ ],
+ "outputs": [
+  {
+   "id": "raiseAmount",
+   "label": "Valor do aumento"
+  },
+  {
+   "id": "newSalary",
+   "label": "Novo salário anual"
+  },
+  {
+   "id": "newMonthly",
+   "label": "Novo salário mensal"
+  }
+ ],
+ "title": "Calculadora de Aumento Salarial"
+}

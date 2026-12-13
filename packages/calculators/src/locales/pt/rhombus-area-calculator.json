@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma pipa em forma de diamante tem diagonais de 10 cm e 8 cm, e cada lado tem 6 cm de comprimento. A área é metade do produto das diagonais: 10 x 8 / 2 = 40 centímetros quadrados. O perímetro é quatro vezes o lado: 4 x 6 = 24 centímetros. As diagonais se cruzam em ângulos retos dentro da pipa, e é por isso que multiplicá-las e dividir o resultado pela metade dá a área.",
+    "title": "Exemplo 1 — Uma pipa em forma de diamante"
+   },
+   {
+    "text": "Um piso em forma de losango tem diagonais de 12 cm e 6 cm, com lados de 5 cm. Sua área é 12 x 6 / 2 = 36 centímetros quadrados. Seu perímetro é 4 x 5 = 20 centímetros. Se você precisasse cobrir um metro quadrado de piso, que é 10,000 centímetros quadrados, precisaria de cerca de 10,000 / 36 = 278 desses pisos, antes de reservar qualquer extra para corte e desperdício.",
+    "title": "Exemplo 2 — Um piso em forma de losango"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Um losango é uma forma de quatro lados com os quatro lados iguais em comprimento. Seus lados opostos são paralelos e seus ângulos opostos são iguais, o que o torna um tipo especial de paralelogramo. Um quadrado é um losango em que os quatro ângulos são retos.",
+    "question": "O que é um losango?"
+   },
+   {
+    "answer": "Sim. As diagonais de um losango sempre se cruzam em ângulos retos, e a área é sempre metade do produto das duas diagonais, não importa o quão inclinada seja a forma. Esta é a forma mais simples de encontrar a área quando você conhece as diagonais.",
+    "question": "As diagonais de um losango sempre se cruzam em ângulos retos?"
+   },
+   {
+    "answer": "Sim. Um losango também é um paralelogramo, então sua área também é base vezes altura vertical. Ambas as fórmulas dão a mesma resposta. Use o par de medidas que você tiver: diagonais, ou um lado e sua altura vertical.",
+    "question": "Posso calcular a área usando base vezes altura?"
+   },
+   {
+    "answer": "As diagonais de um losango se dividem em ângulos retos, então cada semidiagonal e um lado formam um triângulo retângulo. Se as diagonais são 10 e 8, as semidiagonais são 5 e 4, e o lado é a raiz quadrada de 5 ao quadrado mais 4 ao quadrado, que é a raiz quadrada de 41, cerca de 6.40.",
+    "question": "Como encontro o comprimento do lado a partir das diagonais?"
+   }
+  ],
+  "formula": [
+   "A área de um losango é A = (diagonal1 x diagonal2) / 2, onde as duas diagonais são as linhas que unem cantos opostos. O perímetro é P = 4 x lado, porque os quatro lados de um losango são iguais em comprimento. Essas duas fórmulas precisam de medidas diferentes, e é por isso que a calculadora pede as diagonais e o lado separadamente.",
+   "A fórmula da área funciona porque as diagonais de um losango se cruzam em ângulos retos e dividem a forma em quatro triângulos retângulos idênticos. Cada triângulo tem catetos iguais à metade de cada diagonal, então os quatro triângulos juntos têm uma área igual à metade do produto das diagonais completas. É também por isso que a fórmula é tão simples em comparação com outros quadriláteros."
+  ],
+  "howToUse": [
+   "Passo 1: Digite a primeira diagonal, a distância entre um par de cantos opostos.",
+   "Passo 2: Digite a segunda diagonal, a distância entre o outro par de cantos opostos.",
+   "Passo 3: Digite o comprimento do lado, o comprimento de qualquer uma das bordas, necessário para o perímetro.",
+   "Passo 4: Leia a área e o perímetro instantaneamente.",
+   "Passo 5: Se você não conhece o lado, meça uma borda diretamente ou calcule-o a partir das semidiagonais com o teorema de Pitágoras."
+  ],
+  "intro": [
+   "Um losango é uma forma de diamante: uma figura de quatro lados com os quatro lados do mesmo comprimento, como o naipe de ouros de uma carta de baralho ou a forma de uma pipa clássica. Ele aparece em joias, pisos, padrões de cercas e placas de trânsito, e sua área é uma das mais simples de calcular em toda a geometria, porque depende apenas das duas diagonais.",
+   "Esta calculadora encontra a área de um losango a partir de suas duas diagonais e o perímetro a partir do comprimento do lado. Digite a diagonal de um canto ao canto oposto, a diagonal entre os outros dois cantos e o comprimento de um lado, e você obtém os dois resultados de uma só vez."
+  ],
+  "tips": [
+   "As diagonais de um losango sempre se encontram em ângulos retos e se cortam exatamente ao meio, então medi-las é simples: passe uma fita de canto a canto. Se você conhece o lado e uma diagonal, pode encontrar a outra diagonal com o teorema de Pitágoras, pois cada semidiagonal e o lado formam um triângulo retângulo. Lembre-se de que a fórmula da área usa as diagonais, não os lados: multiplicar o lado por si mesmo dá a área de um quadrado, não a área de um losango inclinado."
+  ]
+ },
+ "description": "Calcule a área e o perímetro de um losango a partir de suas duas diagonais e do comprimento do lado.",
+ "formulaText": "A = (diagonal1 x diagonal2) / 2 e P = 4 x lado, onde as diagonais unem cantos opostos e se cruzam em ângulos retos.",
+ "howItWorks": "As diagonais de um losango se cruzam em ângulos retos e o dividem em quatro triângulos retângulos idênticos. Metade do produto das diagonais é a área, e quatro vezes o lado é o perímetro.",
+ "inputs": [
+  {
+   "id": "diagonal1",
+   "label": "Primeira diagonal"
+  },
+  {
+   "id": "diagonal2",
+   "label": "Segunda diagonal"
+  },
+  {
+   "id": "side",
+   "label": "Comprimento do lado"
+  }
+ ],
+ "keywords": [
+  "área de losango",
+  "losango",
+  "área do losango",
+  "área de diamante",
+  "perímetro de losango"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área"
+  },
+  {
+   "id": "perimeter",
+   "label": "Perímetro"
+  }
+ ],
+ "title": "Calculadora de Área de Losango"
+}

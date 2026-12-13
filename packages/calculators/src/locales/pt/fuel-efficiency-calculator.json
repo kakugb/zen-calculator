@@ -1,0 +1,86 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Converta 30 milhas por galão para litros por 100 km. Divida 235,214 por 30, o que dá 7,84. Então um carro que faz 30 MPG usa 7,84 litros por 100 km. Convertendo de volta, 235,214 dividido por 7,84 dá 30,00 MPG, o que confirma a resposta. Um carro familiar em torno de 30 MPG é típico para um hatchback a gasolina.",
+    "title": "Exemplo 1 — 30 MPG para litros por 100 km"
+   },
+   {
+    "text": "Converta 25 milhas por galão para litros por 100 km. Divida 235,214 por 25, o que dá 9,41. Então um carro que faz 25 MPG usa 9,41 litros por 100 km, visivelmente mais combustível do que o carro de 30 MPG acima. A diferença de 5 MPG vale cerca de 1,57 litros por 100 km, o que se acumula ao longo de um ano de direção.",
+    "title": "Exemplo 2 — 25 MPG para litros por 100 km"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Porque MPG e L/100km são recíprocos um do outro. Um mede a distância por unidade de combustível e o outro mede o combustível por unidade de distância, então converter de volta é a mesma divisão com a mesma constante, 235,214.",
+    "question": "Por que o mesmo número é usado nas duas direções?"
+   },
+   {
+    "answer": "Sim, em MPG um número maior significa que o carro viaja mais longe com cada galão, então ele usa menos combustível. Em litros por 100 km vale o oposto: um número menor é melhor, porque o carro usa menos litros para percorrer 100 quilômetros.",
+    "question": "Um MPG maior é sempre melhor?"
+   },
+   {
+    "answer": "Este conversor usa o galão americano, que é 3,78541 litros, porque os valores de MPG dos Estados Unidos o usam. O galão imperial usado no Reino Unido é maior, 4,54609 litros, e sua constante de conversão é 282,481 em vez de 235,214.",
+    "question": "Isso usa galões americanos ou imperiais?"
+   },
+   {
+    "answer": "Para um carro a gasolina, 30 MPG (7,84 L/100km) é razoável e 40 MPG (5,88 L/100km) é bom. Os híbridos geralmente alcançam 50 MPG (4,70 L/100km) ou mais. O melhor valor depende do tamanho e do tipo do carro.",
+    "question": "Qual é um bom valor de eficiência de combustível?"
+   }
+  ],
+  "formula": [
+   "A conversão usa a constante 235,214: L/100km = 235,214 / MPG, e MPG = 235,214 / (L/100km). O mesmo número funciona nos dois sentidos porque as duas unidades são recíprocas exatas uma da outra depois que galões, milhas, litros e quilômetros são reconciliados. A constante vem da conversão de 1 galão americano para 3,78541 litros e de 1 milha para 1,60934 quilômetros.",
+   "Como as escalas são recíprocas, dobrar o MPG reduz pela metade os litros por 100 km. Um carro que faz 30 MPG usa 7,84 litros por 100 km, enquanto um carro que faz 60 MPG usa apenas 3,92. Em termos de MPG, uma pequena melhoria em baixa eficiência economiza mais combustível do que a mesma melhoria em alta eficiência."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o valor da eficiência de combustível, por exemplo 30.",
+   "Passo 2: Escolha a unidade da qual você está convertendo: milhas por galão ou litros por 100 km.",
+   "Passo 3: Leia o valor convertido na outra unidade.",
+   "Passo 4: Lembre-se de que as escalas funcionam em direções opostas: um número MPG maior é melhor, mas um número L/100km menor é melhor.",
+   "Passo 5: Converta a resposta de volta para conferir: a mesma constante funciona nas duas direções."
+  ],
+  "intro": [
+   "A eficiência de combustível é medida em milhas por galão nos Estados Unidos e em litros por 100 quilômetros na maior parte do resto do mundo, e as duas escalas funcionam em direções opostas. Um carro que faz 30 milhas por galão usa cerca de 7,84 litros por 100 quilômetros, mas calcular isso à mão significa lembrar uma constante estranha e acertar a direção.",
+   "Este conversor muda um valor de eficiência de combustível entre MPG e litros por 100 km em qualquer direção. Digite o valor, escolha a unidade da qual você está convertendo, e o valor convertido aparece instantaneamente, para que você possa comparar carros, custos de combustível e especificações de qualquer país."
+  ],
+  "tips": [
+   "Ao comparar carros, converta tudo para a mesma unidade primeiro, porque uma diferença de 5 MPG importa muito mais a 20 MPG do que a 50 MPG. Use litros por 100 km para a matemática do custo de combustível, pois o custo por 100 km é apenas o valor L/100km vezes o preço por litro."
+  ]
+ },
+ "description": "Converta a eficiência de combustível entre milhas por galão (MPG) e litros por 100 km em qualquer direção.",
+ "formulaText": "L/100km = 235,214 / MPG, e MPG = 235,214 / (L/100km). A mesma constante converte nas duas direções.",
+ "howItWorks": "Milhas por galão e litros por 100 km medem a mesma coisa de maneiras opostas: o MPG aumenta quando um carro é mais eficiente, enquanto o L/100km diminui. A constante 235,214 converte qualquer valor no outro.",
+ "inputs": [
+  {
+   "id": "value",
+   "label": "Valor"
+  },
+  {
+   "id": "fromUnit",
+   "label": "De",
+   "options": [
+    {
+     "label": "Milhas por galão (MPG)",
+     "value": "mpg"
+    },
+    {
+     "label": "Litros por 100 km",
+     "value": "l100km"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "conversor de eficiência de combustível",
+  "mpg para l/100km",
+  "l/100km para mpg",
+  "conversor de milhas por galão"
+ ],
+ "outputs": [
+  {
+   "id": "converted",
+   "label": "Valor convertido"
+  }
+ ],
+ "title": "Conversor de Eficiência de Combustível"
+}

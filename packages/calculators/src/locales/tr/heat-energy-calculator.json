@@ -1,0 +1,84 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "2 kg suyu 10 °C ısıtıyorsunuz. Suyun özgül ısısı 4.186 J/kg°C olduğundan enerji 2 × 4.186 × 10'dur, yani 83.720,00 J. 1.000'e bölmek 83,72 kJ verir. Bu, 1.000 W'lık bir su ısıtıcısının yaklaşık 84 saniyede kullandığı enerjidir.",
+    "title": "Örnek 1 — 2 kg suyu 10 °C ısıtmak"
+   },
+   {
+    "text": "0,5 kg alüminyumu 50 °C ısıtıyorsunuz. Alüminyumun özgül ısısı yaklaşık 900 J/kg°C olduğundan enerji 0,5 × 900 × 50'dir, yani 22.500,00 J veya 22,50 kJ. Aynı kütledeki su aynı miktarda ısıtılsaydı neredeyse beş kat daha fazla enerji gerekirdi.",
+    "title": "Örnek 2 — 0,5 kg alüminyumu 50 °C ısıtmak"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Özgül ısı kapasitesi, bir kilogram maddenin sıcaklığını bir santigrat derece artırmak için gereken enerjidir ve J/kg°C cinsinden ölçülür. Suyun değeri yüksektir, 4.186; metaller ise çok daha düşüktür: demir yaklaşık 450, alüminyum yaklaşık 900 olduğundan metaller sudan daha hızlı ısınır.",
+    "question": "Özgül ısı kapasitesi nedir?"
+   },
+   {
+    "answer": "Sıcaklık bir şeyin ne kadar sıcak olduğunu ölçerken, ısı sıcaklık farkı nedeniyle aktarılan enerjidir. İki nesne aynı sıcaklıkta olabilir, ancak kütleleri veya malzemeleri farklıysa çok farklı miktarlarda ısı enerjisi barındırabilir; tıpkı bir küvet ile bir bardağın ikisinin de 40 °C'de su tutabilmesi gibi.",
+    "question": "Isı ile sıcaklık arasındaki fark nedir?"
+   },
+   {
+    "answer": "Su, yaygın maddeler arasında en yüksek özgül ısı kapasitelerinden birine sahiptir, 4.186 J/kg°C; bu yüzden her derecelik ısınma için çok fazla enerjiye ihtiyaç duyar. Bu aynı zamanda yavaş soğuduğu anlamına gelir; bu yüzden sıcak su torbası saatlerce sıcak kalır ve okyanuslar iklimi yumuşatır.",
+    "question": "Su neden ısınmak için bu kadar uzun süre gerektirir?"
+   },
+   {
+    "answer": "Hayır. Bu formül yalnızca katı, sıvı veya gaz hâlindeki tek bir hâl içindeki sıcaklık değişimlerini kapsar. Erime ve kaynama, sabit sıcaklıkta ek gizli ısı gerektirir; bu, gizli ısı formülü Q = m × L ile ayrı olarak hesaplanır.",
+    "question": "Bu formül erime veya kaynama için geçerli mi?"
+   }
+  ],
+  "formula": [
+   "Isı enerjisi formülü Q = m × c × ΔT'dir; burada Q joule cinsinden enerji, m kilogram cinsinden kütle, c J/kg°C cinsinden özgül ısı kapasitesi ve ΔT santigrat derece cinsinden sıcaklık değişimidir. Özgül ısı kapasitesi, bir kilogram maddenin sıcaklığını bir derece artırmak için gereken enerjidir.",
+   "Su, 4.186 J/kg°C ile alışılmadık derecede yüksek bir özgül ısıya sahiptir; bu yüzden ısıtma sistemlerinde kullanılır ve kıyı iklimlerinin ılıman olmasının nedenidir: su, yalnızca küçük sıcaklık değişimleriyle büyük miktarda ısı emer ve salar. Özgül ısıları 450 ile 900 J/kg°C arasında olan metaller ise çok daha hızlı ısınır ve soğur."
+  ],
+  "howToUse": [
+   "Adım 1: Kütleyi kilogram cinsinden girin, örneğin 2 kg su.",
+   "Adım 2: Özgül ısı kapasitesini girin. Su 4.186 J/kg°C, alüminyum yaklaşık 900 ve demir yaklaşık 450'dir.",
+   "Adım 3: Sıcaklık değişimini santigrat derece cinsinden girin, örneğin 10 °C.",
+   "Adım 4: Isı enerjisini joule cinsinden okuyun. Joule küçük bir birimdir, bu yüzden büyük miktarlar kilojoule cinsinden daha kolay anlaşılır.",
+   "Adım 5: Yemek pişirme, ısıtma veya enerji faturası karşılaştırmaları için kilojoule sonucunu kontrol edin."
+  ],
+  "intro": [
+   "Çay için su ısıtmak, kışın ev ısıtmak veya fırında metal eritmek hep aynı soruya dayanır: ne kadar ısı enerjisi gerekir? Cevap kütleye, malzemeye ve sıcaklığın ne kadar değişmesi gerektiğine bağlıdır.",
+   "Bu hesaplayıcı, ısı enerjisi formülü Q = m × c × ΔT'yi kullanır. Kütleyi kilogram cinsinden, özgül ısı kapasitesini kilogram başına derece başına joule cinsinden ve sıcaklık değişimini santigrat derece cinsinden girin; enerjiyi joule ve kilojoule cinsinden verir."
+  ],
+  "tips": [
+   "Malzemeniz için doğru özgül ısıyı kullanın: su için 4.186, alüminyum için yaklaşık 900, demir için 450 ve bakır için 385. Sıcaklık değişimi, başlangıç ve bitiş sıcaklıkları arasındaki farktır; bu yüzden suyu 20 °C'den 80 °C'ye ısıtmak 60 °C'lik bir değişim demektir. Soğutma için aynı formül salınan enerjiyi verir. Farklı malzemeleri karşılaştırırken her zaman aynı birimleri kullanın ve sonucu kilojoule cinsinden kontrol edin."
+  ]
+ },
+ "description": "Bir maddenin sıcaklığını değiştirmek için gereken ısı enerjisini joule ve kilojoule cinsinden hesaplayın.",
+ "formulaText": "Isı enerjisi Q = m × c × ΔT; burada m kg cinsinden kütle, c J/kg°C cinsinden özgül ısı ve ΔT sıcaklık değişimidir.",
+ "howItWorks": "Bir maddeyi ısıtmak enerji gerektirir ve miktar, ne kadar madde olduğuna, neyden yapıldığına ve sıcaklığının ne kadar yükselmesi gerektiğine bağlıdır. Su, aynı sıcaklık artışı için metalden çok daha fazla ısıya ihtiyaç duyar.",
+ "inputs": [
+  {
+   "id": "mass",
+   "label": "Kütle"
+  },
+  {
+   "id": "specificHeat",
+   "label": "Özgül ısı kapasitesi"
+  },
+  {
+   "id": "tempChange",
+   "label": "Sıcaklık değişimi"
+  }
+ ],
+ "keywords": [
+  "ısı enerjisi",
+  "özgül ısı",
+  "termal enerji",
+  "ısı kapasitesi hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "energy",
+   "label": "Isı enerjisi"
+  },
+  {
+   "id": "energyKj",
+   "label": "Kilojoule cinsinden ısı enerjisi"
+  }
+ ],
+ "title": "Isı Enerjisi Hesaplayıcı"
+}

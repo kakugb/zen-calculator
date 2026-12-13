@@ -1,0 +1,93 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "%8 yıllık faizle 20 yıllığına $200,000 borç aldınız ve 60 aylık ödeme yaptınız. EMI tutarı $1,672.88'dir. 60 ödemeden sonra kalan bakiyeniz $175,051.18'dir; oysa toplamda $100,372.80 ödemiş durumdasınız. Anaparanın yalnızca yaklaşık $24,948.82'sı geri ödenmiştir; çünkü ilk ödemelerin çoğu faize gitti.",
+    "title": "Örnek 1 — 60 ödeme sonrası $200,000'lık kredi"
+   },
+   {
+    "text": "%6 yıllık faizle 10 yıllığına $100,000 borç aldınız ve 24 aylık ödeme yaptınız. EMI tutarı $1,110.21'dir ve şimdiye kadar $26,645.04 ödediniz. Kalan bakiyeniz $84,481.17'dir. Daha kısa vade ve daha düşük oran sayesinde her ödemenin daha büyük bir kısmı anaparaya gider; bu yüzden bakiye ilk örnektekinden daha hızlı düşer.",
+    "title": "Örnek 2 — 24 ödeme sonrası $100,000'lık kredi"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Faiz, en başta en büyük olan ödenmemiş bakiye üzerinden alınır. İlk yıllarda her ödemenin çoğu faizi karşılar; bu yüzden anapara yavaş küçülür. Bakiye ancak kredi vadesinin ikinci yarısında hızla düşmeye başlar.",
+    "question": "Yıllarca ödeme yaptıktan sonra bakiyem neden hâlâ bu kadar yüksek?"
+   },
+   {
+    "answer": "Evet. Herhangi bir ek ödeme doğrudan anaparaya gider; bu da bakiyeyi düşürür ve gelecekteki tüm faizleri azaltır. Önce kredi verenin erken ödeme cezası alıp almadığını kontrol edin; çünkü bazı kredilerde ceza vardır.",
+    "question": "Bakiyeyi azaltmak için kredimi erken kapatabilir miyim?"
+   },
+   {
+    "answer": "Hayır. Kalan bakiye yalnızca hâlâ borçlu olduğunuz anaparadır. Gelecekteki faiz henüz alınmadığı için bakiyenin parçası değildir. Kalan toplam maliyetiniz, bakiye artı gelecekteki ödemelerin faizidir.",
+    "question": "Bakiye, henüz ödemediğim faizi de içeriyor mu?"
+   },
+   {
+    "answer": "Mevcut bakiyenizi yeni bir kredi hesaplamasında kredi tutarı olarak girerek karşılaştırın. Yeni kredinin oranı veya vadesi daha iyiyse yeniden finansman ödemenizi veya toplam maliyetinizi düşürebilir; ancak yeniden finansman ücretlerini de hesaba katmayı unutmayın.",
+    "question": "Yeniden finansman yaparken bunu nasıl kullanırım?"
+   }
+  ],
+  "formula": [
+   "k ödemeden sonraki bakiye, orijinal anaparanın k ay boyunca aylık faiz oranıyla büyütülmesi ve ardından yapılan ödemelerin de faizle büyütülerek çıkarılmasıyla bulunur. Formül şudur: Bakiye = A x (1+r)^k - EMI x ((1+r)^k - 1) / r; burada r aylık oran ve EMI sabit aylık ödemedir.",
+   "Erken ödemeler çoğunlukla faizi karşıladığı için bakiye önce yavaş, sonra daha hızlı düşer. Örneğin 20 yıllık bir kredinin beş yılından sonra ödemelerin dörtte birini yapmış olursunuz ama anaparanın dörtte üçünden çok daha fazlasını hâlâ borçlusunuzdur. Bu yüzden kredinin ilk yıllarında yapılan ek ödemeler çok fazla faiz tasarrufu sağlar."
+  ],
+  "howToUse": [
+   "Adım 1: Orijinal kredi tutarını girin, örneğin bir konut kredisi için $200,000.",
+   "Adım 2: Kredinin yıllık faiz oranını yazın, örneğin 8%.",
+   "Adım 3: Kredi vadesini yıl olarak belirleyin; tipik bir konut kredisi için 20 yıl kullanın.",
+   "Adım 4: Şimdiye kadar kaç aylık ödeme yaptığınızı girin, örneğin beş yıl sonra 60 ödeme.",
+   "Adım 5: Kalan bakiyenizi, EMI tutarınızı ve bugüne kadar ödenen toplamı okuyun."
+  ],
+  "intro": [
+   "Bir krediyi yıllarca ödedikten sonra ne kadar kaldığını merak etmek doğaldır. Kalan bakiye, orijinal tutardan ödediğiniz tutarın çıkarılmasıyla bulunmaz; çünkü her ödeme faiz ve anapara arasında bölünür ve bu bölünme her ay değişir.",
+   "Bu hesaplayıcı, herhangi bir ödeme sayısından sonra kalan kredi bakiyenizi hesaplar. Orijinal kredi tutarını, faiz oranını, kredi vadesini ve kaç ödeme yaptığınızı girin; aylık EMI tutarınızı, hâlâ ödenmemiş bakiyeyi ve şimdiye kadar ödediğiniz toplamı gösterir."
+  ],
+  "tips": [
+   "Bakiyenizi yılda en az bir kez kontrol edin ve herhangi bir hatayı erken yakalamak için kredi vereninizin ekstresiyle karşılaştırın. Yılda bir ek ödeme yapabiliyorsanız, en çok faiz tasarrufu sağladığı için bunu kredinin ilk yıllarında anaparaya yönlendirin. Erken yapılan küçük bir ek ödeme, sonuna yakın ödenen aynı tutardan çok daha değerlidir."
+  ]
+ },
+ "description": "Birkaç ödeme yaptıktan sonra kredinizden ne kadar kaldığını, taksit tutarınızı (EMI) ve şimdiye kadar ödediğiniz toplamı öğrenin.",
+ "formulaText": "Bakiye = A x (1+r)^k - EMI x ((1+r)^k - 1) / r; burada r aylık oran ve k yapılan ödeme sayısıdır.",
+ "howItWorks": "Her aylık ödeme, o ayın faizini ve anaparanın bir dilimini karşılar. Herhangi bir ödeme sayısından sonraki bakiye, faizle büyütülmüş orijinal anapara eksi aynı faizle büyütülmüş yapılan ödemelerdir.",
+ "inputs": [
+  {
+   "id": "principal",
+   "label": "Orijinal kredi tutarı"
+  },
+  {
+   "id": "rate",
+   "label": "Yıllık faiz oranı"
+  },
+  {
+   "id": "years",
+   "label": "Kredi vadesi"
+  },
+  {
+   "id": "paymentsMade",
+   "label": "Yapılan ödemeler"
+  }
+ ],
+ "keywords": [
+  "kredi bakiyesi",
+  "kalan kredi bakiyesi",
+  "kredi kapatma",
+  "ödenmemiş kredi",
+  "kredi ekstresi"
+ ],
+ "outputs": [
+  {
+   "id": "emi",
+   "label": "Aylık EMI"
+  },
+  {
+   "id": "balance",
+   "label": "Kalan bakiye"
+  },
+  {
+   "id": "totalPaid",
+   "label": "Şimdiye kadar ödenen toplam"
+  }
+ ],
+ "title": "Kredi Bakiyesi Hesaplayıcı"
+}

@@ -1,0 +1,85 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Um terreno triangular de jardim tem lados de 3 metros, 4 metros e 5 metros. Primeiro, encontre o semiperímetro: (3 + 4 + 5) / 2 = 6 metros. Depois, aplique a fórmula de Heron: a área é a raiz quadrada de 6 x (6 - 3) x (6 - 4) x (6 - 5), que é a raiz quadrada de 6 x 3 x 2 x 1 = a raiz quadrada de 36 = 6 metros quadrados. Este é um triângulo retângulo, pois 3 ao quadrado mais 4 ao quadrado é igual a 5 ao quadrado, e a área também é igual à metade de 3 x 4 = 6, o que confirma a resposta.",
+    "title": "Exemplo 1 — Um triângulo 3-4-5"
+   },
+   {
+    "text": "Uma vela triangular tem lados de 5 metros, 5 metros e 6 metros. O semiperímetro é (5 + 5 + 6) / 2 = 8 metros. A fórmula de Heron dá a raiz quadrada de 8 x (8 - 5) x (8 - 5) x (8 - 6), que é a raiz quadrada de 8 x 3 x 3 x 2 = a raiz quadrada de 144 = 12 metros quadrados. Se você fosse comprar tecido para vela, precisaria de 12 metros quadrados, mais um pouco extra para costuras e bainhas.",
+    "title": "Exemplo 2 — Uma vela triangular isósceles"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "O semiperímetro é metade do perímetro do triângulo, encontrado somando os três lados e dividindo por 2. A fórmula de Heron é construída em torno dele: a área é a raiz quadrada do semiperímetro vezes o semiperímetro menos cada lado, por sua vez.",
+    "question": "O que é o semiperímetro?"
+   },
+   {
+    "answer": "Não. A fórmula de Heron só precisa dos três comprimentos de lado, que é sua grande vantagem. Você nunca precisa medir uma altura ou um ângulo, o que a torna ideal para levantamento topográfico, onde os lados de um terreno triangular são fáceis de medir com uma fita.",
+    "question": "Preciso saber a altura do triângulo?"
+   },
+   {
+    "answer": "Sim, desde que os três lados possam realmente formar um triângulo. Cada lado deve ser menor que a soma dos outros dois. Se o lado mais longo for igual ou maior que a soma dos outros dois, nenhum triângulo existe e a fórmula falha.",
+    "question": "A fórmula de Heron funciona para qualquer triângulo?"
+   },
+   {
+    "answer": "Sim. A fórmula de Heron funciona para todos os triângulos, incluindo triângulos retângulos, isósceles e escalenos. O exemplo 3-4-5 é um triângulo retângulo, e a fórmula dá a mesma resposta que o método simples de metade da base vezes a altura.",
+    "question": "Funciona para um triângulo retângulo?"
+   }
+  ],
+  "formula": [
+   "A fórmula de Heron diz que a área de um triângulo com lados a, b e c é A = raiz quadrada de (s x (s - a) x (s - b) x (s - c)), onde s é o semiperímetro, s = (a + b + c) / 2. A fórmula recebeu o nome de Heron de Alexandria, que a descreveu por volta de 60 d.C., e é notável porque encontra a área apenas a partir dos comprimentos dos lados.",
+   "O semiperímetro aparece quatro vezes na fórmula: uma vez sozinho e uma vez subtraído de cada lado. Como s é maior que cada lado em um triângulo real, cada fator é positivo, então a raiz quadrada é um número real. Se os lados não podem formar um triângulo, um dos fatores se torna zero ou negativo, o que é um sinal de que as medidas são impossíveis."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o comprimento do lado a, qualquer um dos três lados.",
+   "Passo 2: Digite o comprimento do lado b, o segundo lado.",
+   "Passo 3: Digite o comprimento do lado c, o terceiro lado.",
+   "Passo 4: Leia a área e o semiperímetro instantaneamente.",
+   "Passo 5: Verifique se o lado mais longo é menor que a soma dos outros dois, ou os três comprimentos não podem formar um triângulo real."
+  ],
+  "intro": [
+   "A fórmula de Heron é um dos resultados mais inteligentes da geometria: ela encontra a área de um triângulo a partir de seus três comprimentos de lado sozinhos, sem altura e sem ângulo. Os agrimensores a usam há séculos para medir campos triangulares, porque os lados de um terreno são fáceis de medir com uma fita, enquanto a altura muitas vezes não é.",
+   "Esta calculadora aplica a fórmula de Heron a qualquer triângulo. Digite os três comprimentos de lado e ela retorna a área, junto com o semiperímetro, que é metade do perímetro e o valor intermediário fundamental na fórmula. Funciona para todos os tipos de triângulo, do clássico triângulo retângulo 3-4-5 a um triângulo escaleno longo e fino."
+  ],
+  "tips": [
+   "Os três lados devem satisfazer a desigualdade triangular: o lado mais longo deve ser menor que a soma dos outros dois, ou nenhum triângulo existe. Se a fórmula parecer falhar, verifique suas medidas em relação a essa regra. A fórmula de Heron é exata, então é uma boa maneira de verificar uma área encontrada de outra forma, por exemplo, por base vezes altura dividido por 2. Para um triângulo retângulo, os dois lados mais curtos são a base e a altura, então metade do produto deles deve corresponder exatamente ao resultado de Heron."
+  ]
+ },
+ "description": "Calcule a área de qualquer triângulo a partir de seus três comprimentos de lado usando a fórmula de Heron, além do semiperímetro.",
+ "formulaText": "A = raiz quadrada de (s x (s - a) x (s - b) x (s - c)), onde s = (a + b + c) / 2 é o semiperímetro.",
+ "howItWorks": "A fórmula de Heron encontra a área de um triângulo a partir de seus três lados sozinhos. Primeiro, calcule o semiperímetro s, metade do perímetro, e depois tire a raiz quadrada de s vezes s menos cada lado.",
+ "inputs": [
+  {
+   "id": "a",
+   "label": "Lado a"
+  },
+  {
+   "id": "b",
+   "label": "Lado b"
+  },
+  {
+   "id": "c",
+   "label": "Lado c"
+  }
+ ],
+ "keywords": [
+  "fórmula de heron",
+  "fórmula de herão",
+  "área de triângulo a partir dos lados",
+  "área de triângulo de heron",
+  "área do triângulo"
+ ],
+ "outputs": [
+  {
+   "id": "area",
+   "label": "Área"
+  },
+  {
+   "id": "semiperimeter",
+   "label": "Semiperímetro"
+  }
+ ],
+ "title": "Calculadora de Área de Triângulo de Heron"
+}

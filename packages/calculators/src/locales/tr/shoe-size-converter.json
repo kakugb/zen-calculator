@@ -1,0 +1,86 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "ABD ayakkabı numarası 10'u AB numarasına dönüştürün. 10'a 33 ekleyin; bu da 43,0 verir. Yani ABD 10, AB 43'tür. Avrupa'daki bir mağazadan ayakkabı alıyorsanız 43 numara sipariş edin ve bazı markalar yarım numara büyük veya küçük olabildiğinden doğrulamak için markanın tablosunu kontrol edin.",
+    "title": "Örnek 1 — ABD 10 - AB"
+   },
+   {
+    "text": "ABD ayakkabı numarası 8'i İngiltere numarasına dönüştürün. 8'den 0,5 çıkarın; bu da 7,5 verir. Yani ABD 8, İngiltere 7,5'tir. Bir İngiliz mağazasından sipariş verirken 7,5 numara istersiniz. Aynı kural, ABD 10'u İngiltere 9,5 olarak verir.",
+    "title": "Örnek 2 — ABD 8 - İngiltere"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Evet, standart dönüşüme göre: 10 artı 33, 43'tür. Çoğu numara tablosu bu konuda hemfikirdir, ancak bazı markalar ayakkabının kalıbına bağlı olarak ABD 10'u AB 43 veya 44 olarak listeler. Şüphe duyduğunuzda markanın kendi tablosunu kontrol edin.",
+    "question": "ABD 10 gerçekten AB 43 mü?"
+   },
+   {
+    "answer": "İngiltere ve ABD sistemleri farklı noktalardan başlar ve aynı adım boyutunu kullanır; bu yüzden erkeklerde İngiltere numarası, eşleşen ABD numarasının yaklaşık yarım numara altındadır. Tam fark markaya göre değişir ve kadın numaralarının kendi farkları vardır.",
+    "question": "İngiltere numaraları neden ABD numaralarından daha küçüktür?"
+   },
+   {
+    "answer": "Yaklaşık olarak. Kadın ABD numaraları genellikle erkek ABD numaralarından yaklaşık 1,5 numara daha yüksektir; bu yüzden önce kadın ABD numaranızı erkek eşdeğerine dönüştürün veya bir kadın tablosu kullanın. Bu dönüştürücü erkek standart farklarını kullanır.",
+    "question": "Bu, kadın ayakkabı numaraları için geçerli mi?"
+   },
+   {
+    "answer": "Bir sonraki mevcut numaraya yukarı yuvarlayın. Biraz büyük ayakkabılar daha kalın çoraplar veya bir tabanlıkla düzeltilebilirken, çok küçük ayakkabılar acı verir. Marka yarım numara sunuyorsa daha yakın olan yarım numarayı alın.",
+    "question": "Numaralar arasında kalırsam ne yapmalıyım?"
+   }
+  ],
+  "formula": [
+   "Dönüştürücü iki basit kural kullanır: AB numarası = ABD numarası + 33 ve İngiltere numarası = ABD numarası - 0,5. Yani ABD 10, AB 43 ve İngiltere 9,5 olur. Bunlar, çoğu tablonun temel olarak kullandığı erkek numaraları için standart yaklaşımlardır.",
+   "Gerçek numara tabloları tam olarak doğrusal değildir: ABD ile AB numaraları arasındaki fark aralık boyunca biraz değişir ve kadın numaraları farklı farklar kullanır. Dönüştürülmüş numarayı bir başlangıç noktası olarak kabul edin ve özellikle pahalı ayakkabılar için veya numara aralığının uçlarındaysanız markanın tablosuna göre doğrulayın."
+  ],
+  "howToUse": [
+   "Adım 1: ABD ayakkabı numaranızı girin, örneğin 10.",
+   "Adım 2: Dönüştürülecek sistemi seçin: AB veya İngiltere.",
+   "Adım 3: Dönüştürülmüş numarayı okuyun.",
+   "Adım 4: Sipariş vermeden önce markanın kendi numara tablosunu kontrol edin, çünkü numaralar üreticiler arasında biraz değişir.",
+   "Adım 5: Numaralar arasında kalıyorsanız yukarı yuvarlayın, çünkü biraz büyük ayakkabılar sıkan ayakkabılardan daha rahattır."
+  ],
+  "intro": [
+   "Ayakkabı numaraları dünyanın her yerinde aynı değildir ve çevrimiçi ayakkabı siparişi vermek farkları görmezden gelmeyi imkânsız kılar. ABD 10 numara, AB 43 ve İngiltere 9,5 numaradır; bu yüzden Avrupa'daki bir mağazadan her zamanki numaranızı satın almak, uymayan ayakkabıları garantiler. Her sistem, kendi başlangıç noktası ve adım boyutuyla ayrı ayrı büyüdü.",
+   "Bu dönüştürücü, ABD ayakkabı numarasını AB veya İngiltere numarasına anında değiştirir. ABD numaranızı girin, hedef sistemi seçin ve dönüştürülmüş numara görünür. Çevrimiçi alışveriş ve seyahat için hızlı bir kılavuzdur; böylece tahmin etmek yerine güvenle sipariş verebilirsiniz."
+  ],
+  "tips": [
+   "Numaralandırma, ülke sistemleri arasında olduğundan daha fazla üreticiler arasında değiştiğinden markanın numara tablosunu her zaman kontrol edin. Pahalı ayakkabılar alırken ayaklarınızı santimetre cinsinden ölçün ve tabloyla karşılaştırın; ayaklar gün içinde şiştiğinden akşam ölçüm yapın."
+  ]
+ },
+ "description": "ABD ayakkabı numarasını AB veya İngiltere numarasına anında dönüştürün.",
+ "formulaText": "AB numarası = ABD numarası + 33. İngiltere numarası = ABD numarası - 0,5.",
+ "howItWorks": "Ayakkabı numaraları ülkeye göre farklılık gösterir: AB numaraları ABD numaralarından yaklaşık 33 daha yüksek, İngiltere numaraları ise yaklaşık yarım numara daha düşüktür. Bu dönüştürücü, her iki hedef sistem için de standart yaklaşımı uygular.",
+ "inputs": [
+  {
+   "id": "usSize",
+   "label": "ABD ayakkabı numarası"
+  },
+  {
+   "id": "target",
+   "label": "Dönüştür",
+   "options": [
+    {
+     "label": "EU",
+     "value": "eu"
+    },
+    {
+     "label": "UK",
+     "value": "uk"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "ayakkabı numarası dönüştürücü",
+  "ABD - AB ayakkabı numarası",
+  "ABD - İngiltere ayakkabı numarası",
+  "ayakkabı numarası tablosu"
+ ],
+ "outputs": [
+  {
+   "id": "converted",
+   "label": "Dönüştürülmüş numara"
+  }
+ ],
+ "title": "Ayakkabı Numarası Dönüştürücü"
+}

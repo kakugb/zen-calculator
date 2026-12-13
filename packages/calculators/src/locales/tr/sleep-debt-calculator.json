@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Gecede 8 saat uykuya ihtiyacınız var ama üst üste beş gece yalnızca 6.5 saat alıyorsunuz. Gecelik borcunuz 8 eksi 6.5, yani 1.5 saattir. Beş gecede bu, toplam 7.5 saat borç eder. Gecede bir fazladan saat uyuyarak tamamen iyileşmek için yaklaşık 7.5 gece gerekir.",
+    "title": "Örnek 1 — 6.5 saatle beş kısa gece"
+   },
+   {
+    "text": "Gecede 7.5 saat uykuya ihtiyacınız var ve üç gece 7 saat uyuyorsunuz. Gecelik borcunuz 7.5 eksi 7, yani 0.5 saattir. Üç gecede toplam borç 1.5 saattir; bu yüzden bir fazladan saatlik uykuyla yaklaşık 1.5 gece bunu öder. Küçük gecelik eksiklikler hızlı birikir ama hızlı da ödenir.",
+    "title": "Örnek 2 — Yalnızca yarım saat eksik üç gece"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Evet, çoğunlukla. Birkaç gece boyunca fazladan uyku, kısa bir uyku kaybı döneminden sonra uyanıklığı ve ruh halini geri kazandırabilir. İyileşme, bir seferde 14 saat uyumak yerine gece başına yaklaşık bir saat ekleyerek kademeli olarak en iyi sonucu verir. Çok uzun vadeli uyku kaybının iyileşmesi daha uzun sürebilir ve kronik uyku yoksunluğunun bazı etkilerini tersine çevirmek daha zordur.",
+    "question": "Uyku borcu gerçekten ödenebilir mi?"
+   },
+   {
+    "answer": "Çoğu yetişkin gece 7 ila 9 saat uykuya ihtiyaç duyar; ancak tam miktar kişiye, yaşa ve aktivite düzeyine göre değişir. Gençler daha fazlasına, yaklaşık 8 ila 10 saat ihtiyaç duyar ve yaşlı yetişkinler genellikle biraz daha azına ihtiyaç duyar. En iyi rehber nasıl hissettiğinizdir: dinlenmemiş uyanıyor ve çalışmak için kafeine ihtiyaç duyuyorsanız, muhtemelen daha fazla uykuya ihtiyacınız vardır.",
+    "question": "Yetişkinler ne kadar uykuya ihtiyaç duyar?"
+   },
+   {
+    "answer": "Yardımcı olur ama bir haftalık kısa geceleri tam olarak kapatmaz. Uzun bir uyku, uykululuğu azaltabilir ama vücut saatinizi de kaydırabilir ve pazartesi sabahını zorlaştırabilir. Hafta sonu bir veya iki saat fazladan uyumak ve hafta içinde daha erken yatmak, tek bir devasa telafi uykusundan daha iyi bir plandır.",
+    "question": "Hafta sonu bir uzun uyku borcu kapatır mı?"
+   },
+   {
+    "answer": "Devam eden uyku borcu konsantrasyona, hafızaya, ruh haline ve tepki süresine zarar verir ve kaza riskini artırır. Aylar ve yıllar boyunca düzenli olarak çok az uyumak kilo alımı, yüksek tansiyon, diyabet ve kalp hastalığı ile ilişkilidir. Yatakta yeterli zaman geçirmesine rağmen sürekli yorgunsanız, uyku bozukluğu nedeni olabileceğinden bir doktora danışın.",
+    "question": "Uyku borcu büyümeye devam ederse ne olur?"
+   }
+  ],
+  "formula": [
+   "Gecelik uyku borcu, ihtiyaç duyduğunuz uyku eksi aldığınız uykudur ve asla sıfırın altına inmez: ihtiyacınızdan fazla uyumak burada negatif borç oluşturmaz. 8 saat uykuya ihtiyacınız varsa ve 6.5 saat uyuyorsanız, gecelik borcunuz 1.5 saattir. Toplam borç, gecelik borcun kısa gece sayısıyla çarpımıdır.",
+   "İyileşme tahmini, gece başına bir fazladan saat uyuduğunuzu varsayar; bu yüzden iyileşme gecesi sayısı, saat cinsinden toplam borca eşittir. Toplam 7.5 saatlik bir borç, bu nedenle her biri bir fazladan saat olan yaklaşık 7.5 gece sürer. Uygulamada iyileşme uyku kalitesine de bağlıdır; bu yüzden düzenli bir yatma saati, fazladan saat kadar önemlidir."
+  ],
+  "howToUse": [
+   "Adım 1: Dinlenmiş hissetmek için her gece ihtiyaç duyduğunuz uyku saatini girin; çoğu yetişkin için genellikle 7 ila 9 saat.",
+   "Adım 2: Tipik bir kısa gecede gerçekten uyuduğunuz saati girin, örneğin 6.5 saat.",
+   "Adım 3: Üst üste kaç kısa gece geçirdiğinizi girin, örneğin bir çalışma haftası için 5.",
+   "Adım 4: Gecelik borcunuzu, toplam borcunuzu ve kaç iyileşme gecesine ihtiyacınız olduğunu okuyun.",
+   "Adım 5: Borç kapanana kadar tek bir uzun uykuyla telafi etmeye çalışmak yerine gece başına yaklaşık bir saat fazladan uyku planlayın."
+  ],
+  "intro": [
+   "Uyku borcu, vücudunuzun ihtiyaç duyduğu uyku ile gerçekten aldığınız uyku arasındaki farktır. Çoğu yetişkin gece 7 ila 9 saat uykuya ihtiyaç duyar; ancak iş, ders ve geç geceler bizi çoğu zaman eksik bırakır. Her kısa gece biriken toplama eklenir ve bu toplam, zor bir haftanın sonunda neden puslu, sinirli ve yavaş hissettiğinizi açıklar.",
+   "Bu hesaplayıcı, her gece kaçırdığınız saatlerden ve kısa gece sayısından uyku borcunuzu toplar, ardından bunu ödemek için gece başına bir fazladan saat uyumanın kaç gece süreceğini gösterir. Yoğun bir haftanın gerçek maliyetini görmek ve gerçekçi bir iyileşme planlamak için basit bir yoldur."
+  ],
+  "tips": [
+   "Hafta sonları bile düzenli bir yatma ve uyanma saati tutun; çünkü istikrarlı bir ritim uykuyu derinleştirir ve iyileşmeyi hızlandırır. Yatmadan önceki son bir saatte ekranlardan ve parlak ışıktan kaçının, yatak odasını serin ve karanlık tutun ve öğleden sonra erken saatlerden sonra kafeinden uzak durun. Borcunuz büyükse, tek bir çok uzun uyku zorlamak yerine fazladan saati bir hafta boyunca kademeli olarak ekleyin."
+  ]
+ },
+ "description": "Kısa gecelerden biriken uyku borcunuzun ne kadar olduğunu ve bunu kapatmak için kaç gece fazladan uyku gerektiğini hesaplayın.",
+ "formulaText": "Gecelik uyku borcu = ihtiyaç duyulan uyku saati - gerçekten alınan uyku saati (asla sıfırın altına inmez). Toplam borç = gecelik borç x kısa gece sayısı.",
+ "howItWorks": "Uyku borcu, kaçırdığınız uykunun biriken toplamıdır. 8 saat uykuya ihtiyacınız var ama 6.5 saat alıyorsanız, her gece 1.5 saat borç biriktirirsiniz ve beş gece sonra kendinize 7.5 saat borçlusunuzdur. Bu hesaplayıcı bunu toplar ve bunu ödemek için gece başına bir fazladan saatle kaç gece gerektiğini gösterir.",
+ "inputs": [
+  {
+   "id": "neededHours",
+   "label": "Her gece ihtiyacınız olan uyku"
+  },
+  {
+   "id": "actualHours",
+   "label": "Her gece gerçekten aldığınız uyku"
+  },
+  {
+   "id": "nights",
+   "label": "Kısa gece sayısı"
+  }
+ ],
+ "keywords": [
+  "uyku borcu",
+  "uyku yoksunluğu",
+  "uyku telafisi",
+  "uyku iyileşmesi"
+ ],
+ "outputs": [
+  {
+   "id": "nightlyDebt",
+   "label": "Gecelik uyku borcu"
+  },
+  {
+   "id": "totalDebt",
+   "label": "Toplam uyku borcu"
+  },
+  {
+   "id": "recoveryNights",
+   "label": "İyileşme gecesi (gece başına 1 fazladan saat)"
+  }
+ ],
+ "title": "Uyku Borcu Hesaplayıcı"
+}

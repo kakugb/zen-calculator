@@ -1,0 +1,81 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Sua renda anual é de $80,000. Os primeiros $50,000 são tributados a 10%, o que dá $5,000, e os $30,000 restantes são tributados a 20%, o que dá $6,000. Seu imposto total é de $11,000, sua alíquota efetiva é de 13.75% e sua renda após impostos é de $69,000. Mesmo com uma alíquota máxima de 20%, você fica com mais de 86% da sua renda.",
+    "title": "Exemplo 1 — Uma renda de $80,000"
+   },
+   {
+    "text": "Sua renda anual é de $35,000, que fica inteiramente na primeira faixa. O imposto é 10% de $35,000, ou seja, $3,500. Sua alíquota efetiva é de 10.00% e sua renda após impostos é de $31,500. Como nenhuma parte da sua renda alcança a faixa mais alta, sua alíquota efetiva é igual à menor alíquota.",
+    "title": "Exemplo 2 — Uma renda de $35,000"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A alíquota marginal é a taxa cobrada sobre seu próximo dólar de renda, que é de 20% quando você ganha mais de $50,000. A alíquota efetiva é o seu imposto total dividido pela sua renda total, que é sempre menor porque os primeiros $50,000 são tributados a apenas 10%.",
+    "question": "Qual é a diferença entre a alíquota marginal e a alíquota efetiva?"
+   },
+   {
+    "answer": "Não, em um sistema de faixas. Apenas a renda acima de $50,000 é tributada a 20%, então a renda abaixo disso não é afetada. Um aumento salarial sempre aumenta sua renda após impostos, mesmo que parte dele seja tributada à alíquota mais alta.",
+    "question": "Ganhar mais pode me deixar com menos após os impostos?"
+   },
+   {
+    "answer": "Não. Esta calculadora usa um exemplo simplificado de duas faixas para mostrar como funciona o imposto por faixas. Os sistemas tributários reais têm faixas, alíquotas, deduções e créditos diferentes, então sempre verifique as regras tributárias reais do seu país ou consulte um profissional de impostos.",
+    "question": "Estas são as alíquotas reais do meu país?"
+   },
+   {
+    "answer": "A renda após impostos é o dinheiro que você realmente tem para viver, poupar e investir. Orçamentos, verificações de capacidade de pagamento de empréstimos e planos de poupança devem se basear na renda após impostos, e não no valor do salário bruto do seu contrato.",
+    "question": "Para que serve a renda após impostos?"
+   }
+  ],
+  "formula": [
+   "O imposto é calculado em duas partes. Os primeiros $50,000 de renda são tributados a 10%, o que dá $5,000. Qualquer renda acima de $50,000 é tributada a 20%. Assim, sobre uma renda de $80,000, os $30,000 extras são tributados a 20%, o que dá $6,000, totalizando $11,000 de imposto.",
+   "Sua alíquota efetiva é o imposto total dividido pela sua renda total, multiplicado por 100. Sobre $80,000, a alíquota efetiva é $11,000 / $80,000 x 100, ou seja, 13.75%. Ela é menor do que a alíquota máxima de 20% porque os primeiros $50,000 foram tributados a apenas 10%."
+  ],
+  "howToUse": [
+   "Passo 1: Digite sua renda anual total antes dos impostos, por exemplo $80,000.",
+   "Passo 2: Leia o valor do imposto, sua alíquota efetiva e sua renda após impostos instantaneamente.",
+   "Passo 3: Experimente uma renda maior para ver como o imposto muda quando parte dela cai na faixa mais alta.",
+   "Passo 4: Compare a alíquota efetiva com a alíquota máxima de 20% para ver quanto a faixa mais baixa economiza para você.",
+   "Passo 5: Use o valor após impostos ao planejar seu orçamento anual, pois esse é o dinheiro que você realmente pode gastar."
+  ],
+  "intro": [
+   "O imposto de renda é cobrado em faixas, o que significa que diferentes partes da sua renda são tributadas a alíquotas diferentes. Isso torna o imposto sobre uma renda de $80,000 mais difícil de calcular de cabeça do que um único percentual fixo, e é fácil superestimar o que você deve.",
+   "Esta calculadora estima seu imposto usando um sistema simples de duas faixas: 10% sobre os primeiros $50,000 de renda e 20% sobre qualquer valor acima disso. Ela mostra o imposto devido, sua alíquota efetiva e a renda que você mantém após os impostos."
+  ],
+  "tips": [
+   "Quando receber um aumento, calcule o ganho após impostos, e não apenas o ganho bruto, porque parte do aumento pode cair na faixa mais alta. Mantenha um registro simples da sua renda e de qualquer imposto já retido, para que a conta final nunca o surpreenda. Se sua renda estiver perto do limite de uma faixa, uma pequena mudança na renda altera seu imposto apenas em uma pequena quantia, nunca em um salto grande."
+  ]
+ },
+ "description": "Estime seu imposto de renda com um sistema simples de duas faixas, além da sua alíquota efetiva e da renda após impostos.",
+ "formulaText": "Imposto = 10% da renda até $50,000, mais 20% da renda acima de $50,000. Os primeiros $50,000 são tributados a 10%, e apenas o valor acima disso é tributado a 20%.",
+ "howItWorks": "Esta calculadora usa um sistema tributário simplificado de duas faixas: os primeiros $50,000 de renda são tributados a 10%, e qualquer renda acima de $50,000 é tributada a 20%. Sua alíquota efetiva é o imposto total dividido pela sua renda total.",
+ "inputs": [
+  {
+   "id": "income",
+   "label": "Renda anual"
+  }
+ ],
+ "keywords": [
+  "imposto de renda",
+  "calculadora de imposto",
+  "faixas de imposto",
+  "alíquota efetiva",
+  "renda após impostos"
+ ],
+ "outputs": [
+  {
+   "id": "tax",
+   "label": "Imposto de renda"
+  },
+  {
+   "id": "effectiveRate",
+   "label": "Alíquota efetiva"
+  },
+  {
+   "id": "afterTax",
+   "label": "Renda após impostos"
+  }
+ ],
+ "title": "Calculadora de Imposto de Renda"
+}

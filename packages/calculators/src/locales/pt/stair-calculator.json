@@ -1,0 +1,89 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "A altura do seu piso ao piso é de 270 cm, você quer espelhos de 18 cm e seus pisos têm 25 cm de profundidade. Dividir 270 por 18 dá exatamente 15 degraus. O comprimento total é 15 degraus vezes 25 cm, que é 375 cm, e a altura real do espelho é 270 dividido por 15, exatamente 18 cm. A escada precisa de 3,75 metros de espaço no piso.",
+    "title": "Exemplo 1 — Uma escada subindo 270 cm"
+   },
+   {
+    "text": "Sua altura total é de 300 cm e você busca espelhos de 17 cm com pisos de 28 cm. Dividir 300 por 17 dá 17,65, que arredonda para cima para 18 degraus. O comprimento total é 18 vezes 28 cm, ou 504 cm, e a altura real do espelho é 300 dividido por 18, que é 16,67 cm. Arredondar para cima mantém cada espelho abaixo da sua meta de 17 cm.",
+    "title": "Exemplo 2 — Uma escada subindo 300 cm com espelhos de 17 cm"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "A maioria dos códigos de construção e projetistas busca espelhos entre 17 e 19 cm, com pisos de 25 a 28 cm. Uma regra prática comum é que dois espelhos mais um piso devem somar cerca de 60 a 65 cm, o que corresponde a uma passada natural ao caminhar.",
+    "question": "Qual é uma altura confortável para o espelho?"
+   },
+   {
+    "answer": "Você não pode construir parte de um degrau, então o resultado deve ser um número inteiro. Arredondar para cima dá um degrau extra com espelhos um pouco mais baixos, o que é mais seguro do que arredondar para baixo e acabar com espelhos mais altos que a sua meta.",
+    "question": "Por que o número de degraus é arredondado para cima?"
+   },
+   {
+    "answer": "As pessoas sobem escadas por memória muscular depois dos primeiros degraus. Se um espelho for mesmo um centímetro mais alto ou mais baixo que os demais, ele quebra esse ritmo e causa tropeços e quedas. Esta calculadora distribui a altura total uniformemente para que cada espelho corresponda.",
+    "question": "Por que todos os espelhos devem ter exatamente a mesma altura?"
+   },
+   {
+    "answer": "Você pode usar espelhos mais altos para reduzir o número de degraus, mudar para um piso mais íngreme ou dividir a escada com um patamar, o que a transforma em dois lances mais curtos. Uma escada em forma de L ou U com patamar cabe em uma área muito menor.",
+    "question": "E se o comprimento total não couber no meu espaço?"
+   }
+  ],
+  "formula": [
+   "O número de degraus é a altura total dividida pela altura alvo do espelho, arredondada para cima até o próximo número inteiro, porque você não pode construir uma fração de um degrau. Arredondar para cima significa que a altura real do espelho acaba um pouco menor que a alvo, o que é mais seguro e mais confortável do que um espelho alto demais.",
+   "Depois que o número de degraus é conhecido, o comprimento total é simplesmente o número de degraus multiplicado pela profundidade do piso, e a altura real do espelho é a altura total dividida pelo número de degraus. Dividir a altura uniformemente por todos os degraus mantém cada espelho idêntico, o que é essencial: mesmo uma pequena diferença entre espelhos é um risco de tropeço."
+  ],
+  "howToUse": [
+   "Passo 1: Meça a altura total, a distância vertical do piso acabado de baixo até o piso acabado de cima, por exemplo 270 cm.",
+   "Passo 2: Digite a altura alvo do espelho, como 18 cm, que é uma altura confortável para a maioria das casas.",
+   "Passo 3: Digite a profundidade do piso, a profundidade horizontal de cada degrau, geralmente 25 cm ou mais para um apoio confortável do pé.",
+   "Passo 4: Leia o número de degraus, o comprimento total e a altura real do espelho, e verifique se o comprimento cabe no espaço disponível no piso.",
+   "Passo 5: Se o comprimento for muito grande, tente um espelho um pouco mais alto para reduzir o número de degraus, ou planeje um patamar para dividir a escada."
+  ],
+  "intro": [
+   "Uma escada confortável começa com o número certo de degraus. Se os espelhos forem muito altos, a escada parece íngreme e cansativa; se forem muito baixos, você precisa de muito mais degraus e a escada ocupa muito mais espaço no piso. Acertar o equilíbrio importa para a segurança, o conforto e as normas de construção, que geralmente limitam a altura do espelho a cerca de 17 a 19 centímetros.",
+   "Esta calculadora descobre de quantos degraus você precisa a partir da altura total entre os pisos e da altura alvo do espelho. Ela também fornece o comprimento total da escada e a altura real do espelho, para que você possa verificar se cada degrau é uniforme e se a escada cabe no espaço que você tem."
+  ],
+  "tips": [
+   "Meça sempre a altura total entre as superfícies dos pisos acabados, incluindo azulejos ou piso, e não entre lajes nuas. Verifique o código de construção local para saber a altura máxima permitida do espelho e a profundidade mínima do piso antes de construir, e deixe espaço na parte inferior da escada para uma área de patamar livre."
+  ]
+ },
+ "description": "Calcule o número de degraus, o comprimento total e a altura real do espelho de uma escada a partir da altura total, da altura do espelho e da profundidade do piso.",
+ "formulaText": "Degraus = teto(altura total / altura do espelho). Comprimento total = degraus x profundidade do piso. Espelho real = altura total / degraus.",
+ "howItWorks": "A calculadora divide a altura total pela altura alvo do espelho e arredonda para cima até um número inteiro de degraus, depois distribui a altura uniformemente por esses degraus para que cada espelho tenha exatamente a mesma altura.",
+ "inputs": [
+  {
+   "id": "totalRise",
+   "label": "Altura total (de piso a piso)"
+  },
+  {
+   "id": "riserHeight",
+   "label": "Altura alvo do espelho"
+  },
+  {
+   "id": "treadDepth",
+   "label": "Profundidade do piso"
+  }
+ ],
+ "keywords": [
+  "calculadora de escadas",
+  "degraus de escada",
+  "altura do espelho",
+  "comprimento da escada",
+  "quantos degraus"
+ ],
+ "outputs": [
+  {
+   "id": "steps",
+   "label": "Número de degraus"
+  },
+  {
+   "id": "totalRun",
+   "label": "Comprimento total"
+  },
+  {
+   "id": "actualRiser",
+   "label": "Altura real do espelho"
+  }
+ ],
+ "title": "Calculadora de Escadas"
+}

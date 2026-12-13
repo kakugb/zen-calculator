@@ -1,0 +1,80 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Cıvatadan 0,4 m uzaktaki bir noktaya 50 N kuvvetle anahtarı itiyorsunuz. 50 ile 0,4'ü çarpmak 20,00 N·m tork verir. Pound-feet'e çevirirken 20 ile 0,737562'nin çarpımı 14,75 lb·ft olur. Bu, küçük bir cıvatayı sıkmak için yeterlidir, ancak bir araba tekerlek somunu çok daha fazlasını gerektirir.",
+    "title": "Örnek 1 — 0,4 m'lik anahtara 50 N kuvvet"
+   },
+   {
+    "text": "Bir tamirci, pivot noktasından 0,25 m uzaktaki daha kısa bir kolu 120 N kuvvetle çeker. 120 ile 0,25'i çarpmak 30,00 N·m tork verir. Pound-feet cinsinden 30 ile 0,737562'nin çarpımı 22,13 lb·ft olur. Kol uzunluğunu 0,5 m'ye iki katına çıkarmak, aynı çabayla torku 60 N·m'ye iki katına çıkarır.",
+    "title": "Örnek 2 — 0,25 m'lik kola 120 N kuvvet"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Tork, kuvvetin dönme eşdeğeridir: bir kuvvetin bir nesneyi pivot etrafında ne kadar güçlü büktüğünü ölçer. Hem kuvvetin büyüklüğüne hem de pivot noktasından ne kadar uzakta uygulandığına bağlıdır. Pivot noktasından uzakta uygulanan küçük bir kuvvet, yakında uygulanan büyük bir kuvvetle aynı torku üretebilir.",
+    "question": "Tork nedir?"
+   },
+   {
+    "answer": "Kuvvet bir nesneyi düz bir çizgide iter veya çeker ve newton cinsinden ölçülürken, tork bir nesneyi pivot etrafında büker ve newton-metre cinsinden ölçülür. Tork her zaman bir kol gerektirir: aynı kuvvet, pivot noktasından daha uzakta etki ettiğinde daha fazla tork oluşturur.",
+    "question": "Tork ile kuvvet arasındaki fark nedir?"
+   },
+   {
+    "answer": "Motor torku, motorun tekerleklere ilettiği bükme kuvvetidir ve bir arabanın düşük hızdan ne kadar güçlü hızlandığını belirler. Düşük motor devrinde yüksek tork, kalkışta veya yokuş çıkarken arabayı güçlü hissettirir; beygir gücü ise daha çok azami hız için önemlidir.",
+    "question": "Motor torku araba motorlarında neden önemlidir?"
+   },
+   {
+    "answer": "Newton-metre (N·m), torkun SI birimidir: pivot noktasından bir metre uzakta uygulanan bir newtonluk kuvvet. Dünyanın çoğu yerinde standart birimdir. Amerika Birleşik Devletleri'nde tork genellikle pound-feet (lb·ft) cinsinden verilir; 1 N·m yaklaşık 0,7376 lb·ft'e eşittir.",
+    "question": "Newton-metre nedir?"
+   }
+  ],
+  "formula": [
+   "Tork, kuvvetin kol mesafesiyle çarpımıdır; τ = F × r şeklinde yazılır; burada F kuvvet, r ise pivot noktasına olan mesafedir. Birimi newton-metredir (N·m). Bir newton-metre yaklaşık 0,737562 pound-feet'e eşittir ve ikinci sonuç bu şekilde hesaplanır.",
+   "Formül, kuvvetin kola dik açıyla etki ettiğini varsayar; bu, maksimum torku verir. Kuvvet açıyla uygulanırsa yalnızca dik bileşen sayılır, yani tork F × r × sin(θ) olur. Bu yüzden anahtar kolu boyunca düz itmek yerine kolu enine itmek neredeyse hiç döndürme etkisi üretmez."
+  ],
+  "howToUse": [
+   "Adım 1: Kuvveti newton cinsinden girin, örneğin 50 N. Yaklaşık 10 N'lik bir kuvvet, kabaca 1 kg'lık bir nesnenin ağırlığına eşittir.",
+   "Adım 2: Pivot noktasından olan mesafeyi metre cinsinden girin, örneğin bir anahtar kolu için 0,4 m.",
+   "Adım 3: Torku newton-metre cinsinden okuyun. Bu, kuvvetin kola dik açıyla uygulandığını varsayar.",
+   "Adım 4: Motor özellikleri veya emperyal birimlerle derecelendirilen aletlerle karşılaştırırken pound-feet sonucunu kullanın.",
+   "Adım 5: Aynı kuvvetle daha uzun bir mesafe deneyerek torkun nasıl arttığını görün."
+  ],
+  "intro": [
+   "Tork, nesneleri döndüren şeydir. Kapı açtığınızda, cıvata sıktığınızda, bisiklet pedalı çevirdiğinizde veya motor çalıştırdığınızda tork iş başındadır; bir parçayı diğerine karşı büker. Tork olmasaydı tekerlekler dönmez ve motorlar arabayı ileri götüremezdi.",
+   "Bu hesaplayıcı, newton cinsinden uygulanan kuvvet ve metre cinsinden pivot noktasına olan mesafeden torku bulur. Sonucu newton-metre (N·m) ve Amerika Birleşik Devletleri'nde otomobil motorlarında yaygın olarak kullanılan pound-feet (lb·ft) cinsinden verir."
+  ],
+  "tips": [
+   "Mesafeyi pivot noktasından kuvvetin uygulandığı tam noktaya kadar ölçün ve maksimum tork için kuvveti dik açıyla uygulayın. Araba tekerlek somunları için her zaman üreticinin belirttiği değere ayarlanmış bir tork anahtarı kullanın: çok az tork somunun gevşemesine izin verir, çok fazla tork ise cıvatayı gerebilir veya kırabilir. Aletlerinizi düzenli olarak kalibre edin ve tork değerlerini her zaman üreticinin el kitabından kontrol edin."
+  ]
+ },
+ "description": "Kuvvet ve kol mesafesinden torku newton-metre ve pound-feet cinsinden hesaplayın.",
+ "formulaText": "Tork = kuvvet × mesafe; kuvvet newton, mesafe kol uzunluğu metre cinsindendir.",
+ "howItWorks": "Tork, bir kuvvetin döndürme etkisidir. Civatanın uzağından bir anahtara bastırmak, yakından bastırmaktan çok daha kolay döndürür, çünkü daha uzun kol aynı kuvveti daha büyük torka dönüştürür.",
+ "inputs": [
+  {
+   "id": "force",
+   "label": "Kuvvet"
+  },
+  {
+   "id": "distance",
+   "label": "Pivot noktasına mesafe"
+  }
+ ],
+ "keywords": [
+  "tork",
+  "tork formülü",
+  "newton metre",
+  "kol torku"
+ ],
+ "outputs": [
+  {
+   "id": "torque",
+   "label": "Tork"
+  },
+  {
+   "id": "torqueLbFt",
+   "label": "Pound-feet cinsinden tork"
+  }
+ ],
+ "title": "Tork Hesaplayıcı"
+}

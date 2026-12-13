@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "2 inç kalınlığında, 6 inç genişliğinde ve 8 feet uzunluğunda on tahtaya ihtiyacınız var. Bir tahta 2 çarpı 6 çarpı 8 bölü 12, yani 8 board feet'tir; yani on tahta 80 board feet eder. 80'i 12'ye bölmek toplam 6,67 kübik feet kereste verir.",
+    "title": "Örnek 1 — 8 feet uzunluğunda on adet 2x6 tahta"
+   },
+   {
+    "text": "1 inç kalınlığında, 4 inç genişliğinde ve 10 feet uzunluğunda yirmi tahtaya ihtiyacınız var. Bir tahta 1 çarpı 4 çarpı 10 bölü 12, yani 3,33 board feet'tir; yani yirmi tahta 66,67 board feet eder. 66,67'yi 12'ye bölmek toplam 5,56 kübik feet kereste verir.",
+    "title": "Örnek 2 — 10 feet uzunluğunda yirmi adet 1x4 tahta"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Board foot, 144 kübik inçe eşit bir hacim birimidir; 1 inç kalınlığında, 12 inç genişliğinde ve 1 feet uzunluğunda bir tahtanın hacmidir. Kuzey Amerika'da sert ve yumuşak kereste fiyatlandırması için standart birimdir.",
+    "question": "Board foot nedir?"
+   },
+   {
+    "answer": "2x6 gibi tahtanın satıldığı boyut olan nominal boyutları kullanın, çünkü kereste nominal boyuta göre fiyatlandırılır. Nominal 2x6, rendelenmiş hâliyle gerçekte yaklaşık 1,5'e 5,5 inçtir, ancak ticaret board feet için onu yine de 2'ye 6 olarak sayar.",
+    "question": "Nominal mi yoksa gerçek boyutları mı kullanmalıyım?"
+   },
+   {
+    "answer": "Bir kübik feette 12 board foot vardır, çünkü bir board foot 144 kübik inç ve bir kübik feet 1.728 kübik inçtir. Kübik feet elde etmek için board feet'i 12'ye bölün.",
+    "question": "Bir kübik feette kaç board foot vardır?"
+   },
+   {
+    "answer": "Board foot başına fiyat türe, kaliteye, uzunluğa ve kerestenin fırında kurutulmuş veya kaba kesilmiş olmasına bağlıdır. Meşe ve ceviz gibi sert ağaçlar, çam gibi yumuşak ağaçlardan board foot başına çok daha pahalıdır ve uzun, temiz tahtalar kısa veya budaklı olanlara göre prim taşır.",
+    "question": "Kereste fiyatı board foot başına neden bu kadar değişir?"
+   }
+  ],
+  "formula": [
+   "Bir board foot, 144 kübik inç odundur. Formül, inç cinsinden kalınlığı inç cinsinden genişlikle ve feet cinsinden uzunlukla çarpar, ardından 12'ye böler. 12'ye bölmek, uzunluğu feet'ten board foot'u tanımlayan 12 inçlik birime çevirir; böylece sonuç bir tahta için board feet cinsinden hacim olur.",
+   "Tahta sayısıyla çarpmak siparişin toplam board feet'ini verir. Bu toplamı 12'ye bölmek kübik feet verir, çünkü 12 board feet bir kübik feet eder. Kübik feet, keresteyi diğer malzemelerle karşılaştırmanız veya nakliye ve depolama alanını hesaplamanız gerektiğinde faydalıdır."
+  ],
+  "howToUse": [
+   "Adım 1: Tahtaların kalınlığını inç cinsinden girin, örneğin standart bir iki inçlik tahta için 2 inç.",
+   "Adım 2: Genişliği inç cinsinden girin, örneğin iki inç altılık bir tahta için 6 inç.",
+   "Adım 3: Uzunluğu feet cinsinden girin, örneğin 8 feet.",
+   "Adım 4: Kaç tahtaya ihtiyacınız olduğunu girin, ardından toplam board feet ve kübik feet'i okuyun.",
+   "Adım 5: Toplam maliyeti bulmak için board feet'i board foot başına fiyatla çarpın ve bu rakamı tedarikçiler arasında karşılaştırın."
+  ],
+  "intro": [
+   "Kereste parça başına değil, board feet başına alınıp satılır. Board foot bir hacim birimidir: 1 inç kalınlığında, 12 inç genişliğinde ve 1 feet uzunluğunda bir tahta parçası. Kereste birçok boyutta geldiğinden, fiyatları karşılaştırmanın tek adil yolu her tahtayı board feet'e çevirmektir; kereste fabrikaları ve kereste depoları bir siparişi fiyatlandırırken tam olarak bunu yapar.",
+   "Bu hesaplayıcı tahtalarınızı board feet ve kübik feet'e çevirir. Kalınlığı ve genişliği inç, uzunluğu feet cinsinden ve tahta sayısını girin; toplam hacmi hesaplar, böylece bir teklifi kontrol edebilir, tedarikçileri karşılaştırabilir veya bir projenin ne kadar kereste gerektirdiğini bulabilirsiniz."
+  ],
+  "tips": [
+   "Tedarikçileri adil bir şekilde karşılaştırabilmeniz için her zaman board foot başına fiyat teklifi alın ve teklifin nominal mi yoksa gerçek boyutları mı kullandığını kontrol edin. Kesim israfını ve kusurlu tahtaları karşılamak için yaklaşık %10 fazladan sipariş edin ve keresteyi kullanmadan önce eğilmemesi için düz ve kuru depolayın."
+  ]
+ },
+ "description": "Kerestenin board feet ve kübik feet cinsinden hacmini kalınlık, genişlik, uzunluk ve tahta sayısından hesaplayın; kereste fiyatlandırması ve siparişi için.",
+ "formulaText": "Board feet = kalınlık (inç) x genişlik (inç) x uzunluk (ft) / 12 x tahta sayısı. Kübik feet = board feet / 12.",
+ "howItWorks": "Hesaplayıcı kalınlığı genişlikle ve uzunlukla çarpar, board feet'e çevirmek için 12'ye böler, tahta sayısıyla çarpar ve kübik feet için tekrar 12'ye böler.",
+ "inputs": [
+  {
+   "id": "thickness",
+   "label": "Kalınlık"
+  },
+  {
+   "id": "width",
+   "label": "Genişlik"
+  },
+  {
+   "id": "length",
+   "label": "Uzunluk"
+  },
+  {
+   "id": "count",
+   "label": "Tahta sayısı"
+  }
+ ],
+ "keywords": [
+  "board feet hesaplayıcı",
+  "kereste hesaplayıcı",
+  "board foot hesaplama",
+  "kereste hacim hesaplayıcı"
+ ],
+ "outputs": [
+  {
+   "id": "boardFeet",
+   "label": "Toplam board feet"
+  },
+  {
+   "id": "cubicFeet",
+   "label": "Kübik feet"
+  }
+ ],
+ "title": "Kereste Board Feet Hesaplayıcı"
+}

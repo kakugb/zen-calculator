@@ -1,0 +1,88 @@
+{
+ "content": {
+  "examples": [
+   {
+    "text": "Uma conta de $120 dividida entre 4 pessoas com uma gorjeta de 15% dá uma gorjeta de 120 vezes 15 dividido por 100, que é $18,00. O total com gorjeta é $138,00, e cada pessoa paga 138 dividido por 4, que é $34,50. Quatro pagamentos de $34,50 somam exatamente $138,00, então a conta está totalmente coberta.",
+    "title": "Exemplo 1 — Conta de $120, 4 pessoas, gorjeta de 15%"
+   },
+   {
+    "text": "Uma conta de $85 dividida entre 3 pessoas com uma gorjeta de 20% dá uma gorjeta de 85 vezes 20 dividido por 100, que é $17,00. O total com gorjeta é $102,00, e cada pessoa paga 102 dividido por 3, que é $34,00. Uma gorjeta generosa de 20% custa a cada pessoa apenas $5,67 a mais em comparação com nenhuma gorjeta.",
+    "title": "Exemplo 2 — Conta de $85, 3 pessoas, gorjeta de 20%"
+   }
+  ],
+  "faqs": [
+   {
+    "answer": "Geralmente sobre o valor antes do imposto, que é o costume na maioria dos lugares. Algumas pessoas dão gorjeta sobre o total incluindo o imposto, o que dá uma gorjeta um pouco maior. De qualquer forma, concordem antes de calcular para que todos usem o mesmo valor.",
+    "question": "A gorjeta deve ser calculada antes ou depois do imposto?"
+   },
+   {
+    "answer": "A calculadora arredonda cada parcela para duas casas decimais. Se as parcelas arredondadas somarem um centavo a mais ou a menos que o total, uma pessoa paga o centavo extra, ou o grupo arredonda para cima e deixa o troco como parte da gorjeta.",
+    "question": "E se a conta não dividir uniformemente?"
+   },
+   {
+    "answer": "De 15% a 20% é o padrão nos Estados Unidos para um bom serviço, 10% é comum em muitos outros países, e alguns lugares já incluem uma taxa de serviço. Verifique na conta se há uma taxa de serviço antes de adicionar uma gorjeta por cima.",
+    "question": "Qual é uma porcentagem padrão de gorjeta?"
+   },
+   {
+    "answer": "Esta calculadora divide a conta igualmente, o que serve para grupos que compartilharam a comida. Para divisões desiguais, calcule os itens de cada pessoa separadamente e use a calculadora apenas para os pratos compartilhados, o imposto e a gorjeta.",
+    "question": "Posso dividir a conta de forma desigual?"
+   }
+  ],
+  "formula": [
+   "A gorjeta é o total da conta vezes a porcentagem da gorjeta dividido por 100: gorjeta = total x gorjeta% / 100. Para uma conta de $120 com uma gorjeta de 15%, isso é 120 x 15 / 100 = $18,00. O total com gorjeta é a conta mais a gorjeta, $138,00, e a parcela por pessoa é o total dividido pelo número de pessoas, 138 / 4 = $34,50.",
+   "Todos pagam a mesma parcela em uma divisão igual, o que a mantém justa quando o grupo compartilhou a comida. Se uma pessoa pediu muito mais que as demais, divida apenas os itens compartilhados igualmente e acerte os pedidos individuais separadamente."
+  ],
+  "howToUse": [
+   "Passo 1: Digite o total da conta, por exemplo $120.",
+   "Passo 2: Digite quantas pessoas estão dividindo a conta, por exemplo 4.",
+   "Passo 3: Defina a porcentagem da gorjeta, por exemplo 15%.",
+   "Passo 4: Leia o valor da gorjeta e o total com gorjeta.",
+   "Passo 5: Cada pessoa paga o valor por pessoa mostrado, e os valores somam o total completo."
+  ],
+  "intro": [
+   "Dividir uma conta de restaurante entre amigos deveria ser simples, mas a gorjeta sempre complica. Alguém tem que calcular 15% de $120, somar à conta e dividir por quatro pessoas, geralmente enquanto o garçom espera e todos pegam seus telefones. A matemática mental sob pressão leva a erros de arredondamento e faltas constrangedoras.",
+   "Esta calculadora faz toda a divisão em uma etapa. Digite o total da conta, o número de pessoas e a porcentagem da gorjeta, e ela mostra a gorjeta, o total com gorjeta e exatamente o que cada pessoa paga. Sem mais adivinhação, sem mais discussão sobre quem deve o quê."
+  ],
+  "tips": [
+   "Concordem com a porcentagem da gorjeta antes de qualquer um começar a calcular, e verifiquem se já há uma taxa de serviço na conta para não dar gorjeta duas vezes. Arredondar a parcela de cada pessoa para o dólar mais próximo é uma maneira fácil de cobrir pequenos erros e deixar um pouco a mais para o garçom."
+  ]
+ },
+ "description": "Divida uma conta de restaurante entre amigos, incluindo a gorjeta, e veja exatamente o que cada pessoa paga.",
+ "formulaText": "Gorjeta = total x gorjeta% / 100. Total com gorjeta = total + gorjeta. Por pessoa = total com gorjeta / pessoas.",
+ "howItWorks": "A gorjeta é calculada como uma porcentagem da conta, somada à conta para dar o total, e depois o total é dividido igualmente pelo número de pessoas.",
+ "inputs": [
+  {
+   "id": "total",
+   "label": "Total da conta"
+  },
+  {
+   "id": "people",
+   "label": "Número de pessoas"
+  },
+  {
+   "id": "tipPercent",
+   "label": "Gorjeta"
+  }
+ ],
+ "keywords": [
+  "dividir conta",
+  "calculadora de divisão de conta",
+  "divisor de conta",
+  "dividir conta de restaurante"
+ ],
+ "outputs": [
+  {
+   "id": "tip",
+   "label": "Valor da gorjeta"
+  },
+  {
+   "id": "totalWithTip",
+   "label": "Total com gorjeta"
+  },
+  {
+   "id": "perPerson",
+   "label": "Por pessoa"
+  }
+ ],
+ "title": "Calculadora de Divisão de Conta"
+}
