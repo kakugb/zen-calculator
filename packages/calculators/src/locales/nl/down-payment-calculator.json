@@ -1,0 +1,79 @@
+{
+  "title": "Aanbetalingscalculator",
+  "description": "Bereken de aanbetaling en het leenbedrag voor de aankoop van een huis of auto.",
+  "keywords": [
+    "aanbetaling",
+    "aanbetaling huis",
+    "aanbetaling auto",
+    "aanbetaling berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Aankoopprijs"
+    },
+    {
+      "id": "percent",
+      "label": "Aanbetaling"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "downPayment",
+      "label": "Aanbetaling"
+    },
+    {
+      "id": "loanAmount",
+      "label": "Leenbedrag"
+    }
+  ],
+  "formulaText": "Aanbetaling = prijs x aanbetalingspercentage. Leenbedrag = prijs − aanbetaling.",
+  "howItWorks": "De aanbetaling is het deel dat je vooraf betaalt; de rest leen je. Een grotere aanbetaling betekent een kleinere lening en minder rente in totaal.",
+  "content": {
+    "intro": [
+      "Bij de aankoop van een huis of een auto betaal je meestal een deel vooraf: de aanbetaling. De rest leen je bij de bank. Hoe groot die aanbetaling is, bepaalt hoeveel je moet lenen, hoeveel rente je in totaal betaalt en soms ook of je extra verzekeringen moet afsluiten.",
+      "Deze calculator rekent in één stap uit wat je aanbetaling is en wat er overblijft om te lenen. Zo kun je verschillende scenario's vergelijken: wat scheelt het als je 10 procent inlegt in plaats van 20 procent, en hoeveel kleiner wordt je maandbedrag als je meer eigen geld inbrengt?"
+    ],
+    "howToUse": [
+      "Stap 1: Vul de aankoopprijs in van het huis of de auto.",
+      "Stap 2: Vul het aanbetalingspercentage in, bijvoorbeeld 20.",
+      "Stap 3: Lees de aanbetaling af: het bedrag dat je zelf vooraf betaalt.",
+      "Stap 4: Lees het leenbedrag af: het bedrag dat je bij de bank moet lenen."
+    ],
+    "formula": [
+      "De formule is eenvoudig. De aanbetaling is de prijs keer het aanbetalingspercentage gedeeld door 100. Het leenbedrag is de prijs min de aanbetaling. Bij een huis van $400,000 met 20 procent aanbetaling is de aanbetaling $80,000 en het leenbedrag $320,000.",
+      "Bij een aanbetaling van 20 procent of meer hoef je bij een hypotheek in de Verenigde Staten meestal geen particuliere hypotheekverzekering te betalen, wat elke maand geld scheelt. Bij een auto betekent een grotere aanbetaling een lager maandbedrag en minder rente over de looptijd."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een huis van $400,000 met 20% aanbetaling",
+        "text": "Je koopt een huis voor $400,000 en betaalt 20% vooraf. De aanbetaling is $400,000 keer 20 gedeeld door 100, wat $80,000 is. Het leenbedrag is $400,000 min $80,000, wat $320,000 is. Bij 20% aanbetaling rekenen de meeste kredietverstrekkers geen particuliere hypotheekverzekering, wat elke maand geld bespaart."
+      },
+      {
+        "title": "Voorbeeld 2 — Een auto van $30,000 met 15% aanbetaling",
+        "text": "Je koopt een auto voor $30,000 en betaalt 15% vooraf. De aanbetaling is $30,000 keer 15 gedeeld door 100, wat $4,500 is. Het leenbedrag is $30,000 min $4,500, wat $25,500 is. Hoe groter de aanbetaling, hoe kleiner de maandelijkse autobetaling en hoe minder rente je betaalt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel aanbetaling heb ik nodig voor een huis?",
+        "answer": "Dat hangt af van de kredietverstrekker en het type lening. Vaak is 20 procent ideaal, omdat je dan geen extra hypotheekverzekering betaalt. Sommige leningen accepteren 3 tot 10 procent, maar dan betaal je meer rente en verzekering."
+      },
+      {
+        "question": "Is een grotere aanbetaling altijd beter?",
+        "answer": "Meestal wel, omdat je minder leent en minder rente betaalt. Maar houd wel een noodreserve over. Al je spaargeld in een aanbetaling steken en daarna geen geld hebben voor onverwachte kosten is geen goed idee."
+      },
+      {
+        "question": "Tellen ook andere kosten mee naast de aanbetaling?",
+        "answer": "Ja. Bij een huis komen er afsluitkosten, taxatie, notariskosten en belastingen bij, vaak 2 tot 5 procent van de prijs. Houd daar rekening mee in je budget."
+      },
+      {
+        "question": "Wat gebeurt er als ik minder dan 20% aanbetaal?",
+        "answer": "Bij een hypotheek betaal je dan meestal een particuliere hypotheekverzekering tot je voldoende eigen vermogen hebt opgebouwd. Dat is een extra maandelijkse kost die verdwijnt zodra je aandeel in het huis groot genoeg is."
+      }
+    ],
+    "tips": [
+      "Vergelijk altijd een paar percentages voordat je beslist. Een aanbetaling van 20 procent in plaats van 10 procent scheelt niet alleen rente, maar kan ook een maandelijkse verzekeringspremie besparen. Reken het verschil door met deze calculator."
+    ]
+  }
+}

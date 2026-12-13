@@ -1,0 +1,97 @@
+{
+  "title": "Schuld-inkomensratio calculator",
+  "description": "Bereken je schuld-inkomensratio (DTI) — het deel van je bruto maandinkomen dat naar schuldaflossingen gaat.",
+  "keywords": [
+    "dti",
+    "schuld-inkomensratio",
+    "betaalbaarheid lening",
+    "schulden inkomen"
+  ],
+  "inputs": [
+    {
+      "id": "debt",
+      "label": "Totale maandelijkse schuldaflossingen"
+    },
+    {
+      "id": "income",
+      "label": "Bruto maandinkomen"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "dti",
+      "label": "Schuld-inkomensratio"
+    },
+    {
+      "id": "rating",
+      "label": "Beoordeling",
+      "bands": [
+        {
+          "max": 20,
+          "label": "Uitstekend"
+        },
+        {
+          "max": 35,
+          "label": "Goed"
+        },
+        {
+          "max": 43,
+          "label": "Acceptabel"
+        },
+        {
+          "max": null,
+          "label": "Hoog"
+        }
+      ]
+    }
+  ],
+  "formulaText": "DTI = maandelijkse schuldaflossingen / bruto maandinkomen x 100.",
+  "howItWorks": "Kredietverstrekkers gebruiken de DTI om betaalbaarheid te beoordelen: onder 35% is over het algemeen comfortabel, terwijl boven 43% een nieuwe lening moeilijk maakt. Lager is beter.",
+  "content": {
+    "intro": [
+      "Als je een hypotheek of lening aanvraagt, kijkt de bank niet alleen naar je inkomen, maar vooral naar welk deel daarvan al vastzit in schulden. Die verhouding heet de schuld-inkomensratio, of DTI. Hoe lager hij is, hoe meer ruimte je hebt voor een nieuwe lening en hoe rustiger je financiële situatie is.",
+      "De berekening is eenvoudig: deel al je maandelijkse schuldaflossingen door je bruto maandinkomen en vermenigvuldig met 100. Het resultaat is een percentage. Onder 20 procent is uitstekend, tussen 20 en 35 procent goed, tussen 35 en 43 procent acceptabel en daarboven hoog."
+    ],
+    "howToUse": [
+      "Stap 1: Tel al je maandelijkse schuldaflossingen bij elkaar op: hypotheek, autolening, studieschuld en creditcardbetalingen.",
+      "Stap 2: Vul je bruto maandinkomen in, dus vóór belastingen en inhoudingen.",
+      "Stap 3: Lees je DTI-percentage af, samen met de beoordeling.",
+      "Stap 4: Vergelijk met de grenzen. Zit je boven 43 procent, dan is het verstandig eerst een schuld af te lossen voordat je een nieuwe lening aanvraagt."
+    ],
+    "formula": [
+      "De formule is: DTI = maandelijkse schuldaflossingen / bruto maandinkomen x 100. Let op dat je het bruto inkomen gebruikt, niet het netto inkomen. Banken rekenen met bruto inkomen, omdat dat het vergelijkbare getal is tussen aanvragers met verschillende belastingtarieven.",
+      "De grenzen zijn niet willekeurig. Tot 20 procent heb je ruime financiële ademruimte, tot 35 procent zit je comfortabel en tot 43 procent ben je nog acceptabel voor de meeste kredietverstrekkers. Boven 43 procent wordt een nieuwe lening moeilijk, omdat er dan te weinig inkomen overblijft voor levensonderhoud en onverwachte kosten."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — $1,500 aan schulden bij een inkomen van $5,000",
+        "text": "Je maandelijkse schuldaflossingen zijn in totaal $1,500 en je bruto maandinkomen is $5,000. Je DTI is $1,500 gedeeld door $5,000 keer 100, wat 30.0% is. Dat valt in de categorie Goed, omdat het tussen 20% en 35% ligt. Je hebt ruimte voor een nieuwe lening, al is het altijd beter je schulden laag te houden."
+      },
+      {
+        "title": "Voorbeeld 2 — $2,200 aan schulden bij een inkomen van $6,000",
+        "text": "Je maandelijkse schuldaflossingen zijn in totaal $2,200 en je bruto maandinkomen is $6,000. Je DTI is $2,200 gedeeld door $6,000 keer 100, wat 36.7% is. Dat valt in de categorie Acceptabel, omdat het tussen 35% en 43% ligt. Een kredietverstrekker kan een lening nog goedkeuren, maar de marge is dun, dus eerst een schuld aflossen zou helpen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Welke schulden tellen mee in de DTI?",
+        "answer": "Alle vaste maandelijkse schuldaflossingen: hypotheek, huurkoop, autolening, studieschuld, persoonlijke lening en het minimumbedrag van creditcards. Huur, boodschappen en abonnementen tellen niet mee, omdat het geen schulden zijn."
+      },
+      {
+        "question": "Gebruik ik mijn bruto of netto inkomen?",
+        "answer": "Je bruto inkomen, dus vóór belastingen. Banken gebruiken het bruto inkomen als standaard, zodat aanvragers onderling vergelijkbaar zijn."
+      },
+      {
+        "question": "Wat is een goede DTI?",
+        "answer": "Onder 35 procent wordt als comfortabel gezien en onder 20 procent als uitstekend. Boven 43 procent wordt het moeilijk om een nieuwe lening te krijgen, omdat kredietverstrekkers dan vinden dat er te weinig inkomen overblijft."
+      },
+      {
+        "question": "Kan ik mijn DTI verbeteren?",
+        "answer": "Ja, op twee manieren: je schulden verlagen of je inkomen verhogen. Een kleine schuld volledig aflossen kan je DTI al flink omlaag brengen en je leenruimte vergroten."
+      }
+    ],
+    "tips": [
+      "Bereken je DTI voordat je een lening aanvraagt, zodat je weet waar je staat. Los eerst je duurste schuld af, meestal de creditcard, en vraag pas daarna een nieuwe lening aan: je krijgt dan vaak betere voorwaarden."
+    ]
+  }
+}

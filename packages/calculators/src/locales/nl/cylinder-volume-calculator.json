@@ -1,0 +1,83 @@
+{
+  "title": "Cilindervolume calculator",
+  "description": "Bereken het volume en de oppervlakte van een cilinder op basis van de straal en hoogte.",
+  "keywords": [
+    "cilindervolume",
+    "volume van een cilinder",
+    "cilinder berekenen",
+    "tankinhoud"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Straal"
+    },
+    {
+      "id": "height",
+      "label": "Hoogte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume van de cilinder"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Oppervlakte"
+    }
+  ],
+  "formulaText": "Volume = pi x r^2 x hoogte. Oppervlakte = 2 x pi x r x (r + hoogte).",
+  "howItWorks": "Het volume van een cilinder is de oppervlakte van de ronde basis keer de hoogte. De oppervlakte telt de twee ronde uiteinden op bij de gebogen zijkant.",
+  "content": {
+    "intro": [
+      "Een cilinder is één van de meest voorkomende vormen in het dagelijks leven: een blik, een buis, een watertank, een glas en een kaars. Het volume berekenen is eenvoudig, en het is precies wat je nodig hebt als je wilt weten hoeveel liter er in een tank past of hoeveel beton er in een ronde buis gaat.",
+      "De formule is logisch opgebouwd. De ronde basis heeft een oppervlakte van pi keer de straal in het kwadraat. Vermenigvuldig je die met de hoogte, dan krijg je het volume. De oppervlakte bestaat uit twee ronde deksels plus de gebogen zijkant, die je kunt zien als een opgerold rechthoek."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de straal van de ronde basis in, van het middelpunt tot de rand.",
+      "Stap 2: Vul de hoogte van de cilinder in, van de ene platte kant tot de andere.",
+      "Stap 3: Lees het volume en de oppervlakte af, beide afgerond op twee decimalen.",
+      "Stap 4: Reken het volume zo nodig om naar liters: één kubieke decimeter is één liter."
+    ],
+    "formula": [
+      "Het volume is pi x r^2 x hoogte. Eerst kwadrateer je de straal en vermenigvuldig je met pi voor de oppervlakte van de basis, daarna vermenigvuldig je met de hoogte. Omdat de straal in het kwadraat staat, heeft een bredere cilinder veel meer invloed op het volume dan een hogere cilinder.",
+      "De oppervlakte is 2 x pi x r x (r + hoogte). De twee deksels leveren elk pi x r^2, en de gebogen zijkant is de omtrek, 2 x pi x r, keer de hoogte. Samen geeft dat de totale buitenkant, handig als je wilt weten hoeveel materiaal of verf je nodig hebt."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Straal 2, hoogte 5",
+        "text": "Bereken het volume en de oppervlakte van een cilinder met straal 2 en hoogte 5. Het volume is pi keer 4 keer 5, wat 62.83 kubieke eenheden is. De oppervlakte is 2 keer pi keer 2 keer 7, wat 87.96 vierkante eenheden is. Dit is het standaardvoorbeeld in de calculator."
+      },
+      {
+        "title": "Voorbeeld 2 — Straal 3, hoogte 10",
+        "text": "Bereken het volume en de oppervlakte van een cilinder met straal 3 en hoogte 10. Het volume is pi keer 9 keer 10, wat 282.74 kubieke eenheden is. De oppervlakte is 2 keer pi keer 3 keer 13, wat 245.04 vierkante eenheden is. Deze hoge tank bevat ongeveer 282.74 kubieke eenheden."
+      },
+      {
+        "title": "Voorbeeld 3 — Straal 1, hoogte 4",
+        "text": "Bereken het volume en de oppervlakte van een cilinder met straal 1 en hoogte 4. Het volume is pi keer 1 keer 4, wat 12.57 kubieke eenheden is. De oppervlakte is 2 keer pi keer 1 keer 5, wat 31.42 vierkante eenheden is. Een buis van deze maat bevat 12.57 kubieke eenheden per 4 eenheden lengte."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel liter past er in een cilinder?",
+        "answer": "Als je de maten in decimeters invoert, is het volume in kubieke decimeters, en één kubieke decimeter is precies één liter. In centimeters moet je het resultaat door 1,000 delen om liters te krijgen."
+      },
+      {
+        "question": "Wat is het verschil tussen volume en oppervlakte?",
+        "answer": "Het volume is de inhoud, de oppervlakte is de totale buitenkant. Het volume gebruik je voor inhoud en vulling, de oppervlakte voor materiaal, verf of isolatie."
+      },
+      {
+        "question": "Kan ik ook met de diameter rekenen?",
+        "answer": "Ja, deel de diameter door twee om de straal te krijgen. Vul je de diameter rechtstreeks in als straal, dan wordt het volume vier keer te groot."
+      },
+      {
+        "question": "Waarom telt de straal zwaarder dan de hoogte?",
+        "answer": "Omdat de straal in het kwadraat staat in de formule. Verdubbel je de straal, dan wordt het volume vier keer zo groot. Verdubbel je de hoogte, dan wordt het volume maar twee keer zo groot."
+      }
+    ],
+    "tips": [
+      "Meet de straal aan de binnenkant als je de inhoud van een tank of buis wilt weten, en aan de buitenkant als je materiaal of verf berekent. Het verschil van een paar millimeter wanddikte kan bij grote tanks flink uitmaken."
+    ]
+  }
+}

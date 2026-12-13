@@ -1,0 +1,146 @@
+{
+  "title": "Oppervlakteomrekenaar",
+  "description": "Reken oppervlaktes om tussen vierkante meters, vierkante voet, acres, hectares, vierkante yards en meer.",
+  "keywords": [
+    "oppervlakte omrekenen",
+    "oppervlakteomrekenaar",
+    "acre naar vierkante meter",
+    "vierkante voet naar vierkante meter"
+  ],
+  "inputs": [
+    {
+      "id": "value",
+      "label": "Waarde"
+    },
+    {
+      "id": "fromUnit",
+      "label": "Van",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Vierkante meters"
+        },
+        {
+          "value": "km2",
+          "label": "Vierkante kilometers"
+        },
+        {
+          "value": "ft2",
+          "label": "Vierkante voet"
+        },
+        {
+          "value": "yd2",
+          "label": "Vierkante yards"
+        },
+        {
+          "value": "acre",
+          "label": "Acre"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectare"
+        },
+        {
+          "value": "cm2",
+          "label": "Vierkante centimeters"
+        }
+      ]
+    },
+    {
+      "id": "toUnit",
+      "label": "Naar",
+      "options": [
+        {
+          "value": "m2",
+          "label": "Vierkante meters"
+        },
+        {
+          "value": "km2",
+          "label": "Vierkante kilometers"
+        },
+        {
+          "value": "ft2",
+          "label": "Vierkante voet"
+        },
+        {
+          "value": "yd2",
+          "label": "Vierkante yards"
+        },
+        {
+          "value": "acre",
+          "label": "Acre"
+        },
+        {
+          "value": "hectare",
+          "label": "Hectare"
+        },
+        {
+          "value": "cm2",
+          "label": "Vierkante centimeters"
+        }
+      ]
+    }
+  ],
+  "units": {
+    "m2": "Vierkante meters",
+    "km2": "Vierkante kilometers",
+    "ft2": "Vierkante voet",
+    "yd2": "Vierkante yards",
+    "acre": "Acre",
+    "hectare": "Hectare",
+    "cm2": "Vierkante centimeters"
+  },
+  "formulaText": "Reken om via de basiseenheid: vermenigvuldig met de factor van de broneenheid en deel door de factor van de doeleenheid.",
+  "howItWorks": "Elke eenheid wordt eerst omgerekend naar vierkante meters. Zo is 1 acre bijvoorbeeld gelijk aan 4046.86 vierkante meter.",
+  "content": {
+    "intro": [
+      "Oppervlakte wordt over de hele wereld in verschillende eenheden gemeten. In Nederland en België rekenen we in vierkante meters en hectares, in de Verenigde Staten in square feet en acres, en in Groot-Brittannië kom je beide systemen tegen. Zonder omrekenaar is het lastig om te beoordelen hoe groot een stuk grond of een woning in het buitenland nu eigenlijk is.",
+      "Deze omrekenaar zet elke oppervlakte-eenheid direct om naar elke andere. Je typt één getal, kiest de eenheden en ziet meteen het antwoord. Dat is handig bij het kopen van een huis in het buitenland, het vergelijken van bouwgrond of het lezen van een Amerikaanse woningadvertentie waarin alles in square feet staat."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de waarde in die je wilt omrekenen, bijvoorbeeld 1 of 100.",
+      "Stap 2: Kies de eenheid waarin je waarde nu staat, bijvoorbeeld acres of vierkante voet.",
+      "Stap 3: Kies de eenheid waarnaar je wilt omrekenen, bijvoorbeeld vierkante meters of hectares.",
+      "Stap 4: Lees het resultaat af. Je kunt daarna de eenheden omwisselen om de berekening terug te controleren."
+    ],
+    "formula": [
+      "Achter de schermen rekent de omrekenaar altijd via vierkante meters als basiseenheid. Elke eenheid heeft een vaste factor ten opzichte van een vierkante meter: een acre is 4046.86 vierkante meter, een vierkante voet is 0.092903 vierkante meter en een hectare is precies 10,000 vierkante meter. Eerst wordt je waarde vermenigvuldigd met de factor van de broneenheid, daarna gedeeld door de factor van de doeleenheid.",
+      "Omdat de factoren vastliggen, is het resultaat altijd exact en omkeerbaar. Reken je 1 acre om naar vierkante meters en daarna weer terug, dan kom je weer precies op 1 acre uit. Alleen de afronding op twee decimalen kan een miniem verschil geven."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — 1 acre naar vierkante meters",
+        "text": "Eén acre wordt omgerekend naar vierkante meters door te vermenigvuldigen met de acre-factor: 1 x 4,046.86 = 4,046.86 vierkante meter. Dat is ongeveer zo groot als een voetbalveld zonder de ruimte eromheen, en het is het standaardgetal dat bij grondverkoop in de Verenigde Staten wordt gebruikt."
+      },
+      {
+        "title": "Voorbeeld 2 — 5 acres naar vierkante meters, en 100 sq ft naar sq m",
+        "text": "Vijf acres is 5 x 4,046.86 = 20,234.30 vierkante meter, iets meer dan twee hectares. Apart daarvan is een kamer van 100 square feet gelijk aan 100 x 0.092903 = 9.29 vierkante meter, een normale grootte voor een kleine slaapkamer."
+      },
+      {
+        "title": "Voorbeeld 3 — 1 hectare naar acres, en 1 vierkante kilometer naar hectares",
+        "text": "Eén hectare is 10,000 vierkante meter, dus in acres is dat 10,000 / 4,046.86 = 2.47 acres. En één vierkante kilometer is 1,000,000 vierkante meter, wat gedeeld door 10,000 precies 100 hectares geeft. Een vierkante kilometer is dus 100 hectares of ongeveer 247.11 acres."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel vierkante meter is een acre?",
+        "answer": "Eén acre is 4,046.86 vierkante meter. Dat is iets minder dan een halve hectare. Omgekeerd is één hectare ongeveer 2.47 acres."
+      },
+      {
+        "question": "Wat is het verschil tussen een hectare en een vierkante kilometer?",
+        "answer": "Een hectare is 10,000 vierkante meter, een vierkante kilometer is 1,000,000 vierkante meter. Er gaan dus precies 100 hectares in één vierkante kilometer."
+      },
+      {
+        "question": "Hoeveel square feet is een vierkante meter?",
+        "answer": "Eén vierkante meter is ongeveer 10.76 square feet. Een kamer van 20 vierkante meter is dus ongeveer 215 square feet. Dat is handig om te weten als je Amerikaanse woningadvertenties leest."
+      },
+      {
+        "question": "Waarom zijn er zoveel verschillende oppervlakte-eenheden?",
+        "answer": "Elke eenheid is ontstaan uit de praktijk van een land of beroep. Boeren rekenden in acres, bouwers in square feet en landmeters in hectares. Het metrieke stelsel heeft veel eenheden vervangen, maar in Engelstalige landen zijn de oude eenheden nog altijd in dagelijks gebruik."
+      }
+    ],
+    "tips": [
+      "Rond nooit tussendoor af als je verder rekent met het resultaat. Gebruik het volledige getal uit de omrekenaar en rond pas aan het einde af, bijvoorbeeld bij het vergelijken van grondprijzen per vierkante meter."
+    ]
+  }
+}

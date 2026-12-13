@@ -1,0 +1,79 @@
+{
+  "title": "Machtscalculator",
+  "description": "Verhef een grondtal tot elke macht — positief, negatief of gebroken.",
+  "keywords": [
+    "exponent",
+    "macht",
+    "grondtal verheffen",
+    "machtsverheffen"
+  ],
+  "inputs": [
+    {
+      "id": "base",
+      "label": "Grondtal"
+    },
+    {
+      "id": "exponent",
+      "label": "Exponent (macht)"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "result",
+      "label": "Resultaat"
+    }
+  ],
+  "formulaText": "Resultaat = grondtal ^ exponent.",
+  "howItWorks": "Een exponent vertelt hoe vaak je het grondtal met zichzelf moet vermenigvuldigen. Een negatieve exponent geeft het omgekeerde, bijvoorbeeld 2^-2 = 1/4 = 0.25.",
+  "content": {
+    "intro": [
+      "Machtsverheffen is vermenigvuldigen in het kwadraat, in het kwadraat, in het kwadraat. In plaats van 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 uit te schrijven, schrijf je 2^10. Dat is korter, overzichtelijker en de basis van groei, rente, natuurkunde en informatica.",
+      "Deze calculator verheft elk grondtal tot elke macht: positief, negatief of gebroken. Een negatieve exponent geeft het omgekeerde, een gebroken exponent geeft een wortel. Het enige wat je hoeft te doen, is het grondtal en de exponent invullen."
+    ],
+    "howToUse": [
+      "Stap 1: Vul het grondtal in, het getal dat je met zichzelf wilt vermenigvuldigen.",
+      "Stap 2: Vul de exponent in, het aantal keren dat je het grondtal vermenigvuldigt.",
+      "Stap 3: Lees het resultaat af, afgerond op vier decimalen.",
+      "Stap 4: Controleer je invoer als het antwoord onverwacht is: een minteken op de verkeerde plek verandert alles."
+    ],
+    "formula": [
+      "De formule is: resultaat = grondtal ^ exponent. Bij een positieve hele exponent vermenigvuldig je het grondtal zo vaak met zichzelf. Bij 2^10 is dat tien keer 2, wat 1024 oplevert. Bij een negatieve exponent neem je het omgekeerde: 2^-2 is 1 gedeeld door 2^2, dus 1 / 4 = 0.25.",
+      "Een gebroken exponent zoals 1/2 betekent een vierkantswortel, en 1/3 een derdemachtswortel. Zo hangen machten en wortels direct samen: machtsverheffen en worteltrekken zijn elkaars omgekeerde bewerking."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Twee tot de macht tien",
+        "text": "Bereken 2 tot de macht 10. Vermenigvuldig 2 tien keer met zichzelf: 2 keer 2 is 4, keer 2 is 8, en verdergaand krijg je 16, 32, 64, 128, 256, 512 en uiteindelijk 1024. Dus 2 tot de macht 10 is 1024, en daarom is een kilobyte 1024 bytes."
+      },
+      {
+        "title": "Voorbeeld 2 — Drie tot de macht vier",
+        "text": "Bereken 3 tot de macht 4. Vermenigvuldig 3 vier keer met zichzelf: 3 keer 3 is 9, en 9 keer 9 is 81. Dus 3 tot de macht 4 is 81. Terugrekenen bevestigt het antwoord: 81 gedeeld door 3, vier keer, brengt je terug bij 1."
+      },
+      {
+        "title": "Voorbeeld 3 — Een negatieve exponent",
+        "text": "Bereken 2 tot de macht min 2. Een negatieve exponent betekent het omgekeerde, dus dit is 1 gedeeld door 2 in het kwadraat. Twee in het kwadraat is 4, en 1 gedeeld door 4 is 0.25. Dus 2 tot de macht min 2 is 0.25."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat betekent een exponent van 0?",
+        "answer": "Elk getal tot de macht 0 is 1, behalve 0^0, wat ongedefinieerd is. Dat klinkt vreemd, maar het volgt uit de rekenregels: elke keer dat je de exponent met één verlaagt, deel je door het grondtal, en delen door het grondtal vanaf 2^1 geeft 1."
+      },
+      {
+        "question": "Wat is het verschil tussen 2^3 en 3^2?",
+        "answer": "2^3 is 8 en 3^2 is 9: ze zijn niet hetzelfde. Grondtal en exponent zijn niet inwisselbaar, dus let goed op welk getal je waar invult."
+      },
+      {
+        "question": "Kan de exponent ook een kommagetal zijn?",
+        "answer": "Ja. Een gebroken exponent zoals 0.5 betekent de vierkantswortel en 1.5 betekent de wortel van de derde macht. De calculator rekent dat direct voor je uit."
+      },
+      {
+        "question": "Waarom is 2^10 gelijk aan 1024?",
+        "answer": "Omdat computers in tweetallen rekenen. Een kilobyte is 1024 bytes, een megabyte is 1024 kilobytes. Dat is de reden dat opslagcapaciteit altijd in machten van twee wordt uitgedrukt."
+      }
+    ],
+    "tips": [
+      "Onthoud de regel voor negatieve exponenten: een minteken in de exponent betekent 'neem het omgekeerde'. Zo wordt 2^-2 dus 1/4 en 10^-3 wordt 0.001. Die regel voorkomt de meeste fouten bij machtsverheffen."
+    ]
+  }
+}

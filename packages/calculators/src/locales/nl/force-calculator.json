@@ -1,0 +1,79 @@
+{
+  "title": "Krachtcalculator",
+  "description": "Bereken kracht met de tweede wet van Newton, F = massa x versnelling.",
+  "keywords": [
+    "krachtcalculator",
+    "tweede wet van Newton",
+    "F ma",
+    "kracht berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "mass",
+      "label": "Massa"
+    },
+    {
+      "id": "acceleration",
+      "label": "Versnelling"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "force",
+      "label": "Kracht"
+    }
+  ],
+  "formulaText": "F = massa x versnelling (tweede wet van Newton).",
+  "howItWorks": "Kracht is wat massa laat versnellen. Duw een voorwerp van 5 kg met 10 newton en het versnelt met 2 meter per seconde in het kwadraat.",
+  "content": {
+    "intro": [
+      "Kracht is overal: als je een doos duwt, een bal gooit of een auto optrekt, oefen je kracht uit. De tweede wet van Newton beschrijft dat verband in één korte formule: kracht is massa keer versnelling. Hoe zwaarder het voorwerp en hoe sneller je het wilt laten versnellen, hoe meer kracht je nodig hebt.",
+      "De eenheid van kracht is de newton, vernoemd naar Isaac Newton. Eén newton is de kracht die nodig is om een massa van één kilogram met één meter per seconde in het kwadraat te versnellen. Het is een kleine eenheid: om een appel van 100 gram op te tillen, heb je al ongeveer één newton nodig."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de massa van het voorwerp in kilogram in.",
+      "Stap 2: Vul de versnelling in meter per seconde in het kwadraat in.",
+      "Stap 3: Lees de kracht af in newton, afgerond op twee decimalen.",
+      "Stap 4: Vergelijk met de praktijk: in het echt heb je vaak iets meer kracht nodig door wrijving en luchtweerstand."
+    ],
+    "formula": [
+      "De formule is: F = massa x versnelling. Een voorwerp van 5 kg dat versnelt met 2 m/s² heeft een kracht nodig van 5 x 2 = 10 newton. De formule werkt in beide richtingen: ken je de kracht en de massa, dan kun je de versnelling berekenen door de kracht door de massa te delen.",
+      "Let op de eenheden: massa in kilogram, versnelling in meter per seconde in het kwadraat en kracht in newton. Vul je de massa in grammen in, dan is je antwoord duizend keer te groot. Reken grammen daarom eerst om naar kilogrammen."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een voorwerp van 5 kg duwen met 2 m/s²",
+        "text": "Een voorwerp van 5 kg versnelt met 2 m/s². De kracht is 5 keer 2, wat 10 newton is. Dit is het standaardvoorbeeld van de calculator: een zachte duw, ongeveer het gewicht van een zak van één kilogram die je in je hand houdt."
+      },
+      {
+        "title": "Voorbeeld 2 — Een doos van 10 kg duwen met 3 m/s²",
+        "text": "Een doos van 10 kg versnelt met 3 m/s². De kracht is 10 keer 3, wat 30 newton is. In de praktijk zou je iets meer nodig hebben, omdat ook de wrijving tussen de doos en de vloer overwonnen moet worden."
+      },
+      {
+        "title": "Voorbeeld 3 — Een auto van 1,000 kg versnellen met 2.5 m/s²",
+        "text": "Een auto van 1,000 kg versnelt met 2.5 m/s². De kracht is 1,000 keer 2.5, wat 2,500 newton is. Een echte motor moet dit leveren plus extra kracht om de luchtweerstand en rolweerstand te overwinnen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is een newton precies?",
+        "answer": "Eén newton is de kracht die een massa van één kilogram met één meter per seconde in het kwadraat versnelt. Een appel van 100 gram weegt ongeveer één newton op aarde."
+      },
+      {
+        "question": "Wat is het verschil tussen massa en gewicht?",
+        "answer": "Massa is hoeveel materie er in een voorwerp zit, gemeten in kilogram. Gewicht is de kracht waarmee de zwaartekracht aan die massa trekt, gemeten in newton. Op de maan is je massa hetzelfde, maar je gewicht zes keer kleiner."
+      },
+      {
+        "question": "Waarom heb ik in de praktijk meer kracht nodig dan de formule zegt?",
+        "answer": "Omdat de formule geen rekening houdt met wrijving, luchtweerstand en rolweerstand. Die krachten moet je er in de praktijk bij optellen om een voorwerp echt in beweging te krijgen en te houden."
+      },
+      {
+        "question": "Kan kracht ook negatief zijn?",
+        "answer": "Ja, een negatieve versnelling betekent afremmen. De kracht werkt dan tegen de bewegingsrichting in, zoals bij een remmende auto."
+      }
+    ],
+    "tips": [
+      "Gebruik de calculator om een gevoel te krijgen voor de grootte van krachten, maar vergeet de wrijving niet. Een doos over de vloer duwen kost altijd meer dan de formule zegt, omdat de vloer terugduwt."
+    ]
+  }
+}

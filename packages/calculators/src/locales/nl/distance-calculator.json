@@ -1,0 +1,83 @@
+{
+  "title": "Afstandscalculator",
+  "description": "Bereken hoe ver je reist op basis van je snelheid en tijd.",
+  "keywords": [
+    "afstand",
+    "hoe ver",
+    "snelheid tijd afstand",
+    "afstand berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "speed",
+      "label": "Snelheid"
+    },
+    {
+      "id": "time",
+      "label": "Tijd"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "distanceKm",
+      "label": "Afstand"
+    },
+    {
+      "id": "distanceMi",
+      "label": "Afstand"
+    }
+  ],
+  "formulaText": "Afstand = snelheid x tijd.",
+  "howItWorks": "Vermenigvuldig je snelheid met de reistijd. Met 60 km/h gedurende 2 uur leg je 120 km af.",
+  "content": {
+    "intro": [
+      "Afstand, snelheid en tijd hangen op een eenvoudige manier samen: afstand is snelheid keer tijd. Toch is het in de praktijk handig om het even door te rekenen, bijvoorbeeld als je wilt weten hoe ver je komt met een bepaalde snelheid, of je een bestemming op tijd haalt en hoeveel kilometer je fietstocht wordt.",
+      "Deze calculator doet die berekening voor je en geeft het antwoord in kilometers en mijlen. Zo kun je een route plannen, je reistijd inschatten of controleren of je navigatie wel klopt. Het enige wat je nodig hebt, is je gemiddelde snelheid en de tijd dat je onderweg bent."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je gemiddelde snelheid in, bijvoorbeeld in kilometer per uur.",
+      "Stap 2: Vul de reistijd in uren in. Een half uur is 0.5 uur.",
+      "Stap 3: Lees de afstand af in kilometers.",
+      "Stap 4: Bekijk ook de afstand in mijlen, handig als je in een land rijdt waar mijlen worden gebruikt."
+    ],
+    "formula": [
+      "De formule is: afstand = snelheid x tijd. Rijd je 60 kilometer per uur gedurende 2 uur, dan leg je 120 kilometer af. De eenheden moeten wel bij elkaar passen: snelheid in kilometer per uur en tijd in uren geven een afstand in kilometers.",
+      "De omrekening naar mijlen gebruikt de vaste factor 1.60934 kilometer per mijl. Deel de afstand in kilometers door 1.60934 en je krijgt de afstand in mijlen. Andersom vermenigvuldig je mijlen met 1.60934 om kilometers te krijgen."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Rijden met 60 km/h gedurende 2 uur",
+        "text": "Een bestuurder houdt 60 km/h aan gedurende 2 uur. De afstand is 60 keer 2, wat 120 km is. In mijlen is dat 120 gedeeld door 1.60934, ofwel 74.56 mijlen. Dit klopt met de bekende regel dat een uur rijden met 60 km/h precies 60 km oplevert."
+      },
+      {
+        "title": "Voorbeeld 2 — Rijden met 80 km/h gedurende 2.5 uur",
+        "text": "Een bestuurder houdt 80 km/h aan gedurende 2.5 uur. De afstand is 80 keer 2.5, wat 200 km is, ofwel 124.27 mijlen. Als de bestuurder 30 minuten zou stoppen, wordt de rijtijd 2 uur en daalt de afstand naar 160 km, dus pauzes tellen mee."
+      },
+      {
+        "title": "Voorbeeld 3 — Fietsen met 25 km/h gedurende 3 uur",
+        "text": "Een fietser rijdt met 25 km/h gedurende 3 uur. De afstand is 25 keer 3, wat 75 km is. In mijlen is dat 75 gedeeld door 1.60934, ofwel 46.60 mijlen. Een gelijkmatig tempo als dit is een stevig doel voor een weekendtraining."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat als mijn snelheid onderweg verandert?",
+        "answer": "Gebruik dan je gemiddelde snelheid over de hele rit. Bij wisselende snelheid, bijvoorbeeld in de stad en op de snelweg, is het gemiddelde de totale afstand gedeeld door de totale tijd."
+      },
+      {
+        "question": "Hoe reken ik minuten om naar uren?",
+        "answer": "Deel de minuten door 60. Dertig minuten is 0.5 uur, 45 minuten is 0.75 uur en 90 minuten is 1.5 uur. Vul dat getal in als tijd."
+      },
+      {
+        "question": "Tellen pauzes mee in de tijd?",
+        "answer": "Alleen als je de totale reistijd wilt weten. Voor de afstand telt alleen de tijd dat je echt beweegt. Een pauze van 30 minuten levert geen extra kilometers op."
+      },
+      {
+        "question": "Waarom geeft de calculator ook mijlen?",
+        "answer": "Omdat in de Verenigde Staten en Groot-Brittannië afstanden in mijlen worden gemeten. Eén mijl is 1.60934 kilometer, dus een afstand in mijlen is altijd kleiner dan dezelfde afstand in kilometers."
+      }
+    ],
+    "tips": [
+      "Gebruik je gemiddelde snelheid, niet je maximumsnelheid. Wie een uur lang 100 km/h op de snelweg rijdt en daarna een half uur door de stad met 30 km/h, legt geen 150 kilometer af, maar veel minder."
+    ]
+  }
+}

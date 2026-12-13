@@ -1,0 +1,83 @@
+{
+  "title": "Schuttingcalculator",
+  "description": "Schat hoeveel schuttingpanelen en palen je nodig hebt voor een rechte schutting.",
+  "keywords": [
+    "schuttingcalculator",
+    "schuttingpanelen",
+    "schuttingpalen",
+    "schutting berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Schuttinglengte"
+    },
+    {
+      "id": "panelLength",
+      "label": "Paneellengte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "panels",
+      "label": "Benodigde panelen"
+    },
+    {
+      "id": "posts",
+      "label": "Benodigde palen"
+    }
+  ],
+  "formulaText": "Panelen = ceil(lengte / paneellengte). Palen = panelen + 1.",
+  "howItWorks": "Elk paneel heeft aan beide uiteinden een paal nodig, dus een rij panelen heeft altijd één paal meer dan panelen.",
+  "content": {
+    "intro": [
+      "Een nieuwe schutting plaatsen begint met tellen: hoeveel panelen en hoeveel palen heb je nodig? Eén paneel te weinig betekent een gat in je schutting en een extra rit naar de bouwmarkt, te veel betekent onnodige kosten. Met de lengte van je erf en de lengte van één paneel weet je het in een paar seconden.",
+      "De berekening is eenvoudig, maar er zit één addertje onder het gras: je hebt altijd één paal meer nodig dan panelen. Elk paneel hangt tussen twee palen, en de palen aan de uiteinden worden gedeeld. Een rij van 17 panelen heeft dus 18 palen nodig."
+    ],
+    "howToUse": [
+      "Stap 1: Meet de lengte van de schutting in meters, van begin tot eind.",
+      "Stap 2: Vul de lengte van één paneel in, meestal 1.8 of 2 meter.",
+      "Stap 3: Lees af hoeveel panelen je nodig hebt. Het aantal is naar boven afgerond.",
+      "Stap 4: Lees af hoeveel palen je nodig hebt. Dat is altijd één meer dan het aantal panelen."
+    ],
+    "formula": [
+      "De formule is: panelen = lengte / paneellengte, naar boven afgerond. Een schutting van 30 meter met panelen van 1.8 meter geeft 30 / 1.8 = 16.67, dus 17 panelen. Het laatste paneel wordt op maat gezaagd om de laatste 1.2 meter te vullen.",
+      "De palen zijn panelen + 1. Bij 17 panelen zijn dat 18 palen: één aan het begin, één aan het einde en één tussen elk paar panelen. Vergeet ook de beton of snelbeton voor de palen niet: elke paal moet stevig in de grond staan."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een schutting van 30 m met panelen van 1.8 m",
+        "text": "Een rechte schutting van 30 meter gebruikt panelen van 1.8 meter lang. Delen geeft 30 / 1.8 = 16.67, naar boven afgerond 17 panelen. De palen die nodig zijn, zijn 17 + 1 = 18 palen. Het laatste paneel wordt op maat gezaagd voor de laatste 1.2 meter van de rij."
+      },
+      {
+        "title": "Voorbeeld 2 — Een erfgrens van 50 m met panelen van 2 m",
+        "text": "Een erfgrens van 50 meter gebruikt panelen van 2 meter lang. Delen geeft 50 / 2 = 25 panelen precies, zonder zaagwerk. De palen zijn 25 + 1 = 26 palen. Een exacte pasvorm als deze is de moeite waard om te plannen, omdat hij zaagwerk en verspilling bespaart."
+      },
+      {
+        "title": "Voorbeeld 3 — Een korte zijstrook van 12 m met panelen van 1.8 m",
+        "text": "Een zijstrook van 12 meter met panelen van 1.8 meter heeft 12 / 1.8 = 6.67 nodig, naar boven afgerond 7 panelen. De palen zijn 7 + 1 = 8 palen. Het zevende paneel wordt ingekort tot 1.2 meter om de rij netjes af te sluiten."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Waarom heb ik altijd één paal meer dan panelen?",
+        "answer": "Omdat elk paneel aan beide kanten een paal nodig heeft en de palen ertussen worden gedeeld. Bij 17 panelen staan er 18 palen: één aan elk uiteinde en 16 ertussen."
+      },
+      {
+        "question": "Wat doe ik met het laatste paneel als het niet past?",
+        "answer": "Zaag het op maat. Meet de overgebleven lengte nauwkeurig op en zaag het paneel in voordat je het plaatst. Bewaar het zaagsel niet: een gezaagd paneel moet aan de zaagkant goed worden behandeld tegen vocht."
+      },
+      {
+        "question": "Moet ik rekening houden met een poort?",
+        "answer": "Ja. Trek de breedte van de poort af van de totale lengte voordat je de panelen berekent, en tel de palen voor de poort apart op. Een poort heeft twee stevige palen nodig."
+      },
+      {
+        "question": "Hoe diep moeten de palen in de grond?",
+        "answer": "Ongeveer een derde van de paallengte, minimaal 60 centimeter. Zet ze in beton of snelbeton, zodat de schutting ook bij harde wind blijft staan."
+      }
+    ],
+    "tips": [
+      "Meet je erf twee keer voordat je bestelt, en plan de panelen zo dat het laatste stuk niet te smal wordt. Is de reststrook korter dan een halve meter, verdeel het verschil dan over alle panelen in plaats van één smal stuk aan het einde te krijgen."
+    ]
+  }
+}

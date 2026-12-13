@@ -1,0 +1,83 @@
+{
+  "title": "Break-even calculator",
+  "description": "Bereken hoeveel stuks je moet verkopen om je kosten te dekken — het break-evenpunt van een bedrijf.",
+  "keywords": [
+    "break-even",
+    "break-evenpunt",
+    "bedrijfskosten",
+    "winstdrempel"
+  ],
+  "inputs": [
+    {
+      "id": "fixed",
+      "label": "Vaste kosten"
+    },
+    {
+      "id": "price",
+      "label": "Prijs per stuk"
+    },
+    {
+      "id": "variable",
+      "label": "Variabele kosten per stuk"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "units",
+      "label": "Break-even aantal"
+    },
+    {
+      "id": "revenue",
+      "label": "Omzet bij break-even"
+    }
+  ],
+  "formulaText": "Break-even aantal = vaste kosten / (prijs per stuk − variabele kosten per stuk).",
+  "howItWorks": "Elke verkoop draagt de prijs min de variabele kosten bij aan het dekken van de vaste kosten. Zodra de verkoop het break-evenpunt passeert, is elke extra verkoop winst.",
+  "content": {
+    "intro": [
+      "Elk bedrijf heeft een punt waarop het precies quitte speelt: het break-evenpunt. Daaronder maak je verlies, daarboven maak je winst. Wie dat punt kent, weet hoeveel hij moet verkopen om te overleven, en kan onderbouwde beslissingen nemen over prijzen, kosten en groei.",
+      "De berekening is verrassend eenvoudig. Je vaste kosten, zoals huur en salarissen, moet je elke maand betalen, of je nu iets verkoopt of niet. Elke verkoop levert een bijdrage: de prijs min wat het product kost om te maken. Deel de vaste kosten door die bijdrage per stuk en je weet hoeveel stuks je moet verkopen om uit de kosten te komen."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je vaste kosten per maand in, zoals huur, verzekeringen en salarissen.",
+      "Stap 2: Vul de verkoopprijs per stuk in.",
+      "Stap 3: Vul de variabele kosten per stuk in: materiaal, verpakking en alles wat per verkocht stuk terugkomt.",
+      "Stap 4: Lees af hoeveel stuks je moet verkopen en welke omzet daarbij hoort."
+    ],
+    "formula": [
+      "De formule is: break-even aantal = vaste kosten / (prijs per stuk − variabele kosten per stuk). Het deel tussen haakjes heet de contributiemarge: het bedrag dat elke verkoop bijdraagt aan het dekken van de vaste kosten. Is de marge klein, dan heb je veel verkopen nodig; is hij groot, dan ben je er sneller.",
+      "De omzet bij het break-evenpunt is het aantal stuks maal de prijs. Let op: dit is omzet, geen winst. Op het break-evenpunt is de winst precies nul, omdat alle kosten net zijn gedekt. Elke verkoop daarna is vrijwel volledig winst, min alleen de variabele kosten van dat stuk."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Vaste kosten van $10,000, prijs $50, variabele kosten $30",
+        "text": "Je vaste kosten zijn $10,000 per maand, je verkoopt elk stuk voor $50 en elk stuk kost $30 om te maken. De contributiemarge is $50 min $30, dus $20. Het break-evenpunt is $10,000 gedeeld door $20, dus 500 stuks. De omzet bij break-even is 500 keer $50, dus $25,000."
+      },
+      {
+        "title": "Voorbeeld 2 — Vaste kosten van $12,000, prijs $40, variabele kosten $25",
+        "text": "Je vaste kosten zijn $12,000, je verkoopt elk stuk voor $40 en elk stuk kost $25 om te maken. De contributiemarge is $40 min $25, dus $15. Het break-evenpunt is $12,000 gedeeld door $15, dus 800 stuks. De omzet bij break-even is 800 keer $40, dus $32,000."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat als mijn prijs lager is dan mijn variabele kosten?",
+        "answer": "Dan is de contributiemarge negatief en haal je het break-evenpunt nooit: elke verkoop vergroot het verlies. In dat geval moet je de prijs verhogen of de kosten per stuk verlagen, anders is het product niet levensvatbaar."
+      },
+      {
+        "question": "Zijn mijn eigen uren vaste of variabele kosten?",
+        "answer": "Dat hangt ervan af. Werk je een vast aantal uren per maand, dan zijn het vaste kosten. Betaal je jezelf per gemaakt product, dan zijn het variabele kosten. Veel starters vergeten hun eigen uren mee te tellen en lijken daardoor winst te maken terwijl ze zichzelf niet betalen."
+      },
+      {
+        "question": "Moet ik de break-even per maand of per jaar berekenen?",
+        "answer": "Gebruik dezelfde periode voor alle bedragen. Vul je maandelijkse vaste kosten in, dan is het break-evenpunt het aantal stuks per maand. Vul je jaarkosten in, dan is het het aantal per jaar."
+      },
+      {
+        "question": "Wat doe ik met het break-evenpunt als ik het weet?",
+        "answer": "Vergelijk het met je werkelijke verkoop. Verkoop je structureel minder, dan moet je de prijs verhogen, kosten snijden of meer verkopen. Verkoop je er ruim boven, dan weet je hoeveel ruimte je hebt om te investeren of prijzen te verlagen."
+      }
+    ],
+    "tips": [
+      "Bereken je break-evenpunt opnieuw zodra een prijs of een kostenpost verandert. Een kleine prijsverhoging kan het aantal stuks dat je moet verkopen flink omlaag brengen, en dat is vaak makkelijker dan nieuwe klanten vinden."
+    ]
+  }
+}

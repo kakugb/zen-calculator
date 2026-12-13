@@ -1,0 +1,75 @@
+{
+  "title": "Lichaamsoppervlakte calculator",
+  "description": "Bereken je lichaamsoppervlakte (BSA) met de Mosteller-formule — gebruikt voor medicijndosering en medische beoordeling.",
+  "keywords": [
+    "lichaamsoppervlakte",
+    "bsa",
+    "mosteller",
+    "lichaamsoppervlak berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "height",
+      "label": "Lengte"
+    },
+    {
+      "id": "weight",
+      "label": "Gewicht"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bsa",
+      "label": "Lichaamsoppervlakte"
+    }
+  ],
+  "formulaText": "BSA = sqrt(lengte (cm) x gewicht (kg) / 3600) — de Mosteller-formule.",
+  "howItWorks": "Lichaamsoppervlakte wordt in de geneeskunde gebruikt om medicijndoses te schalen. De Mosteller-formule is het meest gebruikt, omdat hij alleen lengte en gewicht nodig heeft.",
+  "content": {
+    "intro": [
+      "De lichaamsoppervlakte, in het Engels body surface area of BSA, is de totale oppervlakte van je huid in vierkante meters. Dat klinkt als een vreemd getal, maar in de geneeskunde is het onmisbaar. Veel medicijnen, vooral bij chemotherapie, worden niet gedoseerd op basis van gewicht alleen, maar op basis van je lichaamsoppervlakte.",
+      "De Mosteller-formule is de standaardmanier om de BSA te berekenen. Hij heeft alleen je lengte en je gewicht nodig en is daardoor snel toe te passen op een afdeling of in de spreekkamer. Voor een gemiddelde volwassene ligt de BSA rond de 1.7 tot 1.9 vierkante meter, bij kinderen is hij veel kleiner."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je lengte in centimeters in, bijvoorbeeld 175.",
+      "Stap 2: Vul je gewicht in kilogram in, bijvoorbeeld 70.",
+      "Stap 3: Lees je lichaamsoppervlakte af in vierkante meters, afgerond op twee decimalen.",
+      "Stap 4: Vergelijk met het gemiddelde van ongeveer 1.73 vierkante meter voor een volwassene, maar onthoud dat de BSA vooral een medisch hulpmiddel is."
+    ],
+    "formula": [
+      "De Mosteller-formule is: BSA = wortel van (lengte in cm x gewicht in kg / 3600). Je vermenigvuldigt dus je lengte met je gewicht, deelt door 3600 en neemt daarvan de vierkantswortel. Het getal 3600 is een constante die ervoor zorgt dat de uitkomst in vierkante meters staat.",
+      "Er bestaan ook andere formules, zoals die van Du Bois, maar Mosteller wordt het meest gebruikt omdat hij eenvoudig is en voor de meeste mensen even nauwkeurig. Bij zeer zware of zeer kleine patiënten kan een arts een andere formule kiezen, maar voor een snelle schatting is Mosteller de norm."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — 175 cm en 70 kg",
+        "text": "Iemand van 175 cm en 70 kg: 175 x 70 = 12,250 en 12,250 / 3,600 = 3.40. De vierkantswortel van 3.40 is 1.84, dus de lichaamsoppervlakte is 1.84 vierkante meter — dicht bij het gemiddelde voor een volwassene."
+      },
+      {
+        "title": "Voorbeeld 2 — 180 cm en 80 kg",
+        "text": "Iemand van 180 cm en 80 kg: 180 x 80 = 14,400 en 14,400 / 3,600 = 4.00. De vierkantswortel van 4.00 is 2.00, dus de lichaamsoppervlakte is precies 2.00 vierkante meter."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Waar wordt de BSA voor gebruikt?",
+        "answer": "Vooral voor het doseren van medicijnen, zoals chemotherapie, en voor het beoordelen van hartfunctie en nierfunctie. Ook bij onderzoek naar verbrande huidoppervlakte speelt de BSA een rol."
+      },
+      {
+        "question": "Wat is een normale BSA?",
+        "answer": "Voor een gemiddelde volwassene ligt de BSA tussen 1.6 en 2.0 vierkante meter. Mannen zitten gemiddeld iets hoger dan vrouwen, en kinderen hebben een veel kleinere BSA die met hun groei meegroeit."
+      },
+      {
+        "question": "Waarom niet gewoon het gewicht gebruiken voor dosering?",
+        "answer": "Omdat twee mensen met hetzelfde gewicht een heel andere lengte en bouw kunnen hebben. De BSA houdt rekening met beide en geeft daardoor een betere maat voor hoeveel medicijn het lichaam kan verwerken."
+      },
+      {
+        "question": "Is de Mosteller-formule betrouwbaar?",
+        "answer": "Ja, voor de meeste volwassenen wijkt hij hooguit een paar procent af van direct gemeten waarden. Bij extreme obesitas of een zeer klein postuur kan de afwijking groter zijn, en dan kiest een arts soms een andere formule."
+      }
+    ],
+    "tips": [
+      "Gebruik de BSA nooit om zelf een medicijndosis te berekenen. De uitkomst is bedoeld voor zorgverleners, die hem combineren met je nierfunctie, leverfunctie en andere gegevens voordat ze een dosis vaststellen."
+    ]
+  }
+}

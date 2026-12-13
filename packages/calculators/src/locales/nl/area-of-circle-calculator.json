@@ -1,0 +1,79 @@
+{
+  "title": "Oppervlakte van een cirkel calculator",
+  "description": "Bereken de oppervlakte van een cirkel op basis van de straal.",
+  "keywords": [
+    "oppervlakte cirkel",
+    "cirkel oppervlakte",
+    "pi r kwadraat",
+    "oppervlakte van een cirkel berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Straal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "area",
+      "label": "Oppervlakte"
+    },
+    {
+      "id": "diameter",
+      "label": "Diameter van de cirkel"
+    }
+  ],
+  "formulaText": "Oppervlakte = pi x r^2",
+  "howItWorks": "Vermenigvuldig pi (ongeveer 3.14159) met het kwadraat van de straal. De diameter is simpelweg twee keer de straal.",
+  "content": {
+    "intro": [
+      "De oppervlakte van een cirkel bereken je met één van de bekendste formules uit de wiskunde: pi keer de straal in het kwadraat. Je komt hem overal tegen, van het berekenen van een rond terras of een pizza tot het ontwerpen van een tank of een vijver. Zodra je de straal kent, is de rest een kwestie van seconden.",
+      "Toch gaat het in de praktijk vaak mis op één punt: mensen verwarren de straal met de diameter. De straal is de afstand van het middelpunt tot de rand, de diameter is de volledige breedte van de cirkel. Gebruik je per ongeluk de diameter als straal, dan wordt de oppervlakte vier keer te groot. Deze calculator rekent het netjes voor je uit en toont ook meteen de diameter, zodat je je invoer kunt controleren."
+    ],
+    "howToUse": [
+      "Stap 1: Meet of vul de straal van de cirkel in. Meet vanaf het middelpunt tot de rand, niet de hele breedte.",
+      "Stap 2: Controleer de eenheid. Meet je in centimeters, dan is de oppervlakte in vierkante centimeters.",
+      "Stap 3: Lees de oppervlakte af. Het antwoord wordt afgerond op twee decimalen.",
+      "Stap 4: Vergelijk met de diameter die de calculator toont. Klopt die met wat je hebt gemeten, dan weet je dat de straal goed is ingevuld."
+    ],
+    "formula": [
+      "De formule is Oppervlakte = pi x r^2. Eerst kwadrateer je de straal, dus je vermenigvuldigt hem met zichzelf, en daarna vermenigvuldig je het resultaat met pi, ongeveer 3.14159. Omdat de straal in het kwadraat staat, groeit de oppervlakte snel: verdubbel je de straal, dan wordt de oppervlakte vier keer zo groot.",
+      "De diameter is twee keer de straal en komt in de formule zelf niet voor, maar is wel handig als controle. Meet je een rond voorwerp op, dan is de diameter vaak makkelijker te meten dan de straal. Deel de gemeten breedte door twee en je hebt de straal die je moet invoeren."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Straal 5",
+        "text": "Bereken de oppervlakte van een cirkel met straal 5. Kwadrateer de straal en je krijgt 25, vermenigvuldig dat met pi, ongeveer 3.14159, en je krijgt 78.54. De oppervlakte is 78.54 vierkante eenheden en de diameter is twee keer 5, dus 10. Dit is het standaardvoorbeeld in de calculator."
+      },
+      {
+        "title": "Voorbeeld 2 — Straal 3",
+        "text": "Bereken de oppervlakte van een cirkel met straal 3. Kwadrateer de straal en je krijgt 9, vermenigvuldig dat met pi en je krijgt 28.27. De oppervlakte is 28.27 vierkante eenheden en de diameter is twee keer 3, dus 6. Een cirkel met straal 3 beslaat ongeveer 28 vierkante eenheden."
+      },
+      {
+        "title": "Voorbeeld 3 — Straal 10",
+        "text": "Bereken de oppervlakte van een cirkel met straal 10. Kwadrateer de straal en je krijgt 100, vermenigvuldig dat met pi en je krijgt 314.16. De oppervlakte is 314.16 vierkante eenheden en de diameter is twee keer 10, dus 20. Door de straal te verdubbelen van 5 naar 10 is de oppervlakte vier keer zo groot geworden."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen straal en diameter?",
+        "answer": "De straal is de afstand van het middelpunt tot de rand, de diameter is de volledige breedte door het middelpunt. De diameter is altijd twee keer zo groot als de straal."
+      },
+      {
+        "question": "Waarom staat de straal in het kwadraat in de formule?",
+        "answer": "Omdat oppervlakte tweedimensionaal is. De straal bepaalt zowel de breedte als de hoogte van de cirkel, dus hij telt twee keer mee. Daarom groeit de oppervlakte met het kwadraat van de straal."
+      },
+      {
+        "question": "Kan ik ook met de diameter rekenen?",
+        "answer": "Ja, deel de diameter eerst door twee om de straal te krijgen en vul die in. Vul je de diameter rechtstreeks in als straal, dan wordt de oppervlakte vier keer te groot."
+      },
+      {
+        "question": "In welke eenheid krijg ik het antwoord?",
+        "answer": "In het kwadraat van de eenheid waarin je de straal invoert. Voer je de straal in centimeters in, dan is de oppervlakte in vierkante centimeters. Voer je meters in, dan krijg je vierkante meters."
+      }
+    ],
+    "tips": [
+      "Meet een rond voorwerp altijd op twee plekken. Is de breedte op beide plekken gelijk, dan is het echt een cirkel en klopt je straal. Scheelt dat, dan is het voorwerp ovaal en geeft de formule geen betrouwbaar antwoord."
+    ]
+  }
+}

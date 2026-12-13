@@ -1,0 +1,87 @@
+{
+  "title": "Afstand tussen twee punten calculator",
+  "description": "Bereken de afstand in een rechte lijn tussen twee punten in een 2D-vlak.",
+  "keywords": [
+    "afstand tussen punten",
+    "coördinatenafstand",
+    "euclidische afstand",
+    "afstand berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "x1",
+      "label": "x1"
+    },
+    {
+      "id": "y1",
+      "label": "y1"
+    },
+    {
+      "id": "x2",
+      "label": "x2"
+    },
+    {
+      "id": "y2",
+      "label": "y2"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "distance",
+      "label": "Afstand"
+    }
+  ],
+  "formulaText": "Afstand = wortel((x2 − x1)^2 + (y2 − y1)^2).",
+  "howItWorks": "Dit is de stelling van Pythagoras in vermomming: de afstand is de schuine zijde van een rechthoekige driehoek die wordt gevormd door de verschillen in x en y.",
+  "content": {
+    "intro": [
+      "De afstand tussen twee punten op een vlak bereken je met de stelling van Pythagoras. Of het nu gaat om twee punten op een kaart, twee objecten in een computerspel of twee meetpunten in een technisch ontwerp: de methode is altijd dezelfde. Je neemt het verschil in x, het verschil in y, en berekent de schuine zijde van de driehoek die ze vormen.",
+      "Het mooie is dat de formule werkt voor elk paar punten, in elk kwadrant en met negatieve coördinaten. Omdat de verschillen worden gekwadrateerd, maakt het niet uit welk punt je als eerste neemt: het antwoord is altijd hetzelfde positieve getal."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de coördinaten van het eerste punt in: x1 en y1.",
+      "Stap 2: Vul de coördinaten van het tweede punt in: x2 en y2.",
+      "Stap 3: Lees de afstand af, afgerond op twee decimalen.",
+      "Stap 4: Controleer je invoer als het antwoord onverwacht is: een verwisseling van x en y komt vaak voor."
+    ],
+    "formula": [
+      "De formule is: afstand = wortel((x2 − x1)^2 + (y2 − y1)^2). Eerst bereken je het verschil in x en het verschil in y. Die twee verschillen zijn de rechthoekszijden van een rechthoekige driehoek, en de afstand tussen de punten is de schuine zijde. Volgens Pythagoras is het kwadraat van de schuine zijde gelijk aan de som van de kwadraten van de rechthoekszijden.",
+      "Een bekend voorbeeld is de driehoek 3-4-5: punten die 3 uit elkaar liggen in x en 4 in y, hebben een afstand van precies 5. Dat is geen toeval, maar een direct gevolg van 9 + 16 = 25 en de wortel van 25 is 5."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Punten (0, 0) en (3, 4)",
+        "text": "Bereken de afstand tussen (0, 0) en (3, 4). Het verschil in x is 3 min 0, dus 3, en het verschil in y is 4 min 0, dus 4. Kwadrateer ze en je krijgt 9 en 16, tel ze op en je krijgt 25, en de vierkantswortel van 25 is 5. De afstand is 5 eenheden."
+      },
+      {
+        "title": "Voorbeeld 2 — Punten (1, 2) en (4, 6)",
+        "text": "Bereken de afstand tussen (1, 2) en (4, 6). Het verschil in x is 4 min 1, dus 3, en het verschil in y is 6 min 2, dus 4. Kwadrateer ze en je krijgt 9 en 16, tel ze op en je krijgt 25, en de vierkantswortel van 25 is 5. De afstand is 5 eenheden."
+      },
+      {
+        "title": "Voorbeeld 3 — Punten (0, 0) en (6, 8)",
+        "text": "Bereken de afstand tussen (0, 0) en (6, 8). Het verschil in x is 6 min 0, dus 6, en het verschil in y is 8 min 0, dus 8. Kwadrateer ze en je krijgt 36 en 64, tel ze op en je krijgt 100, en de vierkantswortel van 100 is 10. De afstand is 10 eenheden."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Maakt de volgorde van de punten uit?",
+        "answer": "Nee. Omdat de verschillen worden gekwadrateerd, verdwijnt het minteken. De afstand van punt A naar punt B is dezelfde als van punt B naar punt A."
+      },
+      {
+        "question": "Wat als de twee punten hetzelfde zijn?",
+        "answer": "Dan is de afstand nul. Beide verschillen zijn nul, de som is nul en de wortel van nul is nul. Dat klopt: een punt ligt op nul afstand van zichzelf."
+      },
+      {
+        "question": "Werkt dit ook met negatieve coördinaten?",
+        "answer": "Ja. Het verschil tussen −2 en 3 is 5, en het kwadraat is 25, net als bij positieve getallen. De formule werkt in alle kwadranten van het vlak."
+      },
+      {
+        "question": "Is dit dezelfde formule als voor afstanden op een kaart?",
+        "answer": "Voor kleine afstanden op een plat vlak wel. Voor grote afstanden op aarde moet je rekening houden met de kromming van de aarde, en dan gebruik je de haversine-formule in plaats van Pythagoras."
+      }
+    ],
+    "tips": [
+      "Teken de punten even op papier als het antwoord vreemd lijkt. Zie je een driehoek met rechthoekszijden van 3 en 4, dan weet je dat de schuine zijde 5 moet zijn — een snelle controle die veel invoerfouten opspoort."
+    ]
+  }
+}

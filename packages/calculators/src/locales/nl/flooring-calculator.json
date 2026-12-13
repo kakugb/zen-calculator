@@ -1,0 +1,87 @@
+{
+  "title": "Vloercalculator",
+  "description": "Bereken hoeveel vloermateriaal en dozen je nodig hebt, inclusief een snijverlies.",
+  "keywords": [
+    "vloercalculator",
+    "laminaatvloer",
+    "vloerdozen",
+    "vloer berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "area",
+      "label": "Vloeroppervlakte"
+    },
+    {
+      "id": "waste",
+      "label": "Snijverlies"
+    },
+    {
+      "id": "boxCoverage",
+      "label": "Dekking per doos"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "boxes",
+      "label": "Benodigde dozen"
+    },
+    {
+      "id": "totalArea",
+      "label": "Totale hoeveelheid materiaal"
+    }
+  ],
+  "formulaText": "Dozen = ceil(vloeroppervlakte x (1 + snijverlies %) / dekking per doos).",
+  "howItWorks": "Koop altijd extra vloer voor het zagen rond randen en deuropeningen — 10% snijverlies is een gebruikelijke vuistregel, en dozen worden naar boven afgerond.",
+  "content": {
+    "intro": [
+      "Een nieuwe vloer leggen begint met een simpele vraag: hoeveel dozen heb ik nodig? Te weinig betekent een halve vloer en een extra bestelling die misschien uit een andere batch komt, te veel betekent geld dat in je garage ligt. Met de oppervlakte van de kamer, het snijverlies en de dekking per doos weet je het precies.",
+      "Het snijverlies is de sleutel. Rond randen, deuropeningen en radiatoren moet je planken zagen, en die reststukken zijn niet altijd opnieuw te gebruiken. Tien procent is de vuistregel voor een rechte legwijze, bij een diagonale legwijze neem je beter 15 procent."
+    ],
+    "howToUse": [
+      "Stap 1: Meet de vloeroppervlakte van de kamer in vierkante voet.",
+      "Stap 2: Vul het snijverlies in, meestal 10%. Bij een diagonale legwijze neem je 15%.",
+      "Stap 3: Vul de dekking per doos in, zoals vermeld op de verpakking.",
+      "Stap 4: Lees af hoeveel vierkante voet materiaal je nodig hebt en hoeveel dozen dat zijn."
+    ],
+    "formula": [
+      "De formule is: dozen = vloeroppervlakte x (1 + snijverlies) / dekking per doos, naar boven afgerond. Eerst tel je het snijverlies bij de oppervlakte op, daarna deel je door wat er in één doos zit. Omdat dozen alleen per hele doos worden verkocht, rond je altijd naar boven af.",
+      "De totale hoeveelheid materiaal is de oppervlakte inclusief snijverlies. Die zie je apart in het resultaat, zodat je kunt controleren of het snijverlies correct is meegenomen voordat je bestelt."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een kamer van 200 sq ft, 10% snijverlies, 20 sq ft per doos",
+        "text": "Een kamer van 200 vierkante voet met 10 procent snijverlies heeft 200 x 1.10 = 220 vierkante voet vloer nodig. Elke doos beslaat 20 vierkante voet, dus 220 / 20 = 11 dozen. Je moet 11 dozen kopen en reststukken bewaren voor toekomstige reparaties."
+      },
+      {
+        "title": "Voorbeeld 2 — Een kamer van 350 sq ft, 15% snijverlies, 25 sq ft per doos",
+        "text": "Een grotere kamer van 350 vierkante voet met een diagonale legwijze heeft 15 procent snijverlies nodig, wat 350 x 1.15 = 402.5 vierkante voet materiaal geeft. Met 25 vierkante voet per doos is dat 402.5 / 25 = 16.1 dozen, naar boven afgerond 17 dozen."
+      },
+      {
+        "title": "Voorbeeld 3 — Een slaapkamer van 120 sq ft, 10% snijverlies, 15 sq ft per doos",
+        "text": "Een slaapkamer van 120 vierkante voet met 10 procent snijverlies heeft 120 x 1.10 = 132 vierkante voet materiaal nodig. Elke doos beslaat 15 vierkante voet, dus 132 / 15 = 8.8 dozen, naar boven afgerond 9 dozen. De overgebleven planken zijn handig als er later eentje beschadigt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel snijverlies moet ik rekenen?",
+        "answer": "Voor een rechte legwijze in een rechthoekige kamer is 10 procent gebruikelijk. Bij een diagonale legwijze, veel hoeken of een kamer met een onregelmatige vorm neem je 15 procent."
+      },
+      {
+        "question": "Waarom worden dozen naar boven afgerond?",
+        "answer": "Omdat je geen halve doos kunt kopen. Een uitkomst van 16.1 dozen betekent dat je 17 dozen nodig hebt: 16 dozen zijn niet genoeg om de hele vloer te leggen."
+      },
+      {
+        "question": "Moet ik extra dozen bewaren voor later?",
+        "answer": "Ja, dat is verstandig. Bewaar minstens één doos van dezelfde batch voor reparaties. Vloeren uit een latere batch kunnen net iets anders van kleur zijn."
+      },
+      {
+        "question": "Tellen de plinten mee in de berekening?",
+        "answer": "Nee, deze calculator berekent alleen het vloeroppervlak. Plinten, ondervloer en profielen moet je apart berekenen en bestellen."
+      }
+    ],
+    "tips": [
+      "Meet de kamer op de breedste en langste plek, want muren zijn zelden perfect recht. Bestel altijd een doos extra als je vloer legt in een kamer met veel hoeken: de reststukken zijn later goud waard bij een reparatie."
+    ]
+  }
+}

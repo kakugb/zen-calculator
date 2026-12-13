@@ -1,0 +1,76 @@
+{
+  "title": "Variatiecoëfficiënt calculator",
+  "description": "Bereken de variatiecoëfficiënt (CV) — relatieve spreiding als percentage van het gemiddelde.",
+  "keywords": [
+    "variatiecoëfficiënt",
+    "cv",
+    "relatieve spreiding",
+    "variatiecoëfficiënt berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "values",
+      "label": "Getallen (gescheiden door komma's)",
+      "placeholder": "2, 4, 4, 4, 5, 5, 7, 9"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cv",
+      "label": "Variatiecoëfficiënt"
+    }
+  ],
+  "formulaText": "CV = (standaarddeviatie / gemiddelde) x 100.",
+  "howItWorks": "De CV drukt de spreiding uit ten opzichte van het gemiddelde, zodat je de variabiliteit kunt vergelijken tussen datasets met heel verschillende schalen.",
+  "content": {
+    "intro": [
+      "De standaarddeviatie zegt hoeveel je getallen spreiden, maar zonder context zegt dat getal weinig. Een spreiding van 2 is enorm als het gemiddelde 5 is, maar verwaarloosbaar als het gemiddelde 1,000 is. De variatiecoëfficiënt lost dat op door de spreiding uit te drukken als percentage van het gemiddelde.",
+      "Daardoor kun je datasets met totaal verschillende schalen eerlijk vergelijken. Een fabriek kan zo de consistentie van twee productielijnen vergelijken, een belegger het risico van twee aandelen en een onderzoeker de variatie in twee experimenten, ook als de gemiddelden mijlenver uit elkaar liggen."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je getallen in, gescheiden door komma's, bijvoorbeeld 2, 4, 4, 4, 5, 5, 7, 9.",
+      "Stap 2: Controleer of je alle getallen hebt ingevuld en geen lege plekken hebt gelaten.",
+      "Stap 3: Lees de variatiecoëfficiënt af als percentage.",
+      "Stap 4: Vergelijk de uitkomst met andere datasets. Een lagere CV betekent een consistentere reeks."
+    ],
+    "formula": [
+      "De formule is: CV = (standaarddeviatie / gemiddelde) x 100. Eerst bereken je het gemiddelde van alle getallen en daarna de standaarddeviatie van de populatie, dus de gemiddelde afwijking van dat gemiddelde. Deel de standaarddeviatie door het gemiddelde en vermenigvuldig met 100, en je hebt een percentage.",
+      "Omdat de CV geen eenheid heeft, kun je er datasets mee vergelijken die in verschillende eenheden zijn gemeten. Een CV onder 10 procent wijst meestal op een zeer consistente reeks, tussen 10 en 30 procent op een matige spreiding en boven 30 procent op een flinke variatie ten opzichte van het gemiddelde."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — 2, 4, 4, 4, 5, 5, 7, 9",
+        "text": "Deze dataset heeft een gemiddelde van 5.00 en een populatiestandaarddeviatie van 2.00. De CV is 2 gedeeld door 5 keer 100, wat 40.00 procent is. De spreiding is groot ten opzichte van het gemiddelde, wat logisch is voor waarden van 2 tot 9."
+      },
+      {
+        "title": "Voorbeeld 2 — 10, 20, 30, 40, 50",
+        "text": "Deze vijf getallen hebben een gemiddelde van 30.00 en een populatiestandaarddeviatie van 14.14. De CV is 14.14 gedeeld door 30 keer 100, wat 47.14 procent is. Deze dataset is relatief variabeler dan het eerste voorbeeld, ondanks de grotere waarden."
+      },
+      {
+        "title": "Voorbeeld 3 — 100, 102, 98, 101, 99",
+        "text": "Deze vijf getallen hebben een gemiddelde van 100.00 en een populatiestandaarddeviatie van 1.41. De CV is 1.41 gedeeld door 100 keer 100, wat 1.41 procent is. De waarden zijn zeer consistent, dus de relatieve spreiding is klein. Dit voorbeeld is makkelijk met de hand te controleren."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wanneer gebruik ik de CV in plaats van de standaarddeviatie?",
+        "answer": "Als je datasets met verschillende gemiddelden of eenheden wilt vergelijken. De standaarddeviatie is dan misleidend, omdat hij meegroeit met de schaal. De CV corrigeert daarvoor."
+      },
+      {
+        "question": "Wat betekent een CV van 0 procent?",
+        "answer": "Dat alle getallen exact gelijk zijn: er is geen spreiding. In de praktijk komt dat zelden voor, behalve bij een perfect constante meting."
+      },
+      {
+        "question": "Kan de CV hoger zijn dan 100 procent?",
+        "answer": "Ja. Als de standaarddeviatie groter is dan het gemiddelde, is de CV boven 100 procent. Dat gebeurt bij datasets met een gemiddelde dicht bij nul of met een paar extreme uitschieters."
+      },
+      {
+        "question": "Gebruikt de calculator de populatie- of steekproefstandaarddeviatie?",
+        "answer": "De populatiestandaarddeviatie: er wordt gedeeld door het aantal getallen, niet door het aantal min één. Dat is de gebruikelijke afspraak bij de variatiecoëfficiënt."
+      }
+    ],
+    "tips": [
+      "Vergelijk nooit alleen de CV van twee datasets als de gemiddelden dicht bij nul liggen. Dan kan een klein verschil in de standaarddeviatie een enorme CV geven. Kijk in dat geval ook naar het gemiddelde en de standaarddeviatie zelf."
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Kubusvolume calculator",
+  "description": "Bereken het volume en de oppervlakte van een kubus op basis van de zijdelengte.",
+  "keywords": [
+    "kubusvolume",
+    "volume van een kubus",
+    "kubus oppervlakte",
+    "kubus berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "side",
+      "label": "Zijdelengte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume van de kubus"
+    },
+    {
+      "id": "surfaceArea",
+      "label": "Oppervlakte"
+    }
+  ],
+  "formulaText": "Volume = zijde^3. Oppervlakte = 6 x zijde^2.",
+  "howItWorks": "Een kubus heeft zes identieke vierkante vlakken. Het volume is de zijdelengte drie keer met zichzelf vermenigvuldigd.",
+  "content": {
+    "intro": [
+      "Een kubus is het eenvoudigste driedimensionale lichaam: alle zijden zijn even lang en alle vlakken zijn vierkanten. Toch kom je zijn volume overal tegen, van een verhuisdoos en een dobbelsteen tot een watertank of een opslagcontainer. Eén getal, de zijdelengte, is genoeg om alles te berekenen.",
+      "Het volume groeit snel met de zijde, omdat die drie keer met zichzelf wordt vermenigvuldigd. Een kubus met een zijde van 5 is bijna twee keer zo groot in volume als een kubus met een zijde van 4. Dat is belangrijk om te weten als je bijvoorbeeld een grotere doos of tank kiest: een kleine toename in zijde geeft een flinke toename in inhoud."
+    ],
+    "howToUse": [
+      "Stap 1: Meet of vul de zijdelengte van de kubus in. Alle zijden zijn even lang, dus één meting is genoeg.",
+      "Stap 2: Controleer de eenheid. Meet je in centimeters, dan is het volume in kubieke centimeters.",
+      "Stap 3: Lees het volume en de oppervlakte af, beide afgerond op twee decimalen.",
+      "Stap 4: Gebruik het volume voor de inhoud en de oppervlakte bijvoorbeeld voor verf of bekleding."
+    ],
+    "formula": [
+      "Het volume is zijde tot de derde macht: zijde x zijde x zijde. De oppervlakte is zes keer de zijde in het kwadraat, omdat een kubus zes identieke vierkante vlakken heeft. De formules zijn kort, maar de derde macht maakt het volume gevoelig voor kleine meetfouten.",
+      "Een handige controle: verdubbel je de zijde, dan wordt het volume acht keer zo groot en de oppervlakte vier keer zo groot. Klopt dat niet met je berekening, dan is er ergens een rekenfout gemaakt."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Zijde 4",
+        "text": "Bereken het volume en de oppervlakte van een kubus met zijde 4. Het volume is 4 tot de derde macht, dus 4 keer 4 keer 4, wat 64 kubieke eenheden geeft. De oppervlakte is 6 keer 4 in het kwadraat, dus 6 keer 16, wat 96 vierkante eenheden geeft. Dit is het standaardvoorbeeld in de calculator."
+      },
+      {
+        "title": "Voorbeeld 2 — Zijde 3",
+        "text": "Bereken het volume en de oppervlakte van een kubus met zijde 3. Het volume is 3 tot de derde macht, dus 3 keer 3 keer 3, wat 27 kubieke eenheden geeft. De oppervlakte is 6 keer 3 in het kwadraat, dus 6 keer 9, wat 54 vierkante eenheden geeft. Een dobbelsteen met zijde 3 bevat 27 kubieke eenheden."
+      },
+      {
+        "title": "Voorbeeld 3 — Zijde 5",
+        "text": "Bereken het volume en de oppervlakte van een kubus met zijde 5. Het volume is 5 tot de derde macht, dus 5 keer 5 keer 5, wat 125 kubieke eenheden geeft. De oppervlakte is 6 keer 5 in het kwadraat, dus 6 keer 25, wat 150 vierkante eenheden geeft. Door de zijde te verhogen van 4 naar 5 is het volume bijna verdubbeld."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen volume en oppervlakte?",
+        "answer": "Het volume is de inhoud van de kubus, gemeten in kubieke eenheden. De oppervlakte is de totale buitenkant van alle zes de vlakken samen, gemeten in vierkante eenheden."
+      },
+      {
+        "question": "Waarom wordt het volume zo snel groter?",
+        "answer": "Omdat de zijde drie keer meetelt: in de lengte, de breedte en de hoogte. Een kleine toename van de zijde werkt dus drie keer door in het volume."
+      },
+      {
+        "question": "Kan ik deze calculator ook voor een doos gebruiken?",
+        "answer": "Alleen als de doos echt een kubus is, dus alle zijden even lang. Voor een rechthoekige doos heb je lengte, breedte en hoogte apart nodig."
+      },
+      {
+        "question": "In welke eenheid krijg ik het antwoord?",
+        "answer": "In de eenheid waarin je de zijde invoert. Voer je centimeters in, dan is het volume in kubieke centimeters en de oppervlakte in vierkante centimeters."
+      }
+    ],
+    "tips": [
+      "Meet de zijde altijd op twee plekken. Verschillen de metingen, dan is het geen perfecte kubus en klopt de formule niet helemaal. Voor verhuisdozen is het verstandig om de binnenmaten te gebruiken als je de inhoud wilt weten."
+    ]
+  }
+}

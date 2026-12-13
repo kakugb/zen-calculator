@@ -1,0 +1,91 @@
+{
+  "title": "Baksteencalculator",
+  "description": "Schat hoeveel bakstenen je nodig hebt voor een muur, inclusief snijverlies voor zaagwerk en breuk.",
+  "keywords": [
+    "baksteencalculator",
+    "hoeveel bakstenen",
+    "bakstenen muur",
+    "bakstenen berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "wallLength",
+      "label": "Muurlengte"
+    },
+    {
+      "id": "wallHeight",
+      "label": "Muurhoogte"
+    },
+    {
+      "id": "brickLength",
+      "label": "Steenlengte"
+    },
+    {
+      "id": "brickHeight",
+      "label": "Steenhoogte"
+    },
+    {
+      "id": "waste",
+      "label": "Snijverlies"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bricks",
+      "label": "Benodigde bakstenen"
+    }
+  ],
+  "formulaText": "Bakstenen = muuroppervlakte / oppervlakte van één steen x (1 + snijverlies %).",
+  "howItWorks": "Deel de muuroppervlakte door de zichtbare oppervlakte van één steen en tel daarna een snijverlies op (meestal 10%) voor zaagwerk en gebroken stenen.",
+  "content": {
+    "intro": [
+      "Wie een muur gaat metselen, wil vooraf weten hoeveel stenen hij moet bestellen. Te weinig betekent een stilstaande bouwplaats en een extra rit naar de handel, te veel betekent geld dat in een stapel ongebruikte stenen vastzit. Met een simpele oppervlakteberekening weet je het aantal binnen een paar minuten.",
+      "De berekening deelt de oppervlakte van de muur door de zichtbare oppervlakte van één steen. Daarna tel je een percentage snijverlies op voor stenen die gezaagd of gebroken worden. Tien procent is de gebruikelijke marge voor een rechte muur, bij veel hoeken, openingen of een patroon in halfsteensverband neem je beter iets meer."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de lengte en hoogte van de muur in meters in.",
+      "Stap 2: Vul de lengte en hoogte van één steen in. Een standaardsteen is ongeveer 20 cm bij 10 cm.",
+      "Stap 3: Kies het snijverlies, meestal 10%. Bij een ingewikkelde muur kun je 15% nemen.",
+      "Stap 4: Lees af hoeveel stenen je moet bestellen. Rond het aantal altijd naar boven af."
+    ],
+    "formula": [
+      "De formule is: bakstenen = muuroppervlakte / oppervlakte van één steen x (1 + snijverlies). De muuroppervlakte is lengte keer hoogte. De oppervlakte van één steen is zijn lengte keer zijn hoogte, maar let op de eenheden: een steen van 20 cm bij 10 cm heeft een oppervlakte van 0.20 x 0.10 = 0.02 vierkante meter.",
+      "De voeg telt in deze berekening niet apart mee, omdat de steenmaten meestal inclusief een gemiddelde voeg worden gerekend. Werk je met zeer dikke of dunne voegen, pas dan de steenhoogte aan: tel de voegdikte bij de steenhoogte op voor een nauwkeuriger resultaat."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een tuinmuur van 5 m bij 3 m, 10% snijverlies",
+        "text": "Een tuinmuur van 5 meter lang en 3 meter hoog heeft een oppervlakte van 5 x 3 = 15 vierkante meter. Eén steen van 20 cm bij 10 cm heeft een zichtbare oppervlakte van 0.20 x 0.10 = 0.02 vierkante meter. Delen geeft 15 / 0.02 = 750 stenen, en met 10 procent snijverlies wordt dat 750 x 1.10 = 825 stenen."
+      },
+      {
+        "title": "Voorbeeld 2 — Een muur van 10 m bij 2.5 m, 10% snijverlies",
+        "text": "Een langere muur van 10 meter bij 2.5 meter heeft een oppervlakte van 25 vierkante meter. Met dezelfde stenen van 20 cm bij 10 cm is dat 25 / 0.02 = 1,250 stenen vóór snijverlies. Met 10 procent snijverlies wordt dat 1,250 x 1.10 = 1,375 stenen om te bestellen."
+      },
+      {
+        "title": "Voorbeeld 3 — Een muur van 4 m bij 3 m met 5% snijverlies",
+        "text": "Een muur van 4 meter bij 3 meter heeft een oppervlakte van 12 vierkante meter. Delen door de steenoppervlakte van 0.02 vierkante meter geeft 12 / 0.02 = 600 stenen. Met een kleinere snijverliesmarge van 5 procent is het totaal 600 x 1.05 = 630 stenen."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel snijverlies moet ik rekenen?",
+        "answer": "Voor een rechte muur zonder openingen is 10 procent gebruikelijk. Bij hoeken, ramen, deuren of een decoratief patroon neem je 15 procent. Bij een zeer eenvoudige muur kan 5 procent genoeg zijn."
+      },
+      {
+        "question": "Moet ik de voeg meetellen?",
+        "answer": "In de meeste berekeningen zit de voeg al in de steenmaat verwerkt. Gebruik je stenen met een afwijkende maat, tel dan de voegdikte van ongeveer 1 cm bij de lengte en hoogte van de steen op."
+      },
+      {
+        "question": "Wat als mijn muur twee stenen dik is?",
+        "answer": "Verdubbel dan het aantal stenen. Deze calculator rekent voor een muur van één steen dik. Bij een spouwmuur bereken je beide bladen apart en tel je ze bij elkaar op."
+      },
+      {
+        "question": "Kan ik halve stenen meetellen als hele stenen?",
+        "answer": "Nee, en dat is precies waar het snijverlies voor is. Aan de uiteinden van een muur heb je vaak halve stenen nodig, en die zaag je uit hele stenen. Het snijverlies dekt die extra stenen."
+      }
+    ],
+    "tips": [
+      "Bestel altijd een paar stenen extra bovenop het berekende aantal en bewaar een paar stenen van dezelfde batch. Bakstenen uit een latere batch kunnen net iets anders van kleur zijn, en dat zie je in een gemetselde muur."
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Creditcard aflossen calculator",
+  "description": "Bereken hoe lang het duurt om een creditcardsaldo af te lossen met een vaste maandelijkse betaling, en hoeveel rente je in totaal betaalt.",
+  "keywords": [
+    "creditcard aflossen",
+    "schuld aflossen",
+    "creditcardrente",
+    "creditcard afbetalen"
+  ],
+  "inputs": [
+    {
+      "id": "balance",
+      "label": "Kaartsaldo"
+    },
+    {
+      "id": "apr",
+      "label": "Jaarlijkse rente (APR)"
+    },
+    {
+      "id": "payment",
+      "label": "Maandelijkse betaling"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "months",
+      "label": "Maanden tot aflossing"
+    },
+    {
+      "id": "totalPaid",
+      "label": "Totaal betaald"
+    },
+    {
+      "id": "totalInterest",
+      "label": "Totale rente"
+    }
+  ],
+  "formulaText": "Maanden = −ln(1 − saldo x maandtarief / betaling) / ln(1 + maandtarief), met het maandtarief en de vaste betaling.",
+  "howItWorks": "Alleen het minimum betalen rekt de aflossing jarenlang, omdat de rente steeds weer wordt opgeteld. Een grotere vaste betaling verkort zowel de looptijd als de totale rente scherp.",
+  "content": {
+    "intro": [
+      "Een creditcardschuld voelt vaak onschuldig aan, maar de rente maakt hem verraderlijk. Betaal je alleen het minimum, dan gaat het grootste deel van je betaling naar rente en daalt je saldo nauwelijks. Zonder plan kan een schuld van een paar duizend dollar jarenlang blijven bestaan.",
+      "Deze calculator laat zien wat een vaste maandelijkse betaling echt doet. Je ziet in hoeveel maanden je schuldenvrij bent, hoeveel je in totaal betaalt en hoeveel daarvan rente is. Het verschil tussen 200 en 300 dollar per maand is vaak groter dan je denkt, zowel in tijd als in geld."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je huidige kaartsaldo in.",
+      "Stap 2: Vul de jaarlijkse rente (APR) in procenten in. Die staat op je afschrift.",
+      "Stap 3: Vul het vaste bedrag in dat je elke maand wilt betalen.",
+      "Stap 4: Lees af hoeveel maanden het duurt, wat je in totaal betaalt en hoeveel daarvan rente is."
+    ],
+    "formula": [
+      "De formule gebruikt logaritmen: maanden = −ln(1 − saldo x maandtarief / betaling) / ln(1 + maandtarief). Het maandtarief is de APR gedeeld door 12. Elke maand wordt er rente over het openstaande saldo berekend, en je betaling gaat eerst naar die rente en daarna naar het saldo zelf.",
+      "Belangrijk is dat de betaling groter moet zijn dan de maandelijkse rente, anders daalt je saldo nooit. Is je betaling kleiner dan de rente van de eerste maand, dan groeit de schuld juist. Daarom is het minimumbedrag van de bank vaak zo laag dat aflossen nauwelijks opschiet."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een saldo van $5,000 tegen 18% APR, $200 per maand betalen",
+        "text": "Je saldo is $5,000, de APR is 18% en je betaalt $200 per maand. Het maandtarief is 1.5%. De formule geeft 31.57 maanden om de kaart af te lossen. Het totaal betaalde bedrag is $6,314.00, dus de rente is $1,314.00. Dat is meer dan zes extra maandbetalingen die alleen naar rente gaan."
+      },
+      {
+        "title": "Voorbeeld 2 — Hetzelfde saldo, $300 per maand betalen",
+        "text": "Met hetzelfde saldo van $5,000 tegen 18% APR verhoog je de betaling naar $300 per maand. De aflossingstijd daalt naar 19.32 maanden en het totaal betaalde bedrag is $5,796.00, dus de rente is $796.00. Door $100 meer per maand te betalen bespaar je meer dan een jaar aan betalingen en $518.00 aan rente."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is APR precies?",
+        "answer": "APR is de jaarlijkse rente op je creditcard, inclusief de meeste kosten. Het maandtarief is de APR gedeeld door 12. Een APR van 18 procent betekent dus 1.5 procent rente per maand over je openstaande saldo."
+      },
+      {
+        "question": "Waarom duurt aflossen met het minimum zo lang?",
+        "answer": "Omdat het minimumbedrag vaak maar net boven de maandelijkse rente ligt. Bijna je hele betaling gaat dan naar rente en je saldo daalt nauwelijks. Daardoor kan een kleine schuld jaren blijven bestaan."
+      },
+      {
+        "question": "Helpt het om meer te betalen dan het minimum?",
+        "answer": "Enorm. Zoals het voorbeeld laat zien, scheelt $100 extra per maand meer dan een jaar aflossingstijd en honderden dollars aan rente. Elke extra dollar gaat rechtstreeks naar je saldo."
+      },
+      {
+        "question": "Wat als mijn betaling kleiner is dan de maandelijkse rente?",
+        "answer": "Dan groeit je schuld elke maand, ook al betaal je netjes. In dat geval moet je ofwel meer betalen, ofwel contact opnemen met je bank over een lager tarief of een betalingsregeling."
+      }
+    ],
+    "tips": [
+      "Betaal altijd meer dan het minimum, ook al is het maar een klein bedrag extra. Stel een automatische vaste betaling in die boven het minimum ligt, zodat je nooit vergeet te betalen en je schuld elke maand echt kleiner wordt."
+    ]
+  }
+}

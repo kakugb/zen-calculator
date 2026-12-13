@@ -12,12 +12,68 @@ import type {
   CalculatorTranslation,
 } from "./types";
 import { urTranslations } from "./locales/ur";
+import { hiTranslations } from "./locales/hi";
+import { arTranslations } from "./locales/ar";
+import { esTranslations } from "./locales/es";
+import { frTranslations } from "./locales/fr";
+import { deTranslations } from "./locales/de";
+import { trTranslations } from "./locales/tr";
+import { ptTranslations } from "./locales/pt";
+import { ruTranslations } from "./locales/ru";
+import { zhTranslations } from "./locales/zh";
+import { jaTranslations } from "./locales/ja";
+import { idTranslations } from "./locales/id";
+import { bnTranslations } from "./locales/bn";
+import { paTranslations } from "./locales/pa";
+import { faTranslations } from "./locales/fa";
+import { itTranslations } from "./locales/it";
+import { nlTranslations } from "./locales/nl";
+import { koTranslations } from "./locales/ko";
+import { msTranslations } from "./locales/ms";
 
 /** Locales with calculator-content overlays (not just UI chrome). */
-export const CONTENT_LOCALES = ["ur"] as const;
+export const CONTENT_LOCALES = [
+  "ur",
+  "hi",
+  "ar",
+  "es",
+  "fr",
+  "de",
+  "tr",
+  "pt",
+  "ru",
+  "zh",
+  "ja",
+  "id",
+  "bn",
+  "pa",
+  "fa",
+  "it",
+  "nl",
+  "ko",
+  "ms",
+] as const;
 
 const TRANSLATIONS: Record<string, Record<string, CalculatorTranslation>> = {
   ur: urTranslations,
+  hi: hiTranslations,
+  ar: arTranslations,
+  es: esTranslations,
+  fr: frTranslations,
+  de: deTranslations,
+  tr: trTranslations,
+  pt: ptTranslations,
+  ru: ruTranslations,
+  zh: zhTranslations,
+  ja: jaTranslations,
+  id: idTranslations,
+  bn: bnTranslations,
+  pa: paTranslations,
+  fa: faTranslations,
+  it: itTranslations,
+  nl: nlTranslations,
+  ko: koTranslations,
+  ms: msTranslations,
 };
 
 /** Raw overlay for one calculator, or undefined when untranslated. */

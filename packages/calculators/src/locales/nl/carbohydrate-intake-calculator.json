@@ -1,0 +1,79 @@
+{
+  "title": "Koolhydraatinname calculator",
+  "description": "Bereken hoeveel gram koolhydraten je per dag moet eten op basis van je calorieën en je koolhydraataandeel.",
+  "keywords": [
+    "koolhydraatinname",
+    "dagelijkse koolhydraten",
+    "koolhydraatbehoefte",
+    "koolhydraten berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "calories",
+      "label": "Dagelijkse calorieën"
+    },
+    {
+      "id": "percent",
+      "label": "Koolhydraataandeel"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "carbs",
+      "label": "Dagelijkse koolhydraten"
+    },
+    {
+      "id": "carbCalories",
+      "label": "Calorieën uit koolhydraten"
+    }
+  ],
+  "formulaText": "Koolhydraten (g) = dagelijkse calorieën x koolhydraataandeel / 4 (elke gram koolhydraten levert 4 calorieën).",
+  "howItWorks": "Koolhydraten leveren 4 calorieën per gram. Als de helft van je calorieën uit koolhydraten komt, betekent een dieet van 2000 calorieën ongeveer 250 g koolhydraten per dag.",
+  "content": {
+    "intro": [
+      "Koolhydraten zijn de belangrijkste brandstof van je lichaam. Je hersenen en je spieren draaien er grotendeels op, vooral tijdens inspanning. Maar hoeveel gram heb je nu eigenlijk per dag nodig? Dat hangt af van je totale caloriebehoefte en van welk deel daarvan je uit koolhydraten wilt halen.",
+      "Deze calculator maakt die berekening in één stap. Je vult je dagelijkse calorieën in en het percentage dat uit koolhydraten moet komen, en je ziet meteen hoeveel gram dat is. Dat is handig als je een voedingsplan volgt, wilt afvallen zonder je energie te verliezen of als sporter je koolhydraten wilt afstemmen op je training."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je dagelijkse caloriebehoefte in. Weet je die niet, bereken hem eerst met de caloriebehoefte-calculator.",
+      "Stap 2: Vul het percentage calorieën in dat uit koolhydraten moet komen. Voor de meeste mensen is dat 45 tot 55 procent.",
+      "Stap 3: Lees af hoeveel calorieën uit koolhydraten komen en hoeveel gram dat is.",
+      "Stap 4: Verdeel die grammen over je maaltijden en vergelijk met wat je nu eet."
+    ],
+    "formula": [
+      "De formule is simpel: koolhydraten in gram = dagelijkse calorieën x koolhydraataandeel / 4. Elke gram koolhydraten levert namelijk 4 calorieën. Eerst reken je dus uit hoeveel van je calorieën uit koolhydraten komen, en daarna deel je dat door 4 om grammen te krijgen.",
+      "Het aandeel van 45 tot 65 procent van je calorieën is de gangbare richtlijn voor gezonde volwassenen. Sporters die veel trainen zitten vaak aan de bovenkant of erboven, terwijl mensen die een koolhydraatarm dieet volgen bewust lager gaan. Er is geen universeel juist percentage: het hangt af van je doelen, je activiteit en hoe je je voelt."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — 2,000 calorieën met 50% koolhydraten",
+        "text": "Bij een dieet van 2,000 calorieën met 50% van de calorieën uit koolhydraten zijn de calorieën uit koolhydraten 2,000 x 50 / 100 = 1,000 kcal. Delen door 4 calorieën per gram geeft 1,000 / 4 = 250 gram koolhydraten per dag."
+      },
+      {
+        "title": "Voorbeeld 2 — 2,500 calorieën met 45% koolhydraten",
+        "text": "Bij een dieet van 2,500 calorieën met 45% van de calorieën uit koolhydraten zijn de calorieën uit koolhydraten 2,500 x 45 / 100 = 1,125 kcal. Delen door 4 geeft 1,125 / 4 = 281.25, afgerond 281 gram koolhydraten per dag."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel procent van mijn calorieën moet uit koolhydraten komen?",
+        "answer": "Voor de meeste volwassenen is 45 tot 65 procent een gezonde richtlijn. Wie veel sport, zit vaak rond 55 tot 65 procent. Wie wil afvallen, kiest soms 40 tot 45 procent, maar ga niet extreem laag zonder begeleiding."
+      },
+      {
+        "question": "Zijn alle koolhydraten hetzelfde?",
+        "answer": "Nee. Volkoren producten, groente, fruit en peulvruchten leveren vezels en voedingsstoffen en verzadigen lang. Suiker en witmeelproducten geven snelle energie maar weinig voedingswaarde. Deze calculator telt alleen grammen, dus kies zelf voor kwaliteit."
+      },
+      {
+        "question": "Moet ik koolhydraten tellen als ik wil afvallen?",
+        "answer": "Niet per se. Afvallen draait om een calorietekort, niet om één voedingsstof. Koolhydraten tellen helpt wel om je energie op peil te houden en om te voorkomen dat je ongemerkt te weinig of te veel eet."
+      },
+      {
+        "question": "Veranderen mijn koolhydraten op trainingsdagen?",
+        "answer": "Ja, dat kan verstandig zijn. Op zware trainingsdagen heb je meer koolhydraten nodig om je glycogeenvoorraad aan te vullen, op rustdagen kun je wat lager gaan. Veel sporters passen hun inname per dag aan."
+      }
+    ],
+    "tips": [
+      "Kijk niet alleen naar grammen, maar ook naar de bron. Vervang een deel van de snelle koolhydraten door volkoren producten en groente: je krijgt dezelfde energie, maar je blijft langer verzadigd en krijgt er vezels en vitamines bij."
+    ]
+  }
+}

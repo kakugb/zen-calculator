@@ -1,0 +1,83 @@
+{
+  "title": "Datumverschil calculator",
+  "description": "Bereken het aantal dagen en weken tussen twee datums.",
+  "keywords": [
+    "datumverschil",
+    "dagen tussen datums",
+    "hoeveel dagen",
+    "datums vergelijken"
+  ],
+  "inputs": [
+    {
+      "id": "startDate",
+      "label": "Startdatum"
+    },
+    {
+      "id": "endDate",
+      "label": "Einddatum"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "days",
+      "label": "Dagen tussen de datums"
+    },
+    {
+      "id": "weeks",
+      "label": "Weken tussen de datums"
+    }
+  ],
+  "formulaText": "Dagen = dagen van de startdatum tot vandaag min dagen van de einddatum tot vandaag.",
+  "howItWorks": "De calculator telt de dagen van elke datum tot vandaag en trekt ze van elkaar af, waardoor precies het verschil tussen de twee datums overblijft.",
+  "content": {
+    "intro": [
+      "Hoeveel dagen zitten er nog tot je vakantie, hoe lang duurt een project nog, of hoeveel dagen zijn er verstreken sinds een bepaalde gebeurtenis? Datums uit je hoofd van elkaar aftrekken is foutgevoelig, omdat maanden ongelijk lang zijn en schrikkeljaren roet in het eten gooien.",
+      "Deze calculator telt het verschil precies uit in dagen en weken. Je vult twee datums in en ziet meteen het antwoord. Dat is handig bij het plannen van projecten, het berekenen van termijnen, het bijhouden van een zwangerschap of gewoon uit nieuwsgierigheid naar hoeveel dagen je al leeft."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de startdatum in, de vroegste van de twee datums.",
+      "Stap 2: Vul de einddatum in, de latere datum.",
+      "Stap 3: Lees het aantal dagen tussen de datums af.",
+      "Stap 4: Bekijk ook het aantal weken. Dat is handig bij het plannen van een project of een reis."
+    ],
+    "formula": [
+      "De calculator telt de dagen van de startdatum tot de einddatum. Daarbij telt de startdatum zelf niet mee, maar de einddatum wel: van 1 januari tot 11 januari zijn er 10 dagen, niet 11. Dat is de gebruikelijke afspraak bij datumverschillen.",
+      "Schrikkeljaren worden automatisch meegenomen. Van 28 februari 2024 tot 1 maart 2024 zijn het 2 dagen, niet 1, omdat 2024 een schrikkeljaar is en 29 februari ertussen valt. Ook maanden met 30 of 31 dagen worden correct geteld."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — 1 januari 2026 tot 11 januari 2026",
+        "text": "Van 1 januari 2026 tot 11 januari 2026 zijn er 10 dagen, omdat 11 min 1 gelijk is aan 10. In weken is dat 10 / 7 = 1.43 weken. Dit is het standaardvoorbeeld van de calculator en het laat zien dat het verschil de dagen ná de startdatum tot en met de einddatum telt."
+      },
+      {
+        "title": "Voorbeeld 2 — 1 maart 2026 tot 15 april 2026",
+        "text": "Van 1 maart 2026 tot 15 april 2026 zijn er 45 dagen: maart heeft 31 dagen, dus er blijven 30 dagen over in maart na de 1e, plus 15 dagen in april. In weken is dat 45 / 7 = 6.43 weken, handig voor het plannen van een project van zes en een halve week."
+      },
+      {
+        "title": "Voorbeeld 3 — 1 juni 2026 tot 25 december 2026, en een schrikkeljaarcontrole",
+        "text": "Van 1 juni 2026 tot 25 december 2026 zijn er 207 dagen, ofwel 207 / 7 = 29.57 weken. Schrikkeljaren zijn ook van belang: van 28 februari 2024 tot 1 maart 2024 zijn het 2 dagen, niet 1, omdat 2024 een schrikkeljaar is en 29 februari ertussen valt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Telt de startdatum mee in het verschil?",
+        "answer": "Nee. Van 1 januari tot 11 januari zijn er 10 dagen: de dagen ná de startdatum tot en met de einddatum. Dat is de standaardafspraak bij datumverschillen."
+      },
+      {
+        "question": "Kan ik ook een datum in het verleden invullen?",
+        "answer": "Ja. Vul je een einddatum in die vóór de startdatum ligt, dan krijg je een negatief verschil. Zo kun je ook berekenen hoeveel dagen er zijn verstreken sinds een gebeurtenis."
+      },
+      {
+        "question": "Worden schrikkeljaren meegerekend?",
+        "answer": "Ja, de calculator gebruikt de echte kalender. Een periode die 29 februari bevat, is één dag langer dan dezelfde periode in een gewoon jaar."
+      },
+      {
+        "question": "Wat is het verschil tussen dagen en weken in het resultaat?",
+        "answer": "Het aantal weken is het aantal dagen gedeeld door 7, afgerond op twee decimalen. Het is een gemiddelde, geen aantal volledige weken: 10 dagen is 1.43 weken, geen 1 week."
+      }
+    ],
+    "tips": [
+      "Let op bij deadlines: als een termijn 'binnen 10 dagen' is, tel dan goed of de laatste dag erbij hoort. Bij juridische en contractuele termijnen kan één dag verschil alles uitmaken, dus controleer de afspraak in het contract."
+    ]
+  }
+}

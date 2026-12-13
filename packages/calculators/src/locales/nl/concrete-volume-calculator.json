@@ -1,0 +1,92 @@
+{
+  "title": "Betonvolume calculator",
+  "description": "Schat hoeveel beton je nodig hebt voor een plaat, in kubieke voet, kubieke yards en zakken van 60 lb.",
+  "keywords": [
+    "beton",
+    "betonvolume",
+    "kubieke yards",
+    "betonplaat",
+    "hoeveel beton"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Lengte"
+    },
+    {
+      "id": "width",
+      "label": "Breedte"
+    },
+    {
+      "id": "depth",
+      "label": "Dikte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "cubicFeet",
+      "label": "Volume (kubieke voet)"
+    },
+    {
+      "id": "cubicYards",
+      "label": "Volume (kubieke yard)"
+    },
+    {
+      "id": "bags60",
+      "label": "Benodigde zakken van 60 lb"
+    }
+  ],
+  "formulaText": "Volume = lengte x breedte x dikte (in voet). 1 kubieke yard = 27 kubieke voet.",
+  "howItWorks": "De dikte in inches wordt eerst omgerekend naar voet. Een zak beton van 60 lb levert ongeveer 0.45 kubieke voet op, dus het aantal zakken wordt naar boven afgerond — bestel altijd iets extra voor verspilling.",
+  "content": {
+    "intro": [
+      "Wie een terras, oprit of schuurvloer gaat storten, moet vooraf weten hoeveel beton hij nodig heeft. Te weinig bestellen betekent een half gestorte plaat die niet meer goed aanhecht, te veel betekent dure verspilling. Met lengte, breedte en dikte bereken je het volume in een paar seconden.",
+      "Deze calculator geeft het volume in kubieke voet en kubieke yards, en vertelt je ook hoeveel zakken van 60 lb je nodig hebt als je het zelf mengt. Bij grotere hoeveelheden is kant-en-klaar beton uit een truck meestal goedkoper en beter, bij kleine klussen zijn zakken praktischer."
+    ],
+    "howToUse": [
+      "Stap 1: Meet de lengte en breedte van het oppervlak in voet.",
+      "Stap 2: Vul de dikte in inches in. Een terras is meestal 4 inches dik, een oprit 6 inches.",
+      "Stap 3: Lees het volume af in kubieke voet en kubieke yards.",
+      "Stap 4: Kijk hoeveel zakken van 60 lb je nodig hebt, of bestel kant-en-klaar beton als het volume groot is."
+    ],
+    "formula": [
+      "De formule is: volume = lengte x breedte x dikte, waarbij de dikte eerst van inches naar voet wordt omgerekend door te delen door 12. Eén kubieke yard is 27 kubieke voet, dus deel het volume in kubieke voet door 27 om kubieke yards te krijgen.",
+      "Een zak beton van 60 lb levert ongeveer 0.45 kubieke voet op. Het aantal zakken is het volume gedeeld door 0.45, naar boven afgerond, want een halve zak kun je niet kopen. Bestel bij kant-en-klaar beton altijd 5 tot 10 procent extra voor morsen en oneffenheden in de ondergrond."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een terras van 10 ft bij 10 ft, 4 inches dik",
+        "text": "Een terras van 10 voet lang en 10 voet breed met een dikte van 4 inches heeft 10 x 10 x 4 / 12 = 33.33 kubieke voet beton nodig. Dat is 33.33 / 27 = 1.23 kubieke yards. In zakken van 60 lb is dat 33.33 / 0.45 = 74.07, naar boven afgerond 75 zakken."
+      },
+      {
+        "title": "Voorbeeld 2 — Een opritdeel van 20 ft bij 12 ft, 6 inches dik",
+        "text": "Een opritdeel van 20 voet bij 12 voet en 6 inches dik heeft 20 x 12 x 6 / 12 = 120 kubieke voet nodig. Dat is gelijk aan 120 / 27 = 4.44 kubieke yards, dus je bestelt ongeveer 4.5 kubieke yards kant-en-klaar beton. In zakken zou het 120 / 0.45 = 266.67 zijn, naar boven afgerond 267 zakken."
+      },
+      {
+        "title": "Voorbeeld 3 — Een kleine schuurfundering van 8 ft bij 6 ft, 3 inches dik",
+        "text": "Een schuurfundering van 8 voet bij 6 voet en 3 inches dik heeft 8 x 6 x 3 / 12 = 12 kubieke voet beton nodig. Dat is 12 / 27 = 0.44 kubieke yards, te weinig voor een betontruck, dus zakken zijn logischer: 12 / 0.45 = 26.67, naar boven afgerond 27 zakken beton van 60 lb."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe dik moet een betonplaat zijn?",
+        "answer": "Voor een terras of looppad is 4 inches meestal genoeg, voor een oprit of garagevloer 6 inches. Bij zware belasting of een zachte ondergrond kan meer nodig zijn. Vraag bij twijfel een aannemer."
+      },
+      {
+        "question": "Wanneer kies ik zakken en wanneer kant-en-klaar beton?",
+        "answer": "Tot ongeveer 1 kubieke yard zijn zakken vaak praktischer. Daarboven is kant-en-klaar beton uit een truck meestal goedkoper, sneller en van constantere kwaliteit."
+      },
+      {
+        "question": "Waarom moet ik extra bestellen?",
+        "answer": "Omdat de ondergrond nooit perfect vlak is en er altijd wat morsen is bij het storten. Vijf tot tien procent extra voorkomt dat je halverwege zonder beton zit."
+      },
+      {
+        "question": "Hoeveel weegt een kubieke yard beton?",
+        "answer": "Ongeveer 4,000 lb, dus ruim 1,800 kilogram. Houd daar rekening mee bij de bereikbaarheid: een volle betontruck is zwaar en kan een zachte oprit beschadigen."
+      }
+    ],
+    "tips": [
+      "Meet de dikte op meerdere plekken, want de ondergrond is zelden perfect vlak. Reken met de grootste dikte die je meet, zodat je nooit te weinig beton hebt als de truck er eenmaal staat."
+    ]
+  }
+}

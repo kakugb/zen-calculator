@@ -1,0 +1,83 @@
+{
+  "title": "Gipsplaatcalculator",
+  "description": "Schat hoeveel gipsplaten je nodig hebt om een muur of plafond te bekleden.",
+  "keywords": [
+    "gipsplaatcalculator",
+    "gipsplaten",
+    "gipsplaat berekenen",
+    "hoeveel gipsplaten"
+  ],
+  "inputs": [
+    {
+      "id": "length",
+      "label": "Muurlengte"
+    },
+    {
+      "id": "height",
+      "label": "Muurhoogte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "sheets",
+      "label": "Benodigde gipsplaten"
+    },
+    {
+      "id": "wallArea",
+      "label": "Muuroppervlakte"
+    }
+  ],
+  "formulaText": "Platen = ceil(muuroppervlakte / 2.88), voor standaardplaten van 1.2 m x 2.4 m.",
+  "howItWorks": "Een standaard gipsplaat beslaat 2.88 vierkante meter. Deel de muuroppervlakte daardoor en rond naar boven af — een halve plaat kun je niet kopen.",
+  "content": {
+    "intro": [
+      "Gipsplaten, ook wel gipskartonplaten genoemd, zijn de snelste manier om een muur of plafond af te werken. Maar hoeveel platen heb je nodig? Eén plaat te weinig betekent een extra rit naar de bouwmarkt, te veel betekent geld dat aan de muur van je schuur hangt in plaats van in je portemonnee.",
+      "De berekening is eenvoudig. Een standaardplaat van 1.2 meter bij 2.4 meter beslaat 2.88 vierkante meter. Deel de oppervlakte van je muur door 2.88 en rond naar boven af. Deze calculator doet dat voor je en laat ook de muuroppervlakte zien, zodat je je meting kunt controleren."
+    ],
+    "howToUse": [
+      "Stap 1: Meet de lengte van de muur in meters.",
+      "Stap 2: Meet de hoogte van de muur in meters.",
+      "Stap 3: Lees de muuroppervlakte af en controleer of die klopt met je meting.",
+      "Stap 4: Lees af hoeveel platen je nodig hebt. Het aantal is altijd naar boven afgerond."
+    ],
+    "formula": [
+      "De formule is: platen = muuroppervlakte / 2.88, naar boven afgerond. De muuroppervlakte is lengte keer hoogte. Een muur van 5 meter bij 4 meter is 20 vierkante meter, en 20 / 2.88 = 6.94, dus 7 platen.",
+      "De afronding naar boven is belangrijk, want je kunt geen deel van een plaat kopen. De reststukken zijn overigens zelden afval: een strook van de zevende plaat kan een klein stuk muur, een vensterbank of een reparatie later dekken."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een muur van 5 m bij 4 m",
+        "text": "Een muur van 5 meter lang en 4 meter hoog heeft een oppervlakte van 5 x 4 = 20 vierkante meter. Eén standaardplaat beslaat 2.88 vierkante meter, dus 20 / 2.88 = 6.94 platen. Naar boven afgerond heb je 7 platen gipsplaat nodig."
+      },
+      {
+        "title": "Voorbeeld 2 — Een muur van 6 m bij 3 m",
+        "text": "Een muur van 6 meter lang en 3 meter hoog heeft een oppervlakte van 6 x 3 = 18 vierkante meter. Delen door 2.88 geeft 18 / 2.88 = 6.25 platen, wat naar boven afgerond 7 platen is. Het reststuk van de zevende plaat kan een klein stuk of een vensterbank bekleden."
+      },
+      {
+        "title": "Voorbeeld 3 — Een muur van 10 m bij 3 m",
+        "text": "Een lange muur van 10 meter bij 3 meter heeft een oppervlakte van 10 x 3 = 30 vierkante meter. Delen door 2.88 geeft 30 / 2.88 = 10.42 platen, naar boven afgerond 11 platen. Controleer bij een muur van deze lengte of de platen wel door de deuropeningen passen voordat je bestelt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe groot is een standaard gipsplaat?",
+        "answer": "Een standaardplaat is 1.2 meter breed en 2.4 meter hoog, dus 2.88 vierkante meter. Er zijn ook platen van 1.2 bij 3 meter en kleinere formaten voor lastig bereikbare plekken."
+      },
+      {
+        "question": "Moet ik ramen en deuren van de oppervlakte aftrekken?",
+        "answer": "Ja, voor een nauwkeurige berekening wel. Trek de oppervlakte van ramen en deuren af van de muuroppervlakte voordat je deelt. Deze calculator rekent met de volle muur, dus trek openingen er zelf vanaf of reken iets ruimer."
+      },
+      {
+        "question": "Waarom wordt er naar boven afgerond?",
+        "answer": "Omdat je geen halve plaat kunt kopen. Een uitkomst van 6.25 platen betekent dat je 7 platen nodig hebt: 6 hele platen zijn niet genoeg om de hele muur te bedekken."
+      },
+      {
+        "question": "Heb ik extra platen nodig voor versnijden?",
+        "answer": "Bij een eenvoudige rechthoekige muur is de afronding naar boven meestal genoeg. Bij veel hoeken, nissen of schuine kanten kun je beter één extra plaat bestellen."
+      }
+    ],
+    "tips": [
+      "Meet de muur op twee hoogtes: muren zijn zelden perfect recht, en de grootste maat bepaalt hoeveel platen je nodig hebt. Bewaar reststukken voor reparaties: een beschadigde gipsplaat is met een reststuk snel te herstellen."
+    ]
+  }
+}

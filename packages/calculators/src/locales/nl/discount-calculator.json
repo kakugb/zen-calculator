@@ -1,0 +1,80 @@
+{
+  "title": "Kortingscalculator",
+  "description": "Bereken de verkoopprijs na een korting en zie precies hoeveel je bespaart.",
+  "keywords": [
+    "korting",
+    "verkoopprijs",
+    "procent korting",
+    "besparing",
+    "korting berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "price",
+      "label": "Oorspronkelijke prijs"
+    },
+    {
+      "id": "discountPercent",
+      "label": "Korting"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "savings",
+      "label": "Je bespaart"
+    },
+    {
+      "id": "finalPrice",
+      "label": "Verkoopprijs"
+    }
+  ],
+  "formulaText": "Korting = prijs x kortingspercentage / 100; verkoopprijs = prijs − korting.",
+  "howItWorks": "Vermenigvuldig de prijs met het kortingspercentage om je besparing te vinden en trek die daarna van de oorspronkelijke prijs af.",
+  "content": {
+    "intro": [
+      "Een korting van 30 procent klinkt aantrekkelijk, maar hoeveel betaal je dan nog echt? En is een jas van 250 dollar met 30 procent korting goedkoper dan een jas van 200 dollar met 20 procent korting? Zonder te rekenen is dat lastig in te schatten, zeker in een drukke winkel.",
+      "Deze calculator doet het rekenwerk voor je. Je vult de oorspronkelijke prijs en het kortingspercentage in en ziet meteen hoeveel je bespaart en wat je uiteindelijk betaalt. Dat helpt je om aanbiedingen eerlijk te vergelijken en om te voorkomen dat je iets koopt alleen omdat de korting groot lijkt."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de oorspronkelijke prijs in, vóór de korting.",
+      "Stap 2: Vul het kortingspercentage in, bijvoorbeeld 30.",
+      "Stap 3: Lees af hoeveel je bespaart.",
+      "Stap 4: Lees de verkoopprijs af. Dat is het bedrag dat je aan de kassa betaalt, vóór eventuele belastingen."
+    ],
+    "formula": [
+      "De berekening heeft twee stappen. Eerst de korting: prijs x kortingspercentage / 100. Daarna de verkoopprijs: prijs min korting. Bij een jas van 250 dollar met 30 procent korting is de korting 250 x 30 / 100 = 75 dollar en de verkoopprijs 250 − 75 = 175 dollar.",
+      "Let op met gestapelde kortingen. Een korting van 20 procent gevolgd door nog eens 20 procent is geen 40 procent korting, maar 36 procent: de tweede korting geldt over de al verlaagde prijs. Reken gestapelde kortingen daarom altijd stap voor stap door."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een jas van $250 met 30% korting",
+        "text": "Een jas kost $250 en de winkel geeft 30% korting. De besparing is $250 x 30 / 100, wat $75.00 is. De verkoopprijs is $250 min $75, wat $175.00 is. Als dezelfde jas 40% korting zou hebben, zou je $100.00 besparen en $150.00 betalen. Dat is een echte besparing, maar alleen als je de jas ook echt nodig had."
+      },
+      {
+        "title": "Voorbeeld 2 — Een artikel van $80 met 25% korting",
+        "text": "Een artikel kost $80 met 25% korting. De besparing is $80 x 25 / 100, wat $20.00 is, dus de verkoopprijs is $60.00. Een kwart korting betekent dat je driekwart van de prijs betaalt, en $60 is precies driekwart van $80. Dezelfde berekening werkt voor elke prijs en elk kortingspercentage."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe bereken ik een korting snel uit mijn hoofd?",
+        "answer": "Bereken eerst 10 procent door de komma één plek naar links te schuiven, en vermenigvuldig dan. Bij 30 procent korting op 250 dollar is 10 procent 25 dollar, dus 30 procent is 75 dollar."
+      },
+      {
+        "question": "Is 50% korting altijd de helft van de prijs?",
+        "answer": "Ja, als het om één korting gaat op de oorspronkelijke prijs. Let wel op of de korting geldt op de adviesprijs of op een al verlaagde prijs; dat maakt een groot verschil."
+      },
+      {
+        "question": "Waarom is de verkoopprijs niet gewoon de prijs min het percentage?",
+        "answer": "Omdat een percentage altijd een deel van een bedrag is. Je moet het percentage eerst omrekenen naar een geldbedrag en dat bedrag daarna van de prijs aftrekken."
+      },
+      {
+        "question": "Wordt de btw ook berekend over de kortingsprijs?",
+        "answer": "In de meeste landen wel: de btw wordt berekend over de prijs die je werkelijk betaalt, dus na korting. Deze calculator geeft de prijs vóór btw weer, tenzij je de prijs inclusief btw invoert."
+      }
+    ],
+    "tips": [
+      "Vergelijk altijd de uiteindelijke prijs, niet het kortingspercentage. Een korting van 50 procent op een te dure prijs kan nog steeds duurder zijn dan de normale prijs bij een concurrent."
+    ]
+  }
+}

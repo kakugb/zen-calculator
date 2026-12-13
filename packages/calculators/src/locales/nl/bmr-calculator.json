@@ -1,0 +1,94 @@
+{
+  "title": "BMR-calculator",
+  "description": "Bereken je basaal metabolisme (BMR) — de calorieën die je lichaam in rust per dag verbrandt — met de Mifflin-St Jeor-vergelijking.",
+  "keywords": [
+    "bmr",
+    "basaal metabolisme",
+    "stofwisseling",
+    "calorieën in rust",
+    "bmr berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Geslacht",
+      "options": [
+        {
+          "value": "male",
+          "label": "Man"
+        },
+        {
+          "value": "female",
+          "label": "Vrouw"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Gewicht"
+    },
+    {
+      "id": "height",
+      "label": "Lengte"
+    },
+    {
+      "id": "age",
+      "label": "Leeftijd"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bmr",
+      "label": "Jouw BMR"
+    }
+  ],
+  "formulaText": "Mannen: BMR = 10 x gewicht + 6.25 x lengte − 5 x leeftijd + 5. Vrouwen: BMR = 10 x gewicht + 6.25 x lengte − 5 x leeftijd − 161.",
+  "howItWorks": "De Mifflin-St Jeor-vergelijking schat de energie die je lichaam in volledige rust nodig heeft. Vermenigvuldig je BMR met een activiteitenfactor om je totale dagelijkse caloriebehoefte te schatten.",
+  "content": {
+    "intro": [
+      "Je basaal metabolisme, de BMR, is het aantal calorieën dat je lichaam verbrandt als je een hele dag volkomen stil zou liggen. Zelfs in rust werken je hart, longen, hersenen en lever door, en dat kost energie. Voor de meeste mensen is de BMR het grootste deel van alle calorieën die ze per dag verbruiken.",
+      "De BMR is de basis van elke serieus voedingsplan. Wil je afvallen, aankomen of je gewicht behouden, dan moet je eerst weten hoeveel je lichaam in rust nodig heeft. De Mifflin-St Jeor-vergelijking is de meest gebruikte formule hiervoor, omdat hij alleen je geslacht, gewicht, lengte en leeftijd nodig heeft en toch verrassend nauwkeurig is."
+    ],
+    "howToUse": [
+      "Stap 1: Kies je geslacht. Mannen en vrouwen hebben een andere formule, omdat hun lichaamssamenstelling gemiddeld verschilt.",
+      "Stap 2: Vul je gewicht in kilogram en je lengte in centimeters in.",
+      "Stap 3: Vul je leeftijd in jaren in. Je metabolisme wordt langzaam lager naarmate je ouder wordt.",
+      "Stap 4: Lees je BMR af in calorieën per dag. Dit is je verbruik in volledige rust, dus zonder enige beweging."
+    ],
+    "formula": [
+      "De Mifflin-St Jeor-vergelijking luidt voor mannen: BMR = 10 x gewicht + 6.25 x lengte − 5 x leeftijd + 5. Voor vrouwen is de formule bijna hetzelfde, maar met −161 in plaats van +5. Gewicht wordt ingevuld in kilogram, lengte in centimeters en leeftijd in jaren. Het resultaat is het aantal kilocalorieën per dag.",
+      "De formule is een schatting, geen meting. Hij is ontwikkeld op basis van grote groepen mensen en klopt voor de meeste volwassenen binnen een marge van ongeveer tien procent. Wie veel spiermassa heeft, verbrandt in werkelijkheid vaak iets meer, en wie weinig spiermassa heeft iets minder. Voor een exact getal is een meting in een laboratorium nodig."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een man van 30 jaar",
+        "text": "Een man van 30 jaar die 70 kg weegt en 175 cm lang is: 10 x 70 is 700, 6.25 x 175 is 1,093.75 en 5 x 30 is 150. Dus 700 + 1,093.75 − 150 + 5 = 1,648.75, afgerond 1,649 calorieën per dag in volledige rust."
+      },
+      {
+        "title": "Voorbeeld 2 — Een vrouw van 40 jaar",
+        "text": "Een vrouw van 40 jaar die 60 kg weegt en 165 cm lang is: 10 x 60 is 600, 6.25 x 165 is 1,031.25 en 5 x 40 is 200. Dus 600 + 1,031.25 − 200 − 161 = 1,270.25, afgerond 1,270 calorieën per dag in rust."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is mijn BMR hetzelfde als mijn totale caloriebehoefte?",
+        "answer": "Nee. Je BMR is alleen je verbruik in volledige rust. Zodra je opstaat, loopt, werkt of sport, verbruik je meer. Je totale dagelijkse behoefte krijg je door je BMR te vermenigvuldigen met een activiteitenfactor, van 1.2 voor een zittend leven tot 1.9 voor zeer actief."
+      },
+      {
+        "question": "Waarom is de BMR van mannen hoger dan die van vrouwen?",
+        "answer": "Mannen hebben gemiddeld meer spiermassa en een groter lichaamsgewicht, en spieren verbruiken ook in rust meer energie dan vetweefsel. Daarom zit er een vast verschil van 166 calorieën tussen de twee formules."
+      },
+      {
+        "question": "Wordt mijn BMR lager als ik ouder word?",
+        "answer": "Ja, gemiddeld ongeveer 1 tot 2 procent per tien jaar na je dertigste, vooral doordat spiermassa afneemt. Wie blijft bewegen en krachttraining doet, kan dat effect grotendeels tegengaan."
+      },
+      {
+        "question": "Kan ik mijn BMR verhogen?",
+        "answer": "Vooral door meer spiermassa op te bouwen met krachttraining. Spieren verbruiken dag en nacht energie. Een crashdieet doet juist het omgekeerde: het verlaagt je BMR doordat je lichaam zuiniger gaat werken."
+      }
+    ],
+    "tips": [
+      "Gebruik je BMR als vertrekpunt, niet als doel. Eet je langdurig ver onder je BMR, dan gaat je lichaam in een spaarstand en wordt afvallen juist moeilijker. Combineer een matig calorietekort met beweging voor een resultaat dat je volhoudt."
+    ]
+  }
+}

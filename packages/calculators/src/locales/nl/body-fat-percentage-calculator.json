@@ -1,0 +1,98 @@
+{
+  "title": "Lichaamsvetpercentage calculator",
+  "description": "Schat je lichaamsvetpercentage met de U.S. Navy-methode op basis van je taille-, nek-, heup- en lengtemetingen.",
+  "keywords": [
+    "lichaamsvet",
+    "lichaamsvetpercentage",
+    "navy-methode",
+    "vetpercentage",
+    "vetpercentage berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Geslacht",
+      "options": [
+        {
+          "value": "male",
+          "label": "Man"
+        },
+        {
+          "value": "female",
+          "label": "Vrouw"
+        }
+      ]
+    },
+    {
+      "id": "waist",
+      "label": "Tailleomvang"
+    },
+    {
+      "id": "neck",
+      "label": "Nekomvang"
+    },
+    {
+      "id": "hip",
+      "label": "Heupomvang (alleen vrouwen)"
+    },
+    {
+      "id": "height",
+      "label": "Lengte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bodyFat",
+      "label": "Lichaamsvet"
+    }
+  ],
+  "formulaText": "U.S. Navy-methode: gebruikt logaritmische metingen van taille, nek, heup en lengte.",
+  "howItWorks": "De U.S. Navy-formule schat het lichaamsvet op basis van omtrekmetingen. Het is een schatting — DEXA-scans en andere klinische methoden zijn nauwkeuriger.",
+  "content": {
+    "intro": [
+      "Je gewicht op de weegschaal zegt weinig over je lichaamssamenstelling. Twee mensen van 80 kilogram kunnen er totaal anders uitzien: de één met veel spieren, de ander met veel vet. Het lichaamsvetpercentage vertelt je welk deel van je lichaam uit vet bestaat, en dat is een veel betere graadmeter voor je gezondheid en je conditie dan je gewicht alleen.",
+      "De U.S. Navy-methode schat dat percentage met alleen een meetlint. Je meet je taille, nek en lengte, en als vrouw ook je heupen, en de formule doet de rest. De methode is ontwikkeld voor de Amerikaanse marine om snel veel mensen te kunnen beoordelen, en hij is nauwkeurig genoeg om je voortgang over maanden te volgen."
+    ],
+    "howToUse": [
+      "Stap 1: Kies je geslacht. Voor vrouwen telt de heupomvang mee in de formule, voor mannen niet.",
+      "Stap 2: Meet je taille op het smalste punt, meestal net boven de navel. Houd het lint strak maar trek je buik niet in.",
+      "Stap 3: Meet je nek net onder het strottenhoofd en je lengte in centimeters. Vrouwen meten ook hun heupen op het breedste punt.",
+      "Stap 4: Lees je geschatte vetpercentage af. Vergelijk het met de gezonde bereiken voor je geslacht en leeftijd."
+    ],
+    "formula": [
+      "De Navy-formule gebruikt logaritmen van je lichaamsmaten. Voor mannen is de kern: taille min nek, vergeleken met de lengte. Voor vrouwen is dat: taille plus heup min nek, vergeleken met de lengte. De logaritmische schaal zorgt ervoor dat kleine meetverschillen bij slanke mensen zwaarder meetellen dan bij grotere mensen, wat overeenkomt met hoe lichaamsvet zich in werkelijkheid verdeelt.",
+      "Het resultaat is een schatting met een foutmarge van ongeveer drie tot vier procentpunten. Voor een exact percentage is een DEXA-scan of een onderwaterweging nodig. Meet je telkens op dezelfde manier en op hetzelfde moment van de dag, dan is de trend over maanden wel betrouwbaar, en daar gaat het uiteindelijk om."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een man met een uitslag van 16.9%",
+        "text": "Een man met een taille van 85 cm, een nek van 38 cm en een lengte van 175 cm: taille min nek is 47. Invullen in de Navy-formule geeft 495 / (1.0324 − 0.19077 x log10(47) + 0.15456 x log10(175)) − 450, wat uitkomt op 16.9% lichaamsvet."
+      },
+      {
+        "title": "Voorbeeld 2 — Een vrouw met een uitslag van 29.9%",
+        "text": "Een vrouw met een taille van 75 cm, heupen van 100 cm, een nek van 32 cm en een lengte van 165 cm: taille plus heup min nek is 143. Met de vrouwenformule geeft 495 / (1.29579 − 0.35004 x log10(143) + 0.221 x log10(165)) − 450 een uitslag van 29.9% lichaamsvet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is een gezond vetpercentage?",
+        "answer": "Voor mannen wordt 10 tot 20 procent meestal als gezond gezien, voor vrouwen 18 tot 28 procent. Sporters zitten vaak lager, en met de leeftijd stijgt het gemiddelde iets. Het gaat om het bereik dat past bij je geslacht, leeftijd en doelen."
+      },
+      {
+        "question": "Waarom moet ik mijn nek meten?",
+        "answer": "De nekomvang geeft een aanwijzing over je botstructuur en spiermassa. Door de nek van de taille af te trekken, corrigeert de formule voor mensen met een zware bouw, zodat een gespierd persoon niet onterecht als te vet wordt beoordeeld."
+      },
+      {
+        "question": "Hoe nauwkeurig is de Navy-methode?",
+        "answer": "De foutmarge is ongeveer 3 tot 4 procentpunten ten opzichte van een DEXA-scan. Dat klinkt veel, maar voor het volgen van je eigen voortgang is de methode prima, zolang je telkens op dezelfde manier meet."
+      },
+      {
+        "question": "Moet ik de heupomvang invullen als man?",
+        "answer": "Nee. De mannenformule gebruikt alleen taille, nek en lengte. De heupomvang is alleen nodig voor vrouwen, omdat vet zich bij vrouwen anders verdeelt over het lichaam."
+      }
+    ],
+    "tips": [
+      "Meet altijd 's ochtends, vóór het eten en na het toiletbezoek, en houd het meetlint op dezelfde plek. Schrijf je metingen op, zodat je over een paar maanden kunt zien of je vetpercentage echt daalt of dat het alleen een meetverschil was."
+    ]
+  }
+}

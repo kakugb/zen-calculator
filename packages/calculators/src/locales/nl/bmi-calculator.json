@@ -1,0 +1,98 @@
+{
+  "title": "BMI-calculator",
+  "description": "Bereken je Body Mass Index (BMI) op basis van je gewicht en lengte en zie in welke gezonde gewichtscategorie je valt.",
+  "keywords": [
+    "bmi",
+    "body mass index",
+    "gewicht",
+    "gezond gewicht",
+    "bmi berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "weight",
+      "label": "Gewicht"
+    },
+    {
+      "id": "height",
+      "label": "Lengte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "bmi",
+      "label": "Jouw BMI"
+    },
+    {
+      "id": "category",
+      "label": "Categorie",
+      "bands": [
+        {
+          "max": 18.5,
+          "label": "Ondergewicht"
+        },
+        {
+          "max": 25,
+          "label": "Gezond gewicht"
+        },
+        {
+          "max": 30,
+          "label": "Overgewicht"
+        },
+        {
+          "max": null,
+          "label": "Obesitas"
+        }
+      ]
+    }
+  ],
+  "formulaText": "BMI = gewicht (kg) / lengte (m)^2",
+  "howItWorks": "De BMI deelt je gewicht in kilogram door het kwadraat van je lengte in meters. Een BMI van 18.5–24.9 wordt voor de meeste volwassenen als een gezond gewicht beschouwd.",
+  "content": {
+    "intro": [
+      "De Body Mass Index, kortweg BMI, is wereldwijd het meest gebruikte getal om gewicht te beoordelen. Hij combineert je gewicht en je lengte tot één getal, zodat je in één oogopslag ziet of je gewicht past bij je lengte. Artsen, sportscholen en gezondheidsonderzoeken gebruiken de BMI omdat hij snel, gratis en zonder speciale apparatuur te bepalen is.",
+      "De BMI is een screeningsinstrument, geen diagnose. Hij maakt geen onderscheid tussen spieren en vet, dus een zeer gespierd persoon kan een hoge score krijgen zonder overtollig vet. Toch is het een nuttig startpunt: een uitslag buiten het gezonde bereik is een goede reden om dieper te kijken naar je voeding, je beweging en je algehele gezondheid, het liefst samen met een zorgverlener."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je gewicht in kilogram in. Gebruik voor het meest constante resultaat een recente meting, bij voorkeur 's ochtends vóór het eten.",
+      "Stap 2: Vul je lengte in centimeters in. Meet op blote voeten, staand tegen een muur, van de vloer tot de bovenkant van je hoofd.",
+      "Stap 3: Lees je BMI af, weergegeven met één decimaal, samen met de categorie: ondergewicht, gezond gewicht, overgewicht of obesitas.",
+      "Stap 4: Vergelijk je uitslag met de categorieën en zie een uitslag buiten het gezonde bereik als een aanwijzing voor nader onderzoek, niet als een definitief oordeel."
+    ],
+    "formula": [
+      "De BMI is je gewicht in kilogram gedeeld door het kwadraat van je lengte in meters. Omdat je je lengte in centimeters invoert, deelt de calculator die eerst door 100 om meters te krijgen en kwadrateert het resultaat daarna. De formule is: BMI = gewicht (kg) / lengte (m) in het kwadraat.",
+      "De categoriegrenzen liggen vast: onder 18.5 is ondergewicht, 18.5 tot 24.9 is gezond gewicht, 25 tot 29.9 is overgewicht en 30 of hoger is obesitas. Deze grenzen komen van de Wereldgezondheidsorganisatie en gelden voor de meeste volwassenen, al zijn ze minder betrouwbaar voor kinderen, zwangere vrouwen en topsporters."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een volwassene met een gezond gewicht",
+        "text": "Iemand die 70 kg weegt en 175 cm lang is, heeft een lengte van 1.75 m. Het kwadraat van 1.75 is 3.0625 en 70 gedeeld door 3.0625 is 22.9. De BMI is 22.9, wat in het gezonde gewichtsbereik van 18.5 tot 24.9 valt."
+      },
+      {
+        "title": "Voorbeeld 2 — Een uitslag met overgewicht",
+        "text": "Iemand die 85 kg weegt en 170 cm lang is, heeft een lengte van 1.70 m. Het kwadraat van 1.70 is 2.89 en 85 gedeeld door 2.89 is 29.4. De BMI is 29.4, wat in het overgewichtsbereik van 25 tot 29.9 valt, net onder de obesitasgrens van 30."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is een gezonde BMI?",
+        "answer": "Voor de meeste volwassenen wordt een BMI tussen 18.5 en 24.9 over het algemeen als gezond beschouwd. Onder 18.5 spreekt men van ondergewicht en vanaf 25 van overgewicht. Dit zijn richtlijnen op bevolkingsniveau, geen persoonlijke diagnose, dus een uitslag vlak bij een grens is op zichzelf geen reden tot zorg."
+      },
+      {
+        "question": "Is de BMI wel betrouwbaar voor gespierde mensen?",
+        "answer": "Niet altijd. De BMI kan geen onderscheid maken tussen spieren en vet, dus sporters en mensen met veel spiermassa kunnen in de categorie overgewicht of obesitas vallen terwijl ze weinig lichaamsvet hebben. In dat geval geven tailleomvang, vetpercentage en het oordeel van een arts een completer beeld."
+      },
+      {
+        "question": "Werkt de BMI ook voor kinderen?",
+        "answer": "De BMI van kinderen wordt beoordeeld aan de hand van groeicurven die rekening houden met leeftijd en geslacht, niet met de volwassen grenzen van 18.5 tot 24.9. Deze calculator gebruikt de volwassen grenzen, dus gebruik hem niet om het gewicht van een kind te beoordelen. Vraag bij twijfel een kinderarts."
+      },
+      {
+        "question": "Hoe vaak moet ik mijn BMI controleren?",
+        "answer": "Eens in de paar maanden controleren is voldoende. Gewicht schommelt van dag tot dag op natuurlijke wijze, dus één meting zegt minder dan de trend over langere tijd. Weeg jezelf telkens onder dezelfde omstandigheden, bijvoorbeeld 's ochtends vóór het ontbijt."
+      }
+    ],
+    "tips": [
+      "Zie je BMI als één van meerdere signalen. Combineer hem met je tailleomvang, je beweegpatroon en hoe je kleding zit, en let op de trend over maanden in plaats van op één getal. Ligt je BMI ver buiten het gezonde bereik, dan kunnen een arts of diëtist je helpen verstandige vervolgstappen te bepalen."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Leeftijdscalculator",
+  "description": "Bereken je exacte leeftijd in jaren, maanden en dagen op basis van je geboortedatum.",
+  "keywords": [
+    "leeftijd",
+    "leeftijdscalculator",
+    "hoe oud",
+    "geboortedatum",
+    "leeftijd berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "birthDate",
+      "label": "Geboortedatum"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "years",
+      "label": "Leeftijd in jaren"
+    },
+    {
+      "id": "months",
+      "label": "Leeftijd in maanden"
+    },
+    {
+      "id": "days",
+      "label": "Leeftijd in dagen"
+    }
+  ],
+  "formulaText": "Leeftijd = vandaag − geboortedatum, geteld in volledige jaren, maanden en dagen.",
+  "howItWorks": "Je leeftijd is de tijd van je geboortedatum tot vandaag. Jaren tellen alleen voltooide verjaardagen, dus het resultaat is je exacte huidige leeftijd.",
+  "content": {
+    "intro": [
+      "Je leeftijd lijkt een simpel getal, maar de exacte berekening is verrassend lastig. Een jaar is niet altijd 365 dagen, maanden duren 28 tot 31 dagen en schrikkeljaren gooien de telling regelmatig door elkaar. Deze calculator neemt je geboortedatum en telt precies uit hoeveel volledige jaren, maanden en dagen er zijn verstreken tot vandaag.",
+      "Het resultaat is handig voor veel meer dan nieuwsgierigheid alleen. Officiële formulieren, inschrijvingen voor school of sport, medische dossiers en pensioenberekeningen vragen vaak om een exacte leeftijd. In plaats van zelf te rekenen met een kalender erbij, krijg je hier binnen een seconde het juiste antwoord, inclusief het totaal in maanden en dagen."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je geboortedatum in. Kies de dag, maand en het jaar waarop je bent geboren.",
+      "Stap 2: Controleer of de datum klopt. Eén verkeerd jaar verandert het hele resultaat, dus kijk het even na.",
+      "Stap 3: Lees je leeftijd af in jaren. Dit is het aantal verjaardagen dat je al hebt gevierd.",
+      "Stap 4: Bekijk ook het totaal in maanden en dagen. Die cijfers zijn handig als een formulier bijvoorbeeld om je leeftijd in maanden vraagt."
+    ],
+    "formula": [
+      "De berekening telt alleen voltooide jaren. Ben je geboren op 15 juni 1995, dan word je pas op 15 juni 2026 echt 31 jaar. Tot die dag ben je nog 30, ook al voelt dat anders. De calculator vergelijkt je geboortedatum met de datum van vandaag en trekt vervolgens de jaren, maanden en dagen netjes van elkaar af.",
+      "Schrikkeljaren worden automatisch meegenomen. Iemand die op 29 februari is geboren, viert in gewone jaren zijn verjaardag meestal op 28 februari of 1 maart, maar de calculator rekent met de echte kalender. Daardoor klopt ook het totaal aantal dagen dat je hebt geleefd, tot op de dag nauwkeurig."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Geboren op 15 juni 1995, op 13 december 2026",
+        "text": "Iemand die op 15 juni 1995 is geboren, is op 13 december 2026 31 jaar oud, omdat de 31e verjaardag al in juni was. In totaal zijn dat 377 voltooide maanden en 11,504 dagen. Uitgesplitst is de leeftijd 31 jaar, 5 maanden en 28 dagen."
+      },
+      {
+        "title": "Voorbeeld 2 — Geboren op 1 januari 2000, op 13 december 2026",
+        "text": "Iemand die op 1 januari 2000 is geboren, is op 13 december 2026 26 jaar oud en de 27e verjaardag is nog twee weken weg. Dat zijn in totaal 323 voltooide maanden en 9,843 geleefde dagen. De uitsplitsing is 26 jaar, 11 maanden en 12 dagen."
+      },
+      {
+        "title": "Voorbeeld 3 — Geboren op 20 maart 2010, op 13 december 2026",
+        "text": "Een kind dat op 20 maart 2010 is geboren, is op 13 december 2026 16 jaar oud. In totaal zijn dat 200 voltooide maanden en 6,112 dagen. De uitsplitsing is 16 jaar, 8 maanden en 23 dagen, en dat is het getal dat een school of arts meestal wil weten."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Waarom is mijn leeftijd in maanden niet gewoon jaren keer 12?",
+        "answer": "Omdat maanden ongelijk lang zijn en je huidige maand nog niet is voltooid. De calculator telt alleen maanden die helemaal voorbij zijn sinds je geboortedag. Daardoor kan het totaal een maand lager uitvallen dan je met een simpele vermenigvuldiging zou verwachten."
+      },
+      {
+        "question": "Wat als ik op 29 februari ben geboren?",
+        "answer": "Dan heb je een echte verjaardag om de vier jaar. In gewone jaren wordt je leeftijd geteld vanaf 28 februari of 1 maart, afhankelijk van de afspraak die je zelf kiest. De calculator houdt rekening met schrikkeljaren, zodat het aantal geleefde dagen altijd klopt."
+      },
+      {
+        "question": "Telt de calculator mijn verjaardag van vandaag al mee?",
+        "answer": "Ja. Op je verjaardag zelf ben je precies een jaar ouder geworden, dus de calculator telt die dag als voltooide verjaardag. Vul je de datum van vandaag in als geboortedatum, dan is het resultaat nul jaar, nul maanden en nul dagen."
+      },
+      {
+        "question": "Waarom vragen formulieren soms om mijn leeftijd in dagen?",
+        "answer": "Vooral bij baby's en jonge kinderen is de leeftijd in dagen of maanden veelzeggender dan in jaren. Artsen en consultatiebureaus volgen de groei op de dag nauwkeurig, en ook bij juridische termijnen kan het exacte aantal dagen tellen."
+      }
+    ],
+    "tips": [
+      "Bewaar je geboortedatum nergens in een gedeeld document als dat niet nodig is. Gebruik deze calculator om je leeftijd te controleren voordat je een formulier invult, zodat een tikfout in het jaar je geen verkeerde leeftijd oplevert."
+    ]
+  }
+}

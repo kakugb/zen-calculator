@@ -1,0 +1,83 @@
+{
+  "title": "Omtrek van een cirkel calculator",
+  "description": "Bereken de omtrek, oppervlakte en diameter van een cirkel op basis van de straal.",
+  "keywords": [
+    "omtrek cirkel",
+    "cirkelomtrek",
+    "pi d",
+    "omtrek van een cirkel berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Straal"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "circumference",
+      "label": "Omtrek"
+    },
+    {
+      "id": "area",
+      "label": "Oppervlakte"
+    },
+    {
+      "id": "diameter",
+      "label": "Diameter van de cirkel"
+    }
+  ],
+  "formulaText": "Omtrek = 2 x pi x r",
+  "howItWorks": "De omtrek is de afstand rond een cirkel. Hij is gelijk aan twee keer pi keer de straal — of pi keer de diameter.",
+  "content": {
+    "intro": [
+      "De omtrek van een cirkel is de afstand die je aflegt als je er één keer helemaal omheen loopt. Je hebt hem nodig voor praktische klussen: hoeveel randafwerking past er om een rond terras, hoe lang is de band om een ronde tafel en hoeveel meter kabel heb je nodig rond een cirkelvormige vijver?",
+      "De formule is kort en elegant: twee keer pi keer de straal. Pi is het getal dat de verhouding tussen omtrek en diameter beschrijft, ongeveer 3.14159. Zodra je de straal kent, is de omtrek een kwestie van één vermenigvuldiging. Deze calculator geeft er ook de oppervlakte en de diameter bij, zodat je alles over je cirkel in één keer weet."
+    ],
+    "howToUse": [
+      "Stap 1: Meet of vul de straal van de cirkel in, van het middelpunt tot de rand.",
+      "Stap 2: Controleer of je de straal hebt en niet de diameter. De diameter is twee keer zo groot.",
+      "Stap 3: Lees de omtrek af, samen met de oppervlakte en de diameter.",
+      "Stap 4: Gebruik de omtrek voor je klus, bijvoorbeeld om te berekenen hoeveel materiaal je nodig hebt."
+    ],
+    "formula": [
+      "De formule is Omtrek = 2 x pi x r. Je vermenigvuldigt de straal met twee en daarna met pi, ongeveer 3.14159. Omdat de omtrek recht evenredig is met de straal, verdubbelt de omtrek als je de straal verdubbelt. Dat is anders dan bij de oppervlakte, die dan vier keer zo groot wordt.",
+      "Je kunt de omtrek ook berekenen met de diameter: omtrek = pi x diameter. Beide formules geven hetzelfde antwoord, omdat de diameter twee keer de straal is. Heb je alleen de diameter gemeten, deel hem dan door twee en vul de straal in."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Straal 5",
+        "text": "Bereken de omtrek van een cirkel met straal 5. Vermenigvuldig 2 met pi en met 5, wat 31.42 geeft. De omtrek is 31.42 eenheden, de oppervlakte is pi keer 25, wat 78.54 vierkante eenheden is, en de diameter is 10. Dit is het standaardvoorbeeld in de calculator."
+      },
+      {
+        "title": "Voorbeeld 2 — Straal 7",
+        "text": "Bereken de omtrek van een cirkel met straal 7. Vermenigvuldig 2 met pi en met 7, wat 43.98 geeft. De omtrek is 43.98 eenheden, de oppervlakte is pi keer 49, wat 153.94 vierkante eenheden is, en de diameter is 14. Een wiel van deze grootte rolt 43.98 eenheden per omwenteling."
+      },
+      {
+        "title": "Voorbeeld 3 — Straal 2",
+        "text": "Bereken de omtrek van een cirkel met straal 2. Vermenigvuldig 2 met pi en met 2, wat 12.57 geeft. De omtrek is 12.57 eenheden, de oppervlakte is pi keer 4, wat ook 12.57 vierkante eenheden is, en de diameter is 4. Straal 2 is de enige maat waarbij de twee getallen gelijk zijn."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen omtrek en oppervlakte?",
+        "answer": "De omtrek is de lengte van de rand rond de cirkel, de oppervlakte is de ruimte die de cirkel bedekt. De omtrek meet je in meters, de oppervlakte in vierkante meters."
+      },
+      {
+        "question": "Kan ik de omtrek berekenen als ik alleen de diameter weet?",
+        "answer": "Ja. De omtrek is pi keer de diameter. Deel de diameter eventueel door twee om de straal te krijgen en vul die hier in; het antwoord is hetzelfde."
+      },
+      {
+        "question": "Waarom is pi nodig in de formule?",
+        "answer": "Pi is de vaste verhouding tussen de omtrek en de diameter van elke cirkel, ongeveer 3.14159. Elke cirkel, groot of klein, heeft dezelfde verhouding, en daarom werkt de formule altijd."
+      },
+      {
+        "question": "Groeit de omtrek net zo snel als de oppervlakte?",
+        "answer": "Nee. Verdubbel je de straal, dan verdubbelt de omtrek, maar wordt de oppervlakte vier keer zo groot. De omtrek groeit lineair met de straal, de oppervlakte groeit kwadratisch."
+      }
+    ],
+    "tips": [
+      "Meet een cirkel altijd op de breedste plek om de diameter te vinden en deel door twee voor de straal. Tel bij materiaal voor een rand altijd een paar procent extra op voor versnijden en overlap."
+    ]
+  }
+}

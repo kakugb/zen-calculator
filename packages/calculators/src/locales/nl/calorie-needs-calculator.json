@@ -1,0 +1,128 @@
+{
+  "title": "Caloriebehoefte calculator",
+  "description": "Schat je totale dagelijkse caloriebehoefte (TDEE) op basis van je BMR en activiteitsniveau — voor behoud, afvallen of aankomen.",
+  "keywords": [
+    "caloriebehoefte",
+    "tdee",
+    "dagelijkse calorieën",
+    "onderhoudscalorieën",
+    "calorieën berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "gender",
+      "label": "Geslacht",
+      "options": [
+        {
+          "value": "male",
+          "label": "Man"
+        },
+        {
+          "value": "female",
+          "label": "Vrouw"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "label": "Gewicht"
+    },
+    {
+      "id": "height",
+      "label": "Lengte"
+    },
+    {
+      "id": "age",
+      "label": "Leeftijd"
+    },
+    {
+      "id": "activity",
+      "label": "Activiteitsniveau",
+      "options": [
+        {
+          "value": 1.2,
+          "label": "Zittend (weinig of geen beweging)"
+        },
+        {
+          "value": 1.375,
+          "label": "Licht actief (1–3 dagen per week)"
+        },
+        {
+          "value": 1.55,
+          "label": "Gemiddeld actief (3–5 dagen per week)"
+        },
+        {
+          "value": 1.725,
+          "label": "Zeer actief (6–7 dagen per week)"
+        },
+        {
+          "value": 1.9,
+          "label": "Extra actief (fysiek werk + training)"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "tdee",
+      "label": "Dagelijkse calorieën voor gewichtsbehoud"
+    },
+    {
+      "id": "loseWeight",
+      "label": "Om ~0.5 kg per week af te vallen"
+    },
+    {
+      "id": "gainWeight",
+      "label": "Om ~0.5 kg per week aan te komen"
+    }
+  ],
+  "formulaText": "TDEE = BMR (Mifflin-St Jeor) x activiteitenfactor.",
+  "howItWorks": "Eerst wordt je BMR berekend en daarna vermenigvuldigd met een activiteitenfactor. Ongeveer 500 calorieën minder eten per dag leidt meestal tot ongeveer 0.5 kg gewichtsverlies per week.",
+  "content": {
+    "intro": [
+      "Hoeveel calorieën je per dag nodig hebt, hangt af van meer dan alleen je gewicht. Je lichaam verbrandt energie in rust, maar ook bij alles wat je doet: lopen, werken, sporten en zelfs denken. Je totale dagelijkse energieverbruik heet TDEE, en wie dat getal kent, kan gericht eten voor zijn doel.",
+      "De berekening begint bij je BMR, je verbruik in volledige rust, en vermenigvuldigt die met een factor voor je activiteit. Het resultaat is je onderhoudsniveau: eet je zoveel, dan blijft je gewicht stabiel. Eet je er structureel 500 calorieën onder, dan val je ongeveer een halve kilo per week af."
+    ],
+    "howToUse": [
+      "Stap 1: Kies je geslacht en vul je gewicht, lengte en leeftijd in.",
+      "Stap 2: Kies eerlijk je activiteitsniveau. Een kantoorbaan met drie keer sporten per week is gemiddeld actief, niet zeer actief.",
+      "Stap 3: Lees je dagelijkse caloriebehoefte af. Dit is je onderhoudsniveau.",
+      "Stap 4: Bekijk ook de doelen voor afvallen en aankomen. Die liggen 500 calorieën onder en boven je onderhoudsniveau."
+    ],
+    "formula": [
+      "Eerst wordt je BMR berekend met de Mifflin-St Jeor-vergelijking: 10 x gewicht + 6.25 x lengte − 5 x leeftijd, plus 5 voor mannen en min 161 voor vrouwen. Daarna wordt die BMR vermenigvuldigd met je activiteitenfactor: 1.2 voor zittend, 1.375 voor licht actief, 1.55 voor gemiddeld actief, 1.725 voor zeer actief en 1.9 voor extra actief.",
+      "De factor 500 calorieën per dag komt overeen met ongeveer 3,500 calorieën per week, wat ruwweg gelijkstaat aan een halve kilo lichaamsvet. In de praktijk verloopt afvallen zelden perfect lineair, omdat je lichaam zich aanpast en je BMR daalt als je lichter wordt. Bereken je behoefte daarom elke paar maanden opnieuw."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Een gemiddeld actieve man",
+        "text": "Een man van 30 jaar die 70 kg weegt en 175 cm lang is, heeft een BMR van 10 x 70 + 6.25 x 175 − 5 x 30 + 5 = 1,649 calorieën. Gemiddeld actief betekent vermenigvuldigen met 1.55, wat 2,556 calorieën per dag geeft om het gewicht te behouden. Om ongeveer 0.5 kg per week af te vallen zou hij mikken op 2,056, en om aan te komen op 3,056."
+      },
+      {
+        "title": "Voorbeeld 2 — Een zittende vrouw",
+        "text": "Een vrouw van 25 jaar die 60 kg weegt en 165 cm lang is, heeft een BMR van 10 x 60 + 6.25 x 165 − 5 x 25 − 161 = 1,345 calorieën. Zittend betekent vermenigvuldigen met 1.2, wat 1,614 calorieën per dag geeft om het gewicht te behouden, of ongeveer 1,114 calorieën per dag bij een tekort van 500 calorieën."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen BMR en TDEE?",
+        "answer": "Je BMR is wat je in volledige rust verbrandt, je TDEE is je totale verbruik inclusief alle beweging. Je TDEE is altijd hoger dan je BMR, behalve als je de hele dag in bed ligt."
+      },
+      {
+        "question": "Hoe kies ik het juiste activiteitsniveau?",
+        "answer": "Wees eerlijk en kies liever een niveau te laag dan te hoog. De meeste mensen overschatten hun activiteit. Een kantoorbaan plus drie sportsessies per week is gemiddeld actief, geen zeer actief."
+      },
+      {
+        "question": "Waarom val ik niet af als ik precies mijn doel eet?",
+        "answer": "Omdat de berekening een schatting is met een marge van tien procent of meer. Ook tellen mensen hun calorieën vaak te laag. Houd je gewicht twee tot drie weken bij en stel je inname bij op basis van de trend."
+      },
+      {
+        "question": "Is 1,114 calorieën per dag niet te weinig?",
+        "answer": "Voor de meeste volwassenen wel. Eet langdurig minder dan je BMR, dan loop je het risico op tekorten en verlies van spiermassa. Bespreek een laag caloriedoel altijd met een arts of diëtist."
+      }
+    ],
+    "tips": [
+      "Gebruik de calculator als startpunt en meet je gewicht wekelijks onder dezelfde omstandigheden. Blijft je gewicht na drie weken gelijk terwijl je wilde afvallen, verlaag je inname dan met 200 calorieën en kijk opnieuw. Kleine, vol te houden aanpassingen winnen het van grote sprongen."
+    ]
+  }
+}

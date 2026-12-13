@@ -1,0 +1,78 @@
+{
+  "title": "Kegelvolume calculator",
+  "description": "Bereken het volume van een kegel op basis van de straal en hoogte.",
+  "keywords": [
+    "kegelvolume",
+    "volume van een kegel",
+    "kegel berekenen"
+  ],
+  "inputs": [
+    {
+      "id": "radius",
+      "label": "Straal"
+    },
+    {
+      "id": "height",
+      "label": "Hoogte"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "volume",
+      "label": "Volume van de kegel"
+    }
+  ],
+  "formulaText": "Volume = 1/3 x pi x r^2 x hoogte.",
+  "howItWorks": "Een kegel bevat precies een derde van het volume van een cilinder met dezelfde basis en hoogte.",
+  "content": {
+    "intro": [
+      "Een kegel is overal om je heen: een ijshoorntje, een trechter, een verkeerskegel en de punt van een boor. Het volume berekenen is eenvoudig zodra je de formule kent, en verrassend handig als je wilt weten hoeveel vloeistof er in een trechter past of hoeveel zand er in een kegelvormige hoop zit.",
+      "De formule lijkt op die van een cilinder, maar met een belangrijke correctie: een kegel bevat precies een derde van het volume van een cilinder met dezelfde basis en hoogte. Dat komt doordat de kegel naar de punt toe steeds smaller wordt. Wie dat vergeet en de cilinderformule gebruikt, overschat het volume met een factor drie."
+    ],
+    "howToUse": [
+      "Stap 1: Vul de straal van de ronde basis in, van het middelpunt tot de rand.",
+      "Stap 2: Vul de hoogte in, gemeten loodrecht van de basis tot de punt.",
+      "Stap 3: Lees het volume af, afgerond op twee decimalen.",
+      "Stap 4: Controleer je invoer: de hoogte moet loodrecht gemeten zijn, niet langs de schuine zijde."
+    ],
+    "formula": [
+      "De formule is: volume = 1/3 x pi x r^2 x hoogte. Eerst bereken je de oppervlakte van de ronde basis, pi keer de straal in het kwadraat, daarna vermenigvuldig je met de hoogte en deel je door drie. De deling door drie is het verschil met een cilinder.",
+      "Waarom precies een derde? Dat is al sinds de oudheid bekend en werd door Archimedes bewezen: je kunt een cilinder precies vullen met drie kegels van dezelfde basis en hoogte. Het is één van de mooiste vaste verhoudingen in de meetkunde."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — Straal 3, hoogte 4",
+        "text": "Bereken het volume van een kegel met straal 3 en hoogte 4. Vermenigvuldig pi met 9 en met 4 en je krijgt 113.10, deel dat door 3 en je krijgt 37.70. Het volume is 37.70 kubieke eenheden. Dit is het standaardvoorbeeld, en de bijbehorende cilinder zou 113.10 kubieke eenheden bevatten."
+      },
+      {
+        "title": "Voorbeeld 2 — Straal 2, hoogte 6",
+        "text": "Bereken het volume van een kegel met straal 2 en hoogte 6. Vermenigvuldig pi met 4 en met 6 en je krijgt 75.40, deel dat door 3 en je krijgt 25.13. Het volume is 25.13 kubieke eenheden. Een trechter van deze maat bevat ongeveer 25.13 kubieke eenheden."
+      },
+      {
+        "title": "Voorbeeld 3 — Straal 5, hoogte 12",
+        "text": "Bereken het volume van een kegel met straal 5 en hoogte 12. Vermenigvuldig pi met 25 en met 12 en je krijgt 942.48, deel dat door 3 en je krijgt 314.16. Het volume is 314.16 kubieke eenheden. Deze kegel bevat precies een derde van de bijbehorende cilinder."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen het volume van een kegel en een cilinder?",
+        "answer": "Bij dezelfde straal en hoogte is het volume van de kegel precies een derde van dat van de cilinder. De cilinder is overal even breed, de kegel loopt taps toe naar een punt."
+      },
+      {
+        "question": "Moet ik de hoogte loodrecht of schuin meten?",
+        "answer": "Loodrecht, van de basis tot de punt. De schuine zijde is langer en geeft een te groot volume als je die als hoogte gebruikt."
+      },
+      {
+        "question": "Kan ik ook met de diameter rekenen?",
+        "answer": "Ja, deel de diameter door twee om de straal te krijgen en vul die in. Vul je de diameter rechtstreeks in als straal, dan wordt het volume vier keer te groot."
+      },
+      {
+        "question": "Waar gebruik je het kegelvolume in de praktijk?",
+        "answer": "Bij trechters, silo's met een kegelbodem, zandhopen, ijshoorntjes en daken in kegelvorm. Ook in de techniek, bijvoorbeeld bij het berekenen van de inhoud van een boorpunt."
+      }
+    ],
+    "tips": [
+      "Meet de straal aan de basis en de hoogte loodrecht tot de punt. Bij een afgeknotte kegel, zoals een emmer, werkt deze formule niet: daarvoor heb je een andere formule nodig."
+    ]
+  }
+}

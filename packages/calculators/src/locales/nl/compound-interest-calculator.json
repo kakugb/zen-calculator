@@ -1,0 +1,109 @@
+{
+  "title": "Samengestelde interest calculator",
+  "description": "Bekijk hoe je spaargeld of belegging groeit met samengestelde interest over tijd.",
+  "keywords": [
+    "samengestelde interest",
+    "rente op rente",
+    "beleggingsgroei",
+    "spaargroei"
+  ],
+  "inputs": [
+    {
+      "id": "principal",
+      "label": "Beginkapitaal"
+    },
+    {
+      "id": "rate",
+      "label": "Jaarlijkse rente"
+    },
+    {
+      "id": "years",
+      "label": "Looptijd"
+    },
+    {
+      "id": "timesPerYear",
+      "label": "Samengesteld",
+      "options": [
+        {
+          "value": 1,
+          "label": "Jaarlijks"
+        },
+        {
+          "value": 2,
+          "label": "Halfjaarlijks"
+        },
+        {
+          "value": 4,
+          "label": "Per kwartaal"
+        },
+        {
+          "value": 12,
+          "label": "Maandelijks"
+        },
+        {
+          "value": 365,
+          "label": "Dagelijks"
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "finalAmount",
+      "label": "Eindbedrag"
+    },
+    {
+      "id": "interestEarned",
+      "label": "Verdiende rente"
+    }
+  ],
+  "formulaText": "Eindbedrag = kapitaal x (1 + rente / n)^(n x jaren).",
+  "howItWorks": "Samengestelde interest levert rente op zowel je inleg als op eerder verdiende rente. Hoe vaker er wordt samengesteld en hoe langer je het laat staan, hoe sneller het groeit.",
+  "content": {
+    "intro": [
+      "Samengestelde interest wordt vaak het achtste wereldwonder genoemd, en dat is niet overdreven. Bij enkelvoudige rente krijg je alleen rente over je inleg, maar bij samengestelde rente krijg je ook rente over de rente die je al hebt verdiend. Dat verschil lijkt in het eerste jaar klein, maar na tien of twintig jaar wordt het enorm.",
+      "Het geheim zit in de tijd. Wie vroeg begint, hoeft veel minder in te leggen dan wie laat begint, omdat de rente jarenlang op zichzelf kan stapelen. Deze calculator laat je precies zien hoe je kapitaal groeit bij een bepaalde rente, looptijd en frequentie van samenstellen."
+    ],
+    "howToUse": [
+      "Stap 1: Vul je beginkapitaal in, het bedrag waarmee je start.",
+      "Stap 2: Vul de jaarlijkse rente in procenten in.",
+      "Stap 3: Vul de looptijd in jaren in.",
+      "Stap 4: Kies hoe vaak de rente wordt samengesteld: jaarlijks, maandelijks of dagelijks. Lees daarna het eindbedrag en de verdiende rente af."
+    ],
+    "formula": [
+      "De formule is: eindbedrag = kapitaal x (1 + rente / n)^(n x jaren), waarbij n het aantal keer per jaar is dat de rente wordt samengesteld. Bij jaarlijkse samenstelling is n gelijk aan 1, bij maandelijkse samenstelling 12 en bij dagelijkse 365. Hoe groter n, hoe vaker je rente over rente krijgt en hoe hoger het eindbedrag.",
+      "Het verschil tussen enkelvoudige en samengestelde rente groeit met de tijd. Bij 5 procent rente over tien jaar levert enkelvoudige rente 50 procent op je inleg op, terwijl samengestelde rente bijna 63 procent oplevert. Over dertig jaar is het verschil nog veel groter."
+    ],
+    "examples": [
+      {
+        "title": "Voorbeeld 1 — $10,000 tegen 5% voor 10 jaar",
+        "text": "Je belegt $10,000 tegen 5% jaarlijkse rente, eenmaal per jaar samengesteld, voor 10 jaar. De formule geeft een eindbedrag van $16,288.95, dus je verdient $6,288.95 aan rente. Met enkelvoudige rente zou dezelfde inleg maar $5,000 opleveren, wat laat zien dat samenstellen over tien jaar $1,288.95 extra oplevert. Vijf jaar eerder beginnen zou duizenden dollars extra schelen."
+      },
+      {
+        "title": "Voorbeeld 2 — $5,000 tegen 6% maandelijks samengesteld voor 5 jaar",
+        "text": "Je stort $5,000 tegen 6% jaarlijkse rente, maandelijks samengesteld, voor 5 jaar. De maandelijkse rente is 0.5%, toegepast 60 keer. Het eindbedrag is $6,744.25, dus de verdiende rente is $1,744.25. Maandelijks samenstellen in plaats van jaarlijks levert een paar dollar extra op, en het effect wordt groter over langere periodes."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is het verschil tussen enkelvoudige en samengestelde rente?",
+        "answer": "Bij enkelvoudige rente krijg je alleen rente over je oorspronkelijke inleg. Bij samengestelde rente krijg je ook rente over de rente die je al hebt verdiend, waardoor je kapitaal steeds sneller groeit."
+      },
+      {
+        "question": "Maakt het veel uit of de rente maandelijks of jaarlijks wordt samengesteld?",
+        "answer": "Op korte termijn is het verschil klein, maar over tientallen jaren tikt het aan. Bij dezelfde nominale rente levert maandelijks samenstellen altijd iets meer op dan jaarlijks samenstellen."
+      },
+      {
+        "question": "Houdt de calculator rekening met inflatie of belasting?",
+        "answer": "Nee. Het eindbedrag is het nominale bedrag, vóór inflatie en belasting. Om de werkelijke koopkracht te beoordelen, moet je het resultaat corrigeren voor inflatie over dezelfde periode."
+      },
+      {
+        "question": "Waarom is vroeg beginnen zo belangrijk?",
+        "answer": "Omdat samengestelde rente exponentieel groeit: het grootste deel van de groei gebeurt in de laatste jaren. Wie tien jaar eerder begint, kan met de helft van de inleg toch meer eindigen dan wie later start."
+      }
+    ],
+    "tips": [
+      "Begin zo vroeg als je kunt, ook met een klein bedrag. Bij samengestelde rente is de tijd die je geld kan groeien vaak belangrijker dan het bedrag waarmee je start, en elke extra maand telt mee."
+    ]
+  }
+}
