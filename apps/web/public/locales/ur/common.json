@@ -17,7 +17,9 @@
   "buttons": {
     "calculate": "حساب کریں",
     "clear": "صاف کریں",
-    "viewAll": "سب دیکھیں"
+    "viewAll": "سب دیکھیں",
+    "showMore": "مزید کیلکولیٹر دکھائیں",
+    "showLess": "کم دکھائیں"
   },
   "categories": {
     "Finance": "مالیات",
@@ -60,6 +62,7 @@
     "languages": "زبانیں",
     "live": "لائیو",
     "mostUsed": "سب سے زیادہ استعمال شدہ",
-    "try": "آزمائیں"
+    "try": "آزمائیں",
+    "showingOf": "{{total}} میں سے {{shown}} دکھائے جا رہے ہیں"
   }
 }

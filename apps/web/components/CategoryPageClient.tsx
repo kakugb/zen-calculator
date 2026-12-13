@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import type { CalculatorDefinition, Category } from "@zen-calculator/calculators";
-import CalculatorCard from "@/components/CalculatorCard";
+import CalculatorGrid from "@/components/CalculatorGrid";
 
 export default function CategoryPageClient({
   category,
@@ -52,10 +52,9 @@ export default function CategoryPageClient({
         </div>
       </section>
 
-      <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {calculators.map((def) => (
-          <CalculatorCard key={def.slug} def={def} />
-        ))}
+      <div className="mt-9">
+        {/* Keyed by category so switching categories resets pagination. */}
+        <CalculatorGrid key={category} items={calculators} />
       </div>
 
       <p className="mt-10">

@@ -8,6 +8,7 @@ import {
   type Category,
 } from "@zen-calculator/calculators";
 import CalculatorCard from "@/components/CalculatorCard";
+import CalculatorGrid from "@/components/CalculatorGrid";
 import CategoryGrid from "@/components/CategoryGrid";
 import { useLocaleLoadVersion } from "@/lib/locale-loader";
 
@@ -138,10 +139,9 @@ export default function HomeClient({
             {results.length} {t("misc.resultsFor")} “{query.trim()}”
           </h2>
           {results.length > 0 ? (
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {results.map((def) => (
-                <CalculatorCard key={def.slug} def={def} />
-              ))}
+            <div className="mt-6">
+              {/* Keyed by query so a new search resets to the first page. */}
+              <CalculatorGrid key={query.trim()} items={results} />
             </div>
           ) : (
             <p className="mt-4 rounded-2xl border border-sage-200 bg-white p-6 text-sm text-ink/60">
@@ -188,10 +188,8 @@ export default function HomeClient({
             <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-ink">
               {t("sections.allCalculators")}
             </h2>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {calculators.map((def) => (
-                <CalculatorCard key={def.slug} def={def} />
-              ))}
+            <div className="mt-6">
+              <CalculatorGrid items={calculators} />
             </div>
           </section>
         </>
