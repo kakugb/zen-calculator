@@ -25,7 +25,7 @@ function formatNumber(value: number, decimals?: number): string {
 }
 
 const INPUT_CLASS =
-  "w-full rounded-2xl border border-sage-200 bg-white px-4 py-3 text-[15px] text-ink shadow-sm outline-none transition placeholder:text-ink/40 focus:border-sage-400 focus:shadow-glow";
+  "w-full rounded-2xl border border-sage-200 dark:border-white/10 bg-white dark:bg-night-900 px-4 py-3 text-[15px] text-ink dark:text-parchment shadow-sm outline-none transition placeholder:text-ink/40 dark:placeholder:text-parchment/40 focus:border-sage-400 dark:focus:border-sage-500 focus:shadow-glow";
 
 /**
  * Renders a calculator's inputs from its definition and evaluates live as
@@ -68,7 +68,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
   return (
     <div className="grid items-start gap-6 lg:grid-cols-5">
       <form
-        className="rounded-3xl border border-sage-200/70 bg-white p-6 shadow-card sm:p-7 lg:col-span-3"
+        className="rounded-3xl border border-sage-200/70 dark:border-white/10 bg-white dark:bg-night-800 p-6 shadow-card sm:p-7 lg:col-span-3"
         onSubmit={(e) => e.preventDefault()}
       >
         <div className="space-y-5">
@@ -76,11 +76,11 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
             <div key={input.id}>
               <label
                 htmlFor={`input-${input.id}`}
-                className="mb-1.5 block text-sm font-bold text-ink"
+                className="mb-1.5 block text-sm font-bold text-ink dark:text-parchment"
               >
                 {input.label}
                 {input.unit ? (
-                  <span className="ml-1.5 rounded-full bg-sage-100 px-2 py-0.5 text-xs font-semibold text-sage-700">
+                  <span className="ml-1.5 rounded-full bg-sage-100 dark:bg-sage-900 px-2 py-0.5 text-xs font-semibold text-sage-700 dark:text-sage-300">
                     {input.unit}
                   </span>
                 ) : null}
@@ -150,7 +150,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
           <button
             type="button"
             onClick={reset}
-            className="rounded-full border border-sage-300 bg-white px-7 py-3 text-sm font-bold text-sage-700 transition hover:bg-sage-50"
+            className="rounded-full border border-sage-300 dark:border-white/15 bg-white dark:bg-night-800 px-7 py-3 text-sm font-bold text-sage-700 dark:text-sage-300 transition hover:bg-sage-50 dark:hover:bg-night-700"
           >
             {t("buttons.clear")}
           </button>
@@ -158,7 +158,7 @@ export default function CalculatorForm({ def }: { def: CalculatorDefinition }) {
       </form>
 
       <div
-        className="overflow-hidden rounded-3xl bg-gradient-to-br from-sage-700 via-sage-800 to-sage-950 p-6 text-white shadow-lift sm:p-7 lg:col-span-2 lg:sticky lg:top-24"
+        className="overflow-hidden rounded-3xl bg-gradient-to-br from-sage-700 via-sage-800 to-sage-950 p-6 text-white shadow-lift dark:from-sage-800 dark:via-sage-900 dark:to-night-950 dark:ring-1 dark:ring-white/10 sm:p-7 lg:col-span-2 lg:sticky lg:top-24"
         aria-live="polite"
       >
         <div className="flex items-center justify-between gap-3">

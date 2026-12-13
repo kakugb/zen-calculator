@@ -37,13 +37,13 @@ export default function CalculatorGrid({
       {items.length > GRID_PAGE_SIZE && (
         <div className="mt-10 flex flex-col items-center gap-3.5">
           <p
-            className="text-xs font-bold uppercase tracking-[0.14em] text-ink/45"
+            className="text-xs font-bold uppercase tracking-[0.14em] text-ink/45 dark:text-parchment/45"
             aria-live="polite"
           >
             {t("misc.showingOf", { shown, total: items.length })}
           </p>
           <div
-            className="h-1.5 w-44 overflow-hidden rounded-full bg-sage-200/70"
+            className="h-1.5 w-44 overflow-hidden rounded-full bg-sage-200/70 dark:bg-white/10"
             aria-hidden="true"
           >
             <div
@@ -79,7 +79,7 @@ export default function CalculatorGrid({
                 type="button"
                 onClick={() => setVisible(GRID_PAGE_SIZE)}
                 aria-expanded={true}
-                className="group inline-flex items-center gap-2 rounded-full border border-sage-300 bg-white px-6 py-3 text-sm font-bold text-sage-700 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-sage-50 active:translate-y-0 active:scale-[0.98]"
+                className="group inline-flex items-center gap-2 rounded-full border border-sage-300 dark:border-white/15 bg-white dark:bg-night-800 px-6 py-3 text-sm font-bold text-sage-700 dark:text-sage-300 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-sage-50 dark:hover:bg-night-700 active:translate-y-0 active:scale-[0.98]"
               >
                 {t("buttons.showLess")}
                 <svg

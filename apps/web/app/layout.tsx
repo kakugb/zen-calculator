@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import I18nProvider from "@/components/I18nProvider";
@@ -33,11 +33,30 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#faf9f6" },
+    { media: "(prefers-color-scheme: dark)", color: "#141e17" },
+  ],
+};
+
+/**
+ * Runs before first paint: applies the saved theme (or the system
+ * preference on a first visit) so there is never a flash of the wrong
+ * theme. Keep the storage key in sync with components/ThemeToggle.tsx.
+ */
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem("zen-theme");var dark=t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(dark){document.documentElement.classList.add("dark");}document.documentElement.style.colorScheme=dark?"dark":"light";}catch(e){}})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" dir="ltr">
+    // suppressHydrationWarning: the inline script above may add the `dark`
+    // class (and color-scheme) before React hydrates.
+    <html lang="en" dir="ltr" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
       <body
-        className={`${inter.variable} flex min-h-screen flex-col bg-cream font-sans text-ink`}
+        className={`${inter.variable} flex min-h-screen flex-col bg-cream dark:bg-night-900 font-sans text-ink dark:text-parchment`}
       >
         <I18nProvider>
           <div

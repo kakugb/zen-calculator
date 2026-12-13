@@ -75,14 +75,14 @@ export default function I18nProvider({ children }: { children: React.ReactNode }
         role="status"
         aria-label="Loading"
         suppressHydrationWarning
-        className={`fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 bg-cream ${
+        className={`fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 bg-cream dark:bg-night-900 ${
           contentReady ? "hidden" : ""
         }`}
       >
         <span className="flex h-14 w-14 animate-pulse items-center justify-center rounded-3xl bg-gradient-to-br from-sage-500 to-sage-800 text-2xl font-extrabold text-white shadow-card">
           Z
         </span>
-        <span className="text-lg font-extrabold tracking-tight text-ink">
+        <span className="text-lg font-extrabold tracking-tight text-ink dark:text-parchment">
           Zen Calculator
         </span>
       </div>

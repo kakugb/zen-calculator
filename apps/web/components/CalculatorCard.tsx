@@ -22,23 +22,23 @@ export default function CalculatorCard({ def }: { def: CalculatorDefinition }) {
   return (
     <Link
       href={`/${slug}`}
-      className="group relative flex flex-col rounded-3xl border border-sage-200/70 bg-white p-5 shadow-card transition hover:-translate-y-1 hover:border-sage-300 hover:shadow-lift"
+      className="group relative flex flex-col rounded-3xl border border-sage-200/70 dark:border-white/10 bg-white dark:bg-night-800 p-5 shadow-card transition hover:-translate-y-1 hover:border-sage-300 dark:hover:border-white/15 hover:shadow-lift"
     >
       <span className="flex items-center justify-between gap-2">
-        <span className="w-fit rounded-full bg-sage-100 px-2.5 py-1 text-xs font-bold text-sage-700">
+        <span className="w-fit rounded-full bg-sage-100 dark:bg-sage-900 px-2.5 py-1 text-xs font-bold text-sage-700 dark:text-sage-300">
           {t(`categories.${category}`)}
         </span>
         <span
-          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sm text-sage-700 opacity-0 transition group-hover:opacity-100"
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sage-100 dark:bg-sage-900 text-sm text-sage-700 dark:text-sage-300 opacity-0 transition group-hover:opacity-100"
           aria-hidden="true"
         >
           →
         </span>
       </span>
-      <span className="mt-3 text-base font-bold leading-snug text-ink group-hover:text-sage-700">
+      <span className="mt-3 text-base font-bold leading-snug text-ink dark:text-parchment group-hover:text-sage-700 dark:group-hover:text-sage-300">
         {title}
       </span>
-      <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-ink/60">
+      <span className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-ink/60 dark:text-parchment/60">
         {description}
       </span>
     </Link>

@@ -19,7 +19,9 @@
     "clear": "صاف کریں",
     "viewAll": "سب دیکھیں",
     "showMore": "مزید کیلکولیٹر دکھائیں",
-    "showLess": "کم دکھائیں"
+    "showLess": "کم دکھائیں",
+    "darkMode": "ڈارک موڈ پر جائیں",
+    "lightMode": "لائٹ موڈ پر جائیں"
   },
   "categories": {
     "Finance": "مالیات",

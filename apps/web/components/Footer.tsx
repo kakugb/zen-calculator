@@ -11,7 +11,7 @@ export default function Footer() {
   const popular = getPopularCalculators().slice(0, 5);
 
   return (
-    <footer className="mt-20 bg-sage-950 text-sage-100">
+    <footer className="mt-20 bg-sage-950 text-sage-100 dark:border-t dark:border-white/10 dark:bg-night-950">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
         <div>
           <p className="flex items-center gap-2 text-lg font-extrabold tracking-tight text-white">

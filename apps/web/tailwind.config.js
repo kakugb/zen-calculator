@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: "class",
   content: [
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -24,6 +25,16 @@ module.exports = {
         cream: "#faf9f6",
         mist: "#f4f7f3",
         ink: "#1f2937",
+        // Dark theme: deep forest-green surfaces (never pure black) with a
+        // warm parchment foreground, keeping the sage identity at night.
+        night: {
+          950: "#0e1611",
+          900: "#141e17",
+          800: "#1c2921",
+          700: "#26362c",
+          600: "#31463a",
+        },
+        parchment: "#eaf1e7",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "ui-sans-serif", "system-ui", "sans-serif"],
